@@ -17,6 +17,82 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42892933/
 ER  - 
 
 TY  - JOUR
+ID  - 42558050
+TI  - Initiating semaglutide therapy reduces tobacco cigarette smoking intensity among people with HIV.
+AU  - Ruderman Stephanie A
+AU  - Crane Heidi M
+AU  - Haidar Lara
+AU  - Drumright Lydia N
+AU  - Whitney Bridget M
+AU  - Chander Geetanjali
+AU  - Cropsey Karen L
+AU  - Crothers Kristina
+AU  - Eltonsy Sherif
+AU  - Heath Sonya L
+AU  - Karris Maile
+AU  - Kyle Ryan P
+AU  - Hwang Y Joseph
+AU  - Mayer Kenneth H
+AU  - Napravnik Sonia
+AU  - Oddson Bruce
+AU  - Pettit April C
+AU  - Rodriguez Allan
+AU  - Saag Michael S
+AU  - Yendewa George A
+AU  - O'Cleirigh Conall
+AU  - Alba Diana L
+AU  - Kitahata Mari M
+AU  - Delaney Joseph A C
+JO  - AIDS (London, England)
+PY  - 2027
+DO  - 10.1097/QAD.0000000000004596
+AB  - Smoking remains a major public health issue in people with HIV (PWH). Given the recent uptake of semaglutide for weight management and/or diabetes treatment in PWH and emerging evidence of antiaddictive properties, we studied changes in tobacco cigarette smoking among PWH initiating semaglutide in the Centers for AIDS Research Network of Integrated Clinical Systems (CNICS) cohort. We conducted a prepost within-person study examining changes in tobacco cigarette intensity (cigarettes/day) among PWH who reported currently smoking tobacco cigarettes at the time of semaglutide initiation between 04/2018-11/2025 across 10 CNICS sites. Smoking intensity was collected via the CNICS clinical assessment of patient reported instruments administered during routine clinical visits. We used linear mixed models adjusted for age, sex, race/ethnicity, and time to estimate the average change in smoking intensity level following initiation of semaglutide. There were 123 PWH who reported current smoking at the time of semaglutide initiation, with an average of 10.5 cigarettes/day. The mean age was 51 years, 24% were female, and 95% were virally suppressed (<200 copies/mL). Most (93%) had a standard indication for semaglutide therapy, including 77% of PWH with a body mass index ≥30 kg/m 2 and 61% with diabetes at baseline. We found a reduction of -2.5 (95% confidence interval: -3.7 to -1.3) cigarettes smoked per day among PWH after semaglutide initiation. New use of the GLP-1 medication semaglutide in PWH who smoked resulted in a mean decrease of 2.5 cigarettes per day representing a 24% drop in total smoking intensity, and 21% reported not smoking at the end of follow-up.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42558050/
+ER  - 
+
+TY  - JOUR
+ID  - 43079591
+TI  - Impact of GLP-1 Receptor Agonists on Head and Neck Cancer: Integrated Evidence From TCGA Genomic Analysis and a US Multicenter Database Study.
+AU  - Chen Thomas Yen-Ting
+AU  - Jin Ling
+AU  - Mao Pili Chih-Min
+AU  - Chou Cheng-Wei
+AU  - Chen Hui-Yuan
+AU  - Chang Renin
+AU  - Li Chia-Jung
+AU  - Liu Wen-Shan
+JO  - International journal of cancer
+PY  - 2026
+DO  - 10.1002/ijc.70805
+AB  - Type 2 diabetes mellitus (T2DM) is a risk factor for head and neck cancer (HNC), but the effects of antidiabetic drugs on this risk are unclear. We evaluated glucagon-like peptide-1 receptor agonists (GLP-1RAs) versus dipeptidyl peptidase-4 inhibitors (DPP-4is) or sodium-glucose cotransporter-2 inhibitors (SGLT2is) using the TriNetX US electronic health record database, while investigating the molecular role of glucagon-like peptide-1 receptor (GLP1R) in HNC. Adults ≥ 40 years with newly diagnosed T2DM (2012-2024) were studied retrospectively. Among > 250 million records, 105,605 GLP-1RA users were propensity-score matched 1:1 with 105,605 nonusers. Over a median 5-year follow-up, GLP-1RA use was associated with significantly lower risks of incident HNC (HR: 0.723; 95% CI: 0.617-0.848) and all-cause mortality (HR: 0.737; 95% CI: 0.715-0.759). Results remained consistent across sex, age, obesity, smoking, alcohol use, GLP-1RA type, and further sensitivity analyses. Molecular analyses showed that higher GLP1R expression was associated with better overall survival in The Cancer Genome Atlas Head and Neck Squamous Cell Carcinoma (TCGA-HNSC). GLP1R expression progressively decreased from normal to tumor and metastatic tissues, correlated with oncogenic mutation status, and was inversely associated with cell-cycle programs. In an independent multi-institutional biobank (Tri-VGH Biobank), GLP1R expression was significantly lower in tumor than matched adjacent non-tumor tissues (27 pairs), findings confirmed by tumor immunofluorescence. Overall, these epidemiological and molecular findings support a potential protective role of GLP-1RA/GLP1R signaling in HNC.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43079591/
+ER  - 
+
+TY  - JOUR
+ID  - 43075744
+TI  - Quality of Care and Outcomes Among American Indian and Alaska Native Patients With Acute Myocardial Infarction: Cardiovascular Health Insights From the American Heart Association Get With The Guidelines Program.
+AU  - Hardie Lakotah
+AU  - Shultz Kaitlyn
+AU  - Regalado Samuel
+AU  - Begay Rene L
+AU  - Tsosie Chermiqua R
+AU  - George Carmen
+AU  - Tennison Ada
+AU  - Sandman Sharon
+AU  - Fanaroff Alexander C
+AU  - Nathan Ashwin
+AU  - Shin Sonya
+AU  - Khatana Sameed Ahmed M
+AU  - Deen Jason F
+AU  - Eberly Lauren A
+JO  - Circulation. Population health and outcomes
+PY  - 2026
+DO  - 10.1161/CIRCOUTCOMES.126.013626
+AB  - American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients. We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality. Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; P<0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; P<0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; P=0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]). AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43075744/
+ER  - 
+
+TY  - JOUR
 ID  - 43046294
 TI  - GLP-1 Receptor Agonists in Psychotic Disorders: Mechanistic Convergence and Therapeutic Implications for Brain and Metabolic Health.
 AU  - Le Thao D V
@@ -235,7 +311,7 @@ ER  -
 
 TY  - JOUR
 ID  - 42957066
-TI  - GLP-1 Receptor Agonists Decrease the Rate of Rupture, Cardiac Events, and Death in Patients with Abdominal Aortic Aneurysms.
+TI  - Glucagon-like peptide-1 receptor agonists decrease the rates of rupture, cardiac events, and death in patients with abdominal aortic aneurysms.
 AU  - Go Catherine C
 AU  - Alcantara Ana Clara Morellato
 AU  - Annie Frank
@@ -244,7 +320,7 @@ AU  - Eslami Mohammad H
 JO  - Journal of vascular surgery
 PY  - 2026
 DO  - 10.1016/j.jvs.2026.09.053
-AB  - Abdominal aortic aneurysm (AAA) is a degenerative condition involving several processes including inflammation, matrix remodeling, disruptions of vascular smooth muscle cells, and thrombus formation all leading to progressive dilatation of the aorta and eventual rupture. Glucagon-like peptide-1 receptor agonists (GLP-1RA) are now considered part of the frontline therapeutic options to treat type 2 diabetes mellitus and have also been validated as having compelling anti-inflammatory and cardiovascular protective properties. Data is limited on the impact of GLP-1RA on outcomes of patients with AAA. The aim of this study is to examine the association and possible impact of GLP-1RA on patients with AAA. Data was sourced from the TriNetX research network, encompassing 123 health care organizations. Utilizing ICD-10 and CPT codes, we identified patients with AAA who received abdominal imaging every six months. Group 1 was comprised of patients who were treated with GLP-1RA while Group 2 patients were not. Propensity-score-matching (PSM) was used in a 1:1 fashion using age, sex, diabetes, metformin use, hypertension, cardiac disease, tobacco use, chronic kidney disease, and pulmonary disease as covariates. Primary outcomes were aneurysm rupture or repair. Secondary outcomes include mortality and major adverse cardiac events (MACE; myocardial infarction, stroke, and heart failure). Standard statistical methods were used as appropriate. We identified 412,490 patients with diagnosis of AAA who were undergoing 6-month surveillance between June 1, 2010 and April 16, 2024. After PSM, the GLP-1RA group (N=13,722) underwent fewer elective repairs at each timepoint (1.5% vs 2.3% at 2 years, 2.1% vs 3.0% at 5 years, P<.01) and had significantly fewer ruptures at two years (1.1% vs 1.8%, P<.01) and five years (1.6% vs 2.4%, P<.01) when compared to Group 2 (N=13,722). Group 1 also experienced significantly fewer MACE and all-cause mortality at two and five years. On multivariate analysis, GLP-1RA significantly reduced the risk of undergoing elective repair (HR 0.757, 95% CI [0.636-0.902], P<.01), rupture (HR 0.538, 95% CI [0.418-0.691], P<.01), all-cause mortality (HR 0.474, 95% CI [0.439-0.511], P<.001), and MACE (HR 0.825, 95% CI [0.794-0.857], P<.01) at 5 years. The use of GLP-1RA in patients with AAA is associated with fewer ruptures, elective repairs, and improved rates of MACE and death. A prospective analysis may further elucidate if GLP-1RA should be prescribed to reduce the rate of aneurysm growth.
+AB  - Abdominal aortic aneurysm (AAA) is a degenerative condition involving several processes, including inflammation, matrix remodeling, disruption of vascular smooth muscle cells, and thrombus formation, all leading to the progressive dilation of the aorta and its eventual rupture. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are now considered one of the frontline therapeutic options for type 2 diabetes mellitus, and these agonists have also been validated as having marked anti-inflammatory and cardiovascular protective properties. Data are limited on the effect of GLP-1 RA on the outcomes of patients with AAA. This study examined the possible effect of GLP-1 RA on clinical outcomes and its association with the risks of rupture, repair, and mortality in patients with AAA. The data were sourced from the TriNetX research network, encompassing 123 health care organizations. Utilizing International Classification of Diseases, Tenth Revision, Clinical Modification and Current Procedural Terminology codes, we identified patients with AAA who received abdominal imaging every 6 months. Group 1 comprised patients with AAA who were treated with GLP-1 RA, and Group 2 included those who never received GLP-1 RA during the study period. Propensity score matching was conducted at a 1:1 ratio by age, sex, diabetes, metformin use, hypertension, cardiac disease, tobacco use, chronic kidney disease, and pulmonary disease as covariates. The primary outcomes were aneurysm rupture or repair. The secondary outcomes included mortality and major adverse cardiovascular events (MACE; myocardial infarction, stroke, and heart failure). Standard statistical methods were used, as appropriate. We identified 412,490 patients with a diagnosis of AAA who underwent 6-month surveillance between June 1, 2010, and April 16, 2024. After propensity score matching, patients in the GLP-1 RA group (N = 13,722) underwent fewer elective repair procedures at each time point (1.5% vs 2.3% at 2 years, 2.1% vs 3.0% at 5 years, P < .01), and they had significantly fewer ruptures at 2 years (1.1% vs 1.8%, P < .01) and 5 years (1.6% vs 2.4%, P < .01) when compared with Group 2 (N = 13,722). Group 1 also exhibited significantly fewer MACE and lower all-cause mortality at 2 and 5 years. In multivariate analysis, GLP-1 RA treatment was associated with significantly reduced risks of elective repair (hazard ratio [HR], 0.757; 95% confidence interval [CI], 0.636-0.902; P < .01), rupture (HR, 0.538; 95% CI, 0.418-0.691; P < .01), all-cause mortality (HR, 0.474; 95% CI, 0.439-0.511; P < .001), and MACE (HR, 0.825; 95% CI, 0.794-0.857; P < .01) at 5 years. The use of GLP-1 RA in patients with AAA is associated with fewer ruptures, fewer elective repair procedures, and improved rates of MACE and death. A prospective analysis should be conducted to further elucidate if GLP-1 RA should be prescribed to reduce the rate of aneurysm growth.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42957066/
 ER  - 
 
@@ -525,40 +601,6 @@ PY  - 2026
 DO  - 10.1093/ndt/gfag179
 AB  - Diabetic kidney disease (DKD) now has more proven kidney-protective therapies than at any previous time: renin-angiotensin system inhibitors (RASi), sodium-glucose cotransporter-2 (SGLT2) inhibitors, glucagon-like peptide-1 receptor agonists (GLP-1 RAs), and the nonsteroidal mineralocorticoid receptor antagonist (nsMRA) finerenone. However, no head-to-head randomized controlled trial (RCT) has compared these classes, no Phase 3 trial has confirmed that specific multi-class combinations improve hard outcomes beyond well-selected monotherapy; and long-term safety of sustained combination therapy has not been fully characterized. This review synthesizes contemporary evidence for kidney-protective therapy in adults with DKD, emphasizing that non-pharmacologic measures-blood pressure control, individualized glycemic targets, sodium and protein moderation, structured exercise, weight management, and smoking cessation-should be intensified concurrently with drug therapy. We propose an individualization framework that selects agents whose mechanisms address more than one of the patient's clinical problems simultaneously and avoids those whose adverse effects conflict with active comorbidities. Combination therapy is biologically rational and supported by additive albuminuria reduction (CONFIDENCE) and lifetime modeling, but hard-outcome confirmation is absent. Until such trials are available, the most defensible framework is an individualized, monitoring-based strategy that adapts through addition, hold, or deprescribing based on clinical evolution.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42570222/
-ER  - 
-
-TY  - JOUR
-ID  - 42558050
-TI  - Initiating semaglutide therapy reduces tobacco cigarette smoking intensity among people with HIV.
-AU  - Ruderman Stephanie A
-AU  - Crane Heidi M
-AU  - Haidar Lara
-AU  - Drumright Lydia N
-AU  - Whitney Bridget M
-AU  - Chander Geetanjali
-AU  - Cropsey Karen L
-AU  - Crothers Kristina
-AU  - Eltonsy Sherif
-AU  - Heath Sonya L
-AU  - Karris Maile
-AU  - Kyle Ryan P
-AU  - Hwang Y Joseph
-AU  - Mayer Kenneth H
-AU  - Napravnik Sonia
-AU  - Oddson Bruce
-AU  - Pettit April C
-AU  - Rodriguez Allan
-AU  - Saag Michael S
-AU  - Yendewa George A
-AU  - O'Cleirigh Conall
-AU  - Alba Diana L
-AU  - Kitahata Mari M
-AU  - Delaney Joseph A C
-JO  - AIDS (London, England)
-PY  - 2026
-DO  - 10.1097/QAD.0000000000004596
-AB  - Smoking remains a major public health issue in people with HIV (PWH). Given the recent uptake of semaglutide for weight management and/or diabetes treatment in PWH and emerging evidence of antiaddictive properties, we studied changes in tobacco cigarette smoking among PWH initiating semaglutide in the Centers for AIDS Research Network of Integrated Clinical Systems (CNICS) cohort. We conducted a prepost within-person study examining changes in tobacco cigarette intensity (cigarettes/day) among PWH who reported currently smoking tobacco cigarettes at the time of semaglutide initiation between 04/2018-11/2025 across 10 CNICS sites. Smoking intensity was collected via the CNICS clinical assessment of patient reported instruments administered during routine clinical visits. We used linear mixed models adjusted for age, sex, race/ethnicity, and time to estimate the average change in smoking intensity level following initiation of semaglutide. There were 123 PWH who reported current smoking at the time of semaglutide initiation, with an average of 10.5 cigarettes/day. The mean age was 51 years, 24% were female, and 95% were virally suppressed (<200 copies/mL). Most (93%) had a standard indication for semaglutide therapy, including 77% of PWH with a body mass index ≥30 kg/m2 and 61% with diabetes at baseline. We found a reduction of -2.5 (95% confidence interval: -3.7 to -1.3) cigarettes smoked per day among PWH after semaglutide initiation. New use of the GLP-1 medication semaglutide in PWH who smoked resulted in a mean decrease of 2.5 cigarettes per day representing a 24% drop in total smoking intensity, and 21% reported not smoking at the end of follow-up.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42558050/
 ER  - 
 
 TY  - JOUR

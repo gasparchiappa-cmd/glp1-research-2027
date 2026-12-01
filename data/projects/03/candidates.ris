@@ -32,6 +32,32 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42727623/
 ER  - 
 
 TY  - JOUR
+ID  - 43090035
+TI  - Endothelin-1 and the Fibrinolytic System in Obesity: A Mechanistic Account of Hypofibrinolysis and Cardiometabolic Risk.
+AU  - Sakr Hussein F
+JO  - Biomolecules
+PY  - 2026
+DO  - 10.3390/biom16111646
+AB  - Obesity shifts the hemostatic balance toward fibrin persistence. Plasma plasminogen activator inhibitor-1 (PAI-1) rises with visceral fat, tissue plasminogen activator (t-PA) activity falls, and clot lysis time lengthens, a pattern that predicts myocardial infarction, ischemic stroke and venous thromboembolism independently of lipids and glycemia. Endothelin-1 (ET-1) is a candidate upstream driver of this shift. ET-1 is overproduced in obesity and insulin resistance; its vasoconstrictor tone is measurably higher in people with excess adiposity, and in cultured vascular smooth muscle, endothelial and mesangial cells, it raises PAI-1 transcription while suppressing t-PA release. The same stimuli that drive adipose PAI-1 output, including insulin, tumor necrosis factor-α, interleukin-6, leptin, angiotensin II, glucocorticoids and hyperglycemia, also induce preproendothelin-1, so the two systems are regulated in parallel and converge in cultured vascular cells, where ET-1 directly induces PAI-1. This hierarchy has not been demonstrated in human adipose tissue. The translational picture is less tidy. Acute forearm infusion of ET-1 in healthy humans does not alter regional t-PA or PAI-1 release, which excludes an acute secretory mechanism in healthy vasculature and leaves a chronic transcriptional mechanism as the remaining possibility, untested in either healthy or obese humans. This review traces the endothelin system from gene to receptor, summarizes the components of fibrinolysis that obesity disturbs, and assembles the cellular and clinical evidence that links the two, labeling each claim by the species and preparation that supports it. It then examines interventions that move both axes, including weight loss, bariatric surgery, exercise training, metformin, glucagon-like peptide-1 receptor agonists, sodium-glucose cotransporter-2 inhibitors, endothelin receptor antagonists and small-molecule PAI-1 inhibitors. Several questions remain open, among them whether endothelin receptor blockade lowers PAI-1 in people with obesity, whether ETA and ETB receptors act in opposite directions on fibrinolysis, and whether hypofibrinolysis is reversible once adipose fibrosis is established.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43090035/
+ER  - 
+
+TY  - JOUR
+ID  - 43089966
+TI  - Exercise-Mediated Regulation of Pyroptosis in Diabetes and Its Complications: Molecular Mechanisms and Translational Perspectives.
+AU  - Li Junzhe
+AU  - Wang Ze
+AU  - Zhu Danlin
+AU  - Gao Haoyang
+AU  - Wang Junyu
+JO  - Biomolecules
+PY  - 2026
+DO  - 10.3390/biom16111577
+AB  - Diabetes mellitus (DM) is characterized by chronic metabolic stress and low-grade inflammation that progressively damage multiple organs. Pyroptosis, a gasdermin-mediated form of inflammatory regulated cell death, may connect hyperglycemia, lipotoxicity, oxidative stress, mitochondrial dysfunction, and inflammasome activation to tissue injury. This review synthesizes evidence for pyroptosis in pancreatic β cells, adipose tissue, the liver, heart, kidneys, skeletal muscle, bone, retina, nervous system, and lungs, and critically evaluates how exercise may modulate these processes. Exercise improves metabolic and mitochondrial homeostasis; reduces reactive oxygen species, oxidized mitochondrial DNA, and extracellular adenosine triphosphate; and regulates thioredoxin-interacting protein/NLRP3, P2X/pannexin 1, and cyclic GMP-AMP synthase-stimulator of interferon genes signaling. Exercise-induced factors, including irisin, meteorin-like protein, and adropin, may further mediate cross-organ communication. The most direct antipyroptotic evidence currently concerns diabetic cardiomyopathy, muscle atrophy, and osteoporosis, whereas studies of adipose tissue, metabolic dysfunction-associated steatotic liver disease, and diabetic kidney disease often demonstrate inflammasome suppression without establishing gasdermin-dependent membrane lysis. Clinical benefits therefore cannot yet be attributed directly to pyroptosis inhibition. Standardized exercise protocols, cell-specific models, complete pyroptosis evidence chains, and clinically applicable biomarkers are required to translate these mechanisms into precision exercise prescriptions.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43089966/
+ER  - 
+
+TY  - JOUR
 ID  - 43065042
 TI  - Short-term dietary and exercise interventions modify the CD86-Faecalibaculum association linked to adipose tissue inflammation after prolonged high-fat diet exposure.
 AU  - Yun Kyeongeui
@@ -1750,6 +1776,19 @@ PY  - 2026
 DO  - 10.1111/febs.70267
 AB  - Fractalkine (CX3CL1) is increasingly recognised for its role in regulating the metabolism of various tissues, including skeletal muscle. The circulating level of CX3CL1 is influenced by multiple organs including the brain, adipose tissue and immune cells, with skeletal muscles emerging as a significant source. Growing evidence shows that CX3CL1 modulates muscle metabolism through autocrine and paracrine mechanisms as well as influencing properties (i.e. migration, secretion, cellular communication) of local immune cells. Within skeletal muscle, CX3CL1-signaling is involved in the regulation of fibre-type composition, mitochondrial remodeling, local inflammation, and regenerative capacity. These actions affect muscle plasticity and adaptability in both resting and active states. CX3CL1 also facilitates substrate uptake, particularly glucose and lipids, by interacting synergistically with insulin-signaling pathways, especially during metabolic stress or exercise. Furthermore, CX3CL1 contributes to the coordination of skeletal muscle function with other key metabolic organs such as adipose tissue, liver and brain. Notably, CX3CL1 appears to play a role in the pathogenesis of several chronic diseases, including type 2 diabetes (T2D), obesity, cardiovascular disease (CVD), insulin resistance (IR) and arthritis. These findings underscore the relevance of CX3CL1 in both health and disease. Here, we critically assess recent advances in CX3CL1 research, including its mechanism of action, and explore its potential implications in physiological and pathological scenarios.
 UR  - https://pubmed.ncbi.nlm.nih.gov/40995677/
+ER  - 
+
+TY  - JOUR
+ID  - 40540722
+TI  - Exercise as a Metabolic Regulator: Targeting AMPK/mTOR-Autophagy Crosstalk to Counteract Sarcopenic Obesity.
+AU  - Zhang Daoqi
+AU  - Lu Congfei
+AU  - Sang Kai
+JO  - Aging and disease
+PY  - 2026
+DO  - 10.14336/AD.2025.0419
+AB  - Sarcopenic obesity (SO), a geriatric syndrome characterized by the coexistence of progressive skeletal muscle atrophy and excessive adipose tissue accumulation, represents a growing public health challenge associated with aging populations. While multifactorial pathogenesis involves chronic inflammation, hormonal changes, and mitochondrial dysfunction, sedentary lifestyles and aging remain primary modifiable and non-modifiable risk factors, respectively. Mechanistically, exercise exerts dual therapeutic effects: (1) hypertrophy of type II muscle fibers through IGF-1/Akt/mTORC1 signaling activation, and (2) enhanced lipid β-oxidation via AMPK/PGC1α axis stimulation, thereby mitigating both sarcopenia and adiposity. The autophagy-lysosome system, a conserved cellular quality-control mechanism, orchestrates organelle turnover and nutrient recycling through three distinct pathways: macroautophagic, chaperone-mediated autophagy, and mitophagy. In SO, impaired proteolytic and lipolytic processes converge to induce autophagic flux blockade, manifested by accumulated p62/SQSTM1 and reduced LC3-II/LC3-I ratio. Targeting the AMPK/mTOR signaling nexus, which senses cellular energy status, emerges as a strategic intervention. Exercise-mediated ATP depletion activates AMPK while suppressing mTORC1, thereby synchronously inducing autophagy initiation (ULK1 phosphorylation) and lysosomal biogenesis (TFEB nuclear translocation). This metabolic reprogramming ultimately restores proteostasis and lipid homeostasis in myocytes and adipocytes.
+UR  - https://pubmed.ncbi.nlm.nih.gov/40540722/
 ER  - 
 
 TY  - JOUR

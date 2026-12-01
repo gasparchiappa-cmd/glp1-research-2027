@@ -1,4 +1,33 @@
 TY  - JOUR
+ID  - 43109688
+TI  - Muscle Health in the Era of Incretin-Based Weight Loss: Implications for Patients with Cardiovascular-Kidney-Metabolic Syndrome.
+AU  - Nobakht Niloofar
+AU  - Mousavi Taraneh
+AU  - Jabbaripour Sarmadian Pooneh
+AU  - Kamgar Mohammad
+JO  - Cardiorenal medicine
+PY  - 2026
+DO  - 10.1159/000553166
+AB  - Preserving lean body mass (LBM) is increasingly recognized as a critical determinant of survival and disease progression in individuals with cardiovascular-kidney-metabolic (CKM) syndrome. Sarcopenia is significantly associated with higher risk of all-cause, cardiovascular (CVD), and non-CVD mortality, as well as greater odds of advancing to later CKM stages. While incretin-based therapies, including glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and dual GLP-1/gastric inhibitory polypeptide (GIP) receptor agonists, are now cornerstones of CKM management, emerging evidence suggests a potential association with loss of LBM and skeletal muscle in vulnerable patients. This review synthesizes clinical trial and real-world evidence to characterize body composition changes with incretin-based therapies and proposes a conceptual, stepwise framework to maintain patient-centered muscle health. PubMed, Scopus, and Web of Science were searched for English-language peer-reviewed studies (January 2004-January 2026) evaluating incretin-based therapies and LBM outcomes; ClinicalTrials.gov and WHO ICTRP were also queried for trials with muscle-related endpoints. Across incretin agents, weight loss is typically fat-predominant; however, available studies suggest approximately 25-39% of total weight loss may reflect LBM reduction over 36-72 weeks. Major evidence gaps include: (1) limited longitudinal data linking LBM loss to strength, mobility, frailty, falls, disability, and patient-reported functional outcomes; (2) sparse head-to-head comparisons to clarify agent- and dose-specific muscle effects across the CKM continuum; (3) underrepresentation of high-risk CKM subgroups most vulnerable to protein-energy wasting, anabolic resistance, and polypharmacy; and (4) lack of scalable risk prediction and monitoring tools to detect early adverse body-composition trajectories. Despite rapid expansion of incretin-based therapies across the CKM continuum, muscle health is rarely measured, yet it strongly shapes survival, frailty, and functional independence. Muscle preservation is a key consideration in benefit-risk assessment and merits explicit tracking in both clinical trials and routine practice. We outlined a patient-centered, stepwise roadmap that pairs incretin prescribing with baseline muscle-risk characterization, serial tracking of body composition (e.g., DXA/BIA/BIS where feasible), simple functional measures, and early mitigation strategies (resistance training, nutrition optimization, and, when appropriate, adjunct anabolic/anti-catabolic approaches). Priorities to advance the field include pragmatic long-term studies in high-risk CKM populations and standardized capture of patient-reported functional outcomes.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43109688/
+ER  - 
+
+TY  - JOUR
+ID  - 43108312
+TI  - Deep Learning CT Body Composition Reveals Preferential Visceral Adipose Loss After Metabolic and Bariatric Surgery Versus Incretin-Based Therapy.
+AU  - Rabinovich Emily P
+AU  - Dawood Adam
+AU  - Babu Pranav
+AU  - Baker Paul W
+AU  - Shin Thomas H
+JO  - Obesity surgery
+PY  - 2026
+DO  - 10.1007/s11695-026-09069-3
+AB  - Metabolic and bariatric surgery (MBS) and incretin-based therapy (IBT) yield substantial weight loss, but comparative effects on tissue-specific remodeling remain incompletely characterized. This study leverages deep-learning-enabled computed tomography body composition analyses (CT-BCA) to compare visceral adipose tissue (VAT), subcutaneous adipose tissue (SAT), and skeletal muscle remodeling after IBT versus MBS in an exploratory analysis extending a previously published MBS cohort. This retrospective cohort screened 60 patients, of whom 46 (IBT n = 12, MBS n = 34) passed segmentation quality control, with longitudinal imaging extending to 90 months. CT-BCA was quantified using artificial intelligence-based segmentation. Baseline-adjusted morphometric changes were evaluated using analysis of covariance (ANCOVA). Longitudinal changes were evaluated using linear mixed-effects models. After adjustment for baseline VAT area, MBS was associated with lower follow-up VAT area than IBT (adjusted difference - 64.6 cm2, 95% CI, - 118.0 to - 11.5, p = 0.018) and lower log-transformed VAT:SAT ratio (- 0.416, 95% CI - 0.728 to - 0.104, p = 0.010), corresponding to approximately 34% greater relative reduction after MBS. Both associations were attenuated after multivariable adjustment that included total weight loss (VAT area - 34.7 cm2, 95% CI - 94.0 to 24.7, p = 0.245; log VAT:SAT - 0.374, 95% CI - 0.752 to 0.004, p = 0.053). Longitudinal analyses suggested more rapid VAT and SAT reductions after MBS, without significant differences in skeletal muscle trajectories. In this exploratory comparison, deep learning-enabled CT-BCA suggested differences in adipose-tissue remodeling after MBS versus IBT. Exploratory analyses suggested greater observed reductions in VAT:SAT ratio following MBS. Larger prospective studies are needed to determine whether these differences reflect treatment-specific effects or the greater magnitude of weight loss following MBS.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43108312/
+ER  - 
+
+TY  - JOUR
 ID  - 43041042
 TI  - Liraglutide Therapy and Weight Control in Adolescents with Severe Obesity: A Real-World Experience.
 AU  - Karakaş Hasan

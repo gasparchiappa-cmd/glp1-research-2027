@@ -10,6 +10,17 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42545731/
 ER  - 
 
 TY  - JOUR
+ID  - 43088464
+TI  - Novel Diagnostics for Cancer and Cognition: An Eye on "Smart" Mechanistic Pathways of Proliferation and Regulation.
+AU  - Maiese Kenneth
+JO  - Current issues in molecular biology
+PY  - 2026
+DO  - 10.3390/cimb48111163
+AB  - The global population is aging to the extent that over 450 million individuals will be greater than 80 years of age by the year 2050. As a result, an increase in non-communicable diseases that involve cancer and cognition is impacting individuals throughout the world and presents significant clinical challenges for health care professionals. Early detection and the ability to monitor disease outcomes are critical for cancer and cognitive loss and warrant the need for novel "smart" diagnostics that go beyond the assessment of total disease burden. Such diagnostics can monitor mechanistic proliferative and regulatory cellular pathways that offer additional avenues to develop innovative treatment strategies in conjunction with their diagnostic value. Cellular pathways that involve Wnt signaling, Wnt1 inducible signaling pathway protein 1 (WISP1), sirtuins, and non-coding ribonucleic acids (RNAs) provide exciting opportunities for the development of innovative diagnostics founded on underlying disease mechanisms for cancer and dementia. These diagnostic pathways hold intricate relationships with one another that alter biological and clinical outcomes, can be differentially expressed, and may require panel assessment with artificial intelligence and machine learning platforms. Future work will require evaluation in clinical subpopulations with specific comorbidities that necessitate in-depth validation and standardization for clinical translation.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43088464/
+ER  - 
+
+TY  - JOUR
 ID  - 43055289
 TI  - Development of a novel neuronal phenotypic in vitro model of familial Alzheimer's disease using the human neuroblastoma-derived immortalized SH-SY5Y cell line.
 AU  - Barro Mateo
@@ -69,7 +80,7 @@ ER  -
 
 TY  - JOUR
 ID  - 43039332
-TI  - Metabolic, Hepatic, and Neuropathological Effects of Palm11-PrRP31 and Liraglutide in High-Fat Diet-Fed APP/PS1 Mice.
+TI  - Metabolic, hepatic, and neuropathological effects of palm11-PrRP31 and liraglutide in high-fat diet-fed APP/PS1 mice.
 AU  - Mengr A
 AU  - Sopko Z
 AU  - Vaculová P
@@ -83,7 +94,7 @@ AU  - Pačesová A
 JO  - Neuropharmacology
 PY  - 2026
 DO  - 10.1016/j.neuropharm.2026.111263
-AB  - Metabolic stress is known to accelerate Alzheimer's disease (AD) progression. In our previous study, we demonstrated that long-term high-fat diet (HFD) feeding exacerbated not only amyloid-β (Aβ) burden but also liver steatosis in APP/PS1 mice, a transgenic model of AD, with effects worsening with age. The present study investigated whether a three-month treatment (from 6 to 9 months of age) with anorexigenic peptides (palm11-PrRP31 or liraglutide) could attenuate AD-like pathology, neuroinflammation, liver steatosis, and Aβ clearance in APP/PS1 male mice on HFD. The two compounds exhibited distinct therapeutic effects. Liraglutide reduced body weight and improved glucose tolerance in both genotypes, while also attenuating insulin resistance in APP/PS1 mice. In contrast, palm11-PrRP31 significantly reduced Aβ plaque burden and showed a tendency to decrease astrocytosis. Notably, both peptides markedly reduced microgliosis and pathological tau phosphorylation at Ser202 and Thr205 in the hippocampus and cerebral cortex. HFD induced pronounced hepatic steatosis in both genotypes; however, APP/PS1 mice exhibited more severe lipid imbalance, characterized by increased triacylglycerols and decreased phospholipids and cardiolipins compared to wild-type controls. While both compounds reduced liver steatosis and inflammation in wild-type mice, only liraglutide normalized lipid composition in APP/PS1 mice. Furthermore, Aβ deposits colocalized with CD11b clusters were absent in the liver of liraglutide-treated APP/PS1 mice. In conclusion, both peptides exert neuroprotective effects under metabolic stress, but through distinct mechanisms. Palm11-PrRP31 primarily reduces amyloid pathology and neuroinflammation, whereas liraglutide acts mainly through metabolic improvement.
+AB  - Metabolic stress is known to accelerate Alzheimer's disease (AD) progression. In our previous study, we demonstrated that long-term high-fat diet (HFD) feeding exacerbated not only amyloid-β (Aβ) burden but also liver steatosis in APP/PS1 mice, a transgenic model of AD, with effects worsening with age. The present study investigated whether a three-month treatment (from 6 to 9 months of age) with anorexigenic peptides (palm11-PrRP31 or liraglutide) could attenuate AD-like pathology, neuroinflammation, liver steatosis, and Aβ clearance in APP/PS1 male mice on HFD. The two compounds exhibited distinct therapeutic effects. Liraglutide reduced body weight and improved glucose tolerance in both genotypes, while also attenuating insulin resistance in APP/PS1 mice. In contrast, palm11-PrRP31 significantly reduced Aβ plaque burden and showed a tendency to decrease astrocytosis. Notably, both peptides markedly reduced microgliosis and pathological Tau phosphorylation at Ser202 and Thr205 in the hippocampus and cerebral cortex. HFD induced pronounced hepatic steatosis in both genotypes; however, APP/PS1 mice exhibited more severe lipid imbalance, characterized by increased triacylglycerols and decreased phospholipids and cardiolipins compared to wild-type controls. While both compounds reduced liver steatosis and inflammation in wild-type mice, only liraglutide normalized lipid composition in APP/PS1 mice. Furthermore, Aβ deposits colocalized with CD11b clusters were absent in the liver of liraglutide-treated APP/PS1 mice. In conclusion, both peptides exert neuroprotective effects under metabolic stress, but through distinct mechanisms. Palm11-PrRP31 primarily reduces amyloid pathology and neuroinflammation, whereas liraglutide acts mainly through metabolic improvement.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43039332/
 ER  - 
 

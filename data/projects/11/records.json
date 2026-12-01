@@ -19,6 +19,226 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42800499",
+    "title": "Suitability of the ICH S1B(R1) weight-of-evidence framework to evaluate glucagon-like protein-1 receptor agonist (GLP-1RA) carcinogenicity risk.",
+    "authors": [
+      "Roach Katherine A",
+      "Khazaee Manoochehr",
+      "Mohar Isaac",
+      "Boon Denali",
+      "Cronin Brigitte",
+      "Gauthier Alex G"
+    ],
+    "journal": "Regulatory toxicology and pharmacology : RTP",
+    "year": "2027",
+    "doi": "10.1016/j.yrtph.2026.106252",
+    "abstract": "Glucagon-like peptide 1 receptor agonists (GLP-1RAs) are an established treatment for management of type 2 diabetes mellitus (T2DM) and obesity. While these agents provide clinical benefits, chronic rodent bioassays have shown a consistent increase in thyroid C-cell tumors, raising regulatory concerns for human carcinogenicity risk and resulting in a boxed warning for medullary thyroid carcinoma (MTC). However, the human relevance of the rodent tumors is unclear due to species differences in GLP-1 receptor (GLP-1R) biology. Carcinogenicity testing of pharmaceuticals is described in ICH S1 guidelines. ICH S1B(R1) outlines experimental approaches to carcinogenicity evaluation including a weight-of-evidence (WoE) framework to determine whether long-term rat carcinogenicity studies add value to human cancer risk assessments. This manuscript applies that framework across seven approved GLP-1RAs: lixisenatide, exenatide, liraglutide, dulaglutide, semaglutide, tirzepatide, and albiglutide, to evaluate the relevance of rodent thyroid tumors and the utility of 2-year bioassays for this drug class. Across all six WoE domains, the evidence supports concluding that GLP1-RAs are tumorigenic in rats via a known human-irrelevant mechanism. Thus, within the S1B(R1) WoE framework, future carcinogenicity testing in rats is unlikely to provide additional value for regulatory decision-making for this class of pharmaceuticals.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42800499/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43108294",
+    "title": "Context-dependent effects of glucagon-like peptide-1 receptor agonists in cancer: mechanistic determinants, tumor heterogeneity, and clinical interpretation.",
+    "authors": [
+      "Shahzad Asif",
+      "Li Yongping",
+      "Dou Yu",
+      "Han Chongyang",
+      "Ni Yueli",
+      "Lu Ying",
+      "Teng Zhuoran",
+      "Liu Wenjing",
+      "Hussain Shoukat",
+      "Bai Ziyuan",
+      "Zhang Jinshan",
+      "Xu Zhe",
+      "Gao Fei",
+      "Xu Yushan",
+      "Yang Zhe",
+      "Zhang Qiao"
+    ],
+    "journal": "Molecular biomedicine",
+    "year": "2026",
+    "doi": "10.1186/s43556-026-00640-z",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have become established therapies for type 2 diabetes and obesity because of their durable glycemic, weight-reducing, and cardiovascular benefits. Their rapidly expanding clinical use has heightened interest in whether sustained activation of the glucagon-like peptide-1 receptor (GLP-1R) may influence cancer-relevant biological processes, particularly in tissues affected by metabolic dysfunction. GLP-1R signaling intersects with several pathways involved in cellular proliferation, survival, metabolism, inflammation, and oxidative stress, including cyclic adenosine monophosphate/protein kinase A, phosphoinositide 3-kinase/Akt/mechanistic target of rapamycin, extracellular signal-regulated kinase, and AMP-activated protein kinase signaling networks. However, the available evidence remains heterogeneous across tumor types, experimental models, and clinical settings. A central unresolved question is whether reported cancer-related associations reflect direct GLP-1R-mediated effects in tumor cells or indirect systemic consequences of weight loss, improved glycemic control, reduced hyperinsulinemia, and attenuation of chronic inflammation. This review integrates mechanistic studies, preclinical tumor models, randomized clinical trials, observational cohorts, and pharmacovigilance data to critically evaluate the cancer-relevant effects of GLP-1RAs. Evidence is examined across pancreatic, thyroid, breast, colorectal, liver, renal, gynecologic, prostate, and lung cancers, with particular emphasis on tumor-specific heterogeneity, methodological limitations, and challenges in interpreting oncologic risk. Overall, current evidence supports a context-dependent and clinically cautious interpretation of the relationship between GLP-1RA exposure and cancer-related outcomes. Future translational studies should prioritize rigorous tumor-specific GLP-1R mapping, biomarker-informed mechanistic stratification, and long-term cancer-focused surveillance to improve causal interpretation and clinical risk assessment.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108294/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43098545",
+    "title": "The impact of glucagon-like peptide-1 therapy on transfusion medicine: Possible implications for blood donors and recipients-A narrative review.",
+    "authors": [
+      "Glatt Tanya Nadia",
+      "Meyberg Anton"
+    ],
+    "journal": "Vox sanguinis",
+    "year": "2026",
+    "doi": "10.1111/vox.70432",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) are among the fastest adopted drugs today, with tens of millions of users expected within 5 years. Beyond established metabolic benefits, emerging evidence suggests that GLP-1 therapy modestly reduces haemoglobin and iron stores while lowering cardiovascular and other chronic disease burdens. This review explores potential implications for transfusion medicine, affecting both blood supply and demand. A narrative review of peer-reviewed literature included a retrospective cohort study of 700 patients receiving GLP-1 RAs and an American Society of Hematology (ASH) clinical commentary, alongside market-projection data identified through targeted searches of GLP-1 pharmacology, haematological effects, donor eligibility and chronic disease outcomes. Claude Sonnet 5 was used solely for editorial refinement and data synthesis under human oversight. GLP-1 therapy is associated with a small but statistically significant haemoglobin decline (0.2 g/dL), with approximately 1 in 12 treated patients developing anaemia and reduced ferritin in at-risk subgroups. Conversely, GLP-1 therapy reduces major adverse cardiovascular events, with preliminary evidence suggesting potential benefits in haematological malignancy progression. An estimated 25-40 million people globally may use GLP-1 therapy by 2029-2030, potentially influencing donor haemoglobin distributions and transfusion demand. The scale of GLP-1 adoption warrants proactive attention from blood services. Recording GLP-1 use in donor questionnaires, monitoring donor haemoglobin trends and incorporating changing chronic disease burdens into demand forecasting may be beneficial. Prospective transfusion medicine-specific research is needed to quantify these effects.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098545/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43093349",
+    "title": "Therapeutic Repositioning of Antidiabetic Drugs in Dermatology: Biguanides, Incretin-Based Therapies, and PPARγ Agonists in Cutaneous Disease Processes.",
+    "authors": [
+      "Erdenekhuu Yalguunsanaa",
+      "Kim Jintae",
+      "Kim Sung Joon"
+    ],
+    "journal": "Pharmaceuticals (Basel, Switzerland)",
+    "year": "2026",
+    "doi": "10.3390/ph19111764",
+    "abstract": "Metabolic regulation has emerged as a central determinant of skin homeostasis, connecting inflammation, barrier function, tissue repair, aging, fibrosis, and tumorigenesis through altered cellular bioenergetics and stress signaling. Three antidiabetic drug classes have consequently attracted interest as metabolic-targeting strategies in dermatology: biguanides, incretin-based therapies, and peroxisome proliferator-activated receptor gamma (PPARγ) agonists. This review synthesizes the preclinical and emerging clinical literature for each class. We propose an evidence-informed, unvalidated framework that relates these classes to overlapping processes in skin pathology. Biguanides, chiefly metformin, act broadly on inflammatory and proliferative signaling, oxidative stress, and cutaneous tumor biology; their reported effects vary across experimental settings that differ in exposure and delivery. Incretin-based therapies, comprising glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs) and dipeptidyl peptidase-4 (DPP-4) inhibitors, have been investigated in regenerative repair, particularly diabetic wound healing, angiogenesis, epithelialization, and, through DPP-4 (CD26) inhibition, antifibrotic dermal remodeling. PPARγ agonists are most closely tied to epidermal differentiation, barrier and lipid homeostasis, and suppression of fibroblast activation, with additional signals in inflammatory dermatoses, pigmentary disorders, and malignancy. In all three classes, local and topical delivery may influence efficacy, making formulation an important variable for translational evaluation. Because the evidence remains largely preclinical, heterogeneous, and rarely comparative, we propose that metabolic therapies be positioned according to the dominant biologic defect of each dermatologic condition (inflammatory or proliferative dysregulation, regenerative failure, or differentiation and fibrotic remodeling) rather than applied uniformly across skin disease.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43093349/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43092021",
+    "title": "Diet and Endocrine Mechanisms Linking Obesity to Cancer.",
+    "authors": [
+      "Maiorano Patrizia",
+      "Shani Shendi",
+      "Miriello Irene",
+      "Marino Alberto",
+      "Martinelli Canio",
+      "Cortellino Salvatore"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272210401",
+    "abstract": "Obesity increases the risk of several cancers through endocrine, metabolic, and inflammatory alterations. Diet influences these processes by shaping energy balance, adipose tissue function, insulin signaling, and interactions between the gut and peripheral organs. This narrative review examines how adipose tissue dysfunction supports tumor development and how nutritional interventions, physical activity, and incretin-based therapies may modify the underlying pathways. Particular attention is given to the insulin-insulin-like growth factor (IGF) axis, adipokines, nutrient sensing, and the context-dependent actions of muscle-derived interleukin-6. Evidence from human dietary studies does not establish a universal advantage of continuous restriction over intermittent regimens, and findings from animal tumor models require separate interpretation. Structured exercise has improved disease-free survival in a randomized trial after adjuvant chemotherapy for resected colon cancer. Incretin-based therapies produce substantial weight loss and selected cardiovascular benefits, whereas their effects on cancer incidence, recurrence, and survival remain incompletely established. Observational associations and experimental antitumor mechanisms should therefore inform prospective research rather than treatment claims. An integrated approach to obesity in oncology should address metabolic health while preserving nutritional adequacy, muscle mass, and treatment tolerance.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43092021/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43088464",
+    "title": "Novel Diagnostics for Cancer and Cognition: An Eye on \"Smart\" Mechanistic Pathways of Proliferation and Regulation.",
+    "authors": [
+      "Maiese Kenneth"
+    ],
+    "journal": "Current issues in molecular biology",
+    "year": "2026",
+    "doi": "10.3390/cimb48111163",
+    "abstract": "The global population is aging to the extent that over 450 million individuals will be greater than 80 years of age by the year 2050. As a result, an increase in non-communicable diseases that involve cancer and cognition is impacting individuals throughout the world and presents significant clinical challenges for health care professionals. Early detection and the ability to monitor disease outcomes are critical for cancer and cognitive loss and warrant the need for novel \"smart\" diagnostics that go beyond the assessment of total disease burden. Such diagnostics can monitor mechanistic proliferative and regulatory cellular pathways that offer additional avenues to develop innovative treatment strategies in conjunction with their diagnostic value. Cellular pathways that involve Wnt signaling, Wnt1 inducible signaling pathway protein 1 (WISP1), sirtuins, and non-coding ribonucleic acids (RNAs) provide exciting opportunities for the development of innovative diagnostics founded on underlying disease mechanisms for cancer and dementia. These diagnostic pathways hold intricate relationships with one another that alter biological and clinical outcomes, can be differentially expressed, and may require panel assessment with artificial intelligence and machine learning platforms. Future work will require evaluation in clinical subpopulations with specific comorbidities that necessitate in-depth validation and standardization for clinical translation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43088464/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43088180",
+    "title": "GLP-1-Based Therapies in Endometrial Cancer: Metabolic Effects, Fertility-Sparing Strategies, and Emerging Clinical Evidence.",
+    "authors": [
+      "Yordanov Angel",
+      "Yanachkova Vesselina",
+      "Tsoneva Eva",
+      "Kostov Stoyan",
+      "Hasan Ihsan",
+      "Kirovakov Zlatko"
+    ],
+    "journal": "Cancers",
+    "year": "2026",
+    "doi": "10.3390/cancers18223650",
+    "abstract": "Background/Objectives: GLP-1-based therapies have attracted interest in endometrial cancer because obesity and metabolic dysfunction are common and biologically relevant to the disease. This review examines their metabolic, experimental, and emerging clinical roles, particularly during fertility-sparing treatment. Methods: This focused narrative synthesis integrates relevant preclinical, translational, and clinical studies, interpreted qualitatively according to design, comparator, endpoint relevance, and translational limitations. Results: Weight reduction and improved metabolic health provide a rationale for investigation. Experimental studies suggest effects on proliferation, apoptosis, and progesterone responsiveness, but results vary across models. Observational cancer-incidence associations depend on comparator choice and do not establish prevention. Early fertility-sparing cohorts report clinical signals, including lower hysterectomy rates, but do not establish a drug-specific pathological or reproductive benefit independent of weight loss and concurrent progestin treatment. No molecular subgroup or hormone receptor profile has been validated as a predictor of benefit. Preconception discontinuation and subsequent weight regain require explicit evaluation. There is no established antineoplastic role in advanced or recurrent disease. Conclusions: GLP-1-based therapies have established metabolic applications, whereas their oncologic benefit in endometrial cancer remains unproven. Controlled studies incorporating pathological, metabolic, molecular, and reproductive outcomes are needed before cancer-specific use can become standard care.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43088180/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43084294",
+    "title": "Notice of Retraction and Replacement. Tatum et al. Survival and Recurrence With GLP-1 Receptor Agonists in Breast Cancer. JAMA Netw Open. 2026;9(5):e2612133.",
+    "authors": [
+      "Fuemmeler Bernard F",
+      "Tatum Kristina"
+    ],
+    "journal": "JAMA network open",
+    "year": "2026",
+    "doi": "10.1001/jamanetworkopen.2026.44724",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43084294/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43079591",
+    "title": "Impact of GLP-1 Receptor Agonists on Head and Neck Cancer: Integrated Evidence From TCGA Genomic Analysis and a US Multicenter Database Study.",
+    "authors": [
+      "Chen Thomas Yen-Ting",
+      "Jin Ling",
+      "Mao Pili Chih-Min",
+      "Chou Cheng-Wei",
+      "Chen Hui-Yuan",
+      "Chang Renin",
+      "Li Chia-Jung",
+      "Liu Wen-Shan"
+    ],
+    "journal": "International journal of cancer",
+    "year": "2026",
+    "doi": "10.1002/ijc.70805",
+    "abstract": "Type 2 diabetes mellitus (T2DM) is a risk factor for head and neck cancer (HNC), but the effects of antidiabetic drugs on this risk are unclear. We evaluated glucagon-like peptide-1 receptor agonists (GLP-1RAs) versus dipeptidyl peptidase-4 inhibitors (DPP-4is) or sodium-glucose cotransporter-2 inhibitors (SGLT2is) using the TriNetX US electronic health record database, while investigating the molecular role of glucagon-like peptide-1 receptor (GLP1R) in HNC. Adults ≥ 40 years with newly diagnosed T2DM (2012-2024) were studied retrospectively. Among > 250 million records, 105,605 GLP-1RA users were propensity-score matched 1:1 with 105,605 nonusers. Over a median 5-year follow-up, GLP-1RA use was associated with significantly lower risks of incident HNC (HR: 0.723; 95% CI: 0.617-0.848) and all-cause mortality (HR: 0.737; 95% CI: 0.715-0.759). Results remained consistent across sex, age, obesity, smoking, alcohol use, GLP-1RA type, and further sensitivity analyses. Molecular analyses showed that higher GLP1R expression was associated with better overall survival in The Cancer Genome Atlas Head and Neck Squamous Cell Carcinoma (TCGA-HNSC). GLP1R expression progressively decreased from normal to tumor and metastatic tissues, correlated with oncogenic mutation status, and was inversely associated with cell-cycle programs. In an independent multi-institutional biobank (Tri-VGH Biobank), GLP1R expression was significantly lower in tumor than matched adjacent non-tumor tissues (27 pairs), findings confirmed by tumor immunofluorescence. Overall, these epidemiological and molecular findings support a potential protective role of GLP-1RA/GLP1R signaling in HNC.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43079591/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43072228",
+    "title": "Current evidence and practical considerations for glucagon-like peptide-1 receptor agonists in gynecologic oncology.",
+    "authors": [
+      "Neveu Joannie",
+      "Mateo-Kubach Paula",
+      "Pervan Mascha",
+      "Meschini Tommaso",
+      "Sabini Carlotta",
+      "Marín Martínez Zaniru Raul",
+      "Loverro Matteo",
+      "Byrne Maureen E",
+      "Villagrá Itziar",
+      "Del Mathilde",
+      "Thiessen Barton",
+      "Heng-Cheng Hsu Arthur",
+      "Ramirez Pedro T"
+    ],
+    "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+    "year": "2026",
+    "doi": "10.1016/j.ijgc.2026.105660",
+    "abstract": "Glucagon-like peptide-1 receptor agonists are widely used for obesity and type 2 diabetes and are increasingly prescribed to patients with gynecologic cancer, yet guidance on their use across the cancer care continuum remains limited. This narrative review synthesizes current evidence across three domains (cancer risk, perioperative management, and systemic anticancer therapy) and proposes practical management algorithms. A structured search of PubMed and Embase identified 1349 records, of which 76 studies met eligibility criteria. Evidence on cancer risk was context dependent rather than uniform across the drug class. The strongest protective signals were seen in obese, non-diabetic patients, particularly for endometrial cancer, where a target-trial emulation of 80,899 patients showed a 58% lower incidence with glucagon-like peptide-1 receptor agonist use (hazard ratio 0.42, 95% confidence interval 0.28 to 0.63). In major gynecologic surgery, these agents consistently increased residual gastric content but were not associated with more pulmonary aspiration. This supports risk-stratified continuation, guided by clinical assessment and selective point-of-care gastric ultrasound. During chemotherapy, immunotherapy, targeted therapy, and pelvic radiotherapy, current evidence does not support routine discontinuation. Instead, temporary interruption should be considered for patients with clinically significant gastrointestinal toxicity, dehydration, impaired oral intake, or nutritional compromise. For patients already receiving glucagon-like peptide-1 receptor agonists, current evidence supports individualized decisions about continuation throughout gynecologic cancer care. This review offers a gynecologic oncology-specific framework for decision-making in the perioperative period and during anticancer therapy. Prospective, disease-specific studies are needed to determine whether metabolic optimization with these agents can improve oncologic outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072228/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43068621",
     "title": "Cardiovascular outcomes and mortality risk associated with GLP-1 RAs vs. SGLT-2 inhibitors in patients with incident lung cancer: A target trial emulation.",
     "authors": [
@@ -77,6 +297,8 @@
     "abstract": "Use of glucagon-like peptide-1 receptor agonists (GLP-1RAs) for diabetes and obesity is increasing, but effects on uncommon or long-latency cancers are uncertain. We synthesised meta-analytic evidence for overall and site-specific cancer risk and assessed methodological quality, overlap, outcome-level certainty, and credibility. We searched PubMed, Embase, and the Cochrane Library from inception to 30 June 2026 for meta-analyses of GLP-1RAs or the dual GIP/GLP-1 receptor agonist tirzepatide and incident cancer. Randomised and observational evidence was considered separately; review-level estimates were not recombined. We assessed methodological confidence with AMSTAR 2, overlap with corrected covered area (CCA), outcome-level certainty with a GRADE-informed algorithm, and association credibility with Ioannidis criteria. We included 38 meta-analyses from 2012 to 2026. The most comprehensive placebo-controlled randomised evidence (48 trials, 94 245 participants, median follow-up 70 weeks) showed no statistically significant association with thyroid cancer (odds ratio [OR] 1·37, 95% CI 0·82-2·31; 1 fewer to 9 more cases per 10 000 treated), pancreatic cancer (0·84, 0·53-1·35), colorectal cancer (1·11, 0·75-1·65), or breast cancer (0·95, 0·60-1·49), and no overall cancer increase (OR 1·05, 0·98-1·13 across 50 trials). Thyroid and agent-specific haematological signals were inconsistent or based on sparse events; between-review discordance for thyroid and colorectal cancer was largely attributable to comparator restriction, choice of estimator, and handling of zero-event trials rather than to differences in cancer ascertainment. Observational syntheses suggested lower hepatocellular carcinoma risk (hazard ratio 0·60, 95% CI 0·41-0·88), but four reviews had very high overlap (CCA 50·0%). Outcome-level certainty was moderate for five outcomes, low for 11, and very low for five; none was high. No association met class I or II credibility criteria. Randomised evidence shows no evidence of a material increase in overall or site-specific cancer risk over currently observed trial durations (median about 70 weeks, maximum about 5 years), and cancer concerns alone do not justify withholding indicated GLP-1RA treatment. Small, rare, long-latency, dose-specific, or agent-specific effects cannot be excluded, and the evidence cannot address exposure beyond approximately five years, well short of the 8-10 years generally required to evaluate cancer incidence. Observational protective associations should not support causal or cancer-prevention claims. None.",
     "publication_types": [
       "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis",
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063527/",
@@ -1417,27 +1639,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "42800499",
-    "title": "Suitability of the ICH S1B(R1) weight-of-evidence framework to evaluate glucagon-like protein-1 receptor agonist (GLP-1RA) carcinogenicity risk.",
-    "authors": [
-      "Roach Katherine A",
-      "Khazaee Manoochehr",
-      "Mohar Isaac",
-      "Boon Denali",
-      "Cronin Brigitte",
-      "Gauthier Alex G"
-    ],
-    "journal": "Regulatory toxicology and pharmacology : RTP",
-    "year": "2026",
-    "doi": "10.1016/j.yrtph.2026.106252",
-    "abstract": "Glucagon-like peptide 1 receptor agonists (GLP-1RAs) are an established treatment for management of type 2 diabetes mellitus (T2DM) and obesity. While these agents provide clinical benefits, chronic rodent bioassays have shown a consistent increase in thyroid C-cell tumors, raising regulatory concerns for human carcinogenicity risk and resulting in a boxed warning for medullary thyroid carcinoma (MTC). However, the human relevance of the rodent tumors is unclear due to species differences in GLP-1 receptor (GLP-1R) biology. Carcinogenicity testing of pharmaceuticals is described in ICH S1 guidelines. ICH S1B(R1) outlines experimental approaches to carcinogenicity evaluation including a weight-of-evidence (WoE) framework to determine whether long-term rat carcinogenicity studies add value to human cancer risk assessments. This manuscript applies that framework across seven approved GLP-1RAs: lixisenatide, exenatide, liraglutide, dulaglutide, semaglutide, tirzepatide, and albiglutide, to evaluate the relevance of rodent thyroid tumors and the utility of 2-year bioassays for this drug class. Across all six WoE domains, the evidence supports concluding that GLP1-RAs are tumorigenic in rats via a known human-irrelevant mechanism. Thus, within the S1B(R1) WoE framework, future carcinogenicity testing in rats is unlikely to provide additional value for regulatory decision-making for this class of pharmaceuticals.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42800499/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "42794420",
     "title": "Intrapancreatic Fat and Risk of Pancreatic Ductal Adenocarcinoma-Pathophysiology, Clinical Implications, and Future Directions.",
     "authors": [
@@ -2365,6 +2566,28 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42233686/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42215399",
+    "title": "GLP-1 receptor agonists for weight management and potential thromboembolic risk reduction in high risk population with cancer, diabetes, cardiovascular disease: A systematic review.",
+    "authors": [
+      "Parekh Rushin S",
+      "Inban Pugazhendi",
+      "Thai Andy",
+      "Agrawal Ashita",
+      "Kudaiarov Dastan",
+      "Tariq Halla"
+    ],
+    "journal": "Disease-a-month : DM",
+    "year": "2026",
+    "doi": "10.1016/j.disamonth.2026.102150",
+    "abstract": "Thromboembolic risk is increased in obesity and cardiometabolic disorders. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) also facilitate weight loss and cardiovascular benefits, yet their effects on thromboembolic events risk reduction in high-risk populations are not completely understood. The PRISMA 2020 guidelines were followed to search Scopus, PubMed, Cochrane Library and Web of Science (WoS). We identified 110 records, 8 of which were included in this review. Data extraction, risk of bias assessment and narrative synthesis were independently conducted. GLP-1RAs consistently demonstrated greater weight reduction compared with controls. Semaglutide trials reported up to 15.2 % weight loss versus 2.6 % in controls (p < 0.0001), while liraglutide showed approximately 5 % reduction versus no change. Cardiovascular outcome trials showed significant risk reduction, with hazard ratios of 0.80 (0.72-0.90) and 0.74 (0.58-0.95), indicating decreased major cardiovascular events. However, direct venous thromboembolism reporting was limited; one study showed fewer events (1 vs 3) without statistical significance. Safety profiles were acceptable, with slightly increased gallbladder events (2.8 % vs 2.3 %), rare pancreatitis, and no consistent cancer risk. Serious adverse events were similar or lower in intervention groups (33.4 % vs 36.4 %). GLP-1RAs yield substantial weight loss and cardiovascular risk reduction in a high-risk group. There is limited direct evidence about thromboembolism, but there is evidence that it may be beneficial. Their role in reducing thromboembolic risk needs to be confirmed in further large-scale studies.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42215399/",
     "screening_status": "não avaliado"
   },
   {

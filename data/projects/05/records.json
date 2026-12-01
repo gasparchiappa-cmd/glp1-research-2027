@@ -1,5 +1,130 @@
 [
   {
+    "pmid": "43109688",
+    "title": "Muscle Health in the Era of Incretin-Based Weight Loss: Implications for Patients with Cardiovascular-Kidney-Metabolic Syndrome.",
+    "authors": [
+      "Nobakht Niloofar",
+      "Mousavi Taraneh",
+      "Jabbaripour Sarmadian Pooneh",
+      "Kamgar Mohammad"
+    ],
+    "journal": "Cardiorenal medicine",
+    "year": "2026",
+    "doi": "10.1159/000553166",
+    "abstract": "Preserving lean body mass (LBM) is increasingly recognized as a critical determinant of survival and disease progression in individuals with cardiovascular-kidney-metabolic (CKM) syndrome. Sarcopenia is significantly associated with higher risk of all-cause, cardiovascular (CVD), and non-CVD mortality, as well as greater odds of advancing to later CKM stages. While incretin-based therapies, including glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and dual GLP-1/gastric inhibitory polypeptide (GIP) receptor agonists, are now cornerstones of CKM management, emerging evidence suggests a potential association with loss of LBM and skeletal muscle in vulnerable patients. This review synthesizes clinical trial and real-world evidence to characterize body composition changes with incretin-based therapies and proposes a conceptual, stepwise framework to maintain patient-centered muscle health. PubMed, Scopus, and Web of Science were searched for English-language peer-reviewed studies (January 2004-January 2026) evaluating incretin-based therapies and LBM outcomes; ClinicalTrials.gov and WHO ICTRP were also queried for trials with muscle-related endpoints. Across incretin agents, weight loss is typically fat-predominant; however, available studies suggest approximately 25-39% of total weight loss may reflect LBM reduction over 36-72 weeks. Major evidence gaps include: (1) limited longitudinal data linking LBM loss to strength, mobility, frailty, falls, disability, and patient-reported functional outcomes; (2) sparse head-to-head comparisons to clarify agent- and dose-specific muscle effects across the CKM continuum; (3) underrepresentation of high-risk CKM subgroups most vulnerable to protein-energy wasting, anabolic resistance, and polypharmacy; and (4) lack of scalable risk prediction and monitoring tools to detect early adverse body-composition trajectories. Despite rapid expansion of incretin-based therapies across the CKM continuum, muscle health is rarely measured, yet it strongly shapes survival, frailty, and functional independence. Muscle preservation is a key consideration in benefit-risk assessment and merits explicit tracking in both clinical trials and routine practice. We outlined a patient-centered, stepwise roadmap that pairs incretin prescribing with baseline muscle-risk characterization, serial tracking of body composition (e.g., DXA/BIA/BIS where feasible), simple functional measures, and early mitigation strategies (resistance training, nutrition optimization, and, when appropriate, adjunct anabolic/anti-catabolic approaches). Priorities to advance the field include pragmatic long-term studies in high-risk CKM populations and standardized capture of patient-reported functional outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109688/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43100340",
+    "title": "Modified Long-Acting UCN2 Promotes Fat Mass Loss While Preserving Skeletal Muscle Mass and Function in Mouse Models of Pharmacological Weight Loss and Sarcopenic Obesity.",
+    "authors": [
+      "Vidal Pablo",
+      "Baumgarten Patricia A M",
+      "Holman Corey D",
+      "Gamarra Jennifer R",
+      "Zunica Elizabeth R M",
+      "Seiler Dylan C",
+      "Dantas Wagner S",
+      "Taylor Analisa L",
+      "Heintz Elizabeth C",
+      "Akoto Emmanuel",
+      "Gaidosh Gabriel S",
+      "Peed Linsey",
+      "Miller Benjamin F",
+      "Wade Mark R",
+      "Willency Jill A",
+      "Bauer Steve M",
+      "Keyser Samantha G L",
+      "Pirro Valentina",
+      "Baur Joseph A",
+      "Titchenell Paul M",
+      "Kirwan John P",
+      "Axelrod Christopher L",
+      "Brozinick Joseph T"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.64898/2026.11.12.766237",
+    "abstract": "No approved pharmacotherapy simultaneously reduces excess adiposity and preserves skeletal muscle mass and function. Such an agent would have two distinct applications: improvement of the quality of pharmacological weight loss and treatment of sarcopenic obesity. Urocortin 2 (UCN2) and its receptor corticotropin-releasing hormone receptor 2 (CRHR2) are highly expressed in skeletal muscle, where they regulate hypertrophy and metabolism. Here we show that a modified long-acting acylated UCN2 peptide reduces fat mass while preserving muscle mass and enhancing function across distinct mouse models. Pair-feeding showed these effects were independent of reduced food intake. Combined with the GLP-1 receptor agonist semaglutide or the GIP/GLP-1/glucagon triple agonist retatrutide, UCN2 produced the greatest magnitude of fat loss while preserving lean and muscle mass and increasing in vivo force production, and this gain persisted 4 weeks after dosing stopped. UCN2 increased energy expenditure, prevented the adaptive fall in expenditure caused by reduced food intake, and promoted whole-body fatty acid oxidation. In a sarcopenic obese mouse model, UCN2 reduced fat mass while increasing muscle mass, muscle function, and myofibrillar protein synthesis. These findings identify UCN2-CRHR2 signaling as a strategy to uncouple fat loss from muscle loss, both as a standalone therapy for sarcopenic obesity and as a combination partner with incretins.",
+    "publication_types": [
+      "Journal Article",
+      "Preprint"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43100340/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43098181",
+    "title": "SEMI 2026 Guidelines for the diagnosis and treatment of heart failure with preserved ejection fraction. Developed by the Heart Failure and Atrial Fibrillation Working Group of the Spanish Society of Internal Medicine (SEMI).",
+    "authors": [
+      "Quirós-López R",
+      "Formiga F",
+      "González-Franco A",
+      "Casado-Cerrada J",
+      "Sánchez-Marteles M",
+      "Fernández-Rodríguez J M",
+      "Pérez-Silvestre J"
+    ],
+    "journal": "Revista clinica espanola",
+    "year": "2026",
+    "doi": "10.1016/j.rceng.2026.502638",
+    "abstract": "This clinical practice guideline (CPG) from the Spanish Society of Internal Medicine provides a comprehensive approach to the diagnosis and treatment of heart failure with preserved ejection fraction (HFpEF) in adults. Developed using GRADE methodology, it is intended for use across levels of care, with particular attention to older people, people with frailty and those with multimorbidity. The diagnosis of HFpEF requires an integrated assessment of clinical, laboratory and imaging findings. Algorithms such as H₂FPEF and HFA-PEFF may facilitate this process, but do not replace clinical judgement. Patient assessment must be multidimensional, with particular attention to congestion, comorbidities, nutritional status, cognition, frailty, sarcopenia, functional capacity and social determinants. This CPG recommends diuretics to control congestion and SGLT2 inhibitors as the pharmacological treatment with the most consistent supporting evidence. It also recommends finerenone to reduce worsening heart failure events and reserves sacubitril/valsartan for selected patients. Semaglutide and tirzepatide are particularly relevant to the HFpEF-obesity phenotype. For non-pharmacological management, the CPG provides recommendations on supervised exercise, weight reduction, vaccination, self-care and palliative care. It also highlights the appropriate identification of patients with cardiac amyloidosis and initiation of specific treatment when indicated. Comprehensive management of comorbidities is a central component and requires a multidisciplinary, person-centred approach. Appropriate management of HFpEF requires the active involvement of nursing staff, whose role is fundamental in health education, promotion of self-care, treatment adherence and clinical follow-up. Overall, this CPG aims to provide a practical, comprehensive framework to improve care for people with HFpEF.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098181/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43080012",
+    "title": "Sarcopenia Assessment in Patients Post Metabolic Surgery With Suboptimal Weight Loss and Outcomes of Subsequent Liraglutide 3.0 mg.",
+    "authors": [
+      "Stanley Chloe",
+      "Slee Adrian",
+      "Jassil Friedrich C",
+      "Batterham Rachel",
+      "Devalia Kalpana",
+      "Elkalaawy Mohamed",
+      "Jenkinson Andrew",
+      "Adamo Marco",
+      "Mok Jessica",
+      "Makaronidis Janine"
+    ],
+    "journal": "Journal of cachexia, sarcopenia and muscle",
+    "year": "2026",
+    "doi": "10.1002/jcsm.70428",
+    "abstract": "Sarcopenia risk in post-metabolic surgery populations and in patients subsequently treated with Glucagon-like peptide-1 (GLP-1) RA raises clinical concern due to potential long-term risks of muscle atrophy, frailty and disability. The aims of secondary data analysis from the BARI-OPTIMISE trial were to determine prevalence of baseline sarcopenia risk and examine the effects of 24 weeks of liraglutide 3.0 mg versus placebo in patients with suboptimal weight loss (WL) post primary metabolic/bariatric surgery (MBS) (sleeve gastrectomy and Roux-en-Y Gastric Bypass) with a poor GLP-1 response. Forty-three patients (46.4 ± 9.8 years, BMI: 42.9 ± 7.37 kg/m2) ≥ 12 months post-MBS with suboptimal WL were given liraglutide 3.0 mg (n = 22), or placebo (n = 21) adjunct to lifestyle intervention (500-kcal daily deficit) for 24 weeks. DEXA measures for appendicular lean mass (ALM), arm lean mass (ARMLM) and body fat mass (BFM) and hand grip strength (HGS) were assessed at baseline and 24 weeks. Different sarcopenia risk methodologies/criteria were applied (EWGSOP2, FNIH and SDOC). Physical functioning tests (HGS, five-times sit-to-stand test [STS], STS power and 6 Minute Walk Test [6MWT]) were measured at baseline and 24 weeks. At baseline, using EWGSOP2 criteria for ALM, ALM index (ALMI) and HGS, 0%-36.4% of patients were at sarcopenia risk. Using weight/BMI adjusted criteria, such as FNIH and SDOC criteria, for ALM/BMI, HGS/Body mass (BM), HGS/BMI, HGS/ALM, HGS/BFM up to 100% of post-operative patients were at risk at baseline. At 24 weeks, placebo and liraglutide 3.0 mg groups had significant reductions (% change) in ALM (-2.06% vs. -7.31%) and ALMI (-2.50% vs. -5.96%), whereas BFM only significantly reduced in liraglutide 3.0 mg participants (+1.64% vs. -9.51%). HGS measurements were maintained in liraglutide 3.0 mg participants, including absolute HGS, HGS/BM, HGS/BMI, HGS/ALM, HGS/BFM, ARMLM and HGS/ARMLM. A significant reduction in HGS/BFM ratio (0.81 ± 0.21 vs. 0.61 ± 0.28, p < 0.001) was observed in placebo participants at 24 weeks. A significant increase in 6MWT from baseline to 24 weeks occurred in placebo (p = 0.003) and liraglutide 3.0 mg groups (p = 0.03). A significant improvement in the time taken to complete the STS test at 24 weeks was only observed in the liraglutide 3.0 mg group (13.2 s [±5.2] to 11.3 s [±4.2], p = 0.038). Using measures of muscle mass and strength adjusted for BM, BMI and BFM, a high sarcopenic risk profile was observed in post-MBS at baseline. Despite liraglutide 3.0 mg resulting in a reduction of total muscle mass, relative muscle and physical functioning were preserved when using weight-adjusted indexes.",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43080012/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43073966",
+    "title": "Cardiovascular effectiveness and musculoskeletal safety of tirzepatide, GLP-1 receptor agonists, and SGLT2 inhibitors in normal-weight adults with type 2 diabetes and established atherosclerotic cardiovascular disease: a cohort study using a federated electronic health record network.",
+    "authors": [
+      "Li Yu-Hsuan",
+      "Lee I-Te"
+    ],
+    "journal": "Cardiovascular diabetology",
+    "year": "2026",
+    "doi": "10.1186/s12933-026-03361-3",
+    "abstract": "Type 2 diabetes (T2D) is associated with atherosclerotic cardiovascular disease (ASCVD). We aimed to compare the cardiovascular effectiveness and musculoskeletal safety of tirzepatide, glucagon-like peptide-1 receptor agonists (GLP-1 RAs), and sodium-glucose cotransporter 2 (SGLT2) inhibitors among normal-weight adults with T2D and established ASCVD. We conducted an active-comparator, retrospective cohort study using the TriNetX Analytics Network (data extracted on February 16, 2026). Adults (≥ 18 years) with T2D, ASCVD, and a baseline body mass index between 18.5 and 24.9 kg/m2 were included. Three prespecified pairwise comparisons were performed (tirzepatide vs. GLP-1 RAs, tirzepatide vs. SGLT2 inhibitors, and GLP-1 RAs vs. SGLT2 inhibitors). Cohorts were propensity score matched 1:1. The primary endpoint was three-point major adverse cardiovascular events (MACE) including all-cause mortality, acute myocardial infarction, and ischemic stroke. The secondary cardiovascular outcome was the occurrence of each MACE component. The safety outcomes included composites for sarcopenia, osteoporosis, and falls/fractures. After matching, the cohort sizes were 634 pairs (tirzepatide vs. GLP-1 RAs), 4,438 pairs (GLP-1 RAs vs. SGLT2 inhibitors), and 545 pairs (tirzepatide vs. SGLT2 inhibitors). The hazard of three-point MACE was lower with tirzepatide than with GLP-1 RAs (14.2% vs. 20.3%; hazard ratio [HR] = 0.63, 95% confidence interval [CI]: 0.48-0.83) and with SGLT2 inhibitors (13.0% vs. 22.6%; HR = 0.64, 95% CI 0.48-0.86); the reduction was driven by lower ischemic stroke risk. GLP-1 RAs and SGLT2 inhibitors had similar MACE risk (17.3% vs. 19.6%; HR = 0.99, 95% CI 0.90-1.09); acute myocardial infarction was less frequent with GLP-1 RAs, whereas all-cause mortality was higher in the GLP-1 RA group. Composites of osteoporosis diagnoses were more frequent with tirzepatide than with GLP-1 RAs or SGLT2 inhibitors, whereas falls/fractures did not differ significantly between groups. Composites of sarcopenia diagnoses were less frequent with tirzepatide and GLP-1 RAs. In normal-weight adults with T2D and established ASCVD, the hazard of three-point MACE was lower with tirzepatide than with GLP-1 RAs and SGLT2 inhibitors, driven by fewer ischemic strokes, but was accompanied by higher osteoporosis diagnoses.",
+    "publication_types": [
+      "Journal Article",
+      "Comparative Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43073966/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43059920",
     "title": "Aging exacerbates muscle loss induced by semaglutide treatment in female mice.",
     "authors": [
@@ -812,7 +937,9 @@
     "doi": "10.17219/acem/235937",
     "abstract": "Incretin-based therapies, including glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and dual GIP/GLP-1 receptor agonists, have transformed obesity treatment by producing substantial weight loss and improving cardiometabolic outcomes. However, their therapeutic effects are accompanied by nutritional challenges, including reduced energy intake, gastrointestinal adverse effects, loss of lean mass or fat-free mass, and the risk of inadequate protein and micronutrient intake. This scientific statement of the Polish Society of Dietetics (PTD) summarizes current evidence and provides clinical guidance on nutritional care during incretin-based therapy for obesity. The statements were developed through multidisciplinary expert synthesis and consensus; direct nutrition-specific evidence remains limited, and no formal evidence-grading system was applied. The main features of evidence-informed nutritional care during incretin-based therapy include: 1) structured baseline nutritional assessment and ongoing monitoring of dietary intake, appetite, gastrointestinal tolerance, and body composition; 2) early identification of nutritional risk, including inadequate protein intake, micronutrient insufficiency, dehydration, and excessive loss of lean mass or fat-free mass; 3) individualized dietary strategies supporting adequate nutrient intake and treatment tolerance; 4) preservation of lean mass and muscle function through appropriate protein intake and regular resistance exercise; 5) use of Mediterranean, Dietary Approaches to Stop Hypertension (DASH), or appropriately planned plant-based dietary patterns adapted to individual clinical needs; 6) targeted rather than routine nutritional supplementation based on documented deficiency or increased clinical risk; and 7) integration of registered dietitians within multidisciplinary obesity care pathways. Future research should evaluate the effects of structured dietitian-led interventions on body composition, nutritional status, treatment adherence, and long-term clinical outcomes during incretin-based therapy.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Practice Guideline",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42823936/",
     "screening_status": "não avaliado"

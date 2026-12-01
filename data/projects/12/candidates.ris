@@ -12,6 +12,22 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42869735/
 ER  - 
 
 TY  - JOUR
+ID  - 42800499
+TI  - Suitability of the ICH S1B(R1) weight-of-evidence framework to evaluate glucagon-like protein-1 receptor agonist (GLP-1RA) carcinogenicity risk.
+AU  - Roach Katherine A
+AU  - Khazaee Manoochehr
+AU  - Mohar Isaac
+AU  - Boon Denali
+AU  - Cronin Brigitte
+AU  - Gauthier Alex G
+JO  - Regulatory toxicology and pharmacology : RTP
+PY  - 2027
+DO  - 10.1016/j.yrtph.2026.106252
+AB  - Glucagon-like peptide 1 receptor agonists (GLP-1RAs) are an established treatment for management of type 2 diabetes mellitus (T2DM) and obesity. While these agents provide clinical benefits, chronic rodent bioassays have shown a consistent increase in thyroid C-cell tumors, raising regulatory concerns for human carcinogenicity risk and resulting in a boxed warning for medullary thyroid carcinoma (MTC). However, the human relevance of the rodent tumors is unclear due to species differences in GLP-1 receptor (GLP-1R) biology. Carcinogenicity testing of pharmaceuticals is described in ICH S1 guidelines. ICH S1B(R1) outlines experimental approaches to carcinogenicity evaluation including a weight-of-evidence (WoE) framework to determine whether long-term rat carcinogenicity studies add value to human cancer risk assessments. This manuscript applies that framework across seven approved GLP-1RAs: lixisenatide, exenatide, liraglutide, dulaglutide, semaglutide, tirzepatide, and albiglutide, to evaluate the relevance of rodent thyroid tumors and the utility of 2-year bioassays for this drug class. Across all six WoE domains, the evidence supports concluding that GLP1-RAs are tumorigenic in rats via a known human-irrelevant mechanism. Thus, within the S1B(R1) WoE framework, future carcinogenicity testing in rats is unlikely to provide additional value for regulatory decision-making for this class of pharmaceuticals.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42800499/
+ER  - 
+
+TY  - JOUR
 ID  - 43063527
 TI  - Cancer risk with glucagon-like peptide-1 receptor agonists: An umbrella review of meta-analyses.
 AU  - Petrelli Fausto
@@ -149,22 +165,6 @@ PY  - 2026
 DO  - 10.1111/joim.70170
 AB  - Glucagon-like peptide-1 (GLP-1) receptor agonists provide benefits in weight reduction, glycaemic control in Type 2 diabetes, and cardiovascular and renal outcomes. Their widespread use has given rise to concerns regarding rare but potentially serious adverse events. This narrative review appraises evidence regarding seven serious adverse events linked to GLP-1 receptor agonists: thyroid cancer, non-arteritic anterior ischaemic optic neuropathy (NAION), suicidal behaviours and self-harm, diabetic retinopathy complications, acute pancreatitis, gallbladder and biliary disease and intestinal obstruction. Evidence from mechanistic studies, spontaneous reports, randomized trials and cohort studies is considered. Gallbladder and biliary disease has the most consistent evidence supporting a causal association. Worsening of diabetic retinopathy appears most consistent with early worsening after rapid glycaemic improvement in patients with pre-existing retinopathy. For thyroid cancer, NAION, suicidal behaviour and self-harm, acute pancreatitis and intestinal obstruction, evidence regarding causality remains uncertain. Rare events, incomplete ascertainment in trials and residual confounding in observational studies limit inference. Because these events are rare, even substantial relative risk increases generally correspond to small absolute risk increases in broad populations but may become relevant in patients with high baseline risk. Treatment decisions should consider the strength and uncertainty of safety evidence, individual baseline risk, expected benefits relative to available alternatives and patient preferences.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42851139/
-ER  - 
-
-TY  - JOUR
-ID  - 42800499
-TI  - Suitability of the ICH S1B(R1) weight-of-evidence framework to evaluate glucagon-like protein-1 receptor agonist (GLP-1RA) carcinogenicity risk.
-AU  - Roach Katherine A
-AU  - Khazaee Manoochehr
-AU  - Mohar Isaac
-AU  - Boon Denali
-AU  - Cronin Brigitte
-AU  - Gauthier Alex G
-JO  - Regulatory toxicology and pharmacology : RTP
-PY  - 2026
-DO  - 10.1016/j.yrtph.2026.106252
-AB  - Glucagon-like peptide 1 receptor agonists (GLP-1RAs) are an established treatment for management of type 2 diabetes mellitus (T2DM) and obesity. While these agents provide clinical benefits, chronic rodent bioassays have shown a consistent increase in thyroid C-cell tumors, raising regulatory concerns for human carcinogenicity risk and resulting in a boxed warning for medullary thyroid carcinoma (MTC). However, the human relevance of the rodent tumors is unclear due to species differences in GLP-1 receptor (GLP-1R) biology. Carcinogenicity testing of pharmaceuticals is described in ICH S1 guidelines. ICH S1B(R1) outlines experimental approaches to carcinogenicity evaluation including a weight-of-evidence (WoE) framework to determine whether long-term rat carcinogenicity studies add value to human cancer risk assessments. This manuscript applies that framework across seven approved GLP-1RAs: lixisenatide, exenatide, liraglutide, dulaglutide, semaglutide, tirzepatide, and albiglutide, to evaluate the relevance of rodent thyroid tumors and the utility of 2-year bioassays for this drug class. Across all six WoE domains, the evidence supports concluding that GLP1-RAs are tumorigenic in rats via a known human-irrelevant mechanism. Thus, within the S1B(R1) WoE framework, future carcinogenicity testing in rats is unlikely to provide additional value for regulatory decision-making for this class of pharmaceuticals.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42800499/
 ER  - 
 
 TY  - JOUR

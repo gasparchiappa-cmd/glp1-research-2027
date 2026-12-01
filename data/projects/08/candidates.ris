@@ -1,4 +1,26 @@
 TY  - JOUR
+ID  - 43000069
+TI  - Disentangling semaglutide's effects on motivation in major depressive disorder: A mediation analysis.
+AU  - Gill Hartej
+AU  - Badulescu Sebastian
+AU  - Shah Hiya
+AU  - Brudner Ryan M
+AU  - Di Vincenzo Joshua D
+AU  - Tabassum Aniqa
+AU  - Phan Lee
+AU  - Teopiz Kayla M
+AU  - López Cristian-Daniel Llach
+AU  - Rosenblat Joshua D
+AU  - McIntyre Roger S
+AU  - Mansur Rodrigo B
+JO  - Journal of affective disorders
+PY  - 2027
+DO  - 10.1016/j.jad.2026.122714
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) improve effort-based decision-making in major depressive disorder (MDD), but whether this reflects their metabolic effects is unknown. We examined whether this effect is statistically mediated by metabolic change. Exploratory, post-hoc secondary analysis of a 16-week, double-blind, placebo-controlled trial (NCT04466345) of adjunctive oral semaglutide versus placebo in 72 adults with MDD and overweight/obesity. The Effort-Expenditure for Rewards Task yielded an effort-discounting parameter (k) via a subjective-value model. Mediation by change in body mass index, percent body fat, glycated hemoglobin, and insulin resistance (HOMA-IR) was tested using bootstrapped mediation models (n = 46-53) and generalized estimating equations (GEE; n = 33-36), with depressive-symptom and cognition change as competing mediators. No adjustment was made for multiple comparisons. Semaglutide significantly reduced effort discounting (GEE treatment × visit β = -1.78; 95% CI, -3.34 to -0.23; P = .025). Modeling metabolic change did not attenuate this effect; the total indirect effect was opposite in sign to the direct effect (+2.04; direct, -2.93), a suppression pattern that did not survive exclusion of high-influence observations. Depressive-symptom and cognitive change did not account for the effect; reverse models showed no mediation of metabolic improvement by Δk. Semaglutide's effect on effort-based decision-making in MDD was not statistically mediated by the metabolic variables assessed, nor by change in depressive symptoms or cognition. These exploratory findings are consistent with a weight-independent effect but do not establish a central mechanism. Limitations include the post-hoc design, small effective sample, unadjusted comparisons, and functional unblinding.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43000069/
+ER  - 
+
+TY  - JOUR
 ID  - 42772688
 TI  - Food noise: A theoretical review.
 AU  - Wylie Fiona
@@ -22,6 +44,129 @@ PY  - 2027
 DO  - 10.4103/mgr.MEDGASRES-D-26-00073
 AB  - Cardiovascular disease and cognitive loss have a neurocardiac basis. Poor vascular perfusion can impair cognitive function in both Alzheimer's disease and multiple sclerosis. However, a treatment gap exists because current approaches do not adequately address the shared underlying cellular mechanisms responsible for cognitive dysfunction in these conditions. Current treatments for cognitive impairment in diseases such as cardiovascular disease, Alzheimer's disease, multiple sclerosis, and diabetes often fail to fully address the shared underlying cellular mechanisms. Consequently, the prevailing precision treatment strategy, which focuses on managing symptoms and preventing disease progression, is insufficient. This highlights the urgent need for innovative approaches capable of targeting these common cellular pathways across these diverse conditions. Novel investigations into oxidative stress, cellular senescence, programmed cell death with apoptosis, ferroptosis, pyroptosis, and autophagy, cellular metabolism with apolipoprotein E and glucagon-like peptide-1 receptor agonism, silent mating type information regulation 2 homolog 1 ( Saccharomyces cerevisiae ), mitochondrial dynamics, and the gut microbiome offer the potential to address the risk factors and clinical treatments for cardiovascular disease and cognitive loss. These pathways are exquisitely dependent upon one another and require in-depth knowledge of the modulatory cellular mechanisms for effective translation to clinical care.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42545731/
+ER  - 
+
+TY  - JOUR
+ID  - 43110337
+TI  - The epigenetic architecture of obesity-related hypertension: Adipose-vascular crosstalk, sympathetic memory, and precision therapeutics.
+AU  - Ferder León
+AU  - Menéndez Sebastián García
+AU  - Manucha Walter
+JO  - Life sciences
+PY  - 2026
+DO  - 10.1016/j.lfs.2026.124811
+AB  - Obesity-related hypertension arises from a complex interplay of genetic and epigenetic factors, where developmental programming shapes not only adipose fate and energy homeostasis but also long-term hemodynamic regulation. Frameworks from the Developmental Origins of Health and Disease (DOHaD) reveal that those adverse prenatal exposures-such as maternal malnutrition, adiposity, and stress-imprint dynamic epigenetic marks (DNA methylation, histone modifications, and non-coding RNAs) on key metabolic and neuroendocrine systems. This establishes an 'epigenetic memory' characterized by a graded decay model that sustains sympathetic overactivation and vascular dysfunction even after weight loss, thereby limiting the full reversibility of the hypertensive phenotype. Within this path-dependent continuum, maladaptive adipose tissue remodeling plays a critical role; chronic inflammation, fibrosis, and macrophage-fibroblast interactions within adipose niches trigger a downstream cascade of adipokine dysregulation, oxidative stress, and perivascular adipose tissue (PVAT) dysfunction. Consequently, these alterations directly promote endothelial impairment, arterial stiffness, and elevated peripheral vascular resistance. While lifestyle modifications and dual- or selective incretin-based therapies significantly improve body composition, emerging anti-obesity and metabolic drugs also exert powerful epigenetic remodeling effects that target vascular and adipose niches beyond classical metabolic pathways. Integrating epigenetic biomarkers with critical developmental windows, alongside digital health and precision medicine, is essential to optimize cardiovascular risk stratification and refine therapeutic strategies for obesity-related hypertension as a modifiable yet structurally constrained biological condition.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43110337/
+ER  - 
+
+TY  - JOUR
+ID  - 43098181
+TI  - SEMI 2026 Guidelines for the diagnosis and treatment of heart failure with preserved ejection fraction. Developed by the Heart Failure and Atrial Fibrillation Working Group of the Spanish Society of Internal Medicine (SEMI).
+AU  - Quirós-López R
+AU  - Formiga F
+AU  - González-Franco A
+AU  - Casado-Cerrada J
+AU  - Sánchez-Marteles M
+AU  - Fernández-Rodríguez J M
+AU  - Pérez-Silvestre J
+JO  - Revista clinica espanola
+PY  - 2026
+DO  - 10.1016/j.rceng.2026.502638
+AB  - This clinical practice guideline (CPG) from the Spanish Society of Internal Medicine provides a comprehensive approach to the diagnosis and treatment of heart failure with preserved ejection fraction (HFpEF) in adults. Developed using GRADE methodology, it is intended for use across levels of care, with particular attention to older people, people with frailty and those with multimorbidity. The diagnosis of HFpEF requires an integrated assessment of clinical, laboratory and imaging findings. Algorithms such as H₂FPEF and HFA-PEFF may facilitate this process, but do not replace clinical judgement. Patient assessment must be multidimensional, with particular attention to congestion, comorbidities, nutritional status, cognition, frailty, sarcopenia, functional capacity and social determinants. This CPG recommends diuretics to control congestion and SGLT2 inhibitors as the pharmacological treatment with the most consistent supporting evidence. It also recommends finerenone to reduce worsening heart failure events and reserves sacubitril/valsartan for selected patients. Semaglutide and tirzepatide are particularly relevant to the HFpEF-obesity phenotype. For non-pharmacological management, the CPG provides recommendations on supervised exercise, weight reduction, vaccination, self-care and palliative care. It also highlights the appropriate identification of patients with cardiac amyloidosis and initiation of specific treatment when indicated. Comprehensive management of comorbidities is a central component and requires a multidisciplinary, person-centred approach. Appropriate management of HFpEF requires the active involvement of nursing staff, whose role is fundamental in health education, promotion of self-care, treatment adherence and clinical follow-up. Overall, this CPG aims to provide a practical, comprehensive framework to improve care for people with HFpEF.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43098181/
+ER  - 
+
+TY  - JOUR
+ID  - 43093424
+TI  - Tirzepatide Attenuates Cortical Inflammatory and Neuronal Alterations in Diabetic Rats: Associations with PI3K/AKT Phosphorylation and Conditioned Fear Responses.
+AU  - Lei Min
+AU  - Zhang Yuqing
+AU  - Chen Mingjing
+AU  - Liu Xiufen
+AU  - Ouyang Changhan
+AU  - Yang Xiaosong
+AU  - Chen Qingjie
+AU  - Guo Xiying
+JO  - Pharmaceuticals (Basel, Switzerland)
+PY  - 2026
+DO  - 10.3390/ph19111841
+AB  - Background/Objectives: Tirzepatide lowers blood glucose, but its effects on diabetes-associated neurological dysfunction remain incompletely characterized. We examined conditioned fear responses and accompanying prefrontal cortical alterations in diabetic rats. Methods: Male Sprague Dawley rats with diabetes induced by a high-fat diet and streptozotocin received tirzepatide (1.35 mg/kg intraperitoneally, twice weekly) for 10 weeks. Metabolic and behavioral assessments included eight rats per group. Neuronal morphology, synapse-associated proteins, tau phosphorylation, inflammatory cytokines, PI3K/AKT phosphorylation, and autophagy-related proteins were examined in prefrontal cortical tissue. Results: Tirzepatide treatment was associated with improved glycemic control and oral glucose tolerance. The insulin-tolerance-test area under the curve did not differ significantly between treated and untreated diabetic rats (adjusted p = 0.0993). Treated diabetic rats showed higher freezing at 96 h (adjusted p = 0.0017), although the group-by-time interaction was not significant (p = 0.1308). Treatment was associated with fewer neurons showing degeneration-like morphology, higher PSD95 and SYT1 abundance, and lower tau phosphorylation at Thr205 and Ser404. Prefrontal cortical TNF-α, IL-6, and IL-1β expression decreased. Prefrontal cortical TNF-α and IL-1β mRNA levels and protein concentrations of TNF-α, IL-6, and IL-1β were lower following tirzepatide treatment, whereas the reduction in IL-6 mRNA was not statistically significant. PI3K/AKT phosphorylation and the abundance of autophagy-related proteins were also altered. Conclusions: The findings link tirzepatide treatment to metabolic, behavioral, inflammatory, and neuronal changes in diabetic rats. They do not establish PI3K/AKT causality, restored autophagic flux, or restored long-term memory. Direct central effects cannot be separated from the consequences of improved systemic metabolism. Initial conditioning differences and the absence of independent locomotor and shock-sensitivity assessments limit the behavioral interpretation. Nissl morphology and synaptic protein abundance do not independently establish neuronal viability or improved synaptic function.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43093424/
+ER  - 
+
+TY  - JOUR
+ID  - 43089026
+TI  - Oxidative Stress in the Pathophysiology of Chronic and Diabetic Kidney Disease: Molecular Mechanisms, Biomarkers, and Antioxidant Therapeutic Strategies.
+AU  - Rabbani Syed Arman
+AU  - El-Tanani Mohamed
+AU  - Kumar Rakesh
+AU  - Saini Manita
+AU  - Sharma Shrestha
+AU  - Patni Mohamedanas Mohamedfaruk
+JO  - Antioxidants (Basel, Switzerland)
+PY  - 2026
+DO  - 10.3390/antiox15111407
+AB  - Despite considerable breakthroughs in renoprotective medicines, chronic kidney disease (CKD) and diabetic kidney disease (DKD) remain the predominant causes of end-stage renal disease and cardiovascular morbidity. Growing evidence shows that oxidative stress is not simply a result of renal injury but a crucial pathogenic element interconnecting metabolic dysregulation, mitochondrial dysfunction, inflammation, endothelial dysfunction, and fibrogenesis. Physiological ROS mediate cellular signaling, mitochondrial homeostasis, and adaptive responses. Persistent redox imbalance, by contrast, results in excessive production of ROS by dysfunctional mitochondria, NADPH oxidases, uremic toxins, and hyperglycemia-driven metabolic pathways that drive self-amplifying oxidative circuits that accelerate nephron loss. This review provides a comprehensive synthesis of the existing knowledge on the molecular causes of oxidative stress in CKD and DKD, with a focus on disease-specific pathways such as mitochondrial dysfunction, AGE-RAGE signaling, metabolic memory, insulin resistance, and lipotoxicity. It also describes cell-specific oxidative injury in podocytes, mesangial cells, tubular epithelial cells, and endothelial cells, and how these contribute to glomerular dysfunction, tubulointerstitial fibrosis, and disease progression. Emerging redox-targeted strategies, such as mitochondria-targeted antioxidants, NADPH oxidase inhibitors, Nrf2 activators, and sirtuin modulation, are reviewed in terms of experimental rationale and clinical evidence. We discuss established renoprotective therapies, such as RAAS inhibitors, SGLT2 inhibitors, and GLP-1 receptor agonists, separately to distinguish demonstrated clinical benefits from the still incompletely established contribution of redox mechanisms. The clinical use of circulating and urinary oxidative stress biomarkers is also critically evaluated. Finally, we discuss new research directions in precision redox medicine, including cell-specific antioxidant delivery, redox-sensitive molecular imaging, integration of multi-omics, artificial intelligence-assisted biomarker discovery, and human-relevant translational models, as well as the current stages of development and barriers to clinical application. The present review combines mechanistic evidence with biomarker and translational studies to prioritize research in biomarker-informed risk stratification and mechanism-guided redox therapies in CKD and DKD. However, their clinical utility remains to be proven and requires independent validation and prospective evidence of improved patient outcomes. These advances provide a foundation for biomarker-informed risk stratification and mechanism-guided therapy in CKD and DKD, but clinical use requires further validation and evidence of improved patient outcomes.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43089026/
+ER  - 
+
+TY  - JOUR
+ID  - 43088464
+TI  - Novel Diagnostics for Cancer and Cognition: An Eye on "Smart" Mechanistic Pathways of Proliferation and Regulation.
+AU  - Maiese Kenneth
+JO  - Current issues in molecular biology
+PY  - 2026
+DO  - 10.3390/cimb48111163
+AB  - The global population is aging to the extent that over 450 million individuals will be greater than 80 years of age by the year 2050. As a result, an increase in non-communicable diseases that involve cancer and cognition is impacting individuals throughout the world and presents significant clinical challenges for health care professionals. Early detection and the ability to monitor disease outcomes are critical for cancer and cognitive loss and warrant the need for novel "smart" diagnostics that go beyond the assessment of total disease burden. Such diagnostics can monitor mechanistic proliferative and regulatory cellular pathways that offer additional avenues to develop innovative treatment strategies in conjunction with their diagnostic value. Cellular pathways that involve Wnt signaling, Wnt1 inducible signaling pathway protein 1 (WISP1), sirtuins, and non-coding ribonucleic acids (RNAs) provide exciting opportunities for the development of innovative diagnostics founded on underlying disease mechanisms for cancer and dementia. These diagnostic pathways hold intricate relationships with one another that alter biological and clinical outcomes, can be differentially expressed, and may require panel assessment with artificial intelligence and machine learning platforms. Future work will require evaluation in clinical subpopulations with specific comorbidities that necessitate in-depth validation and standardization for clinical translation.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43088464/
+ER  - 
+
+TY  - JOUR
+ID  - 43087762
+TI  - Immuno-Metabolic Depression: From Immune-Metabolic Dysregulation to Biomarker-Guided Precision Psychiatry.
+AU  - Godvarthi Rajesh
+AU  - Pathak Swanand S
+AU  - Patel Satyawan Singh
+AU  - Singh Saahil A
+AU  - Wankhade Prabodh
+AU  - Warbhe Rupesh
+AU  - Narwade Shilpa
+JO  - Biomedicines
+PY  - 2026
+DO  - 10.3390/biomedicines14112506
+AB  - Immuno-metabolic depression (IMD) describes the clustering of atypical energy-related symptoms, low-grade inflammation, and metabolic dysregulation within major depressive disorder. This structured narrative review evaluates its biological basis and potential utility for patient stratification and treatment selection. PubMed/MEDLINE, Scopus, Web of Science, and the Cochrane Library were searched through July 2026 without a lower publication-date restriction. Clinical, genetic, multi-omics, and neuroimaging evidence links energy-related symptom profiles with inflammatory and metabolic abnormalities. Human observations and preclinical experiments implicate interacting immune, metabolic, endocrine, kynurenine, dopaminergic, and gut-brain pathways, although an IMD-specific causal sequence remains uncertain. C-reactive protein, symptom profiles, and metabolic indices may support research stratification; their ability to predict differential treatment benefit requires validation. Anti-inflammatory and dopaminergic studies report preliminary mechanistic or symptom-related findings in selected samples, while exercise has shown favorable effects on immunometabolic indices. The reviewed semaglutide trial did not demonstrate benefit for the primary executive-function outcome or depressive symptoms, despite favorable secondary findings for global cognition and weight. IMD therefore remains a research framework with potential clinical relevance. Standardized definitions, longitudinal studies, and adequately powered randomized trials are needed to establish whether biomarker-guided treatment selection improves depressive, functional, and cardiometabolic outcomes beyond standard care.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43087762/
+ER  - 
+
+TY  - JOUR
+ID  - 43086360
+TI  - Metabolic memory in adipose tissue.
+AU  - Gupta Olga T
+AU  - Gupta Rana K
+JO  - Nature metabolism
+PY  - 2026
+DO  - 10.1038/s42255-026-01665-y
+AB  - Long-term studies of diabetes complications established the concept of metabolic memory and inspired a broader search for forms of biological memory across metabolically active tissues. Here, we propose that adipose tissue serves as a tissue-level hub of metabolic memory, retaining molecular and cellular imprints of past physiological states that shape future responses. We discuss evidence that cold exposure and thermogenic remodelling prime adipose tissue for enhanced adaptation to subsequent challenges, and examine the emerging concept of obesity memory, including whether adipose tissue preserves a record of prior obesity after weight loss and whether this memory can be erased over time. Finally, we consider the clinical implications of this framework for childhood obesity and the growing population of patients cycling on and off incretin-based therapies, highlighting key opportunities for mechanistic and translational discovery.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43086360/
+ER  - 
+
+TY  - JOUR
+ID  - 43072630
+TI  - Dorsal raphe serotonergic neurons at the metabolic-cognitive interface: Converging mechanisms, causal gaps, and testable predictions for diabetes-associated cognitive impairment.
+AU  - Li Mingyang
+AU  - Ye Min
+AU  - Xie Hongyu
+AU  - Gao Ting
+AU  - Kan Wenjing
+AU  - Chen Yiming
+AU  - Xia Yu
+AU  - Zhao Yonghua
+AU  - Yuan Aihong
+JO  - Neuroscience and biobehavioral reviews
+PY  - 2026
+DO  - 10.1016/j.neubiorev.2026.107113
+AB  - Diabetes-associated cognitive impairment (DACI) is clinically heterogeneous, yet the neural mechanism linking metabolic disturbance to selective cognitive-circuit dysfunction remains unresolved. We evaluated whether dorsal raphe nucleus (DRN) serotonergic neurons could form a metabolic-cognitive interface. PubMed, Web of Science Core Collection, Embase and Scopus were searched from inception to 2 August 2026. We synthesised 62 full-text-verified original studies, assessing serotonergic identity, raphe source, projection specificity, transmitter/receptor mediation, causal directness and translational relevance. DRN serotonergic populations are molecularly, physiologically and projectionally heterogeneous and integrate metabolic signals through afferents, GABAergic/glutamatergic circuitry and 5-HT1A feedback. Insulin has the strongest cell-defined support; evidence for leptin, GLP-1, ghrelin and orexin differs in causal resolution. Diabetes-associated changes in tissue 5-HT, SERT, receptor availability, evoked release and DRN excitability vary by region, stage, sex and model. DRN serotonergic pathways modulate hippocampal and prefrontal computations in non-diabetic models, but a complete diabetes-specific pathway from defined DRN remodelling to projection-selective dysfunction and cognition remains unproven. Current evidence supports biological plausibility, not causal continuity. Three falsifiable predictions follow: (1) diabetes differentially alters metabolic responsiveness across molecularly and projection-defined DRN serotonergic populations; (2) abnormal responses to defined metabolic challenges precede persistent target-field serotonergic dysfunction and cognitive deficits; and (3) restoring state- and task-matched 5-HT dynamics in a verified diabetes-impaired DRN projection improves the relevant cognitive outcome without being explained by glycaemic, locomotor or affective changes. The framework guides mechanism-informed study design and exploratory biomarker evaluation, not validated diagnosis or DRN-targeted treatment.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43072630/
 ER  - 
 
 TY  - JOUR
@@ -150,28 +295,6 @@ PY  - 2026
 DO  - 10.1016/j.nbas.2026.100174
 AB  - Midlife hypertension is a major modifiable risk factor for Alzheimer's disease, but the specific molecular pathways through which it contributes to cognitive decline-pathways that are partially independent of, and interact with, amyloid-β pathology-are not fully elucidated. This review synthesizes and elaborates the "Hypertension-NVU-Cognition" axis, building on the established cerebrovascular biology, neurovascular unit, cerebral small vessel disease (CSVD), and vascular cognitive impairment (VCID) literature, within which this axis is positioned as an integrative, complementary framework rather than a wholly novel or independent pathway. Sustained hypertension damages the neurovascular unit (NVU) through hemodynamic stress, blood-brain barrier (BBB) disruption (via tight junction and pericyte loss), and neuroinflammation (pro-inflammatory microglial activation and reactive astrogliosis). This NVU dysfunction directly impairs cognition via glutamate excitotoxicity, cholinergic axonal ischemia, and reduced Aβ clearance. Critically, midlife blood pressure trajectories are stronger predictors of late-life cognition than late-life levels. NVU injury frequently coexists with amyloid pathology, yet emerging evidence indicates it also contributes to cognitive decline in individuals with low amyloid burden, highlighting its complementary and potentially synergistic role alongside classical AD mechanisms. This axis highlights candidate molecular targets and biomarkers that merit further investigation for early intervention. Promising biomarkers include plasma sPDGFRβ (pericyte injury) and DCE-MRI Ktrans (BBB leakage). Promising future research directions include standardizing NVU biomarkers and conducting targeted trials that combine intensive blood pressure control with investigational NVU-protective agents (e.g., GLP-1 receptor agonists) in at-risk midlife individuals; these approaches are not yet clinically actionable and require validation in adequately powered randomized controlled trials. Understanding this axis is crucial for developing effective preventive therapies against vascular cognitive impairment.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43001258/
-ER  - 
-
-TY  - JOUR
-ID  - 43000069
-TI  - Disentangling semaglutide's effects on motivation in major depressive disorder: A mediation analysis.
-AU  - Gill Hartej
-AU  - Badulescu Sebastian
-AU  - Shah Hiya
-AU  - Brudner Ryan M
-AU  - Di Vincenzo Joshua D
-AU  - Tabassum Aniqa
-AU  - Phan Lee
-AU  - Teopiz Kayla M
-AU  - López Cristian-Daniel Llach
-AU  - Rosenblat Joshua D
-AU  - McIntyre Roger S
-AU  - Mansur Rodrigo B
-JO  - Journal of affective disorders
-PY  - 2026
-DO  - 10.1016/j.jad.2026.122714
-AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) improve effort-based decision-making in major depressive disorder (MDD), but whether this reflects their metabolic effects is unknown. We examined whether this effect is statistically mediated by metabolic change. Exploratory, post-hoc secondary analysis of a 16-week, double-blind, placebo-controlled trial (NCT04466345) of adjunctive oral semaglutide versus placebo in 72 adults with MDD and overweight/obesity. The Effort-Expenditure for Rewards Task yielded an effort-discounting parameter (k) via a subjective-value model. Mediation by change in body mass index, percent body fat, glycated hemoglobin, and insulin resistance (HOMA-IR) was tested using bootstrapped mediation models (n = 46-53) and generalized estimating equations (GEE; n = 33-36), with depressive-symptom and cognition change as competing mediators. No adjustment was made for multiple comparisons. Semaglutide significantly reduced effort discounting (GEE treatment × visit β = -1.78; 95% CI, -3.34 to -0.23; P = .025). Modeling metabolic change did not attenuate this effect; the total indirect effect was opposite in sign to the direct effect (+2.04; direct, -2.93), a suppression pattern that did not survive exclusion of high-influence observations. Depressive-symptom and cognitive change did not account for the effect; reverse models showed no mediation of metabolic improvement by Δk. Semaglutide's effect on effort-based decision-making in MDD was not statistically mediated by the metabolic variables assessed, nor by change in depressive symptoms or cognition. These exploratory findings are consistent with a weight-independent effect but do not establish a central mechanism. Limitations include the post-hoc design, small effective sample, unadjusted comparisons, and functional unblinding.
-UR  - https://pubmed.ncbi.nlm.nih.gov/43000069/
 ER  - 
 
 TY  - JOUR

@@ -17,6 +17,218 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43105617",
+    "title": "Sarcopenic obesity in the era of incretin-based weight-loss therapy: mechanisms, clinical implications, and muscle-preserving strategies a narrative review.",
+    "authors": [
+      "Deng Jiajie",
+      "Hou Ying",
+      "Duan Tingting",
+      "Zhao Qian",
+      "Pu Xiaopin"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1995570",
+    "abstract": "Sarcopenic obesity reflects the simultaneous presence of excess adiposity and reduced skeletal muscle mass or function. It is increasingly treated as a distinct clinical entity that carries additive cardiometabolic risk beyond either condition alone. Patients with type 2 diabetes mellitus (T2DM) are particularly susceptible, given the dual burden of insulin resistance and age-related muscle decline. Glucagon-like peptide-1 (GLP-1) receptor agonists, joined more recently by dual GIP/GLP-1 agonists, have transformed obesity care, with pivotal trials reporting weight losses of 15-25% of total body mass. The central concern this review addresses is whether a meaningful fraction of that loss comes from lean tissue. DXA-based body composition analyses of semaglutide and tirzepatide trials suggest that approximately 20-40% of total weight lost is fat-free mass. That ratio approaches what diet-induced caloric restriction alone produces. Whether this degree of lean mass reduction translates into functional impairment in older adults with sarcopenic obesity remains uncertain, but emerging real-world data and physiologic reasoning both flag it as a clinical priority. In this narrative review, we summarize current understanding of sarcopenic obesity in T2DM, describe how incretin-based pharmacotherapy affects skeletal muscle, and discuss candidate mechanisms for lean mass loss. We then outline a practical framework for muscle-preserving care, built around protein intake targets, resistance exercise, rate-of-loss titration, and investigational agents. The goal is to translate mechanistic insight into guidance that clinicians can act on when prescribing these potent drugs.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105617/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43103334",
+    "title": "Rate and extent of weight loss determine the severity and adaptation of nitrogen loss in men with obesity: A controlled residential study of fasting, very-low- and low-calorie diets.",
+    "authors": [
+      "Siervo Mario",
+      "Faber Peter",
+      "Johnstone Alexandra M"
+    ],
+    "journal": "Clinical nutrition (Edinburgh, Scotland)",
+    "year": "2026",
+    "doi": "10.1016/j.clnu.2026.106856",
+    "abstract": "Preserving lean tissue is key in weight loss (WL) therapy but the effects of the rate and extent of WL on whole-body protein loss are poorly quantified under controlled conditions. Eighteen men with obesity (BMI 33-40 kg/m2) lived in a residential unit with weighed intakes and prescribed activity: total fasting to ∼5% WL, or a very-low-calorie diet (VLCD; 2.55 MJ/d) or low-calorie diet (LCD; 5.22 MJ/d), both with ∼50 g protein/d, to ∼10% WL (n = 6 per group). Nitrogen (N) balance (intake minus complete 24-h urinary N), an index of lean-tissue protein balance (1 g N ≈ 6.25 g protein), was analysed with linear mixed models. At ∼5% WL, N balance was graded by energy restriction (fasting -12.8 (1.0), VLCD -5.4 (0.9), LCD -1.5 (1.0) g N/d; all pairwise p < 0.001). Thereafter, N loss attenuated markedly with the VLCD (to -2.4 (1.0) g N/d; p < 0.001) and modestly with the LCD (rate of N loss -1.6 (1.0) to -0.8 (0.9) g N/d; p = 0.044). At ∼10% WL, VLCD balance remained negative (p < 0.001), whereas the LCD group did not differ significantly from equilibrium (95% CI -1.7 to 0.1 g N/d; p = 0.070). Protein accounted for 8.2 (1.5)%, 8.5 (1.0)% and 4.2 (1.9)% of weight lost at ∼5% WL during fasting, VLCD and LCD, respectively and 6.8 (0.4)% vs 3.2 (2.1)% at ∼10% WL during VCLD and LCD, respectively. The extent of energy restriction determines the rate of protein loss, which adapts downward as WL continues. Slower WL with a moderate energy deficit minimises protein loss. These data may inform strategies for lean-mass preservation during WL.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103334/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43100340",
+    "title": "Modified Long-Acting UCN2 Promotes Fat Mass Loss While Preserving Skeletal Muscle Mass and Function in Mouse Models of Pharmacological Weight Loss and Sarcopenic Obesity.",
+    "authors": [
+      "Vidal Pablo",
+      "Baumgarten Patricia A M",
+      "Holman Corey D",
+      "Gamarra Jennifer R",
+      "Zunica Elizabeth R M",
+      "Seiler Dylan C",
+      "Dantas Wagner S",
+      "Taylor Analisa L",
+      "Heintz Elizabeth C",
+      "Akoto Emmanuel",
+      "Gaidosh Gabriel S",
+      "Peed Linsey",
+      "Miller Benjamin F",
+      "Wade Mark R",
+      "Willency Jill A",
+      "Bauer Steve M",
+      "Keyser Samantha G L",
+      "Pirro Valentina",
+      "Baur Joseph A",
+      "Titchenell Paul M",
+      "Kirwan John P",
+      "Axelrod Christopher L",
+      "Brozinick Joseph T"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "year": "2026",
+    "doi": "10.64898/2026.11.12.766237",
+    "abstract": "No approved pharmacotherapy simultaneously reduces excess adiposity and preserves skeletal muscle mass and function. Such an agent would have two distinct applications: improvement of the quality of pharmacological weight loss and treatment of sarcopenic obesity. Urocortin 2 (UCN2) and its receptor corticotropin-releasing hormone receptor 2 (CRHR2) are highly expressed in skeletal muscle, where they regulate hypertrophy and metabolism. Here we show that a modified long-acting acylated UCN2 peptide reduces fat mass while preserving muscle mass and enhancing function across distinct mouse models. Pair-feeding showed these effects were independent of reduced food intake. Combined with the GLP-1 receptor agonist semaglutide or the GIP/GLP-1/glucagon triple agonist retatrutide, UCN2 produced the greatest magnitude of fat loss while preserving lean and muscle mass and increasing in vivo force production, and this gain persisted 4 weeks after dosing stopped. UCN2 increased energy expenditure, prevented the adaptive fall in expenditure caused by reduced food intake, and promoted whole-body fatty acid oxidation. In a sarcopenic obese mouse model, UCN2 reduced fat mass while increasing muscle mass, muscle function, and myofibrillar protein synthesis. These findings identify UCN2-CRHR2 signaling as a strategy to uncouple fat loss from muscle loss, both as a standalone therapy for sarcopenic obesity and as a combination partner with incretins.",
+    "publication_types": [
+      "Journal Article",
+      "Preprint"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43100340/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43092889",
+    "title": "Adolescent Girls' Obesity and Women's Health: Nutrition and Pharmacotherapy in the GLP-1 Era: A Narrative Review with Metaanalysis.",
+    "authors": [
+      "Szili Károly",
+      "Dézsi Csilla",
+      "Gulyás-Oldal Viktor",
+      "Gál Anikó",
+      "Paschali Ekaterine",
+      "Busznyák Csaba",
+      "Nagy Sándor"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18223772",
+    "abstract": "Obesity in adolescent girls is associated with metabolic and reproductive changes that can persist into adult life. This review examines nutrition therapy and glucagon-like peptide-1 (GLP-1) receptor agonist pharmacotherapy in girls aged 8-18 years. PubMed/MEDLINE, Scopus and OpenAlex were searched; one author selected the studies and extracted the data. Each outcome is classified as demonstrated in adolescent trials, extrapolated from adults, mechanistic, unknown or an expert proposal. In adolescents aged 12 to <18 years, semaglutide and liraglutide increased the proportion achieving a 5% reduction in body weight or body mass index compared with placebo, and semaglutide improved insulin resistance; a Cochrane review rates the anthropometric benefit of paediatric pharmacotherapy as low-certainty. Effects on androgen excess and menstrual function have been shown only in adults and cannot be separated from weight loss; pubertal timing, lean mass and bone accrual have not been studied as outcomes in randomised trials. Small trials in adolescents and young women with polycystic ovary syndrome suggest that dietary or lifestyle treatment with weight loss can improve menstrual regularity, whereas effects on androgens are inconsistent. Nutritional protection of lean mass, bone and micronutrient status during drug-induced weight loss is untested; we present it, with a stepped-care framework, as an expert proposal.",
+    "publication_types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43092889/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43092021",
+    "title": "Diet and Endocrine Mechanisms Linking Obesity to Cancer.",
+    "authors": [
+      "Maiorano Patrizia",
+      "Shani Shendi",
+      "Miriello Irene",
+      "Marino Alberto",
+      "Martinelli Canio",
+      "Cortellino Salvatore"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272210401",
+    "abstract": "Obesity increases the risk of several cancers through endocrine, metabolic, and inflammatory alterations. Diet influences these processes by shaping energy balance, adipose tissue function, insulin signaling, and interactions between the gut and peripheral organs. This narrative review examines how adipose tissue dysfunction supports tumor development and how nutritional interventions, physical activity, and incretin-based therapies may modify the underlying pathways. Particular attention is given to the insulin-insulin-like growth factor (IGF) axis, adipokines, nutrient sensing, and the context-dependent actions of muscle-derived interleukin-6. Evidence from human dietary studies does not establish a universal advantage of continuous restriction over intermittent regimens, and findings from animal tumor models require separate interpretation. Structured exercise has improved disease-free survival in a randomized trial after adjuvant chemotherapy for resected colon cancer. Incretin-based therapies produce substantial weight loss and selected cardiovascular benefits, whereas their effects on cancer incidence, recurrence, and survival remain incompletely established. Observational associations and experimental antitumor mechanisms should therefore inform prospective research rather than treatment claims. An integrated approach to obesity in oncology should address metabolic health while preserving nutritional adequacy, muscle mass, and treatment tolerance.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43092021/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43090431",
+    "title": "Beyond the Scale: The Evolving Role of GLP1 Receptor Agonists in Modern HIV Care.",
+    "authors": [
+      "Mourad Najwa F",
+      "Hammoud Rami",
+      "Tsioutis Constantinos",
+      "Alon-Ellenbogen Danny"
+    ],
+    "journal": "Metabolites",
+    "year": "2026",
+    "doi": "10.3390/metabo16110894",
+    "abstract": "Background/Objectives: As survival among people living with HIV (PLWH) improves, metabolic and age-related comorbidities have become increasingly important. This narrative review evaluates the evolving role of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) in HIV care, distinguishing established benefits from emerging evidence across metabolic, hepatic, cardiovascular, inflammatory, immune, neurocognitive, ageing, and body-composition outcomes. Methods: PubMed was searched for English-language publications from January 2016 to July 2026. Randomised trials, interventional and observational studies, case reports, reviews, and meta-analyses were considered. Two authors independently extracted study characteristics and outcomes. Studies were grouped by parent trial or cohort and synthesised narratively without statistical pooling. Results: GLP-1 RAs, particularly semaglutide, show reduced body weight and visceral adiposity and improved glycaemic control in PLWH, although the range of weight loss varied across studies. Benefits were also observed for liver fat; triglycerides; very-low-density lipoprotein and remnant lipoproteins; and selected inflammatory markers, particularly high-sensitivity C-reactive protein. Evidence for immune effects, neurocognitive improvement, biological ageing, and preservation of muscle mass and function remains limited or inconsistent. Treatment was generally well tolerated, with gastrointestinal symptoms most frequently reported. Clinically significant interactions with contemporary antiretroviral therapy have not been identified, although dedicated interaction studies remain limited. Conclusions: GLP-1 RAs may have a role in HIV care extending beyond weight reduction and glucose control. Larger, independent, longer-term studies are needed to clarify broader clinical benefits, mechanisms, long-term safety, and interactions with antiretroviral therapy.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43090431/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43090020",
+    "title": "Cellular Senescence and Vascular Calcification: Mechanistic Crosstalk and Potential of Dual-Targeting Strategies.",
+    "authors": [
+      "Xu Jia",
+      "Chen Ling",
+      "Liu Yi",
+      "Mushajiang Mayibai",
+      "Xie Limin",
+      "Wang Zhongqun"
+    ],
+    "journal": "Biomolecules",
+    "year": "2026",
+    "doi": "10.3390/biom16111631",
+    "abstract": "Vascular calcification (VC), a key predictor of cardiovascular morbidity and mortality, is an active cell-mediated pathological process deeply coupled with cellular senescence. This review systematically dissects the mechanisms by which senescent vascular smooth muscle cells, endothelial cells and macrophages drive VC progression via phenotypic switching, intercellular crosstalk, and endothelial-mesenchymal transition and clarifies the extensive signaling crosstalk and heterogeneous regulation between cellular senescence and VC. Nevertheless, these two biological processes do not inevitably occur in parallel, and experimental evidence indicates that they may diverge in some settings. We further summarize representative senotherapeutic agents that concurrently suppress cellular senescence and VC, including fisetin, dasatinib plus quercetin, metformin, sodium-glucose cotransporter 2 inhibitors, and liraglutide, and elaborate their core regulatory targets such as AMP-activated protein kinase, silent information regulator 1/6, nuclear factor kappa B and nuclear factor erythroid 2-related factor 2. Of note, direct experimental evidence demonstrating whether these pharmacological interventions attenuate VC via modulating SASP remains limited. Finally, we address key challenges in this field and provide novel perspectives for senescence-associated VC therapeutic strategies.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43090020/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43083341",
+    "title": "Body Composition and Quality of Weight Loss During Liraglutide 3.0 mg Therapy: Association with a Structured Exercise Programme.",
+    "authors": [
+      "Macesic Marija",
+      "Radovic Filip",
+      "Zekovic Janko",
+      "Simic Aleksandar",
+      "Skrobic Ognjan",
+      "Stepanovic Bosko",
+      "Martinov Nestorov Jelena",
+      "Popovic Jelena",
+      "Bursic-Vukadin Marija",
+      "Djuranovic Andrija"
+    ],
+    "journal": "Sports (Basel, Switzerland)",
+    "year": "2026",
+    "doi": "10.3390/sports14110473",
+    "abstract": "We evaluated changes in body composition, metabolic parameters, and quality of life during liraglutide 3.0 mg treatment within a multimodal obesity-management programme and explored their association with participation in structured exercise. This prospective, non-randomised, real-world cohort included 70 adults with overweight or obesity receiving liraglutide and medical nutrition therapy 23 participated in the structured exercise group (SEG) and 47 in the non-structured exercise group (NSEG). Sex-adjusted models showed significant changes over time in body weight, BMI, waist circumference, fat mass (FM), skeletal muscle mass (SMM) and several metabolic parameters, without significant time × group interactions for the main body-composition outcomes. Exploratory analyses showed different FM, FFM and SMM loss patterns per kilogram of total body-weight loss between groups (interaction p = 0.001, 0.004, and 0.014, respectively). Quality of life improved in several domains at 6 months. During liraglutide-based multimodal treatment, participants showed reductions in body weight and FM, together with favourable changes in several metabolic and quality-of-life measures. Absolute body composition trajectories were similar between groups, but exploratory analyses showed a different pattern in the composition of weight loss in SEG.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43083341/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43081384",
+    "title": "Performance-Centred Weight Management: A Harm-Reduction Framework for Emerging Body Mass Interventions in Sport.",
+    "authors": [
+      "Cigrovski Berkovic Maja",
+      "Cigrovski Vjekoslav",
+      "Rupcic Tomislav",
+      "Strollo Felice",
+      "Ruzic Lana"
+    ],
+    "journal": "Journal of functional morphology and kinesiology",
+    "year": "2026",
+    "doi": "10.3390/jfmk11040484",
+    "abstract": "Highly effective incretin-based therapies are increasingly extending beyond obesity treatment into fitness, body image, and sporting environments, raising new questions regarding athletes' health, informed decision-making, performance enhancement, and off-label use. Direct extrapolation of evidence from obesity medicine to athletes is inappropriate because body mass management in sport must preserve training adaptation and physiological readiness for competition. This Perspective proposes Performance-Centred Weight Management (PCWM), a health-oriented conceptual framework intended to guide the evaluation of traditional weight-cutting practices, nutritional interventions, structured exercise programmes, incretin-based therapies, and future body mass interventions in sport. PCWM integrates five interdependent domains: muscle quality and function, energy availability, recovery and training adaptation, sport-specific performance capacity, and long-term athlete health and wellbeing, within a model of longitudinal monitoring aligned with training periodisation. PCWM distinguishes evaluation from endorsement. Rather than considering body mass reduction as the primary endpoint, the framework identifies physiological readiness for competition, athlete health, and informed decision-making as the principal outcomes of successful body mass management. By integrating performance-oriented assessment with medical supervision and harm-minimisation principles, PCWM offers a conceptual basis for evaluating emerging pharmacological body mass interventions. However, the framework has not yet undergone empirical validation, and its feasibility, clinical utility, and applicability across sporting disciplines require further investigation. Future research should examine off-label use, access pathways, risk perception, sport-specific physiological outcomes, and potential interactions between pharmacological appetite suppression, low energy availability, and training adaptation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43081384/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43068724",
     "title": "Clinical Considerations With GLP-1 Therapies for Obesity and Knee Osteoarthritis: A Focus on Musculoskeletal Health and Nutritional Concerns.",
     "authors": [
@@ -942,7 +1154,9 @@
     "doi": "10.17219/acem/235937",
     "abstract": "Incretin-based therapies, including glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and dual GIP/GLP-1 receptor agonists, have transformed obesity treatment by producing substantial weight loss and improving cardiometabolic outcomes. However, their therapeutic effects are accompanied by nutritional challenges, including reduced energy intake, gastrointestinal adverse effects, loss of lean mass or fat-free mass, and the risk of inadequate protein and micronutrient intake. This scientific statement of the Polish Society of Dietetics (PTD) summarizes current evidence and provides clinical guidance on nutritional care during incretin-based therapy for obesity. The statements were developed through multidisciplinary expert synthesis and consensus; direct nutrition-specific evidence remains limited, and no formal evidence-grading system was applied. The main features of evidence-informed nutritional care during incretin-based therapy include: 1) structured baseline nutritional assessment and ongoing monitoring of dietary intake, appetite, gastrointestinal tolerance, and body composition; 2) early identification of nutritional risk, including inadequate protein intake, micronutrient insufficiency, dehydration, and excessive loss of lean mass or fat-free mass; 3) individualized dietary strategies supporting adequate nutrient intake and treatment tolerance; 4) preservation of lean mass and muscle function through appropriate protein intake and regular resistance exercise; 5) use of Mediterranean, Dietary Approaches to Stop Hypertension (DASH), or appropriately planned plant-based dietary patterns adapted to individual clinical needs; 6) targeted rather than routine nutritional supplementation based on documented deficiency or increased clinical risk; and 7) integration of registered dietitians within multidisciplinary obesity care pathways. Future research should evaluate the effects of structured dietitian-led interventions on body composition, nutritional status, treatment adherence, and long-term clinical outcomes during incretin-based therapy.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Practice Guideline",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42823936/",
     "screening_status": "não avaliado"

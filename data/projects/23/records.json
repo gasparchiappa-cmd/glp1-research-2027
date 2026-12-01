@@ -17,6 +17,25 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42989631",
+    "title": "A practical framework for using GLP-1 RAs, SGLT2i, and MRAs with contemporary immunosuppression in kidney transplant recipients.",
+    "authors": [
+      "El Essawy Basset",
+      "Muzammil Faatimah Maryam",
+      "El Essawy Ibrahem"
+    ],
+    "journal": "Current opinion in nephrology and hypertension",
+    "year": "2027",
+    "doi": "10.1097/MNH.0000000000001237",
+    "abstract": "Calcineurin inhibitors (CNIs) remain central to kidney-transplant (KTX) immunosuppression (IS) but contribute to nephrotoxicity and cardiometabolic (CM) complications which negatively affect patient and graft survival. This review presents a practical framework for adding glucagon-like peptide-1 receptor agonists (GLP-1 RA), sodium-glucose cotransporter-2 inhibitors (SGLT2i), and mineralocorticoid receptor antagonists (MRAs) to established IS regimens. These agents complement individualized optimization of IS, including CNI-sparing strategies when indicated. Evidence in KTX recipients remains limited, but available studies suggest that these agents may improve glycemic control, weight, blood pressure, proteinuria, and cardiorenal risk without routinely requiring changes to IS choice or dose. Whether these changes improve patient and graft survival remains unproven. GLP-1 RA related gastrointestinal effects may alter oral IS absorption, warranting continued CNI trough monitoring, particularly when significant gastrointestinal symptoms occur after initiation or dose escalation. SGLT2i require assessment of volume status, renal-function, and infection risk. MRAs may compound CNIs associated hyperkalemia and early eGFR decline, requiring close potassium and renal-function monitoring. These therapies may extend cardiorenal benefits observed in nontransplant chronic kidney disease to selected KTX recipients. Their use should be individualized, introduced sequentially, and supported by monitoring of graft function, electrolytes, volume status, blood pressure, and IS exposure. Temporary withholding should follow drug-specific perioperative and sick-day guidance, particularly for SGLT2i.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42989631/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42892471",
     "title": "GLP-1 receptor agonist therapy and incident atrial fibrillation in non-diabetic adults with obesity and chronic kidney disease: a propensity matched cohort study.",
     "authors": [
@@ -58,6 +77,441 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42759644/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43111881",
+    "title": "GLP-1 Receptor Agonists and Kidney Protection: Mechanistic Convergence and Divergence with SGLT2 Inhibitors.",
+    "authors": [
+      "Lee Jaeine",
+      "Upadhyay Ashish"
+    ],
+    "journal": "Journal of the American Society of Nephrology : JASN",
+    "year": "2026",
+    "doi": "10.1681/ASN.0000001347",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), originally developed to control blood sugar in type 2 diabetes, have emerged as important therapies for reducing cardiovascular and kidney complications. Clinical trials show that GLP-1 RAs reduce major adverse kidney endpoints, with benefits that appear to extend beyond improved glycemic control and weight loss. However, the biological mechanisms underlying GLP-1 RA-mediated kidney protection remain incompletely understood. Emerging evidence suggests that GLP-1 RAs preserve kidney function through an integrated network of kidney-specific and systemic actions. Within the kidney, GLP-1R signaling may modulate inflammatory and fibrotic pathways, renal microvascular function, and tubular sodium handling. Beyond kidney-specific effects, GLP-1 RAs improve systemic metabolic homeostasis through reductions in adiposity, enhanced insulin sensitivity, favorable adipokine remodeling, and alterations in renal lipid metabolism. Additional effects on blood pressure and neurohormonal regulation, the gut-kidney axis, and the heart-kidney axis may further attenuate systemic drivers of chronic kidney disease (CKD) progression. The relative contributions of direct receptor-mediated and indirect system effects remain uncertain. Although several downstream effects overlap with sodium-glucose cotransporter-2 (SGLT2) inhibitors, including reductions in inflammation, oxidative stress, fibrosis, and metabolic stress, GLP-1 RAs engage distinct upstream pathways that may complement SGLT2 inhibition. Defining these mechanisms may help explain the additional kidney-protective benefits observed with combination therapy and may inform the development of future kidney-protective treatments. This review examines the kidney-specific and systemic mechanisms through which GLP-1 RAs confer kidney protection and explores their mechanistic convergence and divergence with SGLT2 inhibitors.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111881/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43108294",
+    "title": "Context-dependent effects of glucagon-like peptide-1 receptor agonists in cancer: mechanistic determinants, tumor heterogeneity, and clinical interpretation.",
+    "authors": [
+      "Shahzad Asif",
+      "Li Yongping",
+      "Dou Yu",
+      "Han Chongyang",
+      "Ni Yueli",
+      "Lu Ying",
+      "Teng Zhuoran",
+      "Liu Wenjing",
+      "Hussain Shoukat",
+      "Bai Ziyuan",
+      "Zhang Jinshan",
+      "Xu Zhe",
+      "Gao Fei",
+      "Xu Yushan",
+      "Yang Zhe",
+      "Zhang Qiao"
+    ],
+    "journal": "Molecular biomedicine",
+    "year": "2026",
+    "doi": "10.1186/s43556-026-00640-z",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have become established therapies for type 2 diabetes and obesity because of their durable glycemic, weight-reducing, and cardiovascular benefits. Their rapidly expanding clinical use has heightened interest in whether sustained activation of the glucagon-like peptide-1 receptor (GLP-1R) may influence cancer-relevant biological processes, particularly in tissues affected by metabolic dysfunction. GLP-1R signaling intersects with several pathways involved in cellular proliferation, survival, metabolism, inflammation, and oxidative stress, including cyclic adenosine monophosphate/protein kinase A, phosphoinositide 3-kinase/Akt/mechanistic target of rapamycin, extracellular signal-regulated kinase, and AMP-activated protein kinase signaling networks. However, the available evidence remains heterogeneous across tumor types, experimental models, and clinical settings. A central unresolved question is whether reported cancer-related associations reflect direct GLP-1R-mediated effects in tumor cells or indirect systemic consequences of weight loss, improved glycemic control, reduced hyperinsulinemia, and attenuation of chronic inflammation. This review integrates mechanistic studies, preclinical tumor models, randomized clinical trials, observational cohorts, and pharmacovigilance data to critically evaluate the cancer-relevant effects of GLP-1RAs. Evidence is examined across pancreatic, thyroid, breast, colorectal, liver, renal, gynecologic, prostate, and lung cancers, with particular emphasis on tumor-specific heterogeneity, methodological limitations, and challenges in interpreting oncologic risk. Overall, current evidence supports a context-dependent and clinically cautious interpretation of the relationship between GLP-1RA exposure and cancer-related outcomes. Future translational studies should prioritize rigorous tumor-specific GLP-1R mapping, biomarker-informed mechanistic stratification, and long-term cancer-focused surveillance to improve causal interpretation and clinical risk assessment.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108294/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43104178",
+    "title": "Cardiovascular-Kidney-Metabolic Pharmacotherapy after Acute Coronary Syndrome: Evidence Boundaries and an Expert Framework.",
+    "authors": [
+      "Xu Lu",
+      "Yang Lan",
+      "Peng Shaoyi",
+      "Yang Fan",
+      "Hu Bin"
+    ],
+    "journal": "Cardiovascular drugs and therapy",
+    "year": "2026",
+    "doi": "10.1007/s10557-026-07997-x",
+    "abstract": "To review cardiovascular-kidney-metabolic (CKM) pharmacotherapy after acute coronary syndrome (ACS), distinguishing established treatment indications from evidence for initiation immediately after myocardial infarction (MI). This targeted narrative review used PubMed/MEDLINE searches through August 17, 2026, with verification of pivotal trials, guidelines, and prescribing information. An atherosclerotic MI establishes atherosclerotic cardiovascular disease (ASCVD) and fulfils the ASCVD component of a treatment indication. Additional eligibility depends on the patient's characteristics and the selected therapy. Dedicated early post-MI trials have mainly studied sodium-glucose cotransporter 2 (SGLT2) inhibitors. EMMY assessed a biomarker outcome. The hierarchical primary composite in DAPA-MI favoured dapagliflozin (win ratio, 1.34; 95% confidence interval [CI], 1.20-1.50), mainly through cardiometabolic outcomes; the composite of cardiovascular death or heart failure (HF) hospitalization was not significantly reduced. EMPACT-MI did not demonstrate a significant reduction in its primary composite of first HF hospitalization or all-cause death (hazard ratio, 0.90; 95% CI, 0.76-1.06). SGLT2 inhibitor, semaglutide, and finerenone trials support treatment in defined stable ASCVD, obesity, diabetes, chronic kidney disease, or HF populations. Treatment selection, timing, and monitoring should reflect established indications, clinical stability, comorbidities, and treatment risks. Established ACS and CKM guidance should determine treatment eligibility. The proposed expert approach supports individualized treatment selection and monitoring. It has not been prospectively validated, and no comparative trial has established a preferred initiation strategy after ACS.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104178/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43102718",
+    "title": "Glucagon-like peptide-1 (GLP-1) agonist treatment and bariatric surgery for the management of early-onset, severe obesity associated with two homozygous melanocortin 4 receptor (MC4R) variants: a case report.",
+    "authors": [
+      "Cimbek Emine Ayça",
+      "Schirmer Melanie",
+      "Elad Leonard",
+      "Kornmann Marko",
+      "Kranzeder Alexandra",
+      "Kühnen Peter",
+      "Lerner Joanna",
+      "Wiegand Susanna",
+      "Sowada Nadine",
+      "Zorn Stefanie",
+      "Siebert Reiner",
+      "Wabitsch Martin",
+      "von Schnurbein Julia"
+    ],
+    "journal": "Molecular and cellular pediatrics",
+    "year": "2026",
+    "doi": "10.1186/s40348-026-00270-z",
+    "abstract": "Biallelic, (likely) pathogenic germline variants in the melanocortin 4 receptor gene (MC4R) that impair protein function and disrupt the leptin-melanocortin pathway, lead to impaired satiety and hyperphagia, causing early-onset severe obesity. Weight management in affected individuals is challenging since behavioral interventions are not effective. We report on a female adolescent with severe obesity associated with the two homozygous, (likely) pathogenic variants MC4R:c.253 A > G;p.(Ser85Gly) and MC4R:c.802T > C;p.(Tyr268His). She was referred to our specialized genetic obesity clinic with a request for bariatric surgery. The patient had numerous prior weight loss attempts without success. Her weight at admission was 200.8 kg (body mass index [BMI] 75.2 kg/m2). Diagnostic investigations revealed impaired fasting glucose, dyslipidemia, hyperuricemia, and elevated transaminases, along with severe obstructive sleep apnea with hypoventilation syndrome and arterial hypertension. In addition, she had a post-traumatic stress disorder. We followed a combined treatment regime comprising pharmacotherapy with the glucagon-like peptide-1 (GLP-1) agonist, liraglutide, and sleeve gastrectomy coupled with a multidisciplinary pre-and post-surgery intervention program. This patient-tailored treatment induced significant weight loss at the last follow-up 12 months after surgery with partial improvement of the comorbidities. A transient prerenal acute kidney injury was observed due to insufficient fluid intake. Our report stresses the importance of genetic testing for all patients suggestive of monogenic obesity, since the correct diagnosis enables a targeted treatment approach. The combination of a GLP-1 agonist and bariatric surgery might present​ a good treatment option ​showing early potential for patients living with (likely) pathogenic biallelic MC4R variants if the results of this report can be replicated in further patients with longterm observation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102718/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43101591",
+    "title": "Atrial Fibrillation in Patients Treated With Semaglutide: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Marino Gaetano",
+      "Graziano Elvira",
+      "Di Fusco Stefania Angela",
+      "Aquilani Stefano",
+      "Fedele Silvio",
+      "Nardi Federico",
+      "Oliva Fabrizio",
+      "Gabrielli Domenico",
+      "Colivicchi Furio"
+    ],
+    "journal": "Reviews in cardiovascular medicine",
+    "year": "2026",
+    "doi": "10.31083/RCM54203",
+    "abstract": "Obesity and type 2 diabetes mellitus (T2DM) are independent drivers of atrial remodeling and arrhythmogenesis. Semaglutide improves metabolic and inflammatory pathways, potentially mitigating the risk of atrial fibrillation (AF). This meta-analysis aims to evaluate the incidence of AF in patients treated with semaglutide compared with placebo. We systematically pooled data from 15 randomized controlled trials (RCTs) evaluating once-weekly subcutaneous or daily oral semaglutide at various doses versus placebo. The study population consisted of patients with T2DM or overweight/obesity, and in specific trials, these cohorts were further associated with comorbidities such as heart failure with preserved ejection fraction (HFpEF) or chronic kidney disease (CKD). The primary outcome was the incidence of AF. Odds ratios (ORs) and 95% confidence intervals (CIs) were calculated using a random-effects model with inverse-variance weighting. A pooled cohort of 34,822 patients with 506 new-onset AF cases was analyzed. Overall, semaglutide did not statistically significantly reduce the risk of new-onset AF compared with placebo (OR 0.86; 95% CI: 0.72-1.03; p = 0.10), with no heterogeneity (I2 = 0%). Subgroup analyses revealed no significant differences in AF risk based on administration route. Similarly, no significant interaction was observed when stratifying by patient population, with a neutral effect in T2DM patients and a non-significant protective trend in overweight or obesity cohorts (OR 0.80; 95% CI: 0.63-1.01; p = 0.06). Concomitant sodium-glucose cotransporter 2 inhibitor (SGLT2i) therapy did not modify the treatment effect. Meta-regression revealed no influence of baseline covariates, including treatment duration, publication year, mean participant age, body mass index (BMI), and glycated hemoglobin (HbA1c) levels. Sensitivity analysis showed that the overall effect size was driven by the FLOW trial. When the FLOW trial was omitted from the meta-analysis, the resulting pooled analysis revealed a significant reduction in AF incidence with semaglutide therapy compared to placebo (OR 0.81; 95% CI: 0.67-0.98; p = 0.03). Semaglutide exhibits a robust cardiovascular safety profile, with no significant increase or decrease in the incidence of AF compared to placebo. An exploratory sensitivity analysis excluding populations with advanced chronic kidney disease suggested a potential protective effect. Given its hypothesis-generating nature, this finding requires cautious interpretation and further confirmation. CRD420261393817 (https://www.crd.york.ac.uk/PROSPERO/view/CRD420261393817).",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101591/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43100165",
+    "title": "Medication optimization during glucagon-like peptide-1-based therapy and cardiometabolic improvement: A structured review and clinical framework.",
+    "authors": [
+      "Belani Jitendra D"
+    ],
+    "journal": "British journal of clinical pharmacology",
+    "year": "2026",
+    "doi": "10.1002/bcp.70945",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP) receptor/GLP-1 receptor agonists can change the need for other treatments as weight, glycaemia, blood pressure, food intake, volume status and drug-exposure change. This structured narrative review examined how concomitant medications should be reassessed during GLP-1-based therapy. PubMed/MEDLINE was searched through 9 August 2026. Targeted searches and citation checking were used across eight medication domains. Evidence was classified as direct, guideline based, mechanistic or extrapolated. Key studies were reviewed for design, population, the medication outcome measured and limitations relevant to the clinical decision. The evidence is clearest for insulin. Requirements may fall substantially, and selected patients can simplify basal-bolus regimens by discontinuing prandial insulin with close follow-up. Sulfonylureas and meglitinides also warrant early review as glycaemia and food intake fall. Antihypertensive and loop-diuretic use may decrease, although these changes have generally been clinician directed rather than tested withdrawal strategies. Lower blood pressure or LDL cholesterol does not remove an independent cardiovascular, kidney or heart-failure indication. For levothyroxine, lithium, warfarin, tacrolimus and other concentration-sensitive drugs, current evidence supports reassessment and monitoring rather than preset dose changes. GLP-1-based therapy may also create new treatment needs. TRACK organizes these decisions around indication, treatment intensity, duplication and adverse effects, continuing indications and follow-up. It is a clinical framework derived from this review and has not been prospectively validated.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43100165/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43098871",
+    "title": "The Dual GCGR/GLP-1R Agonist Survodutide Demonstrates Multiple Cardiometabolic Benefits in a Free Choice Diet-Induced Obese Hamster Model.",
+    "authors": [
+      "Briand François",
+      "Augustin Robert",
+      "Bajrami Besnik",
+      "Wesche Frank",
+      "Delic Denis",
+      "Wohnhaas Christian",
+      "Vanalderwiert Laetitia",
+      "Dubroca Caroline",
+      "Sulpice Thierry",
+      "Klein Thomas"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71597",
+    "abstract": "Survodutide, a glucagon/GLP-1 receptor dual agonist, is currently being investigated in Phase 3 clinical trials in people living with obesity and metabolic dysfunction associated steatohepatitis (MASH). Here we explored whether survodutide provides cardiometabolic benefits in the golden Syrian hamster, a preclinical model with a human-like lipoprotein metabolism. Lean or free choice diet-induced obese (DIO) hamsters were treated subcutaneously once daily for up to 7 weeks with vehicle or survodutide at various doses (3-30 nmol/kg) to evaluate the cardiometabolic benefits. In DIO hamsters, survodutide dose-dependently reduced plasma amino acid levels and decreased body weight, with reduction in high fat/cholesterol diet and 10% fructose water intakes. In lean hamsters with free access to water or alcohol, survodutide also reduced alcohol intake significantly. In DIO hamsters treated with survodutide at 20 nmol/kg, the weight lowering effect of survodutide reduced the proportion of fat mass and increased the proportion of lean mass and significantly reduced the HOMA-IR index of insulin resistance, peri-pancreatic and peri-renal fat mass and intra-muscular fat content. Survodutide significantly reduced total cholesterol levels including LDL-cholesterol and strongly lowered fasting plasma triglycerides. Additionally, survodutide treatment was associated with lower heart and left ventricle weight (both p < 0.001 vs. vehicle), and lower E/A ratio as measured by echocardiography (p < 0.001). Survodutide demonstrated multiple cardiometabolic benefits in hamsters. Our preclinical data further emphasize the potential of survodutide for the treatment of obesity and related comorbidities.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098871/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43096694",
+    "title": "From GLP-1 Receptor Agonism to Multi-Receptor Targeting in Kidney Disease.",
+    "authors": [
+      "Iglesias Pedro",
+      "Iglesias Inés"
+    ],
+    "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+    "year": "2026",
+    "doi": "10.1093/ndt/gfag270",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists are established kidney-protective therapy in type 2 diabetes with chronic kidney disease, and co-agonists and multi-agonists that also target the glucose-dependent insulinotropic polypeptide (GIP) and glucagon receptors are advancing. Most reviews address these agents as a single class. This narrative review examines the three receptors separately, distinguishing the renal efficacy of a molecule from the causal contribution attributable to each of its receptor targets, and addresses three questions. First, what is known about the renal actions of each receptor: GLP-1 receptor agonism is the only receptor profile for which a drug (semaglutide) has shown kidney benefit in a dedicated outcome trial (FLOW), although the receptor-specific mechanism in humans is not established, as natriuresis is acute, not sustained, and hemodynamic effects are context-dependent; no GIP receptor-specific renal signature has been established in humans; and glucagon receptor signaling appears bidirectional, with potentially protective tubular actions coexisting with a risk of hyperfiltration. Second, whether co-agonists and multi-agonists provide kidney benefit beyond GLP-1 receptor agonism alone: tirzepatide consistently reduces albuminuria and was associated with fewer major kidney events than dulaglutide in an exploratory analysis of SURPASS-CVOT, driven largely by new-onset macroalbuminuria, and glucagon-containing agents show early albuminuria signals, but no design isolates a receptor-specific contribution and none has been tested in a dedicated kidney outcome trial. Third, how kidney function should be assessed during pharmacological weight loss, when changes in muscle and fat mass may bias creatinine- and cystatin C-based estimates. We propose a receptor-based hierarchy of evidence as a hypothesis-generating framework and identify the trials and kidney metrics needed to test it.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43096694/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43095240",
+    "title": "Therapeutic sequencing in cardiovascular-kidney-metabolic syndrome: a stage- and phenotype-based approach.",
+    "authors": [
+      "Senapati Sidhartha Gautam",
+      "Ramadurgum Prerana",
+      "Mukherjee Debabrata"
+    ],
+    "journal": "Frontiers in cardiovascular medicine",
+    "year": "2026",
+    "doi": "10.3389/fcvm.2026.1952781",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome refers to the intertwined effects of increased adiposity, metabolic risk factors, chronic kidney disease (CKD), and cardiovascular disease (CVD). Although many therapies have been developed for the management of cardiovascular, kidney, and metabolic diseases, recommendations for their use are distributed across separate disease-specific guidelines. The clinician needs to decide on the order of initiation of therapies, whether therapies can be taken together, and how the order of initiation changes based on the stage of CKM, predominant phenotype, level of renal function, presence of albuminuria, hypertension, hyperkalemia, congestion, obesity, drug tolerance, treatment access, and feasibility. This review suggests a stage- and phenotype-oriented therapeutic sequence across CKM conditions. It includes lifestyle and obesity therapy, renin-angiotensin system (RAS) inhibition, sodium-glucose cotransporter-2 inhibition, mineralocorticoid receptor antagonism, incretin therapies, heart failure drugs, hypertension management, and lipid-lowering therapies.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43095240/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43094783",
+    "title": "Application of GLP-1 receptor agonists in kidney disease: a bibliometric analysis.",
+    "authors": [
+      "Qian Mengjun",
+      "Zhao Danmai",
+      "Dai Jiawei",
+      "Yu Yiyang",
+      "Zhang Rui",
+      "Luan Zhongqiu"
+    ],
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1952453",
+    "abstract": "The global burden of chronic kidney disease (CKD) continues to grow, posing considerable challenges to healthcare systems worldwide. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) were originally developed to lower blood glucose in patients with diabetes mellitus. However, growing evidence supports potential kidney and cardiovascular benefits of GLP-1 RAs, prompting increasing interest in their role in kidney disease. Consequently, GLP-1 RAs have become an important research focus in nephrology. This multi-database bibliometric study systematically mapped research on GLP-1 RAs in kidney disease, with particular emphasis on scientific collaboration, knowledge structure, the evolution of research topics, clinical research patterns, and emerging trends. We searched the Web of Science Core Collection (WoSCC), Scopus, and PubMed for publications on GLP-1 RAs in relation to kidney disease. The publication period extended from January 1, 2009, to June 27, 2026. After deduplication, document-type screening, and assessment of topical relevance, eligible English-language articles and reviews were included in the bibliometric analysis. VOSviewer, CiteSpace, the R package bibliometrix, and Pajek were used for bibliometric analysis and visualization. The analyses included annual publication trends, collaboration among countries or regions, institutions, and authors, major journals and cited sources, keyword co-occurrence, thematic clusters, temporal changes in research hotspots, and disease-drug-outcome patterns in the clinical literature. A total of 6,296 publications involving 36,046 authors were included. Annual publication output showed a sustained increase, with research activity concentrated primarily in North America, Europe, and East Asia. The United States led in both research output and the absolute number of internationally collaborative publications, while China also contributed a substantial number of publications. The University of Copenhagen and the University of Toronto were among the most productive institutions in this field. Peter Rossing, Katherine R. Tuttle, and Hiddo Jan Lambers Heerspink were leading contributors in publication output and scientific collaboration. Relevant studies were published mainly in journals specializing in diabetes and metabolism, endocrinology, cardiovascular medicine, molecular sciences, and related clinical disciplines. Diabetes, Obesity and Metabolism was the most productive journal, while New England Journal of Medicine received the most local citations. Keyword co-occurrence, thematic clustering, and temporal analyses revealed a gradual broadening in research priorities. Research initially centered on glycemic control, pharmacokinetics, drug safety, and established glucose-lowering therapies. More recently, attention has increasingly expanded toward CKD, diabetic kidney disease (DKD), albuminuria, estimated glomerular filtration rate (eGFR), cardiovascular outcomes, obesity, and clinically relevant kidney outcomes. Recent topics included semaglutide, obesity, tirzepatide, sodium-glucose cotransporter 2 (SGLT2) inhibitors, and finerenone, reflecting increasing interest in integrated cardiorenal-metabolic management and newer therapeutic strategies. Clinical co-occurrence analyses further showed that type 2 diabetes mellitus (T2DM) had the strongest overall co-occurrence pattern among the displayed disease categories, while DKD, CKD, obesity, heart failure, and acute kidney injury were also represented. Kidney-related outcome domains included albuminuria, eGFR, kidney function, and kidney failure. Combination-therapy and other cardiorenal treatment-related terms occurred within the same broader keyword network, indicating thematic overlap across therapeutic strategies without establishing incremental benefit or clinical superiority of specific combinations. Research on GLP-1 RAs in kidney disease is advancing rapidly, with the research focus broadening from glucose-lowering therapy and pharmacologic evaluation toward kidney outcomes and integrated cardiorenal-metabolic management. The current literature is centered largely on T2DM, CKD, and DKD, while research has increasingly incorporated obesity, cardiovascular risk, heart failure, and broader kidney-related clinical contexts. Future research should further clarify long-term kidney outcomes, potential kidney-protective mechanisms, the role of combination-treatment strategies, and patient selection across different CKD etiologies, stages, and clinical phenotypes. Long-term clinical and real-world evidence will be important for defining the role of GLP-1 RAs, alone and alongside other cardiorenal therapies, in individualized kidney care.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43094783/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43090077",
+    "title": "Beyond Glucose Control: The Emerging Role of GLP-1 Receptor Agonists in Rheumatic and Musculoskeletal Diseases.",
+    "authors": [
+      "Yokoyama Yukina Mizuno",
+      "Watanabe Ryu",
+      "Shiomi Mayu",
+      "Ishihara Ryuhei",
+      "Haji Yoichiro",
+      "Hashimoto Motomu"
+    ],
+    "journal": "Biomolecules",
+    "year": "2026",
+    "doi": "10.3390/biom16111688",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have become established therapies for type 2 diabetes mellitus and obesity, with robust evidence demonstrating cardiovascular and renal benefits beyond glycemic control. Increasing evidence indicates that glucagon-like peptide-1 (GLP-1), an incretin hormone, exerts pleiotropic effects extending beyond metabolic regulation, including modulation of appetite, oxidative stress, endothelial function, and systemic inflammation. These properties have generated considerable interest in the potential role of GLP-1RAs in immune-mediated diseases. Rheumatic and musculoskeletal diseases (RMDs) are frequently accompanied by obesity and metabolic comorbidities, both of which contribute to chronic inflammation, increased cardiovascular risk, and poorer clinical outcomes. In addition to improving metabolic health, experimental studies suggest that GLP-1RAs may modulate innate and adaptive immune responses through mechanisms involving macrophage polarization, NF-κB signaling, T-cell responses, and pro-inflammatory cytokine production. These immunometabolic effects suggest that GLP-1RAs may have therapeutic potential as adjunctive agents capable of attenuating disease activity and improving clinical outcomes in selected patients with RMDs. Conversely, emerging genetic and observational studies have reported conflicting associations between GLP-1R signaling or GLP-1RA exposure and autoimmune disease risk, while disease-specific safety data remain limited. This review summarizes the metabolic and immunological mechanisms of selective GLP-1RAs, critically appraises the available evidence for their use in RMDs, and separately discusses emerging evidence involving dual GIP/GLP-1 and triple GIP/GLP-1/glucagon receptor agonists, highlighting their distinct pharmacological profiles, current limitations, and future research directions in rheumatology.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43090077/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43087757",
+    "title": "Youth-Onset Type 2 Diabetes in the Incretin Era: Aggressive Biology, Expanding Therapeutics, and Unresolved Evidence Gaps.",
+    "authors": [
+      "Yaseen Hoda",
+      "Dauleh Hajar",
+      "Siddiqui Ariba",
+      "Hussain Khalid"
+    ],
+    "journal": "Biomedicines",
+    "year": "2026",
+    "doi": "10.3390/biomedicines14112501",
+    "abstract": "Youth-onset type 2 diabetes (Y-T2D) is a heterogeneous cardiometabolic disease in which pubertal insulin resistance, limited β-cell reserve, obesity-related metabolic dysfunction, genetic susceptibility, early-life exposures, and barriers to care converge. This structured narrative review synthesizes evidence from pediatric randomized trials, longitudinal cohorts, clinical guidelines, and studies of metabolic bariatric surgery in adolescents identified through database searches updated to 15 October 2026. Pediatric evidence shows limited durability of metformin-based therapy in the selected TODAY population and continued β-cell deterioration in RISE, which included youth with impaired glucose tolerance and those with recently diagnosed type 2 diabetes. Contemporary trials demonstrate clinically important short-term glycemic efficacy for GLP-1 receptor agonists, SGLT2 inhibitors, and tirzepatide; among pediatric type 2 diabetes trials, only tirzepatide has produced a large concurrent reduction in BMI. However, differences in baseline HbA1c, background therapy, trial duration, estimands, and rescue-treatment rules preclude indirect efficacy rankings. Long-term effects on β-cell preservation, growth, puberty, bone and reproductive health, and cardiovascular or kidney outcomes remain unproven. Clinical priorities therefore include accurate classification, prompt treatment intensification, obesity-directed care, complication surveillance from diagnosis, and active mitigation of psychosocial and access barriers. This review provides an evidence-tiered interpretation of disease biology and a practical treatment-sequencing framework that distinguishes established pediatric findings from adult or experimental extrapolation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43087757/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43085068",
+    "title": "Impact of preoperative GLP-1 agonist use on patient-reported outcomes in obese patients undergoing total knee arthroplasty: a propensity score match analysis.",
+    "authors": [
+      "Mannina Carlo M",
+      "Ilyas Muhammad Hamza",
+      "Freeman Isaiah A",
+      "Sampson William T",
+      "Li Zhijun",
+      "Kang Hahn",
+      "Kwon Young-Min"
+    ],
+    "journal": "The Knee",
+    "year": "2026",
+    "doi": "10.1016/j.knee.2026.104698",
+    "abstract": "Obesity has traditionally been associated with increased perioperative risk in patients undergoing total knee arthroplasty (TKA). Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), originally developed for diabetes management, have recently emerged as an effective strategy for weight loss. Although recent literature has suggested that GLP-1 RA use may reduce postoperative complications following TKA, their impact on patient-reported outcome measures (PROMs) remains unclear. A retrospective review of an institutional database identified 11,025 consecutive patients who underwent primary TKA. After exclusion, a 1:3 propensity score-matched analysis was performed to balance baseline demographic and clinical characteristics, yielding 146 obese patients who used preoperative GLP-1 receptor agonists and 438 matched non-users. Evaluated PROMs included SF-10a, PROMIS Global Mental and Physical, and KOOS-PS. Clinically meaningful improvement was assessed using the Minimal Clinically Important Difference (MCID). Secondary outcomes included 90-day and one- and two-year complications. There were no significant differences between GLP-1 RA users and non-users in preoperative or postoperative PROM scores, delta scores, or the proportion of patients achieving MCID improvement across SF-10a, PROMIS Global Mental, PROMIS Global Physical, or KOOS-PS (P > 0.05 for all). Rates of 90-day medical complications, including pulmonary embolism, deep vein thrombosis, acute kidney injury, and surgical site infection, were similar between groups (P > 0.05 for all). Additionally, there were no differences in one- or two-year surgical complications, including periprosthetic joint infection, revision TKA, dislocation, loosening, or periprosthetic fracture (P > 0.05 for all). Among obese patients undergoing TKA, preoperative GLP-1 RA use was not associated with differences in patient-reported outcomes or complication rates at short- to mid-term follow-up. These findings suggest that GLP-1 RA therapy alone does not yield clinically meaningful improvements in postoperative functional recovery.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43085068/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43084369",
+    "title": "The Intrarenal See-Saw: Differentiating the Hemodynamic and Electrolyte Effects of Glucagon and Glucagon-Like-Peptide-1 Receptor Therapies.",
+    "authors": [
+      "Palmer Biff F",
+      "Clegg Deborah J"
+    ],
+    "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+    "year": "2026",
+    "doi": "10.2215/CJN.0000001311",
+    "abstract": "The management of metabolic disease is undergoing a paradigm shift with the transition from single-agent glucagon-like peptide-1 receptor agonists (GLP-1RAs) to novel dual GLP-1/glucagon receptor co-agonists. While GLP-1RAs offer established, weight-independent cardiorenal protection, the intentional therapeutic agonism of glucagon, a hormone historically targeted for suppression, introduces profound and largely unexamined physiological shifts. This review clarifies the distinct, often opposing, mechanisms of these hormones, focusing specifically on their divergent roles in kidney hemodynamics and tubular solute handling. Evolutionarily, glucagon defends against starvation by driving hepatic gluconeogenesis and ureagenesis, but its kidney hemodynamic effects are highly context-dependent. Experimental models suggest glucagon may trigger tubuloglomerular feedback (TGF)-mediated glomerular hyperfiltration via proximal Na+/amino acid co-transport after a protein meal, and via direct thick ascending limb (TAL) stimulation during fasting, though long-term human data remain limited. In contrast, GLP-1 coordinates the fed state, inducing proximal natriuresis via Na+/H+ exchanger 3 (NHE3) inhibition while concurrently acting as a kidney vasodilator, effectively uncoupling distal sodium delivery from tubuloglomerular feedback. The advent of dual co-agonists exploits the \"glucagon paradox\", harnessing glucagon's potent thermogenic and hepatic lipid-oxidizing properties while neutralizing its hyperglycemic risk via simultaneous GLP-1 agonism. However, the kidney implications of chronic pharmacological glucagon exposure remain poorly defined. We explore the theoretical risks of competing hemodynamic forces, the potential microvascular benefits of rapid hepatic steatosis resolution, and the hypothesized alterations in distal tubular electrolyte transport. Furthermore, we highlight how concurrent sodium-glucose cotransporter-2 (SGLT2) inhibition might offer complementary protection, proposing its potential role as a theoretical hemodynamic buffer against glucagon-induced hyperfiltration. As dual incretin/glucagon therapies enter clinical practice, nephrologists must proactively investigate these mechanisms to anticipate complex electrolyte challenges and harness the full renoprotective potential of next-generation metabolic pharmacology.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43084369/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43082601",
+    "title": "Cardiovascular-Kidney-Metabolic Syndrome: From Disease Interplay to Therapeutic Advances.",
+    "authors": [
+      "Ho Ting Feng",
+      "Goh Jing En",
+      "Hussain Muhammad S",
+      "Lang Andrew P M",
+      "Mordi Ify R",
+      "Lang Chim C"
+    ],
+    "journal": "Diseases (Basel, Switzerland)",
+    "year": "2026",
+    "doi": "10.3390/diseases14110420",
+    "abstract": "Cardiovascular-Kidney-Metabolic (CKM) syndrome, a term introduced by the American Heart Association (AHA) in 2023, reflects the growing recognition of how metabolic dysfunction drives multi-organ pathology through interconnected pathways. This review examines the pathophysiological mechanisms underlying CKM syndrome and evaluates emerging therapeutic strategies. CKM syndrome is driven by the interplay of insulin resistance, chronic inflammation and oxidative stress, activation of the renin-angiotensin-aldosterone system. These mechanisms converge to promote fibrosis, insulin resistance, and end-organ damage across the cardiovascular and renal systems. Therapeutic advances include Sodium-Glucose Cotransporter 2 inhibitors, which demonstrate consistent cardiorenal benefits across heart failure phenotypes and chronic kidney disease. Glucagon-like peptide-1 receptor agonists, including semaglutide and the dual GIP/GLP-1 agonist, tirzepatide, achieve substantial weight reduction and improve cardiovascular, renal, and hepatic outcomes in selected study populations. Non-steroidal mineralocorticoid receptor antagonists, particularly finerenone, offer cardiorenal protection with an improved safety profile, while aldosterone synthase inhibitors represent a promising frontier. The pathophysiological processes involved in CKM also generate a distinct atherogenic dyslipidaemic phenotype, which means effective lipid management has the potential to reduce residual cardiovascular and renal risk in patients with CKM syndrome. Novel potassium binders may also be part of CKM syndrome treatment strategies to reduce hyperkalaemia risk. Despite these advances, questions remain regarding the optimal combination strategies in CKM syndrome. There are also no studies designed to assess treatment efficacy in groups stratified according to the CKM syndrome framework. Future research should prioritise mechanistic studies and large-scale trials evaluating long-term outcomes across the full CKM spectrum.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43082601/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43079007",
+    "title": "Anti-obesity medications in people with kidney disease: a review.",
+    "authors": [
+      "James Nikita",
+      "James Neil",
+      "Anwar Farah",
+      "Syed Akheel A"
+    ],
+    "journal": "npj metabolic health and disease",
+    "year": "2026",
+    "doi": "10.1038/s44324-026-00139-9",
+    "abstract": "Obesity accelerates progression of chronic kidney disease (CKD), worsens cardiovascular risk and limits access to kidney transplantation. This narrative review summarises current evidence for anti-obesity medications in CKD. Traditional therapies provide modest weight loss and carry safety limitations, whereas incretin-based agents, including glucagon-like peptide-1 receptor agonists and the dual GIP/GLP-1 agonist tirzepatide, achieve substantial weight reduction with emerging renal benefits. Evidence remains limited in advanced CKD and dialysis populations.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43079007/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43078995",
+    "title": "Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD.",
+    "authors": [
+      "Verma Ashish",
+      "Zhang Jie"
+    ],
+    "journal": "Nature reviews. Nephrology",
+    "year": "2026",
+    "doi": "10.1038/s41581-026-01153-2",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43078995/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43075744",
+    "title": "Quality of Care and Outcomes Among American Indian and Alaska Native Patients With Acute Myocardial Infarction: Cardiovascular Health Insights From the American Heart Association Get With The Guidelines Program.",
+    "authors": [
+      "Hardie Lakotah",
+      "Shultz Kaitlyn",
+      "Regalado Samuel",
+      "Begay Rene L",
+      "Tsosie Chermiqua R",
+      "George Carmen",
+      "Tennison Ada",
+      "Sandman Sharon",
+      "Fanaroff Alexander C",
+      "Nathan Ashwin",
+      "Shin Sonya",
+      "Khatana Sameed Ahmed M",
+      "Deen Jason F",
+      "Eberly Lauren A"
+    ],
+    "journal": "Circulation. Population health and outcomes",
+    "year": "2026",
+    "doi": "10.1161/CIRCOUTCOMES.126.013626",
+    "abstract": "American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients. We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality. Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; P<0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; P<0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; P=0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]). AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43075744/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43074495",
+    "title": "Tirzepatide in Maintenance Dialysis Patients With Obesity Previously Treated With Semaglutide: A Prospective Exploratory Observational Study of Weight and Body Composition.",
+    "authors": [
+      "Naar Luis",
+      "Helk Oliver",
+      "Niknam Janosch",
+      "Kurnikowski Amelie",
+      "Omic Haris",
+      "Eskandary Farsad",
+      "Mussnig Sebastian",
+      "Hecking Manfred"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71590",
+    "abstract": "Obesity is a common modifiable barrier to kidney transplantation in patients on dialysis. We assessed whether switching to the dual GIP/GLP-1 receptor agonist tirzepatide reduces body weight and fat mass in individuals on dialysis previously treated with semaglutide. In this prospective exploratory observational study, adults on maintenance dialysis with obesity (BMI ≥ 30 kg/m2) were switched from semaglutide to tirzepatide after failure to reach the transplant listing threshold or reported intolerance. The primary endpoint was the relative change in body weight from baseline to Week 12. Secondary endpoints were the changes in BMI, fat mass assessed by bioimpedance spectroscopy, and abdominal obesity assessed by waist-to-hip ratio, together with tolerability. We report on 17 patients (mean age 58.5 ± 9.0 years; 13 [76%] male; 7 haemodialysis, 10 peritoneal dialysis; mean BMI 35.8 ± 2.7 kg/m2). The relative change in body weight was -2.18% (95% CI: -2.72 to -1.56; p < 0.001). BMI decreased by 0.77 kg/m2 (95% CI: -0.97 to -0.55; -2.2%; p < 0.001). The fat tissue index decreased by 0.65 kg/m2 (95% CI: -0.81 to -0.52; -3.5%; p < 0.001) and the waist-to-hip ratio by 0.004 (95% CI: -0.007 to -0.002; -0.5%; p = 0.001). Four mild-to-moderate gastrointestinal adverse events occurred, with no severe events, resulting in no dose reductions and no discontinuations. In dialysis patients with obesity, previously treated with semaglutide, a statistically significant weight loss was observed after a 3-month switch to tirzepatide and no patient discontinued treatment.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43074495/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43072348",
+    "title": "Strengths and limitations of synthetic versus reference semaglutide in Indian adults with type 2 diabetes or obesity: A systematic review and critical appraisal of published phase III evidence.",
+    "authors": [
+      "Singh Awadhesh Kumar",
+      "Singh Akriti",
+      "Singh Ritu",
+      "Misra Anoop"
+    ],
+    "journal": "Diabetes & metabolic syndrome",
+    "year": "2026",
+    "doi": "10.1016/j.dsx.2026.103509",
+    "abstract": "To date, eight randomized Indian Phase III trials have compared chemically synthesized injectable semaglutide with reference products. We systematically reviewed their efficacy, dose exposure, safety, immunogenicity, reporting, and risk of bias. We searched PubMed through 10 September 2026 and supplemented this with Google Scholar, registry, citation, journal-site, and DOI searches. The updated PubMed search returned 132 records, with one additional eligible non-PubMed report. Two reviewers independently verified eligibility, extracted data, and assessed primary outcomes using the Cochrane Risk of Bias 2 tool. Because formulations and clinical questions were not comparable, we synthesized findings without meta-analysis. Eight trials from five formulation/manufacturer programs were eligible: five in type 2 diabetes (T2D; 1483 randomized participants) and three in obesity (798), totaling 2281 participants. Three T2D trials met a reported 0.4-percentage-point glycated hemoglobin (HbA1c) non-inferiority margin. Murthy et al. reported -0.30 percentage points (95% CI, -0.54 to -0.05), meeting the statistical NI criterion for any positive margin; they did not report a prespecified numerical margin. WIN-IND did not demonstrate NI (upper 95% CI + 0.47; margin +0.40). All three obesity trials met their reported 4.5-5.0-percentage-point margins. Three primary results had low risk of bias, and five had some concerns. T2D trials used response-guided dosing, whereas obesity trials provided only about eight weeks at 2.4 mg. Short-term efficacy was generally supported, but these trials did not establish fixed-dose or long-term equivalence, device equivalence, interchangeability, switching safety, or cardiovascular-kidney outcome equivalence.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072348/",
     "screening_status": "não avaliado"
   },
   {
@@ -837,24 +1291,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "42989631",
-    "title": "A practical framework for using GLP-1 RAs, SGLT2i, and MRAs with contemporary immunosuppression in kidney transplant recipients.",
-    "authors": [
-      "El Essawy Basset",
-      "Muzammil Faatimah Maryam",
-      "El Essawy Ibrahem"
-    ],
-    "journal": "Current opinion in nephrology and hypertension",
-    "year": "2026",
-    "doi": "10.1097/MNH.0000000000001237",
-    "abstract": "Calcineurin inhibitors (CNIs) remain central to kidney-transplant (KTX) immunosuppression (IS) but contribute to nephrotoxicity and cardiometabolic (CM) complications which negatively affect patient and graft survival. This review presents a practical framework for adding glucagon-like peptide-1 receptor agonists (GLP-1 RA), sodium-glucose cotransporter-2 inhibitors (SGLT2i), and mineralocorticoid receptor antagonists (MRAs) to established IS regimens. These agents complement individualized optimization of IS, including CNI-sparing strategies when indicated. Evidence in KTX recipients remains limited, but available studies suggest that these agents may improve glycemic control, weight, blood pressure, proteinuria, and cardiorenal risk without routinely requiring changes to IS choice or dose. Whether these changes improve patient and graft survival remains unproven. GLP-1 RA related gastrointestinal effects may alter oral IS absorption, warranting continued CNI trough monitoring, particularly when significant gastrointestinal symptoms occur after initiation or dose escalation. SGLT2i require assessment of volume status, renal-function, and infection risk. MRAs may compound CNIs associated hyperkalemia and early eGFR decline, requiring close potassium and renal-function monitoring. These therapies may extend cardiorenal benefits observed in nontransplant chronic kidney disease to selected KTX recipients. Their use should be individualized, introduced sequentially, and supported by monitoring of graft function, electrolytes, volume status, blood pressure, and IS exposure. Temporary withholding should follow drug-specific perioperative and sick-day guidance, particularly for SGLT2i.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42989631/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "42983242",
     "title": "Diabetes Pharmacotherapy: A Medicinal Chemistry Perspective on Conventional, Emerging, and Plant-derived Antidiabetic Agents.",
     "authors": [
@@ -888,7 +1324,8 @@
     "doi": "10.1515/jbcpp-2026-0216",
     "abstract": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors and glucagon-like peptide-1 receptor agonists (GLP-1 RAs) improve cardiovascular (CV) outcomes in type 2 diabetes mellitus, and several agents benefit patients without diabetes, yet their mechanisms remain incompletely understood. This narrative review examines whether these benefits arise from direct cardiac actions, systemic hemodynamic and metabolic effects, or both. We performed a structured PubMed search for CV outcome trials, mediation analyses, human mechanistic and imaging studies, and preclinical studies, classifying each proposed mechanism by its supporting evidence. Outcome trials consistently show that SGLT2 inhibitors reduce heart failure (HF) hospitalization and slow kidney disease progression, whereas GLP-1 RAs reduce atherosclerotic events, but these trials cannot identify the responsible mechanisms. Human data support contributions from natriuresis, decongestion, and renal hemodynamics for SGLT2 inhibitors and from glycemic, vascular, and anti-inflammatory effects for GLP-1 RAs, although mediation analyses explain only part of either class's benefit. Direct myocardial actions remain largely hypothetical in humans. The CV effects of both classes are best viewed as overlapping, interacting hemodynamic, renal, metabolic, vascular, and neurohormonal mechanisms rather than a direct-versus-systemic dichotomy. Clinically, the evidence supports prioritizing SGLT2 inhibitors for HF and chronic kidney disease and GLP-1 RAs for atherosclerotic CV disease and obesity-related risk.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42980595/",
     "screening_status": "não avaliado"
@@ -2872,6 +3309,27 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42622348",
+    "title": "Chronic kidney disease, atrial fibrillation, and stroke: risk scores in the era of SGLT2i, nonsteroidal MRA, and GLP-1 RA, and presence of high competing mortality.",
+    "authors": [
+      "Zoccali Carmine",
+      "Kovesdy Csaba",
+      "Mallamaci Francesca",
+      "Winkelmayer Wolfgang C",
+      "Benjamin Emelia J"
+    ],
+    "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+    "year": "2026",
+    "doi": "10.1093/ndt/gfag191",
+    "abstract": "Atrial fibrillation (AF) and chronic kidney disease (CKD) frequently coexist, share risk factors and pathophysiology, and confer a high burden of stroke, bleeding, heart failure, and premature death. Risk scores such as CHA₂DS₂-VASc, which estimates thromboembolic risk, and HAS-BLED, which estimates bleeding risk, were derived in populations including relatively few patients with advanced CKD. Consequently, they may not adequately account for CKD-specific modifiers of thromboembolic and hemorrhagic risk. Although these scores do not formally incorporate competing non-stroke mortality, higher CHA₂DS₂-VASc scores may indirectly identify patients with a greater competing risk of death. Meanwhile, widespread use of renin-angiotensin-aldosterone system blockade, mineralocorticoid receptor antagonists, sodium-glucose cotransporter 2 inhibitors, and glucagon-like peptide-1 receptor agonists has reshaped cardiorenal prognosis, further challenging historical calibrations of stroke and bleeding scores. In this perspective, we critically appraise conventional risk scores in AF with CKD, highlight their limitations in the context of modern preventive therapies and competing mortality, and outline priorities for more dynamic, kidney-focused risk stratification.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42622348/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42608342",
     "title": "Therapies for Cardiovascular-Kidney-Liver-Metabolic Syndrome: Reappraisal of Fibrates.",
     "authors": [
@@ -2911,6 +3369,32 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42580924/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42546112",
+    "title": "GLP-1 receptor agonists in hip, knee and shoulder arthroplasty: Implications for obesity, osteoarthritis, metabolic optimisation and complications.",
+    "authors": [
+      "Avram George M",
+      "Indelli Pier Francesco",
+      "Violante Bruno",
+      "Graichen Heiko",
+      "Lustig Sebastien",
+      "Boettner Friedrich",
+      "von Eisenhart-Rothe Rüdiger",
+      "Tandogan Reha",
+      "Hirschmann Michael T",
+      "Kayaalp M Enes"
+    ],
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "year": "2026",
+    "doi": "10.1002/ksa.70557",
+    "abstract": "Glucagon-like peptide-1 receptor agonists and related incretin-based therapies are rapidly changing the management of obesity and metabolic disease. Their increasing use also among patients with osteoarthritis has important implications for hip, knee and shoulder arthroplasty. Beyond weight loss, these drugs may influence systemic inflammation, glycemic control, osteoarthritic symptoms, perioperative complications and surgical candidacy. Recent retrospective studies suggest that preoperative GLP-1 receptor agonist use may be associated with lower risks of periprosthetic joint infection, hospital readmission and other adverse outcomes after total joint arthroplasty. Beyond the perioperative setting, GLP-1 receptor agonists have also been associated with reductions in blood pressure and significant improvements in cardiovascular risk among patients with chronic kidney disease or preexisting cardiovascular disease. However, the current evidence remains largely observational and is limited by residual confounding, indication bias, heterogeneity in treatment timing, and inconsistent reporting of drug class, dose, and duration. This editorial argues that GLP-1 receptor agonists should not be viewed simply as weight-loss agents before arthroplasty, but as part of a broader movement toward metabolic optimisation. Prospective studies are needed before these therapies can be incorporated into standardised arthroplasty optimisation pathways.",
+    "publication_types": [
+      "Editorial",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42546112/",
     "screening_status": "não avaliado"
   },
   {
@@ -3059,6 +3543,29 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42444567/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42440116",
+    "title": "Newer and novel antidiabetic drug classes across the cardiovascular-kidney-metabolic continuum.",
+    "authors": [
+      "Stefanakis Konstantinos",
+      "Karakasis Paschalis",
+      "Vasdeki Dimitra",
+      "Popovic Djordje S",
+      "Patoulias Dimitrios",
+      "Rizzo Manfredi",
+      "Mantzoros Christos S"
+    ],
+    "journal": "Endocrine reviews",
+    "year": "2026",
+    "doi": "10.1210/endrev/bnag022",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome represents an intricate and interdependent nexus among metabolic risk factors, such as diabetes and obesity, chronic kidney disease (CKD), and cardiovascular disease (CVD), collectively exerting a profound impact on global morbidity and mortality. The rising prevalence of type 2 diabetes (T2D) underscores the urgent need for therapeutic strategies that transcend glycemic control to target the intricate pathophysiology underlying these conditions. This review examines the expanding role of novel antidiabetic drug classes, including sodium-glucose cotransporter-2 (SGLT2) inhibitors, glucagon-like peptide-1 receptor agonists (GLP-1RAs), and dual or triple-incretin agonists, across the CKM continuum. These agents have demonstrated significant benefits in reducing major adverse cardiovascular events (MACEs), attenuating CKD progression, and enhancing metabolic health, independent of their glucose-lowering properties. Across the CKM continuum, we prioritize weight-centric incretin therapy (GLP-1RAs or dual incretins) in stage 0-1 (obesity/prediabetes), SGLT2 inhibitors first for albuminuric CKD and/or heart failure risk in stage 2 (with early addition of GLP-1RAs when CVD/obesity predominates), and layered combination therapy in stage 3, typically SGLT2 inhibitor + GLP-1RA/dual incretin (± finerenone for persistent albuminuria), to maximize cardiovascular and kidney protection. By synthesizing evidence from pivotal clinical trials, evaluating emerging combination therapies, and delineating the evolving treatment paradigm, this review aims to provide a comprehensive perspective on how these antidiabetic therapies influence CKM syndrome management. As research advances, an integrated, multifaceted approach to diabetes care leveraging these agents may lead to substantial improvements in cardiovascular, kidney, and metabolic outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42440116/",
     "screening_status": "não avaliado"
   },
   {

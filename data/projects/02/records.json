@@ -1,5 +1,30 @@
 [
   {
+    "pmid": "43091016",
+    "title": "Contemporary Management of Heart Failure Across the Ejection Fraction Spectrum Including Improved Ejection Fraction: A Narrative Review Aligned with the 2026 ESC Guidelines.",
+    "authors": [
+      "Craciun Maria-Laura",
+      "Rada Maria",
+      "Pah Ana-Maria",
+      "Crisan Simina",
+      "Vacarescu Cristina",
+      "Surducan Dan Alexandru",
+      "Tudoran Cristina",
+      "Cotet Ioana",
+      "Avram Cristiana-Adina"
+    ],
+    "journal": "Journal of clinical medicine",
+    "year": "2026",
+    "doi": "10.3390/jcm15228983",
+    "abstract": "Heart failure (HF) management has moved beyond a single ejection fraction threshold toward rapid implementation of outcome-modifying therapy, active decongestion, and phenotype-directed care. The 2026 European Society of Cardiology (ESC) guidelines removed HF with mildly reduced ejection fraction as a clinical entity and recognize two phenotypes: HF with reduced ejection fraction (HFrEF; left ventricular ejection fraction [LVEF] < 50%) and HF with preserved ejection fraction (HFpEF; LVEF ≥ 50%). This narrative review integrates the guidelines with pivotal randomized evidence from prevention to advanced HF. In HFrEF, the goal is early exposure to all four foundational classes-renin-angiotensin system or angiotensin receptor-neprilysin inhibition, beta-blockade, mineralocorticoid receptor antagonism, and sodium-glucose cotransporter 2 inhibition-with titration every 1-2 weeks; this framework extends to an LVEF of 41-49%, although evidence for some classes there derives from subgroup and pooled analyses. Patients whose LVEF improves (HFimpEF), a frequently under-recognized trajectory, remain on the HFrEF pathway and require continued foundational therapy and structured surveillance. In HFpEF, sodium-glucose cotransporter 2 inhibitors and mineralocorticoid receptor antagonists form the foundation, while semaglutide and tirzepatide improve health status and exercise capacity in obesity-related HFpEF, with fewer worsening-HF events also demonstrated for tirzepatide. Because most trials used earlier LVEF categories, each is interpreted within its original population. The greatest remaining opportunity is closing the implementation gap through structured titration and multidisciplinary follow-up.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43091016/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43066666",
     "title": "Cardiac and Metabolic Effects of Semaglutide in Obesity-Related HFpEF: Rationale and Design of CAMEO-SEMA.",
     "authors": [

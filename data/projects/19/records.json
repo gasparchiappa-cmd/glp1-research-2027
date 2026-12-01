@@ -76,6 +76,189 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43102751",
+    "title": "Pharmacotherapy for Alcohol Use Disorder: Current Evidence and Clinical Perspectives.",
+    "authors": [
+      "Caputo Fabio",
+      "Lungaro Lisa",
+      "Costanzini Anna",
+      "De Giorgio Roberto"
+    ],
+    "journal": "CNS drugs",
+    "year": "2026",
+    "doi": "10.1007/s40263-026-01353-1",
+    "abstract": "Alcohol use disorder (AUD) is a leading preventable cause of morbidity and mortality, yet evidence-based pharmacotherapy remains underused. This structured narrative review evaluates established, off-label, Europe-specific, and emerging pharmacological treatments for AUD, with emphasis on treatment goals, patient selection, safety, comorbidity, and regulatory context. In our narrative synthesis, acamprosate and oral naltrexone are the best-supported first-line options, consistent with the formal moderate-strength evidence ratings reported in the 2023 Journal of the American Medical Association (JAMA) systematic review and meta-analysis; they serve different clinical objectives, with acamprosate better supported for maintaining abstinence after detoxification and naltrexone for reducing heavy drinking and limiting escalation after a lapse. Supervised disulfiram remains relevant for highly motivated patients pursuing abstinence. Nalmefene, sodium oxybate, and baclofen illustrate the heterogeneity of European practice and the need to balance efficacy, tolerability, misuse liability, and authorization status. Among off-label agents, topiramate has moderate-strength evidence for several continuous drinking outcomes, although cognitive and sensory adverse effects limit acceptability; gabapentin may be useful when insomnia, anxiety, or protracted withdrawal symptoms are prominent, but aggregate evidence is of lower certainty. Older adults, pregnant women, and patients with liver disease, psychiatric comorbidity, or co-occurring addictions remain underrepresented in trials and require individualized risk-benefit assessment. Randomized evidence for glucagon-like peptide-1 receptor agonists, particularly semaglutide, is expanding but remains insufficient for routine AUD-specific prescribing. Overall, treatment should move beyond medication ranking toward a goal-oriented, safety-conscious prescribing model integrated with psychosocial care.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102751/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43100165",
+    "title": "Medication optimization during glucagon-like peptide-1-based therapy and cardiometabolic improvement: A structured review and clinical framework.",
+    "authors": [
+      "Belani Jitendra D"
+    ],
+    "journal": "British journal of clinical pharmacology",
+    "year": "2026",
+    "doi": "10.1002/bcp.70945",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP) receptor/GLP-1 receptor agonists can change the need for other treatments as weight, glycaemia, blood pressure, food intake, volume status and drug-exposure change. This structured narrative review examined how concomitant medications should be reassessed during GLP-1-based therapy. PubMed/MEDLINE was searched through 9 August 2026. Targeted searches and citation checking were used across eight medication domains. Evidence was classified as direct, guideline based, mechanistic or extrapolated. Key studies were reviewed for design, population, the medication outcome measured and limitations relevant to the clinical decision. The evidence is clearest for insulin. Requirements may fall substantially, and selected patients can simplify basal-bolus regimens by discontinuing prandial insulin with close follow-up. Sulfonylureas and meglitinides also warrant early review as glycaemia and food intake fall. Antihypertensive and loop-diuretic use may decrease, although these changes have generally been clinician directed rather than tested withdrawal strategies. Lower blood pressure or LDL cholesterol does not remove an independent cardiovascular, kidney or heart-failure indication. For levothyroxine, lithium, warfarin, tacrolimus and other concentration-sensitive drugs, current evidence supports reassessment and monitoring rather than preset dose changes. GLP-1-based therapy may also create new treatment needs. TRACK organizes these decisions around indication, treatment intensity, duplication and adverse effects, continuing indications and follow-up. It is a clinical framework derived from this review and has not been prospectively validated.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43100165/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43094878",
+    "title": "Preliminary clinical experience with combined semaglutide and methylphenidate therapy in young people with Prader-Willi syndrome: A four-patient case series.",
+    "authors": [
+      "Chirayath Shiga Rappai",
+      "Taha Samah",
+      "Amin Rasha",
+      "Ibrahim Marwa",
+      "Bureshad Khalid",
+      "Shaif Amani",
+      "Dauleh Hajar",
+      "Saeed Sara Jamal",
+      "Khalifa Amel",
+      "Hamdoun Elwaseila",
+      "Yaseen Hoda",
+      "Sunni Muna",
+      "Hussain Khalid"
+    ],
+    "journal": "Therapeutic advances in endocrinology and metabolism",
+    "year": "2026",
+    "doi": "10.1177/20420188261509389",
+    "abstract": "Prader-Willi syndrome (PWS) is associated with severe hyperphagia, obesity and substantial metabolic morbidity. This descriptive, uncontrolled case series reports clinical observations in four young people with genetically confirmed PWS who received semaglutide and extended-release methylphenidate within a multidisciplinary program incorporating inpatient dietary restriction. Outcomes included body weight, body mass index (BMI), caregiver-reported Dykens Hyperphagia Questionnaire (HQ) scores, metabolic parameters and tolerability. At the reported post-treatment assessments, body weight decreased from 54 to 50 kg, 99 to 74 kg, 149 to 130 kg and 82 to 76 kg in patients 1-4, respectively. BMI and HQ scores decreased in all four patients. In the patient with type 2 diabetes, HbA1c decreased from 12.0% to 6.5% and insulin was discontinued while metformin continued, this represents improved glycemic control rather than documented diabetes remission. HbA1c normalized in the three patients with baseline prediabetes. Sleep-related outcomes and liver biochemistry improved in some patients. No serious adverse events requiring permanent treatment discontinuation were reported. Follow-up duration and treatment doses varied, and concomitant inpatient dietary and environmental interventions preclude attribution of the observed changes to either medication or their combination. These preliminary observations warrant prospective controlled evaluation of efficacy, durability and safety.",
+    "publication_types": [
+      "Case Reports",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43094878/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43090369",
+    "title": "Lacticaseibacillus paracasei LP-18 Alleviates Post-Semaglutide Weight Rebound and Metabolic Dysfunction in Obese Mice.",
+    "authors": [
+      "Cai Wenjiao",
+      "Kong Ping",
+      "Huang Baojia",
+      "Xue Wenbin",
+      "Zhang Chenchen",
+      "Lan Zhou",
+      "Chen Amanda Juan",
+      "Xian Yibo"
+    ],
+    "journal": "Metabolites",
+    "year": "2026",
+    "doi": "10.3390/metabo16110832",
+    "abstract": "Background: Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, demonstrates significant anti-obesity and hypoglycemic effects in high-fat-diet (HFD)-induced obese models. However, both clinical and preclinical evidence indicates that semaglutide discontinuation inevitably leads to body weight rebound and progressive metabolic deterioration, severely compromising long-term therapeutic efficacy. Methods: To assess whether Lacticaseibacillus paracasei LP-18 alleviates post-semaglutide metabolic deterioration, we first confirmed its anti-obesity effect in HFD-fed mice, then used a three-stage model: HFD-induced obesity (4 weeks), semaglutide treatment (4 weeks), and withdrawal with or without L. paracasei LP-18 (4 weeks). Results:L. paracasei LP-18 supplementation effectively prevented post-discontinuation weight rebound and reduced cumulative energy intake while maintaining glucose homeostasis through decreased fasting and postprandial blood glucose levels. L. paracasei LP-18 also ameliorated dyslipidemia, reduced liver weight and hepatic lipid deposition, and attenuated white adipose tissue expansion and adipocyte hypertrophy. Mechanistically, L. paracasei LP-18 enriched beneficial taxa (Lacticaseibacillus, Bifidobacterium, Faecalibaculum) and depleted obesity-associated genera (Oribacterium, Anaerotruncus, Dorea), while restoring colonic barrier integrity via increased mucus layer thickness, goblet cell density, and upregulation of Muc2, ZO-1, and Occludin. Conclusions: These findings suggest that L. paracasei LP-18 is a promising probiotic strategy to alleviate post-semaglutide weight rebound and metabolic dysfunction, and its beneficial effects are associated with modulation of gut microbiota and preservation of intestinal barrier integrity.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43090369/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43088180",
+    "title": "GLP-1-Based Therapies in Endometrial Cancer: Metabolic Effects, Fertility-Sparing Strategies, and Emerging Clinical Evidence.",
+    "authors": [
+      "Yordanov Angel",
+      "Yanachkova Vesselina",
+      "Tsoneva Eva",
+      "Kostov Stoyan",
+      "Hasan Ihsan",
+      "Kirovakov Zlatko"
+    ],
+    "journal": "Cancers",
+    "year": "2026",
+    "doi": "10.3390/cancers18223650",
+    "abstract": "Background/Objectives: GLP-1-based therapies have attracted interest in endometrial cancer because obesity and metabolic dysfunction are common and biologically relevant to the disease. This review examines their metabolic, experimental, and emerging clinical roles, particularly during fertility-sparing treatment. Methods: This focused narrative synthesis integrates relevant preclinical, translational, and clinical studies, interpreted qualitatively according to design, comparator, endpoint relevance, and translational limitations. Results: Weight reduction and improved metabolic health provide a rationale for investigation. Experimental studies suggest effects on proliferation, apoptosis, and progesterone responsiveness, but results vary across models. Observational cancer-incidence associations depend on comparator choice and do not establish prevention. Early fertility-sparing cohorts report clinical signals, including lower hysterectomy rates, but do not establish a drug-specific pathological or reproductive benefit independent of weight loss and concurrent progestin treatment. No molecular subgroup or hormone receptor profile has been validated as a predictor of benefit. Preconception discontinuation and subsequent weight regain require explicit evaluation. There is no established antineoplastic role in advanced or recurrent disease. Conclusions: GLP-1-based therapies have established metabolic applications, whereas their oncologic benefit in endometrial cancer remains unproven. Controlled studies incorporating pathological, metabolic, molecular, and reproductive outcomes are needed before cancer-specific use can become standard care.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43088180/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43075744",
+    "title": "Quality of Care and Outcomes Among American Indian and Alaska Native Patients With Acute Myocardial Infarction: Cardiovascular Health Insights From the American Heart Association Get With The Guidelines Program.",
+    "authors": [
+      "Hardie Lakotah",
+      "Shultz Kaitlyn",
+      "Regalado Samuel",
+      "Begay Rene L",
+      "Tsosie Chermiqua R",
+      "George Carmen",
+      "Tennison Ada",
+      "Sandman Sharon",
+      "Fanaroff Alexander C",
+      "Nathan Ashwin",
+      "Shin Sonya",
+      "Khatana Sameed Ahmed M",
+      "Deen Jason F",
+      "Eberly Lauren A"
+    ],
+    "journal": "Circulation. Population health and outcomes",
+    "year": "2026",
+    "doi": "10.1161/CIRCOUTCOMES.126.013626",
+    "abstract": "American Indian and Alaska Native (AI/AN) patients in the US face a disproportionate burden of cardiovascular disease, yet data on the quality of care and outcomes in this population are limited. Using the American Heart Association's Get With The Guidelines-Coronary Artery Disease registry, we evaluated the clinical profiles and use of evidence-based therapies among AI/AN patients with acute myocardial infarction compared with White patients. We analyzed data from 1955 AI/AN patients with acute myocardial infarction in 45 states participating in the Get With The Guidelines-Coronary Artery Disease program from 2017 to 2022. Six performance measures were evaluated: aspirin within 24 hours, β-blocker and statin at discharge, smoking cessation counseling, ACE (angiotensin-converting enzyme) inhibitor/ARB (angiotensin II receptor blocker) for EF ≤40%, and antiplatelet therapy at discharge. Additional metrics included door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction, cardiac rehabilitation referral, GLP-1 (glucagon-like peptide-1) use for those with obesity and diabetes, and in-hospital mortality. Compared with White patients, AI/AN patients with acute myocardial infarction were younger, with a higher prevalence of diabetes, obesity, and end-stage renal disease. Overall, the utilization of evidence-based medical therapies and smoking cessation counseling was similar. However, door-to-balloon time ≤90 minutes for ST-segment-elevation myocardial infarction was significantly lower for AI/AN patients (65.5% versus 76.2%; P<0.0001). Cardiac rehabilitation referral was also significantly lower for AI/AN patients (69.1% versus 72.9%; P<0.01). Adjusted in-hospital mortality was higher for AI/AN patients (adjusted odds ratio, 1.27 [95% CI, 1.03-1.56]; P=0.02) when adjusted for patient characteristics, but differences were attenuated after adjustment for hospital characteristics (adjusted odds ratio, 1.13 [95% CI, 0.88-1.47]). AI/AN patients received similar evidence-based therapies as White patients, but disparities remain in cardiac rehabilitation referral and timely reperfusion. Differences in in-hospital mortality may be attributed to the types of hospitals where AI/AN patients receive care, indicating the need for targeted interventions to improve cardiovascular outcomes in these communities.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43075744/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43074871",
+    "title": "Feedforward-feedback mismatch as a biocybernetic hypothesis for postprandial glycemic dysregulation in type 2 diabetes mellitus.",
+    "authors": [
+      "Wan Yu"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1977720",
+    "abstract": "Type 2 diabetes mellitus (T2DM) is conventionally attributed to insulin resistance, β-cell dysfunction, abnormal hepatic glucose metabolism, dysregulated glucagon secretion, and impaired incretin signaling. Without challenging these established mechanisms, we propose a complementary biocybernetic hypothesis in which dynamic glycemic abnormalities in a subset of T2DM may additionally involve functional desensitization of a distributed metabolic-sensing network, elevated activation thresholds, weakened predictive feedforward signaling, and increased feedback delay. Potential drivers may include prolonged or repetitive stimulation, sustained metabolic exposure beyond adaptive capacity, inadequate recovery between repeated challenges, and specific nutritional, chemical, metabolic, or physical factors. In parallel, rapid ingestion, limited mastication, or altered food texture may reduce oral-cephalic sensory and mechanical input through a distinct pathway. These upstream disturbances could converge on delayed regulatory initiation, increasing reliance on gastrointestinal and post-absorptive feedback and thereby increasing susceptibility to postprandial overshoot, undershoot, and glycemic oscillation. We further propose metabolic re-sensitization as a testable recovery concept. Reducing candidate desensitizing exposures, restoring physiological stimulus-recovery rhythms, and modifying oral-processing or nutrient-delivery characteristics may lower activation thresholds, increase sensing gain, or advance response timing. The model generates falsifiable predictions: standardized input-output testing should reveal exposure-dependent changes in sensitivity, threshold, or latency, with partial recovery after withdrawal if true desensitization is present; controlled manipulation of mastication or oral processing should alter early regulatory responses if oral-cephalic signaling contributes independently. Failure to reproduce these effects would weaken the corresponding mechanism. This framework is presented as a testable systems-level hypothesis rather than a proven unified etiology of T2DM.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43074871/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43073558",
+    "title": "The Role Of Sleep In The Incretin-Mimetic Pharmacological Treatment Of Overweight And Obesity.",
+    "authors": [
+      "Zuraikat Faris M",
+      "St-Onge Marie-Pierre",
+      "Catenacci Victoria A",
+      "Breit Matthew J",
+      "Morris Lauren M",
+      "Thomas Jason V",
+      "Depner Christopher M",
+      "Schmitz Sarah H",
+      "Aronne Louis J",
+      "Creasy Seth A"
+    ],
+    "journal": "Current diabetes reports",
+    "year": "2026",
+    "doi": "10.1007/s11892-026-01649-y",
+    "abstract": "Long-acting glucagon-like peptide - 1 receptor agonists and related incretin-based obesity medications have transformed obesity treatment. However, variability in treatment response, gastrointestinal side effects, loss of skeletal muscle and bone mass, and weight regain following medication discontinuation remain important clinical challenges. Sleep health is increasingly recognized as a modifiable determinant of energy balance and weight regulation, yet its role in obesity pharmacotherapy remains largely unexplored. This narrative review summarizes evidence linking sleep health with obesity medication outcomes and examines potential mechanisms through which sleep may influence treatment response and long-term weight management. Emerging evidence suggests that adequate sleep duration and better sleep quality are associated with greater weight loss and improved weight loss maintenance during obesity treatment, although direct evidence in patients receiving obesity medications remains limited. Plausible pathways linking sleep with pharmacological treatment response include alterations in glucagon-like peptide - 1 physiology, energy intake and appetite regulation, physical activity, and body composition. Key research priorities include incorporating multidimensional sleep health assessments into obesity medication trials and testing whether sleep interventions can enhance behavioral and pharmacological treatment outcomes. Optimizing sleep health may represent a practical and modifiable behavioral target to enhance the effectiveness, durability, and personalization of obesity pharmacotherapy.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43073558/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43070945",
     "title": "An Integrated Ligand- and Structure-Based Virtual Screening and Experimental Strategy for the Prediction of Chemically Diverse GLP-1R Agonists.",
     "authors": [
@@ -167,10 +350,9 @@
     "doi": "",
     "abstract": "Preparing for a colonoscopy involves bowel cleansing and medication adjustments, including anticoagulants and anti-diabetics. Various protocols can make these adjustments confusing for both physicians and patients. While essential for a successful procedure, this preparation can cause discomfort and carry potential risks. We aimed to provide clear guidance for colonoscopy preparation, achieving consensus among multiple societies to ensure safety and effectiveness, including patient forms. This position paper is based on guidelines from major professional associations in Europe and the USA. Representatives from associations in Gastroenterology, Pharmacology, Hematology, Nephrology, Endocrinology, and Geriatrics have collaborated to develop these recommendations. Bowel preparation now requires two days using a split-dose method. Updated guidelines include \"enhanced\" preparation definitions, adjustments for anti-diabetic drugs, discontinuation of anticoagulants, enoxaparin bridging, and resuming therapy post-procedure. PicoLax is suitable for patients with a GFR above 30 mL/min. New glucagon-like peptide-1 (GLP-1) receptor agonist guidelines address gastroparesis and sedation risks. Finally, we provide breastfeeding recommendations for colonoscopy. This consensus paper provides interdisciplinary guidance to ensure effective bowel preparation while addressing safety concerns, making it a valuable resource for healthcare providers and patients.",
     "publication_types": [
-      "Journal Article",
       "Consensus Statement",
       "English Abstract",
-      "Practice Guideline"
+      "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43068364/",
     "screening_status": "não avaliado"
@@ -719,14 +901,17 @@
       "Marquard Jan",
       "Da Ben L",
       "Engel Samuel S",
-      "Schattenberg JÖrn M"
+      "Schattenberg Jörn M"
     ],
     "journal": "Lancet (London, England)",
     "year": "2026",
     "doi": "10.1016/S0140-6736(26)02043-X",
     "abstract": "Efinopegdutide is a pharmacologically distinct once-weekly GLP-1-glucagon receptor co-agonist with a relative receptor potency balance of approximately 2:1 under development for metabolic dysfunction-associated steatohepatitis (MASH). We aimed to investigate the efficacy and safety of efinopegdutide in adults with non-cirrhotic MASH. We did a phase 2b, randomised, placebo-controlled, double-blind study conducted at 176 academic and community centres in 26 countries. We included adults (aged ≥18 years) with biopsy-confirmed MASH and stage 2 or stage 3 fibrosis. Eligible participants were randomly assigned (1:1:1:1:1) to receive either efinopegdutide (4 mg, 7 mg, or 10 mg), placebo, or open-label semaglutide 2·4 mg, all administered subcutaneously once weekly. Randomisation was performed centrally. The primary endpoint was MASH resolution without worsening of fibrosis at week 52. The key secondary histological endpoint was fibrosis improvement of at least one stage without worsening of steatohepatitis. Missing end-of-treatment biopsies were considered as failure for the primary analysis. This study is registered with EU CT, 2022-502647-35-00, and ClinicalTrials.gov, NCT05877547, and is complete. Between June 23, 2023, and Dec 29, 2025, we screened 1704 participants. We randomly assigned 386 (23%) participants, of whom 381 (99%; 194 [51%] women and 187 [49%] men) received at least one dose of study intervention and were included in the analysis. Baseline characteristics were similar across groups; 239 (63%) of 381 participants had F2 fibrosis and 142 (37%) had F3 fibrosis; the mean age of participants was 53 years (SD 13). At week 52, MASH resolution without worsening of fibrosis occurred in 31 (56%) of 55 participants in the 4 mg efinopegdutide group, 31 (63%) of 49 participants in the 7 mg efinopegdutide group, and 35 (61%) of 57 participants in the 10 mg efinopegdutide group versus seven (13%) of 53 participants in the placebo group (difference vs placebo 43·0 percentage points [95% CI 25·7 to 57·8; p<0·0001] for 4 mg, 49·5 percentage points [31·4 to 64·2; p<0·0001] for 7 mg, and 47·8 percentage points [30·7 to 62·0; p<0·0001] for 10 mg); 26 (53%) of 49 participants receiving semaglutide met this endpoint. For the key secondary endpoint, fibrosis improvement of at least one stage without worsening of steatohepatitis occurred in 32 (43%) of 75 participants in the efinopegdutide 4 mg group, 39 (52%) of 75 participants in the 7 mg efinopegdutide group, and 26 (34%) of 77 participants in the efinopegdutide 10 mg group versus 16 (21%) of 77 participants receiving placebo (difference vs placebo 21·7 percentage points [7·1 to 35·7; p=0·0038] in the efinopegdutide 4 mg group, 30·4 percentage points [15·4 to 44·3; p<0·0001] in the efinopegdutide 7 mg group, and 13·0 percentage points [-1·2 to 26·8; p=0·072] in the efinopegdutide 10 mg group); 16 (25%) of 65 participants receiving semaglutide met this endpoint. The most frequently reported adverse events with efinopegdutide were gastrointestinal, with the highest rates among participants receiving efinopegdutide 10 mg. Adverse events leading to discontinuation of study intervention occurred more frequently among participants receiving efinopegdutide 10 mg (nine [11%] of 79 participants) compared with the other doses of efinopegdutide (range 3-4%) or placebo (one [1%]). Treatment with efinopegdutide resulted in a significantly greater proportion of participants with MASH resolution without worsening of fibrosis compared with placebo. The 7 mg dose showed the most favourable benefit-risk profile, improving fibrosis by at least one stage without worsening steatohepatitis in approximately half of participants after 1 year of treatment. These findings support the potential utility of efinopegdutide as a once-weekly GLP-1-glucagon receptor co-agonist in MASH. Merck Sharp & Dohme, a subsidiary of Merck & Co.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase II",
+      "Multicenter Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43003105/",
     "screening_status": "não avaliado"
@@ -1804,9 +1989,10 @@
     "doi": "10.1016/j.bjps.2026.09.055",
     "abstract": "The increasing use of GLP-1 receptor agonizts for weight loss has resulted in a growing population of patients seeking abdominoplasty; however, evidence-based guidelines for perioperative management of these medications are lacking. To compare postoperative outcomes among three perioperative GLP-1 analog management protocols, a protocol with at least 2-week preoperative cessation and delayed resumption (Group A), preoperative cessation with early postoperative resumption (Group B), and short preoperative cessation with no postoperative resumption (Group C) were employed. This multicenter retrospective study included 91 female patients who underwent abdominoplasty following GLP-1-induced weight loss (Group A: n=29; Group B: n=35; and Group C: n=27). Patients were stratified based on actual perioperative GLP-1 management. Outcomes included body mass index (BMI) changes, drain output, complications, and hemoglobin levels over a 12-month follow-up. Non-parametric tests were employed for statistical analysis. Group A demonstrated superior BMI reduction (18.84 ± 3.89 kg/m²) with continued loss between 6-12 months (1.13 ± 1.39 kg/m²). Group C demonstrated significant weight relapse during 6-12 months (-1.03 ± 0.85 kg/m², p<0.001). Group B exhibited the highest drain output (900 mL, p=0.004) and lowest early hemoglobin (11.3 g/dL, p<0.001). Short-term complication rates differed significantly among the groups (p=0.014), being the highest in Group B (24/35). Long-term complication rates were comparable across the groups (p>0.05). A perioperative GLP-1 management protocol with adequate preoperative cessation and delayed postoperative resumption was associated with superior weight outcomes. Although long-term complication rates were comparable, early resumption was associated with a higher rate of short-term complications. Level III.",
     "publication_types": [
+      "Comparative Study",
       "Journal Article",
       "Multicenter Study",
-      "Comparative Study"
+      "Observational Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42892081/",
     "screening_status": "não avaliado"
@@ -3062,6 +3248,32 @@
       "Clinical Trial, Phase IV"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42203210/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42151007",
+    "title": "Changes in metabolic and pulmonary outcomes after discontinuation of glucagon-like-peptide-1 receptor agonist therapy in people with cystic fibrosis.",
+    "authors": [
+      "Singh Akruti",
+      "Horvit Andrew",
+      "Abramowitz Jessica",
+      "Abreu Marconi",
+      "Kaput Katie",
+      "Neece Amber",
+      "Ratti Gregory A",
+      "Finklea James D",
+      "Jain Raksha",
+      "Mirfakhraee Sasan"
+    ],
+    "journal": "Journal of cystic fibrosis : official journal of the European Cystic Fibrosis Society",
+    "year": "2026",
+    "doi": "10.1016/j.jcf.2026.05.009",
+    "abstract": "GLP-1 receptor agonists (GLP-1 RAs) are being increasingly prescribed off-label to people with cystic fibrosis (pwCF) for weight management or cystic fibrosis-related diabetes (CFRD). However, the metabolic and pulmonary consequences of GLP-1 RA discontinuation in pwCF are unknown. We evaluated changes in body mass index (BMI), glucose control, pulmonary function, and pulmonary exacerbations following GLP-1 RA withdrawal. We conducted a single-arm, retrospective, multi-center cohort study of adults with CF treated with GLP-1 RAs who subsequently discontinued treatment for ≥ 6 months to assess the effect on metabolic and pulmonary outcomes. BMI, hemoglobin A1c (HbA1c), percent predicted forced expiratory volume in 1 second (FEV1), and forced vital capacity (FVC) were collected prior to GLP-1 RA, during GLP-1 RA therapy, and 6 months post-GLP-1 RA discontinuation. Fourteen pwCF (four male; median age 45 years) met inclusion criteria. Median BMI at GLP-1 RA initiation was 34.3 kg/m². BMI decreased by a median of 10.8% during GLP-1 RA therapy, followed by a median increase of 5.6% in the six months after GLP-1 RA discontinuation. Median FEV1 increased from 64.5% at baseline to 76.5% on therapy and remained stable at 73.0% six months after GLP-1 RA discontinuation; similar patterns were observed for FVC. Annualized FEV1 slopes were -0.9% pre-treatment, +1.3% during treatment, and +0.9% post discontinuation. HbA1c improved with GLP-1 RA therapy and remained stable after withdrawal. Pulmonary exacerbations remained infrequent in all periods. In pwCF, GLP-1 RA discontinuation is followed by partial weight regain but with stable pulmonary and glycemic outcomes. Larger, prospective studies are needed to confirm these preliminary findings and guide clinical decision-making regarding GLP-1 RA use in this population.",
+    "publication_types": [
+      "Journal Article",
+      "Multicenter Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42151007/",
     "screening_status": "não avaliado"
   },
   {

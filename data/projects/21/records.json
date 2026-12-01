@@ -1,5 +1,50 @@
 [
   {
+    "pmid": "43108624",
+    "title": "Visceral, Not Abdominal Subcutaneous, Fat Cell Size Associates with Metabolic Dysfunction-Associated Liver Disease in Severe Obesity.",
+    "authors": [
+      "Tremblay Eve-Julie",
+      "Biertho Laurent",
+      "Lebel Stéfane",
+      "Couture Christian Y",
+      "Maltais-Payette Ina",
+      "Ostinelli Giada",
+      "Gauthier Marie-Frédérique",
+      "Lajeunesse-Trempe Fannie",
+      "Mauriège Pascale",
+      "Tchernof André"
+    ],
+    "journal": "Obesity facts",
+    "year": "2026",
+    "doi": "10.1159/000550650",
+    "abstract": "Adipocyte hypertrophy is an important marker of adipose tissue dysfunction which significantly correlates with cardiometabolic risk factors. Fat cell size increases with adiposity and then plateaus at body mass index (BMI) values higher than 30 kg/m2. It is unknown whether fat cell size still associates with markers of dysmetabolism in severe obesity. Our objectives were to examine the associations between adipocyte diameter and markers of cardiometabolic health in a large sample of participants with severe obesity while adjusting for age, BMI, and waist circumference. Biopsy samples of liver as well as abdominal subcutaneous and omental adipose tissues were obtained from 337 bariatric surgery patients. Evaluation of histological liver characteristics (steatosis, steatohepatitis, portal and lobular inflammation, hepatocellular ballooning, and hepatic fibrosis) was performed by specialized pathologists. Adipocyte diameters were measured automatically using microscopy imaging. Lipid-lipoprotein profile, glucose-insulin homeostasis, and adipokine levels were measured from blood samples. Omental fat cell size was significantly larger with the presence of metabolic dysfunction-associated steatotic liver disease, metabolic dysfunction-associated steatohepatitis, liver fibrosis and lobular inflammation, as well as the presence and severity of portal inflammation. When stratified by sex, omental adipocytes were larger in women with liver injury, but not in men. In participants with severe obesity, associations between adipocyte hypertrophy and cardiometabolic risk factors are mostly seen in the omental fat compartment, and especially in women.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108624/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43074796",
+    "title": "Associations of obesity and visceral adiposity with overall survival and immune-related adverse events in patients with endometrial cancer treated with immunotherapy: a retrospective analysis.",
+    "authors": [
+      "Wei Xing",
+      "Yuan Xianping",
+      "Zeng Qing",
+      "Shen Shichun",
+      "Wang Zhen"
+    ],
+    "journal": "Frontiers in oncology",
+    "year": "2026",
+    "doi": "10.3389/fonc.2026.1866263",
+    "abstract": "Endometrial cancer is a common gynecological malignancy with a rising global burden and a close association with obesity and metabolic dysfunction. Immune checkpoint inhibitors (ICIs) are now used in advanced or recurrent endometrial cancer, but the relationship between obesity, body composition, survival, and immune-related adverse events (irAEs) remains uncertain. This study evaluated the associations of BMI category and CT-derived adiposity measures with overall survival and irAEs in women with endometrial cancer treated with immunotherapy. Direct efficacy endpoints, including objective response rate and progression-free survival, were not assessed. We performed a single-center retrospective cohort study of 338 patients with histologically confirmed endometrial cancer who received at least one dose of ICI therapy between January 2020 and March 2025. Primary BMI classification used the WHO Expert Consultation Asian public-health action points: normal 18.5-22.9 kg/m², overweight 23.0-27.4 kg/m², and obesity-risk ≥27.5 kg/m². These were analytic risk categories rather than diagnostic obesity classes. Conventional WHO categories were used only for descriptive reclassification. A directed acyclic graph (DAG) identified the conceptual confounder set before model fitting. BMI, VAT, and SAT were evaluated in separate DAG-guided total-effect models. Prespecified sensitivity analyses assessed selected survival and safety models by treatment-record documentation completeness and ICI treatment line; expanded interaction analyses evaluated record-completeness modification across adiposity-outcome models. Treatment-record completeness was used only to assess potential bias from incomplete capture of treatment exposure; it was not interpreted as ICI treatment completion. Asian-specific BMI classification yielded 58 normal-BMI, 119 overweight, and 161 obesity-risk patients. Complete treatment-record documentation was available for 214 (63.3%) patients. In record-completeness survival analyses, the VAT-mortality association was HR 1.12 per 10 cm² (95% CI 1.03-1.22; p=0.008) in the complete-record subset and was directionally similar but less precise in the incomplete-record subset (HR 1.08, 95% CI 0.96-1.22; p=0.20). Forty-six patients in the obesity-risk category received first-line ICI therapy. Adjusted BMI-by-treatment-line survival analyses showed no statistically significant interaction (p for interaction=0.68), although subgroup confidence intervals were wide. In separate DAG-guided models, VAT was associated with mortality (HR 1.11 per 10 cm², 95% CI 1.03-1.20; p=0.006), whereas BMI category and SAT were not independently associated with overall survival. Any irAE occurred in 18/58 (31.0%), 60/119 (50.4%), and 86/161 (53.4%) patients across normal, overweight, and obesity-risk categories, respectively (p=0.012). VAT, but not SAT, was associated with time to first documented irAE. In this retrospective ICI-treated endometrial cancer cohort, CT-derived VAT, but not BMI category or SAT, was independently associated with overall survival and earlier first documented irAE in DAG-guided models. Record-completeness and treatment-line sensitivity analyses improved assessment of potential exposure-related bias but did not establish ICI treatment completion or eliminate residual confounding. Findings remain hypothesis-generating because of treatment heterogeneity, imprecise subgroup estimates, and incomplete real-world exposure data.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43074796/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43070675",
     "title": "Obesity and thyroid carcinogenesis: epidemiological evidence, molecular mechanisms and surgical implications.",
     "authors": [

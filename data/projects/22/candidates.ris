@@ -33,6 +33,192 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42628587/
 ER  - 
 
 TY  - JOUR
+ID  - 43108863
+TI  - Electroacupuncture Ameliorates High-Fat Diet-Induced Obesity and Modulates Adipose Ferroptosis and NRF2/KEAP1 Signaling.
+AU  - Wu Xue
+AU  - Ye Lingli
+AU  - Zhang Shanshan
+AU  - Song Yao
+AU  - Chen Xiaomeng
+AU  - Yang Liping
+JO  - Cell biochemistry and function
+PY  - 2026
+DO  - 10.1002/cbf.70351
+AB  - Electroacupuncture (EA) shows promise in obesity treatment, but its mechanisms remain unclear. This study investigated whether EA alleviates obesity by regulating ferroptosis in adipose tissue. A high-fat diet (HFD)-induced obese rat model was established, and EA was administered for 4 weeks. EA significantly reduced body weight gain, epididymal white adipose tissue (WAT), and scapular brown adipose tissue (BAT) mass, improved serum lipid profiles and liver function, and restored antioxidant capacity. In both WAT and BAT, EA reversed HFD-induced aberrant expression of ferroptosis-related regulators (glutathione peroxidase 4 (GPX4), acyl-CoA synthetase long-chain family member 4 (ACSL4), ferritin heavy chain (FTH), and 4-hydroxynonenal (4-HNE)). Mechanistically, EA suppressed the upregulation of nuclear factor erythroid 2-related factor 2 (NRF-2) and heme oxygenase-1 (HO-1) and restored kelch-like ECH-associated protein 1 (KEAP-1) expression, suggesting inhibition of the NRF-2/KEAP-1 pathway. In conclusion, EA ameliorates HFD-induced obesity and is associated with altered adipose tissue ferroptosis markers and NRF-2/KEAP-1/HO-1 protein levels.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43108863/
+ER  - 
+
+TY  - JOUR
+ID  - 43102938
+TI  - Melanocortin-responsive arcuate Kiss1 neurons drive BAT thermogenesis through glutamatergic input to the dorsomedial hypothalamus.
+AU  - Talbi Rajae
+AU  - Stincic Todd L
+AU  - Lynch Nicole
+AU  - Torres Encarnacion
+AU  - Ferrari Kaitlin
+AU  - Hae Choi Ji
+AU  - Medve Elizabeth
+AU  - Walec Karol
+AU  - Zdon Samuel T
+AU  - Ramírez Sarah
+AU  - Pereira Sidney A
+AU  - Mahoney Carrie E
+AU  - Bosch Martha A
+AU  - Zweifel Larry
+AU  - Rønnekleiv Oline K
+AU  - Carroll Rona S
+AU  - Banks Alexander S
+AU  - Machado Natalia L S
+AU  - Kelly Martin J
+AU  - Navarro Víctor M
+JO  - Science advances
+PY  - 2026
+DO  - 10.1126/sciadv.aee7475
+AB  - The melanocortin system is critical for energy homeostasis, yet our understanding of the circuits through which melanocortin signaling regulates thermogenesis remains incomplete. Here, we identify arcuate Kiss1 (Kiss1ARC) neurons as melanocortin-responsive regulators of brown adipose tissue (BAT) thermogenesis in male mice. Ablation of Kiss1ARC neurons induced obesity, while their chemogenetic activation increased BAT thermogenesis without affecting food intake. This increase in BAT thermogenesis is mediated by glutamatergic projections to dorsomedial hypothalamus (DMH) CART/Lepr neurons, which engage the raphe pallidus-BAT pathway. CRISPR-mediated Vglut2 deletion from Kiss1ARC neurons replicated the obesogenic effect. Deletion of the melanocortin 4 receptor (MC4R) gene from Kiss1 neurons caused obesity due to increased energy balance. Optogenetic POMC fiber stimulation evoked MC4R-dependent inward currents in Kiss1 neurons. These findings reveal a melanocortin-responsive Kiss1ARC → DMH circuit that contributes to BAT thermogenesis, establishing Kiss1 neurons as components of the melanocortin pathway beyond their reproductive functions.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43102938/
+ER  - 
+
+TY  - JOUR
+ID  - 43095879
+TI  - Adipose Tissue Leptin Receptor Restoration Is Associated with Attenuated Hepatic Steatosis and Mitochondrial Remodeling in Obese Leptin Receptor-Deficient Male Mice.
+AU  - Ono Yoichi
+AU  - Kennard Simone
+AU  - Ma Jing
+AU  - Belin de Chantemèle Eric J
+JO  - American journal of physiology. Endocrinology and metabolism
+PY  - 2026
+DO  - 10.1152/ajpendo.90055.2026
+AB  - Brown adipose tissue (BAT) activation has emerged as a potential therapeutic approach for metabolic diseases; however, whether adipocyte-specific leptin receptor (LEPR) restoration, which is associated with BAT activation, is accompanied by improvements in hepatic steatosis in severe obesity remains unclear. We investigated the effects of restoring adipocyte leptin signaling in a mouse model of obesity on hepatic steatosis and metabolic remodeling using mice with adipocyte-specific restoration of the leptin receptor (LEPR) on a globally LEPR-deficient background, a model previously shown to exhibit robust BAT activation. Adipocyte-specific LEPR restoration markedly reduced hepatic lipid accumulation, accompanied by decreased hepatic triglyceride content and reduced expression of the lipid droplet-associated genes. Hepatic inflammatory gene expression, IBA1 protein abundance, and circulating levels of TNFα, IL-1β, and IL-17A were also reduced, accompanied by lower plasma AST and ALT activities. Genes involved in lipogenesis and fatty acid uptake were largely unchanged, suggesting that reduced hepatic steatosis was not accompanied by major transcriptional changes in these pathways. Instead, adipocyte-specific LEPR restoration was associated with hepatic mitochondrial remodeling, characterized by increased Ppargc1a expression, mitochondrial DNA content, TOM20 abundance, citrate synthase activity, and ultrastructural evidence of reduced mitochondrial size. These changes were accompanied by increased expression of fatty acid oxidation-related genes and elevated ACOX1 protein abundance. Although circulating neuregulin-4 concentrations were increased following adipocyte-specific LEPR restoration, hepatic phosphorylation of AKT, a downstream effector of neuregulin-4, as well as AMPK, CREB, and ERK remained unchanged. Collectively, these findings support a protective role for adipocyte LEPR signaling in limiting hepatic steatosis and liver injury in severe obesity, with hepatic mitochondrial remodeling and changes in fatty acid oxidation-related pathways emerging as potential features of this protective response.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43095879/
+ER  - 
+
+TY  - JOUR
+ID  - 43095253
+TI  - From cushion to culprit: pharmacological reversal of epicardial adipose tissue remodeling in obesity-related heart failure with preserved ejection fraction.
+AU  - Li Yanhui
+AU  - Chang Jianjuan
+AU  - Liu Zhi
+AU  - Liu Juan
+JO  - Frontiers in cardiovascular medicine
+PY  - 2026
+DO  - 10.3389/fcvm.2026.1986624
+AB  - Obesity is a core driver of heart failure with preserved ejection fraction (HFpEF), yet conventional therapies target hemodynamics and neurohormonal axes rather than this upstream factor. Epicardial adipose tissue (EAT), located between the visceral pericardium and the myocardium, shares the coronary blood supply with the myocardium and lacks a fascial barrier, giving it the most direct, fascia-free interface with its target organ of any visceral fat depot. Healthy EAT maintains cardiac metabolic homeostasis through fatty acid buffering, thermogenesis, and paracrine secretion of protective adipokines. In obesity, however, EAT undergoes pathological remodeling along a "quantity-quality dual axis": the quantity axis manifests as expansion in volume and thickness, while the quality axis encompasses browning loss, a secretome shift from anti-inflammatory to pro-inflammatory, lipotoxic lipid accumulation, and an imbalanced inflammatory microenvironment, with the two axes progressing asynchronously. Remodeled EAT injures the myocardium through four interconnected mechanisms-mechanical constraint, paracrine-vasocrine inflammatory cascades, cardiomyocyte lipotoxicity, and microvascular dysfunction-that converge on myocardial fibrosis and increased cardiomyocyte stiffness. These changes are associated with left ventricular diastolic dysfunction and HFpEF. Pharmacologically, incretin analogs (semaglutide and tirzepatide) have established the most complete evidence chain, spanning mechanistic, imaging and clinical endpoints, but mediation of their clinical benefit by EAT change has not been established; sodium-glucose cotransporter 2 (SGLT2) inhibitors provide the most systematic structural evidence on the quantity axis; and statins, thiazolidinediones, metformin, β3-adrenergic receptor agonists, and microRNA-based therapies also show dual-axis potential. This review synthesizes the mechanisms of quantity-quality remodeling in EAT, evaluates pharmacological strategies for its reversal, and discusses the translational prospects of EAT as both a therapeutic target and a surrogate endpoint.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43095253/
+ER  - 
+
+TY  - JOUR
+ID  - 43092998
+TI  - Thermal Responses During Sequential Carbohydrate Gel and Caffeine Intake Assessed by Infrared Thermography: Differences by Sex and Body Mass Index.
+AU  - Ercan Karakaya Zeynep
+AU  - Günalan Elif
+AU  - Mutlu Hayrettin
+JO  - Nutrients
+PY  - 2026
+DO  - 10.3390/nu18223880
+AB  - Background/Objectives: This study aimed to evaluate infrared thermography (IRT)-assessed thermal responses during a sequential carbohydrate gel and caffeine protocol across body mass index and sex groups. We also investigated whether absolute supraclavicular temperature (Tscv) alone is sufficient to interpret brown adipose tissue (BAT)-related thermal responses and examined the contribution of reference-adjusted thermal parameters. Methods: Our study included 36 participants, with 12 individuals in each group: those with normal weight, overweight, and obesity. The experimental protocol lasted 120 min. Participants received carbohydrate gel, followed by 200 mg of caffeine at 45 min. We assessed Tscv, reference temperature (Tref), relative temperature (Trel), delta temperature (ΔT), estimated core temperature, blood pressure, and heart rate. Neither BAT activity nor energy expenditure was measured directly. The study was retrospectively registered at ClinicalTrials.gov (NCT07868302). Results: Mean Tscv increased from baseline during the carbohydrate phase (median increase at 45 min: 0.72 °C; p < 0.001), with no further significant change after caffeine administration. At 90-120 min, participants with obesity had lower Tscv and Tref than those with normal weight, whereas Trel, ΔT, and changes after caffeine administration did not differ, indicating differences in absolute temperature rather than in thermal responses. Mixed-effects models showed no significant time-by-group interactions. No consistent sex or hemodynamic differences were observed. Conclusions: Supraclavicular skin temperature may be influenced by regional adiposity and heat transfer and should not be interpreted as an independent indicator of BAT activity. Controlled studies are needed to clarify the utility of IRT in assessing diet-induced thermogenesis.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43092998/
+ER  - 
+
+TY  - JOUR
+ID  - 43090350
+TI  - Glucagon-like Peptide-1 Receptor Agonists Promote Sympathetic Innervation in Mouse Adipose Tissues.
+AU  - Fu Koukou
+AU  - Deng Zhangyuzi
+AU  - Wu Wenjing
+AU  - Yang Jing
+AU  - Cao Ying
+JO  - Metabolites
+PY  - 2026
+DO  - 10.3390/metabo16110813
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) are widely used to treat obesity. However, their mechanism of action on adipose tissues remains incompletely understood. We exploited advanced three-dimensional imaging to investigate the effects of GLP-1RAs on sympathetic innervation in mouse adipose tissues. Semaglutide or tirzepatide robustly promotes sympathetic innervation in inguinal white adipose tissue (iWAT) and interscapular brown adipose tissue (iBAT) but not in the liver tissues of mice with high-fat diet (HFD)-induced obesity. In addition, the sympathetic-promoting effect of tirzepatide occurs in the iWAT and iBAT of aged mice. Conversely, pharmacological ablation of sympathetic inputs results in alterations in adipocyte morphology and metabolic markers in GLP-1RA-treated HFD-fed mice. Moreover, GLP-1R is detected in neurons in the paraventricular nucleus of the hypothalamus of mice, a key brain region that elicits peripheral sympathetic signals, and semaglutide can effectively activate those neurons. These results provide new insights into the potential involvement of sympathetic action in adipose response to GLP-1RA treatment.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43090350/
+ER  - 
+
+TY  - JOUR
+ID  - 43085701
+TI  - Quercetin promotes adipose thermogenesis and improves metabolic homeostasis in association with adipocyte COX2-PGE2-EP4 signaling.
+AU  - Xu Zengqiang
+AU  - Jin Shangzhen
+AU  - Sun Jian
+AU  - Jiang Mengxin
+AU  - Zhu Jiahao
+AU  - Geng Yang
+AU  - Gao Xiujuan
+AU  - Wang Yang
+AU  - Xu Yingjiang
+JO  - Biochemical pharmacology
+PY  - 2026
+DO  - 10.1016/j.bcp.2026.118690
+AB  - The activation of adipose tissue thermogenesis enhances energy expenditure and plays a role in maintaining systemic glucose and lipid homeostasis. Quercetin, a naturally occurring flavonoid, is known for its metabolic regulatory properties. This study explores the impact of quercetin on adipose tissue thermogenesis and metabolic homeostasis, with a particular focus on the role of cyclooxygenase-2 (COX2)-dependent prostaglandin signaling in mediating these effects. Intraperitoneal administration of quercetin enhanced cold tolerance and elevated oxygen consumption, carbon dioxide production, and thermogenesis in mice subjected to cold exposure. These physiological adaptations were associated with an upregulation of uncoupling protein 1 (UCP1) and other genes related to thermogenesis in both brown adipose tissue and inguinal white adipose tissue. In mice maintained on a high-fat diet, quercetin treatment mitigated body weight gain and adiposity, reduced circulating and hepatic lipid concentrations, and improved glucose tolerance and insulin sensitivity. Proteomic analysis identified COX2 as a significantly altered protein in brown adipocytes treated with quercetin. Molecular docking and molecular dynamics simulations suggested a favorable interaction between quercetin and COX2. Pharmacological protein degradation assays indicated that the quercetin-induced increase in COX2 protein abundance was associated with proteasomal turnover rather than lysosomal degradation. In both differentiated brown adipocytes and 3 T3-L1 adipocytes, quercetin treatment resulted in increased expression of COX2 and E-prostanoid receptor 4 (EP4), elevated production of prostaglandin E2 (PGE2), enhanced intracellular cyclic adenosine monophosphate (cAMP) levels, protein kinase A (PKA) substrate phosphorylation, upregulation of UCP1 and other thermogenic markers. The knockdown of Cox2 or pharmacological inhibition of EP4 attenuated the quercetin-induced increases in UCP1 expression and PKA substrate phosphorylation. Consistently, adipocyte-specific deletion of Cox2 significantly diminished quercetin-induced enhancements in oxygen consumption, adipose thermogenic gene expression, and tissue remodeling in cold-exposed mice. These findings support a model in which adipocyte COX2-dependent PGE2-EP4-cAMP-PKA signaling contributes to quercetin-induced activation of a UCP1-associated thermogenic program. This pathway offers a mechanistic framework that links the thermogenic effects of quercetin to its beneficial effects on glucose and lipid metabolism, although the requirement for adipocyte COX2 under high-fat-diet feeding and the specific roles of EP4 and PKA remain to be established.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43085701/
+ER  - 
+
+TY  - JOUR
+ID  - 43080394
+TI  - Ginseng-Douchi ameliorates high-fat diet-induced obesity and metabolic disorders via gut microbiota regulation.
+AU  - Ren Ze
+AU  - Ding Chunjie
+AU  - Sun Yinling
+AU  - Huo Jinhai
+AU  - Wang Weiming
+AU  - Dong Kun
+JO  - Frontiers in nutrition
+PY  - 2026
+DO  - 10.3389/fnut.2026.1983591
+AB  - This study evaluated the anti-obesity effects of Ginseng-Douchi (SC), a novel functional food fermented from ginseng and soybean (both medicinal and edible resources) using Bacillus subtilis, and explored its gut microbiota regulatory mechanisms in high-fat diet (HFD)-induced obese mice. C57BL/6 mice were fed an HFD to induce obesity and then randomly assigned to normal-control, HFD model, orlistat positive-control, and SC low-, medium-, and high-dose groups. All treatments were administered by gavage for 8 weeks. Body weight, Lee index, serum biochemical indices, and inflammatory cytokines were assessed. Liver, adipose, and colon tissues were harvested for H&E, Oil Red O, and AB-PAS histological staining. For liver and brown adipose tissue, target-gene qPCR, IHC, and protein ELISA were performed. Gut microbiota was profiled by metagenomic sequencing, including taxonomic annotation as well as KEGG and CAZy functional analyses. High-dose SC significantly inhibited HFD-induced weight gain (35.74 ± 1.17 g vs. 44.14 ± 1.82 g in HFD), lowered Lee index (345.00 ± 1.19 vs. 375.00 ± 1.86), and reduced visceral fat. Serum TC, TG, and LDL-C were decreased; hepatic steatosis and colonic mucosal barrier damage were alleviated. SC restored UCP1 protein abundance in brown adipose tissue despite reduced Ucp1 transcript levels after intervention, lowered serum TNF-α, IL-6 and LPS, and raised IL-10. Metagenomics showed that SC did not significantly reverse HFD-induced decline in α-diversity, but selectively suppressed HFD-enriched Schaedlerella and Faecalibaculum, while enriching Bifidobacterium. The SC is associated with ameliorated HFD-induced obesity and metabolic disorders, accompanied by multiple inter-related biological events including component biotransformation, targeted modulation of specific gut taxa, improved intestinal barrier status, and restored BAT UCP1 protein abundance. These findings provide experimental support for fermented medicinal-food products as potential dietary interventions for obesity.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43080394/
+ER  - 
+
+TY  - JOUR
+ID  - 43079974
+TI  - Hypothalamic delivery of self-assembled Ampkα1 siRNA via host extracellular vesicles treats obesity.
+AU  - Ur-Rehman Uzair
+AU  - Javed Ayesha
+AU  - Yi Zhou
+AU  - Zhao Jiaqi
+AU  - Wang Yue
+AU  - Iqbal Haroon
+AU  - Xin Jun
+AU  - Yuan Ziyin
+AU  - Chen Wangkai
+AU  - Zeng Lingmin
+AU  - Waqas Nawaz
+AU  - Wang Baichuan
+AU  - Liao Yanhui
+AU  - Xiao Run
+JO  - Brain : a journal of neurology
+PY  - 2026
+DO  - 10.1093/brain/awag416
+AB  - Obesity remains a significant global health issue characterized by complex pathophysiology and severe metabolic complications. Genetic suppression of AMP-activated protein kinase alpha 1 (Ampkα1) in steroidogenic factor 1 (SF1) neurons of the ventromedial hypothalamus (VMH) promote feeding-independent obesity resistance by activating brown adipose tissue (BAT) thermogenesis via uncoupling protein 1 (UCP1). While RNA interference (RNAi) offers precision in modulating such targets, translating oligonucleotide therapies for neurological applications has been impeded by inefficient in vivo delivery, poor blood-brain barrier (BBB) penetration and off-target toxicity. Here, we report a non-viral RNA interference strategy combining small interfering RNA (siRNA) targeting hypothalamic Ampkα1 with a tissue-engineered platform that exploits host tissues as in vivo biogenerators. By leveraging small extracellular vesicles (sEVs) derived from host tissue, our approach achieves brain gene silencing while circumventing the limitations of conventional delivery systems. Notably, this strategy predominantly suppressed Ampkα1 in the SF1 neurons of the VMH of C57BL/6J mice, stimulating BAT thermogenesis and metabolic activation with minimal off-target effects and no detectable adverse effects-enabling a potent, feeding-independent anti-obesity intervention. Moreover, in order to avoid multiple administration of regular gene vector, we designed minicircle vectors that achieved sustained siRNA expression, resulting in significant weight loss for over a week from a single dose. Overall, our findings establish a safe, durable and effective siRNA delivery paradigm, positioning it as a next-generation RNAi therapeutic to address obesity and related metabolic disorders.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43079974/
+ER  - 
+
+TY  - JOUR
+ID  - 43078417
+TI  - Lipid mediators as emerging candidate biomarkers of brown adipose tissue activity: Current evidence and translational perspective.
+AU  - Abbasi Khadijeh
+JO  - Chemistry and physics of lipids
+PY  - 2026
+DO  - 10.1016/j.chemphyslip.2026.105611
+AB  - Brown adipose tissue (BAT) is a specialized thermogenic organ that plays a central role in energy expenditure, glucose homeostasis, and metabolic regulation. Beyond its canonical function in non-shivering thermogenesis, BAT has emerged as an endocrine-active tissue capable of releasing distinct lipid mediators into the circulation. Recent studies have shown that BAT activation, induced by cold exposure or pharmacological stimulation, is associated with dynamic changes in circulating lipid signatures, including oxylipins and specialized pro-resolving mediators such as 12-HEPE, 12-HETE, 14-HDHA, and related species. These molecules may reflect functional BAT activity and therefore represent promising candidate biomarkers for the noninvasive assessment of thermogenic adipose tissue. However, the translational application of BAT-derived lipid mediators remains limited by issues of specificity, inter-individual variability, analytical complexity, and confounding influences from diet, obesity, age, and inflammatory status. This narrative review summarizes the current evidence linking BAT activation to circulating lipid mediator profiles, discusses their mechanistic relevance in thermogenesis and inter-organ communication, and evaluates their potential as diagnostic or monitoring tools for BAT activity. A better understanding of BAT-associated lipid signatures may contribute to the development of minimally invasive biomarkers for metabolic phenotyping and therapeutic monitoring in obesity and related cardiometabolic disorders.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43078417/
+ER  - 
+
+TY  - JOUR
+ID  - 43075749
+TI  - BAT Activation and Cardiometabolic Protection: Weighing Realities of Mechanistic Studies From Epidemiological Promises.
+AU  - Hashim Dzhansel
+AU  - Carpentier André C
+AU  - Hoeks Joris
+AU  - Blondin Denis P
+JO  - Arteriosclerosis, thrombosis, and vascular biology
+PY  - 2026
+DO  - 10.1161/ATVBAHA.126.323169
+AB  - Brown adipose tissue (BAT) is a thermogenic organ that, per gram, consumes glucose and lipids at high rates and secretes endocrine factors (batokines) that act on liver, muscle, and the vasculature to modulate insulin sensitivity, lipid metabolism, and hemodynamic function. These features provide several plausible routes by which its activation could improve cardiometabolic health. Large retrospective cohorts have consistently found associations between the incidental uptake of the glucose analogue [18F]fluorodeoxyglucose in BAT with lower prevalence of type 2 diabetes, dyslipidemia, hepatic steatosis, cardiovascular disease, and impaired vascular function. Cold exposure and β-adrenergic agonism remain the best-established activators of human BAT metabolism and produce measurable improvements in insulin sensitivity and lipid profiles. Nevertheless, skeletal muscle, white adipose tissue, and the cardiovascular system are coactivated by the same stimuli, rendering difficult to isolate the independent contribution of BAT. This review aims to describe the mechanistic basis, the observational and interventional human evidence, and the safety considerations relevant to BAT as a cardiometabolic target and highlight the lack of specificity in directly targeting BAT thermogenesis to decipher its clinically meaningful impact on metabolic health in humans.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43075749/
+ER  - 
+
+TY  - JOUR
 ID  - 43064193
 TI  - Cold adaptation enhances sustained alternative thermogenic mechanisms to counteract obesity in mice.
 AU  - Bardova Kristina
@@ -54,7 +240,7 @@ AU  - Kopecky Jan
 JO  - Molecular metabolism
 PY  - 2026
 DO  - 10.1016/j.molmet.2026.102475
-AB  - Non-shivering thermogenesis (NST), traditionally attributed to brown adipose tissue (BAT), accounts for a substantial fraction of energy expenditure (EE) below thermoneutrality. Comparing obesity-prone C57BL/6J (B6) mice, which rely on BAT, with obesity-resistant A/J mice, which preferentially recruit alternative mechanisms, probably including muscle NST, we sought to determine whether the understudied muscle-based NST contributes to strain-specific obesity resistance. Mice underwent 2-week cold acclimation (CA) and rewarming, or were maintained at thermoneutrality on a standard or high-fat diet. Continuous indirect calorimetry assessed EE and core body temperature (Tb). At the end of CA, the gastrocnemius muscle was analysed by integrated multi-omics approaches, and muscle performance was evaluated using in vivo force-frequency measurements and treadmill exercise calorimetry. We found that (i) circadian Tb rhythmicity was transiently attenuated in A/J mice during the first week of CA, (ii) CA increased EE more in A/J than in B6 mice, (iii) rewarming rapidly abolished most CA-induced elevation of EE in both strains, although a small yet significant elevation persisted in A/J mice, and (iv) CA increased the energetic cost of physical activity in A/J but not B6 mice. CA also induced extensive transcriptomic and metabolomic remodeling in muscle, particularly in A/J mice on a standard diet, consistent with activation of energy-dissipating pathways, including sarcolipin-mediated SERCA uncoupling and futile lipid cycling. These findings suggest that CA recruits a persistent muscle NST program in A/J mice that increases whole-body EE, in part by reducing skeletal muscle work efficiency, providing a mechanistic explanation for sustained thermogenesis and resistance to obesity.
+AB  - Non-shivering thermogenesis (NST), traditionally attributed to brown adipose tissue (BAT), accounts for a substantial fraction of energy expenditure (EE) below thermoneutrality. Comparing obesity-prone C57BL/6 J (B6) mice, which rely on BAT, with obesity-resistant A/J mice, which preferentially recruit alternative mechanisms, probably including muscle NST, we sought to determine whether the understudied muscle-based NST contributes to strain-specific obesity resistance. Mice underwent 2-week cold acclimation (CA) and rewarming, or were maintained at thermoneutrality on a standard or high-fat diet. Continuous indirect calorimetry assessed EE and core body temperature (Tb). At the end of CA, the gastrocnemius muscle was analysed by integrated multi-omics approaches, and muscle performance was evaluated using in vivo force-frequency measurements and treadmill exercise calorimetry. We found that (i) circadian Tb rhythmicity was transiently attenuated in A/J mice during the first week of CA, (ii) CA increased EE more in A/J than in B6 mice, (iii) rewarming rapidly abolished most CA-induced elevation of EE in both strains, although a small yet significant elevation persisted in A/J mice, and (iv) CA increased the energetic cost of physical activity in A/J but not B6 mice. CA also induced extensive transcriptomic and metabolomic remodeling in muscle, particularly in A/J mice on a standard diet, consistent with activation of energy-dissipating pathways, including sarcolipin-mediated SERCA uncoupling and futile lipid cycling. These findings suggest that CA recruits a persistent muscle NST program in A/J mice that increases whole-body EE, in part by reducing skeletal muscle work efficiency, providing a mechanistic explanation for sustained thermogenesis and resistance to obesity.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43064193/
 ER  - 
 
@@ -70,7 +256,7 @@ AU  - Steele Andrew D
 JO  - bioRxiv : the preprint server for biology
 PY  - 2026
 DO  - 10.64898/2026.11.05.764678
-AB  - High-fat diet (HFD) disrupts circadian feeding rhythms and promotes diet-induced obesity (DIO), but the neural mechanisms linking diet to energy balance remain unclear. Previously, we demonstrated that dopamine production in neurotensin receptor 1 ( Ntsr1 )-expressing neurons was required for HFD-induced daytime overfeeding and DIO. Here, we tested whether DIO resistance in Ntsr1 Cre ;Th flox conditional knockout (cKO) mice was explained by altered energy expenditure. We replicated resistance to HFD-induced weight gain and assessed food intake, indirect calorimetry, activity, body temperature, fecal energy, fecal nonesterified fatty acids, and the gut microbiome. Indirect calorimetry on standard chow diet (SCD) was confounded by reduced intake and body weight loss, whereas HFD-fed cKO mice consumed food readily and resisted weight gain. Unlike our previous study, daytime feeding was not suppressed; instead, cKO mice were slightly and variably hypophagic on HFD but not SCD. DIO resistance was not accompanied by increased energy expenditure, activity, or body temperature. Rather, cKO mice showed reduced energy expenditure and activity and lower body temperature on both diets. In the replication cohort, HFD fecal output was lower in cKO mice, whereas the independent bomb-calorimetry cohort showed no genotype difference in fecal mass; fecal energy density and nonesterified fatty acid concentration were unchanged. Preliminary analysis of the microbiome was consistent with an obesity-resistant gut profile. Together, these findings indicate that the feeding phenotype is diet- and experiment-dependent and that DIO resistance is not explained by increased energy expenditure, activity, thermogenesis, or detectable changes in fecal energy or fat content.
+AB  - High-fat diet (HFD) disrupts circadian feeding rhythms and promotes diet-induced obesity (DIO), but the neural mechanisms linking diet to energy balance remain unclear. Previously, we demonstrated that dopamine production in neurotensin receptor 1 (Ntsr1)-expressing neurons was required for HFD-induced daytime overfeeding and DIO. Here, we tested whether DIO resistance in Ntsr1Cre;Thflox conditional knockout (cKO) mice was explained by altered energy expenditure. We replicated resistance to HFD-induced weight gain and assessed food intake, indirect calorimetry, activity, body temperature, fecal energy, fecal nonesterified fatty acids, and the gut microbiome. Indirect calorimetry on standard chow diet (SCD) was confounded by reduced intake and body weight loss, whereas HFD-fed cKO mice consumed food readily and resisted weight gain. Unlike our previous study, daytime feeding was not suppressed; instead, cKO mice were slightly and variably hypophagic on HFD but not SCD. DIO resistance was not accompanied by increased energy expenditure, activity, or body temperature. Rather, cKO mice showed reduced energy expenditure and activity and lower body temperature on both diets. In the replication cohort, HFD fecal output was lower in cKO mice, whereas the independent bomb-calorimetry cohort showed no genotype difference in fecal mass; fecal energy density and nonesterified fatty acid concentration were unchanged. Preliminary analysis of the microbiome was consistent with an obesity-resistant gut profile. Together, these findings indicate that the feeding phenotype is diet- and experiment-dependent and that DIO resistance is not explained by increased energy expenditure, activity, thermogenesis, or detectable changes in fecal energy or fat content.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43060628/
 ER  - 
 
