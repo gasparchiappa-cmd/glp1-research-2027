@@ -1,4 +1,46 @@
 TY  - JOUR
+ID  - 43134597
+TI  - The College Divide in Health and Wellbeing, 2025.
+AU  - Montez Jennifer Karas
+AU  - Monnat Shannon M
+JO  - Population research and policy review
+PY  - 2027
+DO  - 10.1007/s11113-026-10058-8
+AB  - How do today's working-age college graduates differ from nongraduates across health-related indicators? This analysis uses a new dataset, the 2025 National Wellbeing Survey, to provide the first documentation of educational differences among adults ages 25-64 across a wide range of health-related indicators spanning physical conditions, mental and cognitive conditions, psychosocial wellbeing, health behaviors, and economic and social resources. The unique dataset includes both diagnosed and self-reported conditions, a new behavior (GLP-1 use), and indicators rarely examined as part of the overall health profile of working-age adults, such as traumatic brain injury, autoimmune function, and kidney disease. Several findings are novel. First, compared to graduates, nongraduates were disadvantaged on most indicators (36 of 51) and advantaged on none. Second, nongraduates' disadvantages in mental and cognitive conditions far exceeded those in diagnosed physical conditions. Third, among psychosocial and behavioral indicators, nongraduates' disadvantages were particularly pronounced for life satisfaction and for behaviors that are relatively prevalent (e.g., smoking, marijuana use) versus those that are rarer and pose acute risks (e.g., binge drinking, illicit drug use). Fourth, among economic and social resources, nongraduates were especially disadvantaged on income, employment, and home ownership. Fifth, despite the large number of disadvantages among nongraduates, the most striking among them painted a cohesive picture: nongraduates were deeply disadvantaged in fundamental economic resources and in life satisfaction, self-rated mental health, diagnosed depression, and pain. By examining a wide range of indicators, the findings reveal priorities for research and action focused on nongraduates' economic and mental wellbeing.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43134597/
+ER  - 
+
+TY  - JOUR
+ID  - 42962407
+TI  - Incretin-based therapies in psychiatry: A landscape analysis of ongoing randomized trials registered on ClinicalTrials.gov.
+AU  - Fagiolini Andrea
+AU  - Cuomo Alessandro
+JO  - Journal of psychiatric research
+PY  - 2027
+DO  - 10.1016/j.jpsychires.2026.10.039
+AB  - Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42962407/
+ER  - 
+
+TY  - JOUR
+ID  - 42957437
+TI  - Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.
+AU  - Winter Eitan
+AU  - Wolff Sagy Yael
+AU  - Reges Orna
+AU  - Feldhamer Ilan
+AU  - Abu Ahmad Wiessam
+AU  - Arbel Ronen
+AU  - Dicker Dror
+AU  - Lavie Gil
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71488
+AB  - To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42957437/
+ER  - 
+
+TY  - JOUR
 ID  - 42892933
 TI  - Future Treatments for Tobacco Dependence.
 AU  - Jimenez-Ruiz Carlos Andrés
@@ -14,6 +56,32 @@ PY  - 2027
 DO  - 10.1016/j.opresp.2026.100668
 AB  - Scientific evidence supports that the combination of psychological counseling and pharmacological treatment is the most effective healthcare intervention to help smokers quit. Four types of medications have been shown to be safe and effective: nicotine replacement therapy (NRT), bupropion, varenicline, and cytisinicline. Nevertheless, based on the results of new studies, we can point out several opportunities for development clinical research in this field: (a) finding the most effective doses for cytisinicline, (b) finding the effectiveness and safety of cytisinicline in smokers with chronic disorders, (c) comparing the effectiveness and safety of cytisinicline at higher doses with varenicline at standard doses, (d) investigating the effectiveness and safety of varenicline and cytisinicline used at standard doses but in different pharmaceutical formulations, (e) comparing the effectiveness and safety of cytisinicline at higher doses with nicotine replacement combined treatment, (f) determining the effectiveness and safety of smoking cessation medications as a treatment for new tobacco and nicotine products users (electronic cigarettes and heated tobacco users), (g) to determine the effectiveness and safety of combining pharmacological treatment for smoking cessation with non-invasive brain stimulation, and (h) to optimize the efficacy and safety of smoking cessation medications based on nicotine metabolite ratio (NMR) and probably the most recent suggestion to determine the efficacy and safety of glucagon-like peptide-1 (GLP-1) receptor agonists. All these aspects will be discussed in this paper.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42892933/
+ER  - 
+
+TY  - JOUR
+ID  - 42825923
+TI  - Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).
+AU  - Davies Melanie J
+AU  - Aroda Vanita R
+AU  - Bajaj Mandeep
+AU  - ElSayed Nuha A
+AU  - Giorgino Francesco
+AU  - Green Jennifer
+AU  - Kalyani Rita R
+AU  - Maruthur Nisa M
+AU  - Mathieu Chantal
+AU  - Rosas Sylvia E
+AU  - Rossing Peter
+AU  - Slater Tommy
+AU  - Tankova Tsvetalina
+AU  - Topsever Pinar
+AU  - Tsapas Apostolos
+AU  - Buse John B
+JO  - Diabetologia
+PY  - 2027
+DO  - 10.1007/s00125-026-06855-7
+AB  - The American Diabetes Association and the European Association for the Study of Diabetes convened a panel to update the consensus statement on the management of type 2 diabetes in non-pregnant adults, published since 2006 and last updated In 2022. The target audience is the multidisciplinary healthcare team providing diabetes care in the USA and Europe. A systematic examination of publications since 2022 informed new recommendations. This update has broadened the focus from the management of hyperglycaemia to the holistic management of type 2 diabetes and its risk of associated multiple long-term conditions. Fundamental aspects of diabetes care include promoting healthy lifestyle behaviours (healthy eating, 24 h physical behaviours including sleep, and avoiding tobacco and substance use), alongside the provision of psychological support and weight management interventions. For the management of people living with type 2 diabetes, earlier use, potentially from diagnosis, of sodium-glucose cotransporter 2 (SGLT2) inhibitors or/and glucagon-like peptide-1 (GLP-1)-based therapies to offer organ protection and improve long-term outcomes in type 2 diabetes is advocated. Furthermore, earlier combination use of SGLT2 inhibitors and GLP-1-based therapies should be considered in people with concomitant CVD, chronic kidney disease and heart failure. Finally, the ability to transform outcomes for people living with type 2 diabetes is within our grasp through the consistent, equitable and systematic implementation of strategies and therapies that are already available.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42825923/
 ER  - 
 
 TY  - JOUR
@@ -48,6 +116,35 @@ PY  - 2027
 DO  - 10.1097/QAD.0000000000004596
 AB  - Smoking remains a major public health issue in people with HIV (PWH). Given the recent uptake of semaglutide for weight management and/or diabetes treatment in PWH and emerging evidence of antiaddictive properties, we studied changes in tobacco cigarette smoking among PWH initiating semaglutide in the Centers for AIDS Research Network of Integrated Clinical Systems (CNICS) cohort. We conducted a prepost within-person study examining changes in tobacco cigarette intensity (cigarettes/day) among PWH who reported currently smoking tobacco cigarettes at the time of semaglutide initiation between 04/2018-11/2025 across 10 CNICS sites. Smoking intensity was collected via the CNICS clinical assessment of patient reported instruments administered during routine clinical visits. We used linear mixed models adjusted for age, sex, race/ethnicity, and time to estimate the average change in smoking intensity level following initiation of semaglutide. There were 123 PWH who reported current smoking at the time of semaglutide initiation, with an average of 10.5 cigarettes/day. The mean age was 51 years, 24% were female, and 95% were virally suppressed (<200 copies/mL). Most (93%) had a standard indication for semaglutide therapy, including 77% of PWH with a body mass index ≥30 kg/m 2 and 61% with diabetes at baseline. We found a reduction of -2.5 (95% confidence interval: -3.7 to -1.3) cigarettes smoked per day among PWH after semaglutide initiation. New use of the GLP-1 medication semaglutide in PWH who smoked resulted in a mean decrease of 2.5 cigarettes per day representing a 24% drop in total smoking intensity, and 21% reported not smoking at the end of follow-up.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42558050/
+ER  - 
+
+TY  - JOUR
+ID  - 43142774
+TI  - Exploring the behavioural implications of GLP-1 medications: A cross-sectional survey of adults using GLP-1 and dual GLP-1/GIP receptor agonists in the United States.
+AU  - Read Daniel
+AU  - Zadel Anže
+AU  - Smith Aaron Ct
+JO  - Public health
+PY  - 2026
+DO  - 10.1016/j.puhe.2026.106566
+AB  - GLP-1 receptor agonists are being adopted at scale and increasingly used beyond diabetes and weight management, yet their effects on everyday behaviour are poorly understood. This study explored adverse and other unintended behavioural changes accompanying GLP-1 use among US adults. Cross-sectional online survey. A 40-item questionnaire covering demographics, GLP-1 use and access, and self-reported change in eating habits, grocery shopping, alcohol use, physical activity, socialising and wellbeing was completed by current US GLP-1 users recruited via Prolific in April 2026 (n = 552). Participants were mostly women (64%) and employed full-time (58%), most commonly aged 35-44 (30%). Data (n=517 after data quality checks) were analysed using descriptive statistics, chi-square analysis and qualitative content analysis. Most participants reported weight loss (91%), improved wellbeing (78%) and reduced hunger, snacking, and portion sizes. Change extended beyond eating including reduced alcohol consumption (60%) and spending (67%) among drinkers, as well as lower grocery (41%), dining out (74%) and fast-food (79%) spending. Open responses described attenuation of other reward-driven behaviours (gambling, smoking, compulsive shopping), alongside diminished pleasure in previously enjoyed activities. Overall, 32% reported at least moderate difficulty accessing medication, most often because of cost, and 6% obtained medication from friends or family or online without a prescription. Behavioural outcomes did not differ significantly by reason for use, unlike access routes and barriers. GLP-1 medications appear to dampen reward-driven behaviours, with potential consequences across health, consumer, fiscal, and equity domains. Policymakers should treat their diffusion as a cross-sectoral phenomenon requiring coordinated, rather than health-siloed, responses.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43142774/
+ER  - 
+
+TY  - JOUR
+ID  - 43133103
+TI  - From Metabolism to Mind: Repurposing GLP-1 Receptor Agonists for Substance Use Disorders.
+AU  - Shi Yuxi
+AU  - Lin Chu
+AU  - Cai Xiaoling
+AU  - Lv Fang
+AU  - Yang Wenjia
+AU  - Ji Linong
+JO  - Current neuropharmacology
+PY  - 2026
+DO  - 10.2174/011570159X509705261121061114
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) are established therapies for diabetes and obesity. Emerging evidence suggests they may also modulate addictive behaviors. This review summarizes preclinical and clinical findings on the effects of GLP- 1RAs on alcohol, opioid, cocaine, and tobacco use disorders and discusses the underlying mechanisms. We conducted a narrative review of the literature, using PubMed/MEDLINE searches and screening of the reference lists of relevant publications. Studies addressing the role of GLP-1RAs in alcohol, opioid, cocaine, and tobacco use disorders, including mechanistic pathways and behavioral outcomes, were identified and summarized qualitatively. Preclinical evidence demonstrates that GLP-1RAs reduce drug-seeking behavior, conditioned place preference, and dopamine release in key reward regions (ventral tegmental area, nucleus accumbens, prefrontal cortex) through central GLP-1 receptor signaling and vagal gut-brain pathways. Clinical studies show promising but heterogeneous results: evidence is encouraging for alcohol use disorder, contradictory for tobacco use disorder, and very limited for opioid and cocaine use disorders. Exenatide reduced alcohol intake in individuals with obesity but not in lean participants, while semaglutide significantly decreased heavy drinking and craving in randomized trials. Preliminary observational data suggest a promising signal in opioid use disorder, whereas no positive efficacy data have yet been reported for cocaine use disorder. The convergence of preclinical and translational evidence positions GLP-1RAs as a novel class of agents targeting the neurobiological overlap between metabolic and addictive disorders. However, several critical gaps remain: (1) clinical data remain limited and derive largely from trials with small sample sizes, secondary analyses, or observational studies, with heterogeneous results across indications, (2) optimal dosing and treatment duration for addiction indications are undefined, (3) mechanisms distinguishing effects on caloric versus non-caloric reinforcers require further elucidation, and (4) safety and efficacy in comorbid populations (e.g., addiction with diabetes or obesity) need dedicated trials. The gut-brain vagal pathway and mesolimbic dopamine modulation represent the most promising mechanistic targets for future therapeutic development. GLP-1RAs represent a promising but as yet heterogeneous therapeutic approach for addictive behaviors. Current clinical evidence is encouraging for alcohol use disorder, contradictory for tobacco use disorder, and very limited for opioid and cocaine use disorders. High-quality randomized trials, optimized dosing strategies, and safety assessments in diverse populations are needed to establish their role in addiction medicine.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43133103/
 ER  - 
 
 TY  - JOUR
@@ -267,18 +364,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42967089/
 ER  - 
 
 TY  - JOUR
-ID  - 42962407
-TI  - Incretin-based therapies in psychiatry: A landscape analysis of ongoing randomized trials registered on ClinicalTrials.gov.
-AU  - Fagiolini Andrea
-AU  - Cuomo Alessandro
-JO  - Journal of psychiatric research
-PY  - 2026
-DO  - 10.1016/j.jpsychires.2026.10.039
-AB  - Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42962407/
-ER  - 
-
-TY  - JOUR
 ID  - 42960702
 TI  - From metabolic therapy to addiction care: a clinical pharmacology roadmap for GLP-1 receptor agonists in substance use disorders.
 AU  - Qeadan Fares
@@ -289,24 +374,6 @@ PY  - 2026
 DO  - 10.1080/17512433.2026.2758041
 AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), established treatments for type 2 diabetes and obesity, are being investigated for substance use disorders (SUDs). Randomized evidence is emerging in alcohol use disorder (AUD), while evidence for opioid, nicotine, cocaine, cannabis, and stimulant use disorders remains mixed, observational, or investigational. This targeted narrative review integrates PubMed/MEDLINE literature, US Food and Drug Administration guidance and labeling, and ClinicalTrials.gov records available through 15 July 2026, with targeted literature and registry updates through 20 October 2026. It evaluates mechanistic plausibility, randomized and real-world human evidence, agent- and dose-specific pharmacology, co-treatment with established SUD medications, safety, adherence, benefit-risk assessment, harm reduction, equity, and trial design. The evidence is sufficient to justify indication-specific clinical development, especially for AUD, but currently insufficient for routine off-label treatment of SUDs for patients without an approved metabolic indication. Near-term research should test GLP-1 RAs as adjuncts rather than replacements for established SUD care, distinguish direct reward effects from weight loss and adverse-effect pathways, and embed risk minimization, patient-important outcomes, and equitable access into development from the outset.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42960702/
-ER  - 
-
-TY  - JOUR
-ID  - 42957437
-TI  - Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.
-AU  - Winter Eitan
-AU  - Wolff Sagy Yael
-AU  - Reges Orna
-AU  - Feldhamer Ilan
-AU  - Abu Ahmad Wiessam
-AU  - Arbel Ronen
-AU  - Dicker Dror
-AU  - Lavie Gil
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71488
-AB  - To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42957437/
 ER  - 
 
 TY  - JOUR
@@ -416,32 +483,6 @@ PY  - 2026
 DO  - 10.1016/j.disamonth.2026.102231
 AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have an exciting future potential beyond metabolic disorders. This review gauges their effectiveness, safety, and clinical role in the management of substance use disorders in diverse populations. A PRISMA-guided systematic review searched PubMed, Scopus, WoS, CENTRAL and PsycINFO up to March 2026; 1641 records were identified, 11 included; screening, extracting and evaluating the efficacy, safety, and bias of the studies. 11 studies were selected out of 1641 records. Reduced substance-related outcomes were always observed with GLP-1RAs. In alcohol use disorder (AUD), there was a decrease in the risk of hospitalization (aHR 0.640.72), and reduced incident AUD (OR 0.260.71), but randomized controlled trials (RCTs) provided contradictory outcomes (p = 0.37; 29% reduction, p = 0.04). Semaglutide reduced the risk of tobacco use disorder (HR 0.68; 95% CI 0.630.74). There was a great decrease in the risk of opioid overdose (HR 0.32-0.58). The incidence (HR 0.86), mortality (HR 0.50), and suicidal ideation were less in composite substance use disorder (SUD) outcomes (HR 0.75). Weight reduction was consistent (-2.9 kg; ≥16 kg in 37.5%), with HbA1c improvements (-0.25%). RCTs were found to be low-bias and the observational studies were moderate-bias. The safety profiles were positive, and there were no patterns of increasing serious adverse events (SAEs). GLP-1RAs have good potential protective properties against SUD especially in observational research with good safety. However, robust randomized trials are needed to confirm causality and clinical applicability.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42855378/
-ER  - 
-
-TY  - JOUR
-ID  - 42825923
-TI  - Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).
-AU  - Davies Melanie J
-AU  - Aroda Vanita R
-AU  - Bajaj Mandeep
-AU  - ElSayed Nuha A
-AU  - Giorgino Francesco
-AU  - Green Jennifer
-AU  - Kalyani Rita R
-AU  - Maruthur Nisa M
-AU  - Mathieu Chantal
-AU  - Rosas Sylvia E
-AU  - Rossing Peter
-AU  - Slater Tommy
-AU  - Tankova Tsvetalina
-AU  - Topsever Pinar
-AU  - Tsapas Apostolos
-AU  - Buse John B
-JO  - Diabetologia
-PY  - 2026
-DO  - 10.1007/s00125-026-06855-7
-AB  - The American Diabetes Association and the European Association for the Study of Diabetes convened a panel to update the consensus statement on the management of type 2 diabetes in non-pregnant adults, published since 2006 and last updated In 2022. The target audience is the multidisciplinary healthcare team providing diabetes care in the USA and Europe. A systematic examination of publications since 2022 informed new recommendations. This update has broadened the focus from the management of hyperglycaemia to the holistic management of type 2 diabetes and its risk of associated multiple long-term conditions. Fundamental aspects of diabetes care include promoting healthy lifestyle behaviours (healthy eating, 24 h physical behaviours including sleep, and avoiding tobacco and substance use), alongside the provision of psychological support and weight management interventions. For the management of people living with type 2 diabetes, earlier use, potentially from diagnosis, of sodium-glucose cotransporter 2 (SGLT2) inhibitors or/and glucagon-like peptide-1 (GLP-1)-based therapies to offer organ protection and improve long-term outcomes in type 2 diabetes is advocated. Furthermore, earlier combination use of SGLT2 inhibitors and GLP-1-based therapies should be considered in people with concomitant CVD, chronic kidney disease and heart failure. Finally, the ability to transform outcomes for people living with type 2 diabetes is within our grasp through the consistent, equitable and systematic implementation of strategies and therapies that are already available.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42825923/
 ER  - 
 
 TY  - JOUR

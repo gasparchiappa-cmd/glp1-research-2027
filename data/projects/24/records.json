@@ -1,5 +1,30 @@
 [
   {
+    "pmid": "43039332",
+    "title": "Metabolic, hepatic, and neuropathological effects of palm11-PrRP31 and liraglutide in high-fat diet-fed APP/PS1 mice.",
+    "authors": [
+      "Mengr A",
+      "Sopko Z",
+      "Vaculová P",
+      "Charvát V",
+      "Neprašová B",
+      "Vrkoslav V",
+      "Strnad Š",
+      "Železná B",
+      "Maletínská L",
+      "Pačesová A"
+    ],
+    "journal": "Neuropharmacology",
+    "year": "2027",
+    "doi": "10.1016/j.neuropharm.2026.111263",
+    "abstract": "Metabolic stress is known to accelerate Alzheimer's disease (AD) progression. In our previous study, we demonstrated that long-term high-fat diet (HFD) feeding exacerbated not only amyloid-β (Aβ) burden but also liver steatosis in APP/PS1 mice, a transgenic model of AD, with effects worsening with age. The present study investigated whether a three-month treatment (from 6 to 9 months of age) with anorexigenic peptides (palm11-PrRP31 or liraglutide) could attenuate AD-like pathology, neuroinflammation, liver steatosis, and Aβ clearance in APP/PS1 male mice on HFD. The two compounds exhibited distinct therapeutic effects. Liraglutide reduced body weight and improved glucose tolerance in both genotypes, while also attenuating insulin resistance in APP/PS1 mice. In contrast, palm11-PrRP31 significantly reduced Aβ plaque burden and showed a tendency to decrease astrocytosis. Notably, both peptides markedly reduced microgliosis and pathological Tau phosphorylation at Ser202 and Thr205 in the hippocampus and cerebral cortex. HFD induced pronounced hepatic steatosis in both genotypes; however, APP/PS1 mice exhibited more severe lipid imbalance, characterized by increased triacylglycerols and decreased phospholipids and cardiolipins compared to wild-type controls. While both compounds reduced liver steatosis and inflammation in wild-type mice, only liraglutide normalized lipid composition in APP/PS1 mice. Furthermore, Aβ deposits colocalized with CD11b clusters were absent in the liver of liraglutide-treated APP/PS1 mice. In conclusion, both peptides exert neuroprotective effects under metabolic stress, but through distinct mechanisms. Palm11-PrRP31 primarily reduces amyloid pathology and neuroinflammation, whereas liraglutide acts mainly through metabolic improvement.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43039332/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42968811",
     "title": "Baseline monocyte GIP receptor mRNA expression is associated with reductions in body weight and FIB-4 index after switching to tirzepatide in patients with type 2 diabetes.",
     "authors": [
@@ -103,6 +128,204 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42503322/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43145531",
+    "title": "Semaglutide for MASLD in Japan: expert consensus and clinical algorithms from a hepatology Delphi panel.",
+    "authors": [
+      "Kamada Yoshihiro",
+      "Sumida Yoshio",
+      "Takahashi Hirokazu",
+      "Fujii Hideki",
+      "Kawanaka Miwa",
+      "Seko Yuya",
+      "Ishiba Hiroshi",
+      "Imajo Kento",
+      "Yoneda Masato",
+      "Kawaguchi Takumi",
+      "Nakajima Atsushi"
+    ],
+    "journal": "Expert review of gastroenterology & hepatology",
+    "year": "2026",
+    "doi": "10.1080/17474124.2026.2745667",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is increasingly prevalent in Japan. In June 2026, semaglutide became available as a liver-directed treatment for adults with non-cirrhotic metabolic dysfunction-associated steatohepatitis (MASH) and moderate-to-advanced fibrosis. This change has created an urgent need for practical guidance on patient selection, fibrosis staging, multidisciplinary referral, and longitudinal monitoring in routine care. This review integrates a narrative appraisal of current evidence with a structured two-round Delphi consensus involving 11 Japanese hepatologists. The article addresses candidate selection, noninvasive fibrosis assessment, treatment algorithms, dosing and monitoring, safety, and the roles of primary care physicians, diabetologists, cardiologists, and hepatologists. Consensus supported a stepwise strategy using FIB-4 as an entry test followed by elastography and/or serum fibrosis markers to identify a pragmatic treatment window corresponding broadly to F2-F3 fibrosis and to exclude probable cirrhosis. Semaglutide can be integrated into Japanese MASLD care most effectively when reserved for patients with suspected MASH, intermediate fibrosis, and high metabolic risk, while avoiding primary liver-directed use in probable cirrhosis. Noninvasive algorithms, multidisciplinary referral pathways, and alignment with Japanese labeling and facility requirements are essential for safe and effective implementation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145531/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43142565",
+    "title": "Endocannabinoids, Obesity and Associated Metabolic Disorders: An Update!",
+    "authors": [
+      "Barbosa Romain",
+      "Loriot Maéva",
+      "Wreven Elise",
+      "Pointeau Océane",
+      "Degrace Pascal",
+      "Szanda Gergő",
+      "Gonzalez-Mariscal Isabel",
+      "Bouillet Benjamin",
+      "Jourdan Tony"
+    ],
+    "journal": "Current obesity reports",
+    "year": "2026",
+    "doi": "10.1007/s13679-026-00784-7",
+    "abstract": "This review synthesizes how the endocannabinoid system (ECS) and its expanded lipidome, the endocannabinoidome (eCBome), contribute to obesity and its metabolic comorbidities, and appraises the clinical evidence for peripherally restricted cannabinoid-1 receptor (CB1R) antagonists as potential complements to incretin-based drugs. Of three peripherally restricted CB1R antagonists, monlunabant produced weight loss in a peer-reviewed phase 2​a trial but was limited by gastrointestinal tolerability and was discontinued in 2026. CRB-913 (phase 1​b) and nimacimab (phase ​2a) are documented only by company announcements; nimacimab monotherapy missed its primary endpoint and its trial was discontinued in 2026. Incretin combination and lean-mass preservation remain preclinical or exploratory; renal protection was not shown in a phase 2 trial. The eCBome remains a pharmacologically accessible system, but evidence for durable clinical benefit of peripheral CB1R antagonism is immature. Prospective controlled combination trials with safety endpoints are needed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142565/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43132666",
+    "title": "Effects of glucagon-like peptide-1 receptor agonists in adults with steatotic liver disease and overweight/obesity: A retrospective cohort study.",
+    "authors": [
+      "Devaraj Tara",
+      "Tuan Wen-Jan",
+      "Chu Katherine S",
+      "Maurer Gretchen E",
+      "Evans Alexandra",
+      "Zhang Alice",
+      "Leggio Lorenzo",
+      "Parthasarathy Sujaya",
+      "Zgierska Aleksandra E"
+    ],
+    "journal": "European journal of internal medicine",
+    "year": "2026",
+    "doi": "10.1016/j.ejim.2026.107319",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) may improve steatotic liver disease (SLD) outcomes, including associated cardiovascular burden. Determine the relationship between GLP-1RAs, major cardiovascular events (MCVE), hospitalization, and mortality in adults with SLD. Retrospective cohort utilizing TriNetX-based electronic health records, with participants enrolled between January 2005 and December 2024, and follow-up through December 2025. Individuals aged ≥18 years with overweight or obesity, SLD, without previous MCVE, cancer or GLP-1RA therapy, and with at least 2 outpatient visits. GLP-1RA prescription after enrollment (Treatment cohort) vs not (Control cohort). Presence (Yes/No) of MCVE, hospitalization, and mortality one-year after a GLP-1RA prescription receipt (Treatment cohort) or after an office visit (Control cohort). Baseline characteristics were balanced using propensity score-based weighting, with Cox regression used to estimate adjusted hazard ratios (aHRs) and 95% confidence intervals (CIs). The study included 442,738 adults (59.8% females; 66.0% White; mean age: 51.7 ± standard deviation 14.6 years), with 67,775 (15.3%) in the Treatment cohort. At baseline, the Treatment cohort had greater comorbidities (Ps< 0.05). Using weighted samples, the Treatment cohort, relative to Controls, had a lower risk of MCVE (0.72; 95%CI: 0.71-0.74), hospitalization (aHR=0.44; 95%CI: 0.43-0.45), and mortality (aHR=0.17; 95%CI: 0.17-0.18) at one year. These associations persisted in the subgroups with alcohol-related liver disease and metabolic dysfunction-associated SLD. GLP-1RAs were associated with lower risk of MCVE, hospitalization, and death among people with SLD and overweight or obesity, supporting the need for clinical trials to further evaluate these findings.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132666/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43130785",
+    "title": "Long-term MASLD fibrosis trajectories under routine care: a pre-incretin historical reference.",
+    "authors": [
+      "Tsutsumi Tsubasa",
+      "Nakano Dan",
+      "Kawaguchi Takumi"
+    ],
+    "journal": "Journal of gastroenterology",
+    "year": "2026",
+    "doi": "10.1007/s00535-026-02549-4",
+    "abstract": "",
+    "publication_types": [
+      "Letter",
+      "Comment"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130785/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43127827",
+    "title": "Dual ligands based on the endocannabinoid-paracannabinoid system as an innovative therapeutic opportunity in complicated obesity.",
+    "authors": [
+      "Decara Juan",
+      "de Ceglia Maria L",
+      "Baixeras Elena",
+      "Pavón-Morón Francisco J",
+      "Serrano Antonia",
+      "de Fonseca Fernando Rodríguez"
+    ],
+    "journal": "British journal of pharmacology",
+    "year": "2026",
+    "doi": "10.1111/bph.70756",
+    "abstract": "Obesity remains a major global health challenge with limited long-term therapeutic success, partly because current pharmacological approaches often target isolated metabolic pathways. Given the complex interplay between energy balance, lipid metabolism and feeding behaviour, multiple-target designed ligands (MTDLs) have emerged as promising therapeutic strategies. This review evaluates the therapeutic potential of multitarget ligands acting on the endocannabinoid-paracannabinoid system.We review preclinical and translational evidence supporting MTDLs that integrate peripheral cannabinoid CB1 receptor (CB1) antagonism with activation of peroxisome proliferator-activated receptor α (PPARα), mimicking the endogenous lipid mediator oleoylethanolamide (OEA). These approaches are discussed in the context of current incretin-based therapies and their limitations.CB1 receptor antagonist/PPARα agonists, including N-[1-(3,4-dihydroxyphenyl)propan-2-yl]oleamide (OLHHA) and hydroxytyrosyl linoleoyl ether (HTLE), reduce food intake, body weight gain, hepatic steatosis and oxidative stress in preclinical models. These compounds exhibit improved pharmacokinetic stability compared with endogenous ligands and demonstrate synergistic effects when combined with glucagon-like peptide-1 receptor agonists. Their mechanisms reflect the physiological opposition between endocannabinoids, which promote feeding and lipogenesis, and OEA, which enhances satiety and fatty acid oxidation.Multitarget ligands acting on the endocannabinoid-paracannabinoid system represent a promising 'polypharmacology-in-one-molecule' strategy for obesity treatment. By simultaneously targeting complementary pathways, these compounds may offer improved efficacy and safety over current therapies, supporting further development towards clinical application.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127827/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43122143",
+    "title": "Tissue-specific and paradoxical bile acid-FXR/TGR5 signaling in MASLD: reframing the brain-gut-liver axis.",
+    "authors": [
+      "Li Yajing",
+      "Liu Junhong"
+    ],
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1990233",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is increasingly recognized as a multisystem disorder in which hepatic metabolic injury coexists with intestinal dysbiosis and neurobehavioral abnormalities. Bile acids function not only as digestive molecules but also as inter-organ signals through the nuclear receptor farnesoid X receptor (FXR) and the membrane receptor Takeda G protein-coupled receptor 5 (TGR5). This review reframes the bile acid-FXR/TGR5 pathway from a brain-gut-liver perspective, with particular emphasis on tissue-specific and sometimes paradoxical receptor functions. We summarize hepatic, intestinal, and central FXR/TGR5 signaling; discuss humoral and vagal routes linking the gut-liver axis with the brain; and critically examine conflicting findings arising from model selection, sex, bile acid profiling strategies, and global vs. tissue-specific receptor manipulation. We further reinterpret current therapeutic approaches, including FXR agonists, TGR5 agonists, GLP-1 receptor agonists, and natural products, in terms of tissue selectivity and central exposure. The available evidence supports a shift from indiscriminate receptor activation toward compartment-selective modulation, while also highlighting the need for prospective human studies, multi-tissue omics, and direct assessment of central bile acid signaling.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122143/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43122082",
+    "title": "Pioglitazone-Mediated Reduction of Ectopic Fat in Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+    "authors": [
+      "Rai Madhukar",
+      "Kant Ravi",
+      "Teli Brij",
+      "Siddhanta Sattik",
+      "Raghavan Lekha",
+      "Alam Ahmad",
+      "Mondal Sunetra",
+      "Kastwar Vishal",
+      "Shahid Mohd",
+      "Keertane Neeta"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.118955",
+    "abstract": "Ectopic fat accumulation is a significant metabolic disorder that contributes to insulin resistance, inflammation, and organ dysfunction. Pioglitazone, a peroxisome proliferator-activated receptor gamma (PPAR-γ) agonist, improves insulin sensitivity and promotes the redistribution of ectopic fat from visceral and non-adipose tissues to subcutaneous adipose tissue. Pioglitazone has been shown to reduce ectopic fat, improve liver histology in metabolic dysfunction-associated steatotic liver disease (MASLD)/metabolic dysfunction-associated steatohepatitis (MASH), and improve glucose and lipid metabolism. Its effects on hepatic, visceral, pancreatic, intramyocellular, and cardiac fat suggest potential benefits across multiple metabolic conditions. Combination therapy with sodium-glucose cotransporter-2 (SGLT2) inhibitors, glucagon-like peptide-1 receptor agonists (GLP-1RAs), or other metabolic agents may provide complementary benefits while mitigating pioglitazone-associated weight gain. However, concerns regarding fluid retention, weight gain, and other adverse effects require careful patient selection and monitoring. This narrative review examines the mechanisms by which pioglitazone influences ectopic fat distribution, summarizes evidence across different organ-specific fat depots, and discusses its potential role in combination therapeutic strategies. Further research is needed to clarify its long-term effects on organ-specific fat depots and clinical outcomes and to identify patients most likely to benefit from therapy.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122082/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43114083",
+    "title": "Comparative Efficacy and Safety of Approved and Near-Approval Pharmacotherapies for Non-Cirrhotic MASH with F2-F3 Fibrosis: A Systematic Review and Network Meta-Analysis.",
+    "authors": [
+      "Epelde Francisco"
+    ],
+    "journal": "Current pharmaceutical design",
+    "year": "2026",
+    "doi": "10.2174/0113816128523003261116113528",
+    "abstract": "Metabolic Dysfunction-Associated Steatohepatitis (MASH) is a progressive cardiometabolic liver disease associated with obesity, type 2 diabetes, cardiovascular risk, and fibrosis-related outcomes. The therapeutic landscape now includes two approved agents for non-cirrhotic MASH with moderateto- advanced fibrosis and several late-stage investigational therapies, but comparative interpretation remains constrained by heterogeneous trial populations, treatment durations, and safety reporting. A focused systematic review and network-based comparative synthesis of randomised controlled trials evaluating approved and late-stage pharmacotherapies in adults with biopsy-confirmed non-cirrhotic MASH/NASH and clinically significant fibrosis was performed, following PRISMA 2020 and PRISMANMA guidance. The protocol was registered in PROSPERO (CRD420261391417). Dose-specific placebo comparisons were primary; a drug-level sensitivity analysis collapsed dose arms within individual multi-arm trials. Safety was synthesised qualitatively because adverse-event definitions were not sufficiently harmonised for valid cross-trial pooling. Eight core trials were included qualitatively, and seven contributed to the quantitative synthesis. The evidence network was predominantly star-shaped around placebo. Active therapies were generally favoured over placebo for both histological outcomes, but indirect comparability was limited by differences in fibrosis stage, diabetes prevalence, baseline body mass index, treatment duration, missing-biopsy methods and endpoint definitions. Drug-level sensitivity analyses preserved the direction of the dose-level findings. Follow-up for the primary biopsy endpoints ranged from 24 to 72 weeks, limiting conclusions about durability and late safety. Approved and late-stage therapies provide meaningful histological benefit in non-cirrhotic MASH, but the current evidence does not support a definitive treatment hierarchy. Clinical interpretation should integrate efficacy with treatment duration, metabolic phenotype, safety profile, and the substantial uncertainty inherent in indirect comparisons.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114083/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43112691",
+    "title": "Targeting the Glucagon Receptor to Promote Energy Expenditure and Weight Loss.",
+    "authors": [
+      "Smelter Annie A",
+      "Hinostroza Edgar",
+      "Freitas-Lima Leandro C",
+      "Bolte Jeffery",
+      "Flak Jonathan N",
+      "Norton Luke"
+    ],
+    "journal": "American journal of physiology. Endocrinology and metabolism",
+    "year": "2026",
+    "doi": "10.1152/ajpendo.90089.2026",
+    "abstract": "Obesity and metabolic diseases, including Type 2 Diabetes, are global health challenges with significant morbidity and mortality. Despite the numerous lifestyle and pharmacological approaches to combat these conditions, long-term weight management remains challenging for many individuals due, at least in part, to homeostatic regulation of energy balance in response to caloric restriction. Newer weight loss drug classes, namely the glucagon-like peptide 1 (GLP-1) and glucose-dependent insulinotropic peptide (GIP) receptor agonist peptide agents, have proven to be reliable and effective for targeting the caloric intake side of the energy balance equation. Conversely, attempts to increase energy expenditure primarily with thermogenic agents have largely been unsuccessful, often due to modest efficacy and unacceptable adverse effects. Glucagon receptor (GCGR) agonists have emerged as potentially viable weight loss drugs for increasing energy expenditure with a tolerable side effect profile, particularly when used in combination with other incretin receptor agonists to augment weight loss, improve insulin sensitivity, and reduce hepatic steatosis. In this review article we critically evaluate the historical approach to weight-loss strategies and barriers to weight maintenance, before discussing how the unique properties of GCGR agonism to augment energy expenditure offer a novel approach to promote sustainable weight loss in combination with other incretin receptor peptide agonists.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112691/",
     "screening_status": "não avaliado"
   },
   {
@@ -375,31 +598,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43039875/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43039332",
-    "title": "Metabolic, hepatic, and neuropathological effects of palm11-PrRP31 and liraglutide in high-fat diet-fed APP/PS1 mice.",
-    "authors": [
-      "Mengr A",
-      "Sopko Z",
-      "Vaculová P",
-      "Charvát V",
-      "Neprašová B",
-      "Vrkoslav V",
-      "Strnad Š",
-      "Železná B",
-      "Maletínská L",
-      "Pačesová A"
-    ],
-    "journal": "Neuropharmacology",
-    "year": "2026",
-    "doi": "10.1016/j.neuropharm.2026.111263",
-    "abstract": "Metabolic stress is known to accelerate Alzheimer's disease (AD) progression. In our previous study, we demonstrated that long-term high-fat diet (HFD) feeding exacerbated not only amyloid-β (Aβ) burden but also liver steatosis in APP/PS1 mice, a transgenic model of AD, with effects worsening with age. The present study investigated whether a three-month treatment (from 6 to 9 months of age) with anorexigenic peptides (palm11-PrRP31 or liraglutide) could attenuate AD-like pathology, neuroinflammation, liver steatosis, and Aβ clearance in APP/PS1 male mice on HFD. The two compounds exhibited distinct therapeutic effects. Liraglutide reduced body weight and improved glucose tolerance in both genotypes, while also attenuating insulin resistance in APP/PS1 mice. In contrast, palm11-PrRP31 significantly reduced Aβ plaque burden and showed a tendency to decrease astrocytosis. Notably, both peptides markedly reduced microgliosis and pathological Tau phosphorylation at Ser202 and Thr205 in the hippocampus and cerebral cortex. HFD induced pronounced hepatic steatosis in both genotypes; however, APP/PS1 mice exhibited more severe lipid imbalance, characterized by increased triacylglycerols and decreased phospholipids and cardiolipins compared to wild-type controls. While both compounds reduced liver steatosis and inflammation in wild-type mice, only liraglutide normalized lipid composition in APP/PS1 mice. Furthermore, Aβ deposits colocalized with CD11b clusters were absent in the liver of liraglutide-treated APP/PS1 mice. In conclusion, both peptides exert neuroprotective effects under metabolic stress, but through distinct mechanisms. Palm11-PrRP31 primarily reduces amyloid pathology and neuroinflammation, whereas liraglutide acts mainly through metabolic improvement.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43039332/",
     "screening_status": "não avaliado"
   },
   {
@@ -2387,6 +2585,27 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42593078",
+    "title": "The role of glucagon-like peptide 1 receptor agonists in the management of patients with inflammatory bowel diseases.",
+    "authors": [
+      "Beniwal-Patel Poonam",
+      "Samaan Sami",
+      "Abreu Maria T",
+      "Deepak Parakkal",
+      "Yarur Andres J"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "year": "2026",
+    "doi": "10.1093/ibd/izag151",
+    "abstract": "Obesity is increasingly prevalent among patients with inflammatory bowel diseases (IBD), with more than half of individuals with Crohns disease (CD) or ulcerative colitis (UC) classified as overweight or obese at diagnosis. Beyond body mass index (BMI), visceral adipose tissue (VAT) is emerging as a critical determinant of adverse IBD outcomes, including increased disease activity, reduced therapeutic response, higher surgical risk, and postoperative recurrence. Obesity and excess VAT also amplify cardiometabolic comorbidities commonly observed in IBD, such as metabolic dysfunction-associated steatotic liver disease (MASLD) and atherosclerotic cardiovascular disease (CVD), even in patients without traditional risk factors. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed obesity management and confer established CVD and metabolic benefits. Preclinical studies show that GLP-1 RAs reduce visceral adiposity, modulate gut microbiota, enhance intestinal barrier integrity, and attenuate proinflammatory signaling pathways relevant to IBD pathogenesis. Emerging human data suggest that therapy with GLP-1 RAs is safe in patients with IBD and is associated with lower rates of hospitalization and surgical risk, particularly among patients with obesity, although effects on disease activity remain unclear. Several ongoing randomized controlled trials are evaluating GLP-1 RAs as adjunctive therapy for IBD. Beyond intestinal inflammation, GLP-1 RAs may favorably impact IBD-associated comorbidities, including MASLD, CVD, neurologic disorders, chronic pain, and metabolic bone disease. Important considerations include gastrointestinal tolerability, procedural implications for endoscopy, and the risk of lean muscle mass loss, underscoring the need for multidisciplinary care. As obesity becomes increasingly common in IBD, GLP-1 RAs represent a promising therapeutic strategy warranting further prospective investigation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42593078/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42580587",
     "title": "EQ-5D health utility gains with once-weekly semaglutide 2.4 mg in people with MASH and F2/F3 fibrosis: An analysis of ESSENCE.",
     "authors": [
@@ -2663,6 +2882,35 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42320716",
+    "title": "Efficacy of Initiation of Semaglutide versus SGLT2 Inhibitors in Metabolic Dysfunction-Associated Steatotic Liver Disease: A Multicenter Propensity-Matched Real-World Study.",
+    "authors": [
+      "Khalil Ibrahim",
+      "Sarker Pallab",
+      "Hossain Md Imran",
+      "Chowdhury Anika",
+      "Anwar Khalid Aizaz",
+      "Saha Ananna",
+      "Chowdhury Joydip",
+      "Akter Mst Mahmuda",
+      "Promi Sunjida Amin",
+      "Sayed Md Abu",
+      "Rahman Mohd Turzo",
+      "Kamrul-Hasan A B M"
+    ],
+    "journal": "Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists",
+    "year": "2026",
+    "doi": "10.1016/j.eprac.2026.06.004",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is common and linked to cardiometabolic comorbidities, with few direct comparisons between glucagon-like peptide-1 receptor agonists and sodium-glucose cotransporter-2 inhibitors (SGLT2is). This multicenter, retrospective, propensity score-matched cohort study utilized data from the TriNetX U.S. Collaborative Network. Adults with MASLD and at least one metabolic comorbidity were identified as new initiators of semaglutide (n = 128,332) or SGLT2is (n = 100,542), excluding alternative exposures and confounding liver etiologies. One-to-one propensity score matching on >50 covariates yielded balanced cohorts of 55,525 patients each. Time-to-event outcomes, including all-cause mortality, hospitalization, major adverse cardiovascular events, major adverse liver outcomes, major adverse kidney events, ascites, hepatic failure, and hepatic encephalopathy, were evaluated at 1-year and 5-year follow-ups using Kaplan-Meier analysis and Cox proportional hazards models. Semaglutide was linked to significant risk reductions compared to SGLT2is. At 1-year, hazard ratios (HRs) were 0.382 (95% CI 0.338-0.430) for all-cause mortality, 0.444 (95% CI 0.429-0.459) for all-cause hospitalization, 0.502 (95% CI 0.476-0.530) for major adverse cardiovascular events, and 0.361 (95% CI 0.316-0.412) for major adverse liver outcomes. At 5-years, the corresponding HRs were 0.494 (95% CI 0.459-0.531), 0.565 (95% CI 0.551-0.579), 0.584 (95% CI 0.560-0.609), and 0.494 (95% CI 0.452-0.540). Major adverse kidney events showed no difference at 1-year (HR 0.998), but a reduction at 5-years (HR 0.858; 95% CI 0.789-0.933). Individual liver events (ascites, hepatic failure) followed similar patterns. In this large real-world MASLD cohort, initiating semaglutide was linked to potential reductions in mortality, hospitalization, and adverse cardiometabolic, liver, and kidney outcomes compared to SGLT2is.",
+    "publication_types": [
+      "Journal Article",
+      "Multicenter Study",
+      "Comparative Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42320716/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42307712",
     "title": "Selecting Pharmacologic Interventions for MASH.",
     "authors": [
@@ -2785,6 +3033,31 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42090713/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42055675",
+    "title": "Impact of Tirzepatide on FIB-4 in Patients with Type 2 Diabetes: A Comparison between GLP-1RA-naïve and GLP-1RA Switch Initiation in a Retrospective Cohort.",
+    "authors": [
+      "Ito Hiroyuki",
+      "I Chiaki",
+      "Matsushita Mizuki",
+      "Kusano Eiji",
+      "Matsumoto Suzuko",
+      "Inoue Hideyuki",
+      "Antoku Shinichi",
+      "Yamasaki Tomoko",
+      "Mori Toshiko"
+    ],
+    "journal": "Internal medicine (Tokyo, Japan)",
+    "year": "2026",
+    "doi": "10.2169/internalmedicine.6886-25",
+    "abstract": "Objective Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has been shown to improve hepatic inflammation and steatosis in patients with type 2 diabetes. However, whether its effects on Fibrosis-4 (FIB-4), a surrogate marker of liver fibrosis, differ between patients naïve to GLP-1 receptor agonists (GLP-1RAs) and those who have switched from a GLP-1RA remains unclear. Methods In this single-center retrospective study, 65 Japanese patients with type 2 diabetes received tirzepatide for ≥6 months (GLP-1RA-naïve: n=15; GLP-1RA-treated: n=50). The primary outcome was change in the FIB-4. The secondary endpoints included changes in glycated hemoglobin (HbA1c), body weight, urinary protein, and estimated glomerular filtration rate (eGFR). Multivariable analyses were performed to identify the predictors of FIB-4 improvement. Results FIB-4 significantly decreased in the GLP-1RA-naïve group (from 1.55±1.01 to 1.25±0.74, Δ-0.26±0.32, p<0.01) but not in the GLP-1RA-treated group (Δ-0.02±0.23), with a significant between-group difference (p<0.05). HbA1c decreased in both groups, with a greater reduction in GLP-1RA-naïve patients (Δ-2.0±1.3% vs. -1.0±1.3%, p<0.01). Body weight decreased significantly in both groups (-3.5±5.5 kg vs. -2.2±3.5 kg), with no between-group difference. A multivariable analysis identified age, baseline FIB-4, and GLP-1RA-naïve status as independent predictors of FIB-4 reduction. Conclusion Tirzepatide significantly reduced FIB-4, particularly in patients who were GLP-1RA-naïve, and produced substantial reductions in HbA1c and body weight. As an exploratory and hypothesis-generating analysis, these findings suggest that initiating tirzepatide in GLP-1RA-naïve patients may be associated with favorable changes in fibrosis-related risk markers in patients with type 2 diabetes at a high risk of liver fibrosis.",
+    "publication_types": [
+      "Journal Article",
+      "Comparative Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42055675/",
     "screening_status": "não avaliado"
   },
   {

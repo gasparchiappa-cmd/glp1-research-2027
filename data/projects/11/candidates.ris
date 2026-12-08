@@ -12,6 +12,20 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42869735/
 ER  - 
 
 TY  - JOUR
+ID  - 42802295
+TI  - Glucagon-Like Peptide-1 Receptor Agonists and Risk of Melanoma and Nonmelanoma Skin Cancer: A Propensity Score-Matched Cohort Study.
+AU  - Bahar Furkan
+AU  - Karayol Emre
+AU  - Lee Yu-Che
+AU  - Chang Ko-Yun
+AU  - Chiang Cho-Han
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71394
+UR  - https://pubmed.ncbi.nlm.nih.gov/42802295/
+ER  - 
+
+TY  - JOUR
 ID  - 42800499
 TI  - Suitability of the ICH S1B(R1) weight-of-evidence framework to evaluate glucagon-like protein-1 receptor agonist (GLP-1RA) carcinogenicity risk.
 AU  - Roach Katherine A
@@ -25,6 +39,153 @@ PY  - 2027
 DO  - 10.1016/j.yrtph.2026.106252
 AB  - Glucagon-like peptide 1 receptor agonists (GLP-1RAs) are an established treatment for management of type 2 diabetes mellitus (T2DM) and obesity. While these agents provide clinical benefits, chronic rodent bioassays have shown a consistent increase in thyroid C-cell tumors, raising regulatory concerns for human carcinogenicity risk and resulting in a boxed warning for medullary thyroid carcinoma (MTC). However, the human relevance of the rodent tumors is unclear due to species differences in GLP-1 receptor (GLP-1R) biology. Carcinogenicity testing of pharmaceuticals is described in ICH S1 guidelines. ICH S1B(R1) outlines experimental approaches to carcinogenicity evaluation including a weight-of-evidence (WoE) framework to determine whether long-term rat carcinogenicity studies add value to human cancer risk assessments. This manuscript applies that framework across seven approved GLP-1RAs: lixisenatide, exenatide, liraglutide, dulaglutide, semaglutide, tirzepatide, and albiglutide, to evaluate the relevance of rodent thyroid tumors and the utility of 2-year bioassays for this drug class. Across all six WoE domains, the evidence supports concluding that GLP1-RAs are tumorigenic in rats via a known human-irrelevant mechanism. Thus, within the S1B(R1) WoE framework, future carcinogenicity testing in rats is unlikely to provide additional value for regulatory decision-making for this class of pharmaceuticals.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42800499/
+ER  - 
+
+TY  - JOUR
+ID  - 43143218
+TI  - Challenges in Emulating a Target Trial of GLP-1 Receptor Agonists and Cancer Risk.
+AU  - Harborg Sixten
+AU  - Borgquist Signe
+AU  - Cronin-Fenton Deirdre
+JO  - Annals of oncology : official journal of the European Society for Medical Oncology
+PY  - 2026
+DO  - 10.1016/j.annonc.2026.11.015
+UR  - https://pubmed.ncbi.nlm.nih.gov/43143218/
+ER  - 
+
+TY  - JOUR
+ID  - 43138035
+TI  - Precision Metabolic Therapy for Obesity-Associated Cancers.
+AU  - Koomson Abigail A
+AU  - Garsten Max A
+AU  - Perry Rachel J
+JO  - Physiology (Bethesda, Md.)
+PY  - 2026
+DO  - 10.1152/physiol.90118.2026
+AB  - Obesity is a major risk factor for at least thirteen cancer types: patients with obesity exhibit not only increased cancer incidence, but also increased recurrence and cancer-specific mortality. However, both obesity and cancer are highly heterogeneous diseases, and growing evidence suggests that metabolic therapies may exert context-dependent effects determined by host metabolic status, tumor genotype, and tumor metabolic phenotype. This emerging framework has fueled interest in precision metabolic oncology, an approach that integrates pharmacologic modulation of systemic metabolism with patient- and tumor-specific characteristics to improve cancer prevention and treatment. In this review, we examine the emerging paradigm of precision metabolic oncology in obesity-related cancers, highlighting recent advances in newer metabolic therapeutics including sodium-glucose co-transporter 2 (SGLT2) inhibitors and incretin-based therapies such as glucagon-like peptide-1 receptor agonists (GLP-1 RAs), while also contextualizing lessons learned from earlier agents such as metformin. We discuss evidence from preclinical studies, epidemiologic analyses, and clinical trials demonstrating that the anticancer efficacy of these agents may depend on host metabolic phenotype, circulating insulin levels, tumor genotype, and tumor metabolic dependencies. Although preclinical studies consistently demonstrate anti-tumor activity of metabolic drugs, clinical translation has been variable, underscoring the limitations of non-stratified trial designs and the need for biomarker-guided therapeutic approaches. We further discuss rational combination strategies with standard anticancer therapies and highlight emerging opportunities to integrate metabolic, molecular, and physiologic profiling to identify patients most likely to benefit from metabolic intervention.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43138035/
+ER  - 
+
+TY  - JOUR
+ID  - 43132666
+TI  - Effects of glucagon-like peptide-1 receptor agonists in adults with steatotic liver disease and overweight/obesity: A retrospective cohort study.
+AU  - Devaraj Tara
+AU  - Tuan Wen-Jan
+AU  - Chu Katherine S
+AU  - Maurer Gretchen E
+AU  - Evans Alexandra
+AU  - Zhang Alice
+AU  - Leggio Lorenzo
+AU  - Parthasarathy Sujaya
+AU  - Zgierska Aleksandra E
+JO  - European journal of internal medicine
+PY  - 2026
+DO  - 10.1016/j.ejim.2026.107319
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) may improve steatotic liver disease (SLD) outcomes, including associated cardiovascular burden. Determine the relationship between GLP-1RAs, major cardiovascular events (MCVE), hospitalization, and mortality in adults with SLD. Retrospective cohort utilizing TriNetX-based electronic health records, with participants enrolled between January 2005 and December 2024, and follow-up through December 2025. Individuals aged ≥18 years with overweight or obesity, SLD, without previous MCVE, cancer or GLP-1RA therapy, and with at least 2 outpatient visits. GLP-1RA prescription after enrollment (Treatment cohort) vs not (Control cohort). Presence (Yes/No) of MCVE, hospitalization, and mortality one-year after a GLP-1RA prescription receipt (Treatment cohort) or after an office visit (Control cohort). Baseline characteristics were balanced using propensity score-based weighting, with Cox regression used to estimate adjusted hazard ratios (aHRs) and 95% confidence intervals (CIs). The study included 442,738 adults (59.8% females; 66.0% White; mean age: 51.7 ± standard deviation 14.6 years), with 67,775 (15.3%) in the Treatment cohort. At baseline, the Treatment cohort had greater comorbidities (Ps< 0.05). Using weighted samples, the Treatment cohort, relative to Controls, had a lower risk of MCVE (0.72; 95%CI: 0.71-0.74), hospitalization (aHR=0.44; 95%CI: 0.43-0.45), and mortality (aHR=0.17; 95%CI: 0.17-0.18) at one year. These associations persisted in the subgroups with alcohol-related liver disease and metabolic dysfunction-associated SLD. GLP-1RAs were associated with lower risk of MCVE, hospitalization, and death among people with SLD and overweight or obesity, supporting the need for clinical trials to further evaluate these findings.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132666/
+ER  - 
+
+TY  - JOUR
+ID  - 43132521
+TI  - 18F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM.
+AU  - Kang Yu Mi
+AU  - Varrone Andrea
+AU  - Oldan Jorge D
+AU  - Caobelli Federico
+AU  - Eichhorn Joshua
+AU  - Eshghi Anna
+AU  - Eshghi Naghmeh
+AU  - Gotthardt Martin
+AU  - Jacene Heather A
+AU  - Klitzke Alan K
+AU  - Könik Arda
+AU  - Palermo Nadine E
+AU  - Sibley R Carson
+AU  - Schuster David M
+AU  - Solnes Lilja B
+AU  - Hudson Margo S
+AU  - Rowe Steven P
+JO  - Journal of nuclear medicine : official publication, Society of Nuclear Medicine
+PY  - 2026
+DO  - 10.2967/jnumed.126.274185
+AB  - The rapidly expanding use of glucagon-like peptide-1 (GLP-1) receptor agonists (RAs), dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 RAs, and fixed-ratio combinations of insulin and GLP-1 RAs may have important implications for 18F-FDG PET imaging. These agents influence glucose metabolism, insulin secretion, gastric emptying, body composition, and, potentially, tissue-specific 18F-FDG biodistribution, with possible implications for quantitative imaging metrics. As a result, imaging specialists and referring clinicians may increasingly encounter atypical imaging patterns, including diffuse skeletal muscle or myocardial uptake and retention of gastric contents. However, current clinical evidence remains limited, and the magnitude, frequency, and clinical relevance of such effects are not yet fully established. This consensus statement reviews the biologic mechanisms of GLP-1-based therapies, summarizes the emerging imaging literature, and provides practical recommendations for radiology and nuclear medicine teams interpreting 18F-FDG PET studies in patients receiving these agents. We recommend systematic screening for GLP-1 RA, GIP/GLP-1 RA, and insulin/GLP-1 RA combination use during the prescan medication review. Imaging findings potentially related to such therapies should be interpreted cautiously and correlated clinically, rather than automatically attributed to malignancy, inflammation, or infection. If a scan is nondiagnostic and drug-related 18F-FDG redistribution is suspected, repeat imaging and any temporary washout should be individualized through discussion among the imaging specialist, the ordering clinician, and the prescribing clinician. Routine discontinuation of therapy is not recommended without a clear clinical rationale.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132521/
+ER  - 
+
+TY  - JOUR
+ID  - 43126814
+TI  - GLP-1 Receptor Agonists and Cancer Risk Among Older Americans With Diabetes Mellitus.
+AU  - Ahmed Shyfuddin
+AU  - Kitahara Cari M
+AU  - Engels Eric A
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71554
+AB  - Evaluate the association between glucagon-like peptide-1 receptor agonists (GLP-1RAs) and cancer risk among older Americans with diabetes mellitus. We conducted a case-control study using the United States SEER-Medicare database (2011-2019). Eligible cancer cases (N = 325 640) and controls (N = 989 579) were aged 70+ years with Type 2 diabetes and had 5+ years of Medicare coverage before cancer diagnosis/control selection. Exposure to GLP-1RAs before diagnosis/selection was defined as having 2+ prescription claims separated by 6+ months. Associations with overall cancer and 34 site-specific cancers were evaluated using generalized linear mixed models to estimate odds ratios (ORs), adjusted for sociodemographic factors and medical comorbidities including obesity. GLP-1RA use was observed in 3.3% of cases and 3.0% of controls (overall OR 1.02, 95% CI: 0.99-1.05). Thyroid cancer risk was elevated overall (N = 3232 cases, OR 1.36, 95% CI: 1.14-1.64; p = 0.0009), including for the two most common subtypes-papillary adenocarcinoma (OR 1.33, 95% CI: 1.08-1.64) and follicular adenocarcinoma (1.93, 1.13-3.33)-and for localized stage cancer (1.42, 1.14-1.78) and distant stage cancer (1.78, 1.06-2.99). We observed nominally significant positive associations for melanoma and cancers of the anus, uterus, prostate, bladder and renal pelvis/ureter, and inverse associations for rectal, liver and pancreatic cancers; however, these associations were not significant after multiple comparisons correction. GLP-1-RAs were not associated with elevated overall cancer risk. However, these medications were associated with increased thyroid cancer risk, and the association with distant stage cancer suggests this association is not simply due to overdiagnosis from increased screening.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43126814/
+ER  - 
+
+TY  - JOUR
+ID  - 43125555
+TI  - Perioperative Protocols for Patients Taking Glucagon-Like Peptide-1 Receptor Agonists and Sodium-Glucose Cotransporter 2 Inhibitors.
+AU  - Bloom Linda
+AU  - Wu Karshook
+AU  - Bloom Jamie
+JO  - Clinical journal of oncology nursing
+PY  - 2026
+DO  - 10.1188/26.CJON.472-478
+AB  - Patients with cancer can have multiple comorbidities, such as type 2 diabetes and obesity, while undergoing treatment. Oncology nurses should understand how certain novel agents for treating type 2 diabetes and obesity can in.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43125555/
+ER  - 
+
+TY  - JOUR
+ID  - 43119116
+TI  - Association of Tirzepatide with Unintended Pregnancy, Reproductive System and Breast Disorders: A Real-World Pharmacovigilance Study Based on the FAERS Database.
+AU  - Xingyu Liu
+AU  - Zhiping Zhang
+JO  - Clinical medicine (London, England)
+PY  - 2026
+DO  - 10.1016/j.clinme.2026.100684
+AB  - Tirzepatide, the first-in-class dual glucose-dependent insulinotropic polypeptide (GIP)/glucagon-like peptide-1 (GLP-1) receptor agonist, has seen rapid adoption for type 2 diabetes mellitus and weight management(1). Real-world evidence regarding its potential association with unintended pregnancy and reproductive or breast disorders remains scarce. We conducted a retrospective disproportionality analysis of the U.S. FDA Adverse Event Reporting System (FAERS) database spanning Q2 2022 through Q2 2026. Reports listing tirzepatide as primary suspect drug were extracted. Safety signals were detected using four internationally recognized algorithms: reporting odds ratio (ROR), proportional reporting ratio (PRR), information component (IC) via Bayesian confidence propagation neural network (BCPNN), and empirical Bayes geometric mean (EBGM) via multi-item gamma-Poisson shrinker (MGPS). Case-fatality rates were estimated with 95% Wilson confidence intervals and Bayesian posterior estimates, and signals were further evaluated in sex-specific, age-stratified and contraceptive co-use subgroup analyses. Among 151,654 tirzepatide-related reports, 1,116 involved reproductive system and breast disorders and 270 involved pregnancy, puerperium and perinatal conditions. At the Preferred Term (PT) level, significant signals emerged for unwanted pregnancy (ROR 3.93, 95% CI 1.40-11.00), postmenopausal haemorrhage (ROR 6.87, 95% CI 5.68-8.31), pelvic haemorrhage (ROR 5.57, 95% CI 2.65-11.70), breast atrophy (ROR 6.05, 95% CI 2.56-14.31), and vulval haemorrhage (ROR 6.66, 95% CI 2.30-19.27). The serious-adverse-event proportion in the pregnancy/puerperium/perinatal cohort (16.30%) was nearly threefold that of the overall cohort (6.90%). No significant signals were identified for male reproductive disorders, breast cancer, gynaecological cancers, or prostate cancer. Reporting patterns in the European EudraVigilance database were concordant with these findings. Real-world FAERS data indicate that tirzepatide is associated with safety signals for unintended pregnancy and female reproductive and breast disorders. Women of reproductive age receiving tirzepatide should be advised to implement robust contraceptive measures, and clinicians should remain vigilant regarding reproductive and breast health monitoring.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43119116/
+ER  - 
+
+TY  - JOUR
+ID  - 43116978
+TI  - Beyond the Scale: GLP-1 Receptor Agonists in Breast Cancer Survivorship.
+AU  - Ju Chengsheng
+JO  - JACC. CardioOncology
+PY  - 2026
+DO  - 10.1016/j.jaccao.2026.10.005
+UR  - https://pubmed.ncbi.nlm.nih.gov/43116978/
+ER  - 
+
+TY  - JOUR
+ID  - 43116977
+TI  - Glucagon-Like Peptide-1 Receptor Agonists and Oncologic, Cardiovascular, and Weight Outcomes in Survivors of Breast Cancer.
+AU  - Mavromatis Lucas A
+AU  - Hettinger Gary
+AU  - Comen Elizabeth A
+AU  - Iyengar Neil M
+AU  - Shin Jung-Im
+AU  - Grams Morgan E
+JO  - JACC. CardioOncology
+PY  - 2026
+DO  - 10.1016/j.jaccao.2026.09.013
+AB  - Survivors of breast cancer face risks of recurrence and cardiometabolic disease. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) might help prevent these outcomes. The purpose of this study was to evaluate the association between GLP-1RA initiation and oncologic, cardiovascular, metabolic, and safety outcomes in survivors of breast cancer with weight-related indications. Using sequential target trial emulation with the Optum Labs Data Warehouse (2015-2024), we identified adults with recently resected nonmetastatic breast cancer and either obesity or overweight plus ≥1 weight-related comorbidity. A total of 40 quarterly trials were emulated with overlap weighting. GLP-1RA initiation was compared with noninitiation. Primary outcomes were cancer recurrence, all-cause mortality, and major adverse cardiovascular events; secondary outcomes were ≥5%, ≥10%, and ≥15% weight loss at 12 months; safety outcomes were gastrointestinal events and fractures. Across 40 sequential target trials, 362,166 person-trials were included (1,791 initiators, 360,375 noninitiators), with median follow-up ∼640 days. GLP-1RA initiation was associated with lower risk of recurrence (HR: 0.74; 95% CI: 0.56-0.99) and all-cause mortality (HR: 0.77; 95% CI: 0.61-0.97); the association with major adverse cardiovascular events was not statistically significant (HR: 0.85; 95% CI: 0.69-1.03). At 12 months, initiators more frequently achieved ≥5% (36.2% vs 19.0%), ≥10% (17.6% vs 6.7%), and ≥15% (8.4% vs 2.7%) weight loss (all P < 0.001). GLP-1RA initiation was not associated with fracture risk but was associated with a modestly higher risk of gastrointestinal events (HR: 1.14; 95% CI: 1.04-1.26). In survivors of breast cancer with obesity or overweight and weight-related comorbidities, GLP-1RA initiation was associated with greater weight loss and lower risks of cancer recurrence and all-cause mortality. Adverse events were consistent with class effects, supporting prospective evaluation in breast cancer survivorship.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43116977/
+ER  - 
+
+TY  - JOUR
+ID  - 43116574
+TI  - GLP-1 receptor agonists and cancer prevention: host-mediated mechanisms beyond weight loss.
+AU  - Fu Sidney W
+AU  - Sauter Edward R
+JO  - Journal of the National Cancer Institute
+PY  - 2026
+DO  - 10.1093/jnci/djag468
+AB  - Incretins are gut-derived hormones released after eating which stimulate insulin secretion, suppress glucagon, and slow gastric emptying. Pharmacologic agents have been developed which imitate (mimic) natural incretins. These incretin mimetics enhance glucose-dependent insulin secretion and suppress glucagon release. Initially developed for type 2 diabetes mellitus (T2DM) and now widely used for obesity, these agents have become central to long-term cardiometabolic risk reduction. Most approved incretin therapies are single-agent glucagon-like peptide-1 receptor agonists (GLP-1RAs), whereas tirzepatide is a dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP)-1RA. Whether these medicines also reduce cancer risk is an important clinical question. Weight loss likely mediates a substantial share of any benefit, but emerging data suggest additional host-mediated effects on insulin resistance, systemic inflammation, immune regulation, and gut-derived signaling. These mechanisms would matter not only during active weight loss but also during weight maintenance and in patients whose cancer risk is not fully influenced by body weight alone. This review focuses primarily on GLP-1RAs, because most mechanistic and clinical evidence concerns these agents, while also considering dual and triple incretin therapies when relevant data are available. We distinguish biologic plausibility from causal inference, summarize preclinical and human evidence, discuss safety signals and knowledge gaps, and outline priorities for biomarker development and prevention-trial design. We also emphasize where GLP-1-based therapies might fit as cancer-risk interception strategies at population scale, and how short-term real-world signals should be interpreted in light of latency, comparator selection, and other biases.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43116574/
 ER  - 
 
 TY  - JOUR
@@ -1195,20 +1356,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42805118/
 ER  - 
 
 TY  - JOUR
-ID  - 42802295
-TI  - Glucagon-Like Peptide-1 Receptor Agonists and Risk of Melanoma and Nonmelanoma Skin Cancer: A Propensity Score-Matched Cohort Study.
-AU  - Bahar Furkan
-AU  - Karayol Emre
-AU  - Lee Yu-Che
-AU  - Chang Ko-Yun
-AU  - Chiang Cho-Han
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71394
-UR  - https://pubmed.ncbi.nlm.nih.gov/42802295/
-ER  - 
-
-TY  - JOUR
 ID  - 42794420
 TI  - Intrapancreatic Fat and Risk of Pancreatic Ductal Adenocarcinoma-Pathophysiology, Clinical Implications, and Future Directions.
 AU  - Meyhöfer Svenja
@@ -2066,5 +2213,24 @@ PY  - 2026
 DO  - 10.1136/gutjnl-2025-337374
 AB  - Metabolic dysfunction-associated steatotic liver disease (MASLD) is the most common chronic liver disease worldwide. Epidemiological evidence indicates that MASLD is associated with an increased risk of developing colorectal cancer (CRC). MASLD and CRC share many common risk factors and pathophysiological mechanisms, but an optimal strategy for identifying and managing CRC risk in individuals with MASLD remains lacking. This study aimed to achieve consensus on the risk of CRC in individuals with MASLD. A Delphi survey was conducted by a multidisciplinary panel of 35 international experts from diverse medical fields across Asia, Europe, North America, South America, Oceania and Africa. Experts evaluated 17 statements across three domains: epidemiology, pathogenesis and management. Consensus was achieved on all 17 statements. MASLD is associated with an increased risk of CRC, and metabolic burden further increases this risk. Furthermore, the severity of MASLD is associated with worse outcomes in patients with MASLD and CRC. The gut-liver axis and gut dysbiosis play key roles in the development of MASLD and CRC, while leptin and adiponectin may also be involved. Weight loss with lifestyle interventions, early CRC screening, bariatric surgery and use of GLP-1 receptor agonists are highlighted as potential risk-reduction strategies. The expert panel emphasises the need for greater clinical vigilance for CRC among individuals with MASLD. This consensus supports a paradigm shift towards earlier, risk-adapted screening and integrated metabolic management to reduce the burden of CRC in the MASLD population.
 UR  - https://pubmed.ncbi.nlm.nih.gov/41770836/
+ER  - 
+
+TY  - JOUR
+ID  - 41605614
+TI  - Repositioning dual GLP-1/GIP receptor agonists for the treatment of colitis and colitis-associated tumourigenesis.
+AU  - Islam Bianca N
+AU  - Nguyen-Gomez Adrian
+AU  - Williams Kristina
+AU  - Curry Kimberly
+AU  - Khandekar Neha S
+AU  - Chieppa Marcello
+AU  - Xin Wei
+AU  - Pizarro Theresa T
+AU  - Wang Rui
+AU  - Cominelli Fabio
+JO  - Gut
+PY  - 2026
+DO  - 10.1136/gutjnl-2025-337537
+UR  - https://pubmed.ncbi.nlm.nih.gov/41605614/
 ER  - 
 

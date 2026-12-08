@@ -1,4 +1,43 @@
 TY  - JOUR
+ID  - 43038853
+TI  - Nutritional and lifestyle strategies in obesity management during incretin-based therapy: a narrative review with practical recommendations.
+AU  - Carlin Cambi Maria Paula
+AU  - Monaco-Ferreira Daniela Vicinansa
+JO  - Nutrition (Burbank, Los Angeles County, Calif.)
+PY  - 2027
+DO  - 10.1016/j.nut.2026.113452
+AB  - The growing use of glucagon-like peptide 1 receptor agonists and dual glucagon-like peptide 1/gastric inhibitory polypeptide receptor agonists in obesity management has highlighted the need for structured nutritional care alongside pharmacotherapy. This narrative review describes the main nutritional pillars in the care of patients receiving incretin-based therapies and proposes a practical framework for nutritional follow-up. PubMed, Embase, and the Cochrane Library were searched from inception to May 2026. We independently selected studies on dietary intake, body composition, lean mass, sarcopenia, micronutrient inadequacies, gastrointestinal symptoms, and nutritional strategies and graded the evidence using the Oxford Centre for Evidence-Based Medicine 2011 levels. Specialized nutritional therapy, ideally delivered by a registered dietitian/nutritionist within a multidisciplinary team, is central to preserving muscle mass, preventing nutritional inadequacies, improving gastrointestinal tolerability, and sustaining weight loss. Adequate protein intake (1.2-1.6 g/kg/d), body composition monitoring, resistance exercise, hydration, and micronutrient surveillance are particularly relevant. We propose the preservation of muscle mass, routine screening for deficiencies, adequate hydration, tailored nutritional therapy, and observation of gastrointestinal symptoms framework; the Incretin Plate Model; and the Metabolic Hourglass Model. These expert-derived tools have not yet been validated. Individualized, systematized nutritional care may maximize the benefits of incretin-based therapies while reducing nutritional and functional risks. Prospective studies are needed to validate the proposed models and to establish standardized monitoring and supplementation protocols.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43038853/
+ER  - 
+
+TY  - JOUR
+ID  - 42897091
+TI  - Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.
+AU  - Zitzmann Michael
+AU  - Bosnyak Zsolt
+AU  - Jones Richard
+AU  - Caliber Monica
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71384
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs), dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1RA and triple (GIP)/GLP-1RA/glucagon agonists achieve placebo-subtracted weight loss of 15% to 22%. Their long-term value depends on how well the weight loss is maintained and on the composition of weight loss, not only amount of weight loss. Part of incretin-induced weight loss is lean tissue. It is unknown whether the proportion of lean mass, and especially, muscle mass loss is greater than with other weight-loss interventions, and whether it may cause clinically meaningful harm. Men with obesity commonly have low or low-normal testosterone, which is associated with reduced muscle mass, increased visceral adiposity, impaired insulin sensitivity, and increased cardiovascular risk. We propose, as an exploratory hypothesis, that in men with obesity and low testosterone, combining incretin therapy with testosterone therapy may preserve muscle mass, increase the proportion of weight lost as fat mass, and reduce fat-predominant weight regain after incretin discontinuation. Resistance exercise and adequate protein intake are first-line measures for preserving muscle mass during weight loss. No lifestyle measure reliably prevents the fat-predominant weight regain that follows diet discontinuation, and long-term adherence to lifestyle interventions is poor. We position testosterone therapy as a pharmacological adjunct for weight loss maintenance in men with obesity and low testosterone, to be evaluated in clinical trials. The only direct human data come from a small, non-randomized pilot study and are hypothesis-generating. The clinical consequences of incretin-associated loss of lean mass, and particularly muscle mass, should be investigated in future studies. The hypothesis requires evaluation in randomized controlled trials that properly assess changes in lean mass and muscle mass, along with safety monitoring, before it can inform clinical practice.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42897091/
+ER  - 
+
+TY  - JOUR
+ID  - 42839755
+TI  - Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.
+AU  - Sukurica Esma
+AU  - Sengul Goksemin F
+AU  - Uysal Cinar Fatma
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71422
+AB  - Glucagon-like peptide-1 receptor agonists and newer dual- and triple-incretin receptor agonists have transformed obesity treatment by producing substantial and sustained weight loss. However, reported reductions in lean body mass have raised concerns about potential skeletal muscle loss and sarcopenia, particularly in older adults and individuals with limited muscle reserves. This review examines the cellular and tissue-level mechanisms that may contribute to lean mass changes during GLP-1-based therapy and evaluates strategies for preserving skeletal muscle. Reductions in fat-free or lean body mass should not be interpreted as equivalent to loss of contractile skeletal muscle, as these compartments also include body water, organs, connective tissue, and the fat-free component of adipose tissue. Incretin-based therapies predominantly reduce fat mass, while preclinical studies and limited human evidence suggest possible improvements in skeletal muscle quality through enhanced insulin sensitivity, reduced myosteatosis and inflammation, and favourable mitochondrial adaptations. Nevertheless, the proportion of lean mass reduction attributable to true skeletal muscle loss and its long-term functional significance remain uncertain. Rapid weight loss and inadequate nutrient intake may increase the risk of clinically relevant muscle loss in susceptible populations. Individualized protein intake, progressive resistance exercise, management of gastrointestinal adverse effects, and functional monitoring therefore represent the reasonable strategies for skeletal muscle preservation. Emerging anabolic combination therapies remain investigational and should be evaluated using strength and physical performance outcomes in addition to body composition. Accordingly, this review explores the potential mechanisms underlying skeletal muscle changes during GLP-1-based therapy and discusses strategies to support muscle preservation during therapy-induced weight loss. Ultimately, the success of GLP-1-based therapy should be defined not only by the magnitude of weight loss, but also by the extent of that weight loss and the preservation of skeletal muscle mass and function.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42839755/
+ER  - 
+
+TY  - JOUR
 ID  - 42834213
 TI  - AA in Obesity and Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD) Nonalcoholic Fatty Liver Disease (NAFLD).
 AU  - Das Undurti N
@@ -7,6 +46,63 @@ PY  - 2027
 DO  - 10.1007/978-981-92-5964-9_6
 AB  - Obesity and MASLD (NAFLD) are chronic, low-grade systemic inflammatory diseases resulting from complex interactions among diet, adipose tissue, gut microbiota, liver, muscle, pancreas, and the brain. Central to this integrative framework are AA and other polyunsaturated fatty acids (PUFAs), which regulate inflammation, insulin sensitivity, neuroendocrine signaling, and energy homeostasis.Excess consumption of energy-dense foods rich in saturated and trans fats leads to adipocyte hypertrophy, altered membrane fluidity, increased antigenicity, and enhanced recruitment of macrophages and T cells into adipose tissue. These changes promote the sustained release of pro-inflammatory cytokines TNF-α, IL-6, MIF, and CRP, contributing to insulin resistance, metabolic syndrome, and MASLD (NAFLD). In contrast, adequate availability of GLA, DGLA, AA, EPA, and DHA improves cell membrane dynamics and serves as a substrate for anti-inflammatory and pro-resolving lipid mediators, including lipoxins, resolvins, protectins, maresins, and nitrolipids, which suppress inflammatory signaling and enhance adiponectin production.Abdominal obesity can be considered a localized glucocorticoid excess state driven by increased adipose 11β-hydroxysteroid dehydrogenase-1 (11β-HSD-1) activity, linking visceral fat accumulation to insulin resistance, altered PPAR signaling, and chronic inflammation. Suppression of 11β-HSD-1, increased PUFA intake, and exercise can ameliorate these abnormalities.Gut microbiota and their short-chain fatty acids influence inflammation, leptin signaling, incretin secretion, and lipid metabolism, while PUFAs-including AA-activate gut-brain-liver neural circuits via vagal pathways and G protein-coupled receptors to regulate satiety, insulin secretion, and hepatic glucose production. This chapter also emphasizes the role of hypothalamic factors, particularly BDNF, in integrating nutritional, hormonal, and inflammatory signals.In summary, AA and related PUFAs are critical modulators of inflammation resolution, neuroendocrine control, and metabolic balance, offering a unifying mechanistic framework for the prevention and management of obesity and its associated metabolic disorders.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42834213/
+ER  - 
+
+TY  - JOUR
+ID  - 43143441
+TI  - Sarcopenic obesity and incretin-based therapies: Interpreting lean-mass loss during pharmacological weight loss.
+AU  - Miramontes-González José Pablo
+AU  - Carretero-Gómez Juana
+AU  - Pérez-Martínez Pablo
+JO  - European journal of internal medicine
+PY  - 2026
+DO  - 10.1016/j.ejim.2026.107314
+AB  - Sarcopenic obesity (SO) is defined by the coexistence of excess adiposity with impaired skeletal muscle function and low skeletal muscle mass, and is associated with frailty, disability and adverse outcomes. Incretin-based therapies, including glucagon-like peptide-1 receptor agonists, induce substantial weight loss but raise concern about concomitant fat-free mass loss. This narrative review examines the pathophysiology, consequences and management of SO, distinguishing incretin-associated lean-mass loss from clinically meaningful sarcopenia. These agents predominantly reduce fat mass, but a variable fraction of weight loss is fat-free mass, which is not equivalent to skeletal muscle. Treatment-associated lean-mass loss should not be equated with sarcopenia, but warrants caution in older or frail individuals with limited muscle reserve. In SO, net benefit probably depends on patient selection and concomitant resistance exercise, adequate protein intake and functional monitoring. Most evidence derives from populations not selected for SO and is therefore indirect. Comparative syntheses do not establish whether incretin-associated lean-mass loss exceeds that of other interventions achieving comparable weight loss; the smallest fraction of weight lost as lean mass occurs when exercise accompanies lifestyle intervention. Randomized phase 2 trials show that myostatin-pathway inhibition attenuates lean-mass loss, with preliminary MRI evidence of attenuated skeletal-muscle loss but no demonstrated functional benefit. We classify recommendations by type and directness of evidence and propose an unvalidated, expert-based framework for interpreting body-composition and functional changes. SO-specific trials with standardized strength and performance outcomes are needed. Treatment success in SO should be judged by preservation of function, not by weight loss alone.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43143441/
+ER  - 
+
+TY  - JOUR
+ID  - 43141411
+TI  - Does pubertal stage modify the effect of exercise on insulin resistance? Current evidence and candidate mechanisms.
+AU  - Shuangshuang Yan
+AU  - Wei Wei
+AU  - Shuting Yin
+JO  - Frontiers in endocrinology
+PY  - 2026
+DO  - 10.3389/fendo.2026.2030688
+AB  - Puberty brings a transient decline in insulin sensitivity that peaks in mid-puberty and largely resolves by its completion. In youth with obesity, it is superimposed on lower baseline sensitivity, and in some high-risk groups β-cell compensation falters after mid-puberty. Exercise training lowers fasting insulin and, less consistently, the homeostasis model assessment of insulin resistance in youth, yet trials enroll mostly prepubertal children or pool adolescents across later stages. We examine whether pubertal stage modifies the insulin-sensitizing effect of exercise and which pathways could explain it. In one longitudinal cohort, habitual physical activity was associated with a lower mid-adolescent peak in insulin resistance, a difference lost by late adolescence; shorter cohorts give partial support, and reverse causation is plausible. Acute studies suggest a scale-dependent gradient, exploratory trial analyses offer little support for stage-dependent benefit, and larger absolute responses in mid-puberty may reflect higher baseline values. Girls mature earlier and are more insulin resistant than boys; menarche adds cycle-related variability. Candidate mediators include sex hormone-binding globulin, adiponectin, ectopic fat, skeletal muscle and the growth hormone-insulin-like growth factor 1 axis, whose response to exercise rises with pubertal stage but is blunted by obesity; myokines, hepatokines, and incretins remain hypothesis-generating. We discuss competing views, clinical implications for interpreting insulin resistance, screening and exercise advice, and research gaps, and propose stage-stratified trials with a prespecified interaction scale and reference-standard measures, alongside accelerated-cohort and pooled designs. Treating pubertal stage as an effect modifier could reveal when exercise does most to protect β-cell reserve.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43141411/
+ER  - 
+
+TY  - JOUR
+ID  - 43139977
+TI  - Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes.
+AU  - Verboven Kenneth
+AU  - Jensen Emma
+AU  - Madsen Lærke B
+AU  - Torekov Signe S
+AU  - Machado Felipe V C
+JO  - Current obesity reports
+PY  - 2026
+DO  - 10.1007/s13679-026-00779-4
+AB  - This narrative review critically examines the effects of obesity management medications (OMMs) on body composition and their clinical relevance, distinguishing changes in lean mass from skeletal muscle characteristics and functional outcomes. Particular emphasis is placed on integrating evidence on body composition, muscle strength, physical function, and cardiorespiratory fitness, while critically evaluating direct and indirect evidence supporting structured exercise during and after OMM treatment. Recent advances in pharmacotherapy, particularly entero-pancreatic hormone-based agents and multi-agonist approaches, have substantially improved the efficacy of weight-loss interventions. However, weight reduction induced by these therapies is frequently accompanied by reductions in lean mass, the clinical relevance of which remains uncertain. Importantly, changes in lean mass do not necessarily reflect changes in skeletal muscle size or composition, nor do they necessarily correspond to changes in muscle strength, physical function, or cardiorespiratory fitness. The long-term consequences of treatment discontinuation and weight regain for body composition and functional outcomes also remain unclear. Evidence from non-pharmacological weight-loss interventions supports structured exercise, particularly resistance training, for attenuating lean mass loss. Direct randomised evidence remains limited but indicates that structured exercise can provide complementary benefits during OMM treatment. OMMs represent a major advancement in obesity treatment, enabling clinically meaningful weight loss and improved cardiometabolic outcomes. Changes in lean mass should be interpreted alongside skeletal muscle characteristics, muscle strength, physical function, and cardiorespiratory fitness rather than in isolation. Exercise training remains an important component of comprehensive obesity management, although the optimal exercise prescription during and after OMM treatment has yet to be established. Future research should determine how exercise can best complement pharmacological treatment to optimise body composition, functional outcomes, and long-term weight management.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43139977/
+ER  - 
+
+TY  - JOUR
+ID  - 43119458
+TI  - GLP-1-based therapies in COPD: Benefits, risks, and unanswered questions.
+AU  - Attaway Amy H
+AU  - Hatipoğlu Umur
+AU  - Rotroff Daniel M
+AU  - Wells J Michael
+AU  - Bon Jessica
+AU  - Bowler Russell P
+JO  - Cleveland Clinic journal of medicine
+PY  - 2026
+DO  - 10.3949/ccjm.93a.26026
+AB  - Many patients with chronic obstructive pulmonary disease (COPD) are receiving glucagon-like peptide (GLP) 1 receptor agonists and related compounds to treat concomitant diabetes, obesity, and cardiovascular risk. In theory, these drugs could improve COPD through their weight-loss and anti-inflammatory effects, but they could also cause harm by reducing lean muscle and bone mass. Clinical trials are needed to determine the overall clinical impact of GLP-1 drugs on COPD, with pulmonary, muscle, and bone end points, including direct assessments of muscle strength, physical performance, and exercise capacity.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43119458/
 ER  - 
 
 TY  - JOUR
@@ -111,7 +207,7 @@ ER  -
 
 TY  - JOUR
 ID  - 43068724
-TI  - Clinical Considerations With GLP-1 Therapies for Obesity and Knee Osteoarthritis: A Focus on Musculoskeletal Health and Nutritional Concerns.
+TI  - Clinical considerations with GLP-1 therapies for obesity and knee osteoarthritis: A focus on musculoskeletal health and nutritional concerns.
 AU  - Godziuk K
 AU  - Miller G D
 AU  - Schafer A L
@@ -143,7 +239,7 @@ ER  -
 
 TY  - JOUR
 ID  - 43043123
-TI  - Effects of Anti-Diabetic Drugs on Satellite Cell Function: A Mini Review.
+TI  - Effects of antidiabetic drugs on satellite cell function: a mini review.
 AU  - Skiles Chad M
 AU  - Miranda Edwin R
 AU  - Funai Katsuhiko
@@ -151,7 +247,7 @@ AU  - Drummond Micah J
 JO  - American journal of physiology. Cell physiology
 PY  - 2026
 DO  - 10.1152/ajpcell.90171.2026
-AB  - Metformin, glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs) and sodium glucose cotransport 2 inhibitors (SGLT2i) are the most frequently prescribed medications for the treatment of diabetes. While the efficacy of these anti-diabetic drugs is clear, the underlying mechanisms of how they improve metabolism and produce other seemingly beneficial off-target effects are not clear. Several tissues including skeletal muscle have been implicated in the on-target and off-target actions of these drugs. Satellite cells are muscle stem cells that are important for skeletal muscle adaptation to stimuli such as exercise. In this mini-review, we present the emerging evidence exploring whether Metformin, GLP-1RA, SGLT2i modulate satellite cell function and if this is a relevant therapeutic target.
+AB  - Metformin, glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs) and sodium-glucose cotransport 2 inhibitors (SGLT2i) are the most frequently prescribed medications for the treatment of diabetes. Although the efficacy of these antidiabetic drugs is clear, the underlying mechanisms of how they improve metabolism and produce other seemingly beneficial off-target effects are not clear. Several tissues including skeletal muscle have been implicated in the on-target and off-target actions of these drugs. Satellite cells are muscle stem cells that are important for skeletal muscle adaptation to stimuli such as exercise. In this mini-review, we present the emerging evidence exploring whether metformin, GLP-1RA, SGLT2i modulate satellite cell function and if this is a relevant therapeutic target.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43043123/
 ER  - 
 
@@ -184,18 +280,6 @@ PY  - 2026
 DO  - 10.1186/s12882-026-05304-2
 AB  - Sarcopenia and impaired physical function are clinically relevant complications of chronic kidney disease (CKD). Patients with CKD and type 2 diabetes mellitus (T2DM) are particularly vulnerable to muscle impairment. Semaglutide has established metabolic, cardiovascular and kidney benefits, but its effects on skeletal muscle quantity and function in moderate-to-advanced CKD remain insufficiently characterized. MUSCLE-GLP1-CKD is a multicenter, prospective, real-world observational cohort study conducted in two tertiary nephrology departments in Tenerife, Spain. Adults with CKD stages 3a-4 and T2DM who are clinically eligible for semaglutide will be followed for 12 months. The primary comparison will include new users initiating subcutaneous semaglutide at the index date and eligible comparable patients who do not initiate any GLP-1 receptor agonist at that date. Patients treated with other GLP-1RA will be included in broader secondary or sensitivity analyses. Assessments at baseline, 6 months and 12 months will include multifrequency segmental bioelectrical impedance analysis, handgrip dynamometry, the Short Physical Performance Battery, gait speed, physical-activity and nutritional questionnaires, and routine renal and metabolic data. The primary outcome is the adjusted between-group difference in mean change in appendicular skeletal muscle mass index from baseline to 12 months, reported with a 95% confidence interval. Secondary outcomes include changes in muscle strength, physical performance, phase angle, sarcopenia status, body composition, kidney function, albuminuria and cardiometabolic variables. Kidney outcomes, cardiovascular events and treatment-related adverse events will be exploratory. This study will provide prospective real-world evidence on muscle-health trajectories after semaglutide initiation in CKD and T2DM. A contemporaneous non-initiator comparator, a symmetrical index date and prespecified confounding-control and sensitivity analyses are intended to improve interpretability while acknowledging the limitations of observational treatment comparisons. The study was submitted for registration in the Spanish Registry of Clinical Studies (REec) through the Spanish Agency of Medicines and Medical Devices (AEMPS) GESTO platform on 16 August 2026 (GESTO identifier: 0116-2026-OBS; AEMPS No. 26-00131).
 UR  - https://pubmed.ncbi.nlm.nih.gov/43040254/
-ER  - 
-
-TY  - JOUR
-ID  - 43038853
-TI  - Nutritional and lifestyle strategies in obesity management during incretin-based therapy: a narrative review with practical recommendations.
-AU  - Carlin Cambi Maria Paula
-AU  - Monaco-Ferreira Daniela Vicinansa
-JO  - Nutrition (Burbank, Los Angeles County, Calif.)
-PY  - 2026
-DO  - 10.1016/j.nut.2026.113452
-AB  - The growing use of glucagon-like peptide 1 receptor agonists and dual glucagon-like peptide 1/gastric inhibitory polypeptide receptor agonists in obesity management has highlighted the need for structured nutritional care alongside pharmacotherapy. This narrative review describes the main nutritional pillars in the care of patients receiving incretin-based therapies and proposes a practical framework for nutritional follow-up. PubMed, Embase, and the Cochrane Library were searched from inception to May 2026. We independently selected studies on dietary intake, body composition, lean mass, sarcopenia, micronutrient inadequacies, gastrointestinal symptoms, and nutritional strategies and graded the evidence using the Oxford Centre for Evidence-Based Medicine 2011 levels. Specialized nutritional therapy, ideally delivered by a registered dietitian/nutritionist within a multidisciplinary team, is central to preserving muscle mass, preventing nutritional inadequacies, improving gastrointestinal tolerability, and sustaining weight loss. Adequate protein intake (1.2-1.6 g/kg/d), body composition monitoring, resistance exercise, hydration, and micronutrient surveillance are particularly relevant. We propose the preservation of muscle mass, routine screening for deficiencies, adequate hydration, tailored nutritional therapy, and observation of gastrointestinal symptoms framework; the Incretin Plate Model; and the Metabolic Hourglass Model. These expert-derived tools have not yet been validated. Individualized, systematized nutritional care may maximize the benefits of incretin-based therapies while reducing nutritional and functional risks. Prospective studies are needed to validate the proposed models and to establish standardized monitoring and supplementation protocols.
-UR  - https://pubmed.ncbi.nlm.nih.gov/43038853/
 ER  - 
 
 TY  - JOUR
@@ -448,20 +532,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42913786/
 ER  - 
 
 TY  - JOUR
-ID  - 42897091
-TI  - Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.
-AU  - Zitzmann Michael
-AU  - Bosnyak Zsolt
-AU  - Jones Richard
-AU  - Caliber Monica
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71384
-AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs), dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1RA and triple (GIP)/GLP-1RA/glucagon agonists achieve placebo-subtracted weight loss of 15% to 22%. Their long-term value depends on how well the weight loss is maintained and on the composition of weight loss, not only amount of weight loss. Part of incretin-induced weight loss is lean tissue. It is unknown whether the proportion of lean mass, and especially, muscle mass loss is greater than with other weight-loss interventions, and whether it may cause clinically meaningful harm. Men with obesity commonly have low or low-normal testosterone, which is associated with reduced muscle mass, increased visceral adiposity, impaired insulin sensitivity, and increased cardiovascular risk. We propose, as an exploratory hypothesis, that in men with obesity and low testosterone, combining incretin therapy with testosterone therapy may preserve muscle mass, increase the proportion of weight lost as fat mass, and reduce fat-predominant weight regain after incretin discontinuation. Resistance exercise and adequate protein intake are first-line measures for preserving muscle mass during weight loss. No lifestyle measure reliably prevents the fat-predominant weight regain that follows diet discontinuation, and long-term adherence to lifestyle interventions is poor. We position testosterone therapy as a pharmacological adjunct for weight loss maintenance in men with obesity and low testosterone, to be evaluated in clinical trials. The only direct human data come from a small, non-randomized pilot study and are hypothesis-generating. The clinical consequences of incretin-associated loss of lean mass, and particularly muscle mass, should be investigated in future studies. The hypothesis requires evaluation in randomized controlled trials that properly assess changes in lean mass and muscle mass, along with safety monitoring, before it can inform clinical practice.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42897091/
-ER  - 
-
-TY  - JOUR
 ID  - 42884710
 TI  - Protein Intake and Resistance Training Across Clinical Populations: A PRISMA-Guided Rapid Review of Observational and Randomized Evidence.
 AU  - Dézsi Csilla
@@ -523,19 +593,6 @@ PY  - 2026
 DO  - 10.1007/s11897-026-00780-x
 AB  - This narrative review synthesizes current evidence on lifestyle, pharmacological, surgical, and multimodal interventions targeting muscle strength, body composition, and functional capacity in HFpEF with sarcopenia and/or obesity. Exercise, particularly concurrent endurance and resistance training protocols, improve aerobic capacity, functional performance, symptoms, and quality of life in HFpEF. Protein supplementation may preserve muscle mass, while caloric restriction may enhance aerobic capacity and function butdecreases muscle mass. SGLT2i and GLP-1 medicines may reduce hospitalizations and improve symptoms, with GLP-1 medicines producing greater weight loss and performance benefits. Bariatric surgery may also achieve substantial weight loss and functional improvements, although evidence in HFpEF with obesity is limited. Obesity-related HFpEF may benefit from a combination of resistance exercise and adequate protein intake to preserve muscle during weight loss, while pharmacotherapy can be used to support cardiac function. Future trials should evaluate multimodal interventions to mitigate frailty risk in HFpEF.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42848257/
-ER  - 
-
-TY  - JOUR
-ID  - 42839755
-TI  - Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.
-AU  - Sukurica Esma
-AU  - Sengul Goksemin F
-AU  - Uysal Cinar Fatma
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71422
-AB  - Glucagon-like peptide-1 receptor agonists and newer dual- and triple-incretin receptor agonists have transformed obesity treatment by producing substantial and sustained weight loss. However, reported reductions in lean body mass have raised concerns about potential skeletal muscle loss and sarcopenia, particularly in older adults and individuals with limited muscle reserves. This review examines the cellular and tissue-level mechanisms that may contribute to lean mass changes during GLP-1-based therapy and evaluates strategies for preserving skeletal muscle. Reductions in fat-free or lean body mass should not be interpreted as equivalent to loss of contractile skeletal muscle, as these compartments also include body water, organs, connective tissue, and the fat-free component of adipose tissue. Incretin-based therapies predominantly reduce fat mass, while preclinical studies and limited human evidence suggest possible improvements in skeletal muscle quality through enhanced insulin sensitivity, reduced myosteatosis and inflammation, and favourable mitochondrial adaptations. Nevertheless, the proportion of lean mass reduction attributable to true skeletal muscle loss and its long-term functional significance remain uncertain. Rapid weight loss and inadequate nutrient intake may increase the risk of clinically relevant muscle loss in susceptible populations. Individualized protein intake, progressive resistance exercise, management of gastrointestinal adverse effects, and functional monitoring therefore represent the reasonable strategies for skeletal muscle preservation. Emerging anabolic combination therapies remain investigational and should be evaluated using strength and physical performance outcomes in addition to body composition. Accordingly, this review explores the potential mechanisms underlying skeletal muscle changes during GLP-1-based therapy and discusses strategies to support muscle preservation during therapy-induced weight loss. Ultimately, the success of GLP-1-based therapy should be defined not only by the magnitude of weight loss, but also by the extent of that weight loss and the preservation of skeletal muscle mass and function.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42839755/
 ER  - 
 
 TY  - JOUR

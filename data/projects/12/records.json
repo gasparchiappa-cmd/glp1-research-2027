@@ -40,6 +40,45 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43147789",
+    "title": "Glucagon-like peptide-1 receptor agonists in pediatric healthcare.",
+    "authors": [
+      "Jacob Jessica",
+      "Amin Ghadir",
+      "Singla Madhav",
+      "Monafo Angela M",
+      "Booz George W",
+      "Biondi-Zoccai Giuseppe"
+    ],
+    "journal": "Journal of cardiovascular pharmacology",
+    "year": "2026",
+    "doi": "10.1097/FJC.0000000000001905",
+    "abstract": "Pediatric obesity and youth-onset type 2 diabetes (T2D) are increasingly prevalent chronic diseases linked to high cardiometabolic morbidity and long-term cardiovascular risks. To complement lifestyle changes, glucagon-like peptide-1 receptor agonists (GLP-1RAs)-such as liraglutide and semaglutide-have emerged as powerful tools for pediatric weight and glycemic management. Clinical evidence confirms that these agents drive significant weight loss in adolescents, and liraglutide is effective in children as young as six. Furthermore, GLP-1RAs improve glycemic control in youth with T2D through glucose-dependent insulin and glucagon regulation, delayed gastric emptying, and central appetite modulation. Safe clinical integration requires precise patient selection, gradual dose titration, and behavioral support. Clinicians must screen for strict precautions like medullary thyroid carcinoma, multiple endocrine neoplasia type 2, and pregnancy. Continuous monitoring is essential to track gastrointestinal side effects, gallbladder disease, nutritional adequacy, growth, pubertal development, and psychological well-being. Beyond direct clinical care, significant hurdles remain regarding equitable access, insurance coverage, treatment persistence, and psychosocial factors. While current evidence supports their implementation, critical knowledge gaps persist regarding optimal treatment duration, comparative effectiveness, and the role of emerging incretin-based therapies. The chronic administration of these agents in pediatric obesity and type 2 diabetes mandates rigorous longitudinal surveillance of their effects on reproductive health, next-generation outcomes, and prolonged off-target safety.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147789/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43126814",
+    "title": "GLP-1 Receptor Agonists and Cancer Risk Among Older Americans With Diabetes Mellitus.",
+    "authors": [
+      "Ahmed Shyfuddin",
+      "Kitahara Cari M",
+      "Engels Eric A"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71554",
+    "abstract": "Evaluate the association between glucagon-like peptide-1 receptor agonists (GLP-1RAs) and cancer risk among older Americans with diabetes mellitus. We conducted a case-control study using the United States SEER-Medicare database (2011-2019). Eligible cancer cases (N = 325 640) and controls (N = 989 579) were aged 70+ years with Type 2 diabetes and had 5+ years of Medicare coverage before cancer diagnosis/control selection. Exposure to GLP-1RAs before diagnosis/selection was defined as having 2+ prescription claims separated by 6+ months. Associations with overall cancer and 34 site-specific cancers were evaluated using generalized linear mixed models to estimate odds ratios (ORs), adjusted for sociodemographic factors and medical comorbidities including obesity. GLP-1RA use was observed in 3.3% of cases and 3.0% of controls (overall OR 1.02, 95% CI: 0.99-1.05). Thyroid cancer risk was elevated overall (N = 3232 cases, OR 1.36, 95% CI: 1.14-1.64; p = 0.0009), including for the two most common subtypes-papillary adenocarcinoma (OR 1.33, 95% CI: 1.08-1.64) and follicular adenocarcinoma (1.93, 1.13-3.33)-and for localized stage cancer (1.42, 1.14-1.78) and distant stage cancer (1.78, 1.06-2.99). We observed nominally significant positive associations for melanoma and cancers of the anus, uterus, prostate, bladder and renal pelvis/ureter, and inverse associations for rectal, liver and pancreatic cancers; however, these associations were not significant after multiple comparisons correction. GLP-1-RAs were not associated with elevated overall cancer risk. However, these medications were associated with increased thyroid cancer risk, and the association with distant stage cancer suggests this association is not simply due to overdiagnosis from increased screening.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126814/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43063527",
     "title": "Cancer risk with glucagon-like peptide-1 receptor agonists: An umbrella review of meta-analyses.",
     "authors": [
@@ -62,9 +101,7 @@
     "abstract": "Use of glucagon-like peptide-1 receptor agonists (GLP-1RAs) for diabetes and obesity is increasing, but effects on uncommon or long-latency cancers are uncertain. We synthesised meta-analytic evidence for overall and site-specific cancer risk and assessed methodological quality, overlap, outcome-level certainty, and credibility. We searched PubMed, Embase, and the Cochrane Library from inception to 30 June 2026 for meta-analyses of GLP-1RAs or the dual GIP/GLP-1 receptor agonist tirzepatide and incident cancer. Randomised and observational evidence was considered separately; review-level estimates were not recombined. We assessed methodological confidence with AMSTAR 2, overlap with corrected covered area (CCA), outcome-level certainty with a GRADE-informed algorithm, and association credibility with Ioannidis criteria. We included 38 meta-analyses from 2012 to 2026. The most comprehensive placebo-controlled randomised evidence (48 trials, 94 245 participants, median follow-up 70 weeks) showed no statistically significant association with thyroid cancer (odds ratio [OR] 1·37, 95% CI 0·82-2·31; 1 fewer to 9 more cases per 10 000 treated), pancreatic cancer (0·84, 0·53-1·35), colorectal cancer (1·11, 0·75-1·65), or breast cancer (0·95, 0·60-1·49), and no overall cancer increase (OR 1·05, 0·98-1·13 across 50 trials). Thyroid and agent-specific haematological signals were inconsistent or based on sparse events; between-review discordance for thyroid and colorectal cancer was largely attributable to comparator restriction, choice of estimator, and handling of zero-event trials rather than to differences in cancer ascertainment. Observational syntheses suggested lower hepatocellular carcinoma risk (hazard ratio 0·60, 95% CI 0·41-0·88), but four reviews had very high overlap (CCA 50·0%). Outcome-level certainty was moderate for five outcomes, low for 11, and very low for five; none was high. No association met class I or II credibility criteria. Randomised evidence shows no evidence of a material increase in overall or site-specific cancer risk over currently observed trial durations (median about 70 weeks, maximum about 5 years), and cancer concerns alone do not justify withholding indicated GLP-1RA treatment. Small, rare, long-latency, dose-specific, or agent-specific effects cannot be excluded, and the evidence cannot address exposure beyond approximately five years, well short of the 8-10 years generally required to evaluate cancer incidence. Observational protective associations should not support causal or cancer-prevention claims. None.",
     "publication_types": [
       "Journal Article",
-      "Systematic Review",
-      "Meta-Analysis",
-      "Review"
+      "Systematic Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063527/",
     "screening_status": "não avaliado"

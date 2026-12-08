@@ -1,5 +1,163 @@
 [
   {
+    "pmid": "43038853",
+    "title": "Nutritional and lifestyle strategies in obesity management during incretin-based therapy: a narrative review with practical recommendations.",
+    "authors": [
+      "Carlin Cambi Maria Paula",
+      "Monaco-Ferreira Daniela Vicinansa"
+    ],
+    "journal": "Nutrition (Burbank, Los Angeles County, Calif.)",
+    "year": "2027",
+    "doi": "10.1016/j.nut.2026.113452",
+    "abstract": "The growing use of glucagon-like peptide 1 receptor agonists and dual glucagon-like peptide 1/gastric inhibitory polypeptide receptor agonists in obesity management has highlighted the need for structured nutritional care alongside pharmacotherapy. This narrative review describes the main nutritional pillars in the care of patients receiving incretin-based therapies and proposes a practical framework for nutritional follow-up. PubMed, Embase, and the Cochrane Library were searched from inception to May 2026. We independently selected studies on dietary intake, body composition, lean mass, sarcopenia, micronutrient inadequacies, gastrointestinal symptoms, and nutritional strategies and graded the evidence using the Oxford Centre for Evidence-Based Medicine 2011 levels. Specialized nutritional therapy, ideally delivered by a registered dietitian/nutritionist within a multidisciplinary team, is central to preserving muscle mass, preventing nutritional inadequacies, improving gastrointestinal tolerability, and sustaining weight loss. Adequate protein intake (1.2-1.6 g/kg/d), body composition monitoring, resistance exercise, hydration, and micronutrient surveillance are particularly relevant. We propose the preservation of muscle mass, routine screening for deficiencies, adequate hydration, tailored nutritional therapy, and observation of gastrointestinal symptoms framework; the Incretin Plate Model; and the Metabolic Hourglass Model. These expert-derived tools have not yet been validated. Individualized, systematized nutritional care may maximize the benefits of incretin-based therapies while reducing nutritional and functional risks. Prospective studies are needed to validate the proposed models and to establish standardized monitoring and supplementation protocols.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43038853/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42839755",
+    "title": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
+    "authors": [
+      "Sukurica Esma",
+      "Sengul Goksemin F",
+      "Uysal Cinar Fatma"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2027",
+    "doi": "10.1111/dom.71422",
+    "abstract": "Glucagon-like peptide-1 receptor agonists and newer dual- and triple-incretin receptor agonists have transformed obesity treatment by producing substantial and sustained weight loss. However, reported reductions in lean body mass have raised concerns about potential skeletal muscle loss and sarcopenia, particularly in older adults and individuals with limited muscle reserves. This review examines the cellular and tissue-level mechanisms that may contribute to lean mass changes during GLP-1-based therapy and evaluates strategies for preserving skeletal muscle. Reductions in fat-free or lean body mass should not be interpreted as equivalent to loss of contractile skeletal muscle, as these compartments also include body water, organs, connective tissue, and the fat-free component of adipose tissue. Incretin-based therapies predominantly reduce fat mass, while preclinical studies and limited human evidence suggest possible improvements in skeletal muscle quality through enhanced insulin sensitivity, reduced myosteatosis and inflammation, and favourable mitochondrial adaptations. Nevertheless, the proportion of lean mass reduction attributable to true skeletal muscle loss and its long-term functional significance remain uncertain. Rapid weight loss and inadequate nutrient intake may increase the risk of clinically relevant muscle loss in susceptible populations. Individualized protein intake, progressive resistance exercise, management of gastrointestinal adverse effects, and functional monitoring therefore represent the reasonable strategies for skeletal muscle preservation. Emerging anabolic combination therapies remain investigational and should be evaluated using strength and physical performance outcomes in addition to body composition. Accordingly, this review explores the potential mechanisms underlying skeletal muscle changes during GLP-1-based therapy and discusses strategies to support muscle preservation during therapy-induced weight loss. Ultimately, the success of GLP-1-based therapy should be defined not only by the magnitude of weight loss, but also by the extent of that weight loss and the preservation of skeletal muscle mass and function.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42839755/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43143441",
+    "title": "Sarcopenic obesity and incretin-based therapies: Interpreting lean-mass loss during pharmacological weight loss.",
+    "authors": [
+      "Miramontes-González José Pablo",
+      "Carretero-Gómez Juana",
+      "Pérez-Martínez Pablo"
+    ],
+    "journal": "European journal of internal medicine",
+    "year": "2026",
+    "doi": "10.1016/j.ejim.2026.107314",
+    "abstract": "Sarcopenic obesity (SO) is defined by the coexistence of excess adiposity with impaired skeletal muscle function and low skeletal muscle mass, and is associated with frailty, disability and adverse outcomes. Incretin-based therapies, including glucagon-like peptide-1 receptor agonists, induce substantial weight loss but raise concern about concomitant fat-free mass loss. This narrative review examines the pathophysiology, consequences and management of SO, distinguishing incretin-associated lean-mass loss from clinically meaningful sarcopenia. These agents predominantly reduce fat mass, but a variable fraction of weight loss is fat-free mass, which is not equivalent to skeletal muscle. Treatment-associated lean-mass loss should not be equated with sarcopenia, but warrants caution in older or frail individuals with limited muscle reserve. In SO, net benefit probably depends on patient selection and concomitant resistance exercise, adequate protein intake and functional monitoring. Most evidence derives from populations not selected for SO and is therefore indirect. Comparative syntheses do not establish whether incretin-associated lean-mass loss exceeds that of other interventions achieving comparable weight loss; the smallest fraction of weight lost as lean mass occurs when exercise accompanies lifestyle intervention. Randomized phase 2 trials show that myostatin-pathway inhibition attenuates lean-mass loss, with preliminary MRI evidence of attenuated skeletal-muscle loss but no demonstrated functional benefit. We classify recommendations by type and directness of evidence and propose an unvalidated, expert-based framework for interpreting body-composition and functional changes. SO-specific trials with standardized strength and performance outcomes are needed. Treatment success in SO should be judged by preservation of function, not by weight loss alone.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143441/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43140731",
+    "title": "Musculoskeletal health in people living with obesity and the effects of glucagon-like peptide-1 receptor agonists on bone, muscle, and joints: a narrative review.",
+    "authors": [
+      "Paccou Julien",
+      "Rolvien Tim",
+      "Hauser Barbara",
+      "Sølling Anne Sophie",
+      "Anastasilakis Athanasios D",
+      "Lems Willem"
+    ],
+    "journal": "Therapeutic advances in musculoskeletal disease",
+    "year": "2026",
+    "doi": "10.1177/1759720X261460301",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have transformed obesity management through substantial weight loss and cardiometabolic benefits. However, their effects on musculoskeletal health, including bone, muscle, and joint outcomes, remain incompletely understood. This narrative review critically summarizes current evidence regarding the impact of GLP-1RAs and related incretin-based therapies on bone metabolism and fracture risk, muscle mass and function, osteoarthritis (OA), and inflammatory rheumatic diseases (IRDs) in people living with obesity (PwO). We reviewed preclinical, observational, and interventional studies, including randomized controlled trials evaluating musculoskeletal outcomes associated with GLP-1RA exposure. Obesity is associated with complex alterations in the musculoskeletal system, including increased bone mineral density (BMD) despite impaired bone quality, sarcopenia, OA progression, and greater incidence and severity of IRDs. Preclinical studies suggest potentially favorable effects of GLP-1RAs on bone metabolism and cartilage homeostasis. In humans, however, available evidence indicates largely neutral or modest adverse effects on bone turnover and BMD, mainly related to weight loss-associated skeletal unloading. In knee OA, GLP-1RAs appear to improve pain and physical function. These agents are also associated with reductions in lean mass, although the functional implications of these changes remain uncertain, particularly in individuals with sarcopenic obesity. Data regarding IRDs are limited, but findings from the PsA-TOGETHER trial showed that combined tirzepatide and ixekizumab therapy induced clinically meaningful weight loss accompanied by improvements in psoriatic arthritis disease activity, supporting a potential relationship between weight reduction and inflammatory disease control. Overall, incretin-based therapies may provide beneficial effects on selected musculoskeletal outcomes in PwO, particularly OA symptoms and inflammatory burden. Nevertheless, the long-term consequences of GLP-1RAs on bone metabolism, muscle mass, and physical performance remain uncertain. Dedicated mechanistic studies and adequately powered clinical trials are needed to better define their musculoskeletal safety profile and to develop strategies aimed at preserving bone mass, lean mass, and functional capacity, especially in older adults.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140731/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43134837",
+    "title": "The GLP-1 revolution in spine care: metabolic opportunity, surgical uncertainty, and the obligation to preserve muscle.",
+    "authors": [
+      "Mobbs Ralph J",
+      "Lui Edwin H Y"
+    ],
+    "journal": "Journal of spine surgery (Hong Kong)",
+    "year": "2026",
+    "doi": "10.21037/jss-2026-0227",
+    "abstract": "",
+    "publication_types": [
+      "Editorial"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134837/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43119458",
+    "title": "GLP-1-based therapies in COPD: Benefits, risks, and unanswered questions.",
+    "authors": [
+      "Attaway Amy H",
+      "Hatipoğlu Umur",
+      "Rotroff Daniel M",
+      "Wells J Michael",
+      "Bon Jessica",
+      "Bowler Russell P"
+    ],
+    "journal": "Cleveland Clinic journal of medicine",
+    "year": "2026",
+    "doi": "10.3949/ccjm.93a.26026",
+    "abstract": "Many patients with chronic obstructive pulmonary disease (COPD) are receiving glucagon-like peptide (GLP) 1 receptor agonists and related compounds to treat concomitant diabetes, obesity, and cardiovascular risk. In theory, these drugs could improve COPD through their weight-loss and anti-inflammatory effects, but they could also cause harm by reducing lean muscle and bone mass. Clinical trials are needed to determine the overall clinical impact of GLP-1 drugs on COPD, with pulmonary, muscle, and bone end points, including direct assessments of muscle strength, physical performance, and exercise capacity.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119458/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43116094",
+    "title": "Recent advances in incretin signaling and naturally derived modulators for osteoporosis and osteoarthritis: from metabolic regulation to skeletal protection.",
+    "authors": [
+      "Wang Xiaxia",
+      "Liang Yonglin",
+      "Li Jingyu",
+      "An Dong",
+      "Bai Min",
+      "Zhu Xiangdong"
+    ],
+    "journal": "Frontiers in cell and developmental biology",
+    "year": "2026",
+    "doi": "10.3389/fcell.2026.1974492",
+    "abstract": "The incretin system, primarily composed of glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP), is traditionally recognized for coupling nutrient intake with pancreatic hormone secretion and metabolic regulation. However, accumulating evidence indicates that incretin signaling also contributes to musculoskeletal homeostasis by influencing osteoblast and osteoclast activity, bone marrow microenvironment, synovial inflammation, chondrocyte function, pain responses, and extracellular matrix metabolism. These findings have highlighted the potential involvement of incretin pathways in osteoporosis (OP) and osteoarthritis (OA), although the underlying mechanisms remain incompletely understood. The clinical application of GLP-1 receptor agonists (GLP-1RAs) and emerging dual- and multi-receptor agonists has further stimulated interest in their skeletal and joint effects. While these therapies provide substantial metabolic benefits, concerns regarding gastrointestinal intolerance, reduced nutrient intake, weight loss-associated loss of lean mass, and potential musculoskeletal consequences warrant further evaluation, particularly in populations at risk of osteoporosis, sarcopenia, and functional decline. This has prompted increasing attention toward strategies that enhance endogenous incretin activity rather than relying solely on sustained receptor activation. Natural-derived modulators, including traditional Chinese medicine formulas, plant-derived compounds, dietary components, and polyphenols, represent potential regulators of endogenous incretin responses. Experimental studies indicate that they may influence incretin activity through regulation of the gut microbiota and its metabolites, bile acid signaling, intestinal nutrient-sensing pathways, endogenous GLP-1 release, dipeptidyl peptidase-4 (DPP-4) activity, and downstream signaling associated with incretin receptors. This review examines the current evidence linking GLP-1/GLP-1R and GIP/GIPR signaling with OP and OA, and discusses the benefits and limitations of pharmacological incretin-based therapies from a musculoskeletal perspective. Particular attention is given to natural-derived modulators and to the extent to which their reported metabolic, skeletal, and joint effects can be attributed to incretin-related mechanisms. Finally, we identify major gaps in causal evidence, safety evaluation, and clinical translation that should be addressed before incretin-modulating strategies can be more broadly considered in the prevention or management of OP and OA.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116094/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43115620",
+    "title": "Incretin-based therapies in older adults: current evidence and clinical considerations.",
+    "authors": [
+      "Koceva Andrijana",
+      "Janež Andrej",
+      "Jensterle Mojca"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "year": "2026",
+    "doi": "10.3389/fphar.2026.2001039",
+    "abstract": "Incretin-based therapies have transformed obesity treatment, but evidence in older adults remains limited. Available analyses indicate that weight-loss efficacy is broadly preserved after the age of 65, and no consistent age-specific safety signal has emerged. However, adults aged ≥ 75 years, particularly those with frailty, sarcopenia, malnutrition, or functional impairment, remain underrepresented. Gastrointestinal adverse events may have greater clinical consequences in older adults as reduced intake, dehydration, and medication interactions may compromise physiological reserve. Weight loss also induces loss of lean tissue, although current data do not establish that this routinely translates into sarcopenia or functional decline. Clinical care should focus on net benefit rather than weight reduction alone, incorporating nutritional status, muscle strength, physical function, multimorbidity and polypharmacy. Prospective studies enriched for the oldest and frailest adults are needed to define optimal treatment intensity, monitoring, and functional outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115620/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43109688",
     "title": "Muscle Health in the Era of Incretin-Based Weight Loss: Implications for Patients with Cardiovascular-Kidney-Metabolic Syndrome.",
     "authors": [
@@ -236,24 +394,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43040254/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43038853",
-    "title": "Nutritional and lifestyle strategies in obesity management during incretin-based therapy: a narrative review with practical recommendations.",
-    "authors": [
-      "Carlin Cambi Maria Paula",
-      "Monaco-Ferreira Daniela Vicinansa"
-    ],
-    "journal": "Nutrition (Burbank, Los Angeles County, Calif.)",
-    "year": "2026",
-    "doi": "10.1016/j.nut.2026.113452",
-    "abstract": "The growing use of glucagon-like peptide 1 receptor agonists and dual glucagon-like peptide 1/gastric inhibitory polypeptide receptor agonists in obesity management has highlighted the need for structured nutritional care alongside pharmacotherapy. This narrative review describes the main nutritional pillars in the care of patients receiving incretin-based therapies and proposes a practical framework for nutritional follow-up. PubMed, Embase, and the Cochrane Library were searched from inception to May 2026. We independently selected studies on dietary intake, body composition, lean mass, sarcopenia, micronutrient inadequacies, gastrointestinal symptoms, and nutritional strategies and graded the evidence using the Oxford Centre for Evidence-Based Medicine 2011 levels. Specialized nutritional therapy, ideally delivered by a registered dietitian/nutritionist within a multidisciplinary team, is central to preserving muscle mass, preventing nutritional inadequacies, improving gastrointestinal tolerability, and sustaining weight loss. Adequate protein intake (1.2-1.6 g/kg/d), body composition monitoring, resistance exercise, hydration, and micronutrient surveillance are particularly relevant. We propose the preservation of muscle mass, routine screening for deficiencies, adequate hydration, tailored nutritional therapy, and observation of gastrointestinal symptoms framework; the Incretin Plate Model; and the Metabolic Hourglass Model. These expert-derived tools have not yet been validated. Individualized, systematized nutritional care may maximize the benefits of incretin-based therapies while reducing nutritional and functional risks. Prospective studies are needed to validate the proposed models and to establish standardized monitoring and supplementation protocols.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43038853/",
     "screening_status": "não avaliado"
   },
   {
@@ -879,25 +1019,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "42839755",
-    "title": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
-    "authors": [
-      "Sukurica Esma",
-      "Sengul Goksemin F",
-      "Uysal Cinar Fatma"
-    ],
-    "journal": "Diabetes, obesity & metabolism",
-    "year": "2026",
-    "doi": "10.1111/dom.71422",
-    "abstract": "Glucagon-like peptide-1 receptor agonists and newer dual- and triple-incretin receptor agonists have transformed obesity treatment by producing substantial and sustained weight loss. However, reported reductions in lean body mass have raised concerns about potential skeletal muscle loss and sarcopenia, particularly in older adults and individuals with limited muscle reserves. This review examines the cellular and tissue-level mechanisms that may contribute to lean mass changes during GLP-1-based therapy and evaluates strategies for preserving skeletal muscle. Reductions in fat-free or lean body mass should not be interpreted as equivalent to loss of contractile skeletal muscle, as these compartments also include body water, organs, connective tissue, and the fat-free component of adipose tissue. Incretin-based therapies predominantly reduce fat mass, while preclinical studies and limited human evidence suggest possible improvements in skeletal muscle quality through enhanced insulin sensitivity, reduced myosteatosis and inflammation, and favourable mitochondrial adaptations. Nevertheless, the proportion of lean mass reduction attributable to true skeletal muscle loss and its long-term functional significance remain uncertain. Rapid weight loss and inadequate nutrient intake may increase the risk of clinically relevant muscle loss in susceptible populations. Individualized protein intake, progressive resistance exercise, management of gastrointestinal adverse effects, and functional monitoring therefore represent the reasonable strategies for skeletal muscle preservation. Emerging anabolic combination therapies remain investigational and should be evaluated using strength and physical performance outcomes in addition to body composition. Accordingly, this review explores the potential mechanisms underlying skeletal muscle changes during GLP-1-based therapy and discusses strategies to support muscle preservation during therapy-induced weight loss. Ultimately, the success of GLP-1-based therapy should be defined not only by the magnitude of weight loss, but also by the extent of that weight loss and the preservation of skeletal muscle mass and function.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42839755/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "42827061",
     "title": "Are we at risk of increasing sarcopenia? Implications for osteoarthritis and osteoporosis.",
     "authors": [
@@ -993,7 +1114,8 @@
     "doi": "10.1007/s12325-026-03804-z",
     "abstract": "The introduction of highly effective incretin-based therapies has transformed obesity management by achieving weight loss previously attainable mainly with bariatric surgery. However, the accompanying reduction in lean body mass has raised concerns regarding treatment-induced sarcopenia, particularly among older adults and other vulnerable populations. In this perspective, we argue that interpreting lean mass loss in isolation may be misleading. Current evidence indicates that approximately one-quarter to one-third of total weight loss consists of lean mass, a proportion comparable to that observed with other effective weight-loss interventions and consistent with physiological body composition remodeling rather than pathological muscle loss. Importantly, incretin therapies preferentially reduce fat mass, improve the lean-to-fat mass ratio, and are associated with improvements in physical function, mobility, and health-related quality of life. These observations challenge the assumption that reductions in lean body mass necessarily translate into clinically meaningful sarcopenia. Nevertheless, skeletal muscle health deserves particular attention in older adults and individuals with pre-existing sarcopenia, frailty, chronic kidney or cardiovascular disease, chronic inflammatory conditions, or poor nutritional status. In these populations, routine assessment of muscle strength and physical performance, together with adequate protein intake and structured resistance exercise, should complement pharmacological obesity treatment. Future research should prioritize muscle quality and function rather than lean mass alone to better define the clinical significance of body composition changes during incretin therapy.",
     "publication_types": [
-      "Editorial"
+      "Editorial",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42804080/",
     "screening_status": "não avaliado"

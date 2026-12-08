@@ -66,11 +66,29 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43137459",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "authors": [
+      "Mohammad Ahmad",
+      "Richard Jennifer",
+      "Galea Liisa"
+    ],
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "year": "2026",
+    "doi": "10.1002/alz71965_002650",
+    "abstract": "APOEε4-positive females have heightened Alzheimer's disease (AD) vulnerability that converges with modifiable metabolic risk factors such as obesity and type 2 diabetes. Glucagon-like peptide-1 (GLP-1) agonists improve glycemic control, reduce body weight, and are emerging as candidate treatments for AD, while estradiol-based hormone therapies can mitigate cognitive decline but carry risk with chronic use. To harness the benefits of both pathways while limiting estrogenic side effects, a dual-hormone conjugate linking GLP-1 to estradiol (GE2) was developed, yielding superior metabolic benefits compared with GLP-1 alone. Middle-aged male and female mice carrying 5 AD-risk genes (5xFAD) and non-risk APOEε genotypes (APOEε3 and APOEε4) received GE2 or saline injections daily for four weeks. After completing the treatment protocol, cognition, metabolic parameters, and amyloid pathology were assessed. Methods were streamlined to focus on treatment effects on memory performance, amyloid beta 42/40 ratios, and sex-specific peripheral and central outcomes relevant to AD risk. This design targeted clinically meaningful endpoints that align with ongoing GLP-1 and hormone-based intervention strategies. GE2 enhanced memory in both sexes, with particularly robust benefits in APOEε4-risk mice. GE2 also improved body weight and glycemic control. GE2 also lowered the amyloid beta 42/40 ratio, a primary AD biomarker, and engaged distinct sex-specific pathways to confer coordinated protection to brain and peripheral metabolic systems. These convergent effects suggest that linking estradiol to GLP-1 can amplify neuroprotection while preserving and extending GLP-1's metabolic advantages. GE2 represents a dual-hormone strategy that unites metabolic control with AD-relevant neuropathology, yielding simultaneous improvements in cognition, amyloid profiles, and systemic metabolism. By targeting modifiable drivers of AD vulnerability, especially in females and APOEε4 carriers, GE2 advances a more personalized and prevention-focused therapeutic direction for AD.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137459/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43110337",
     "title": "The epigenetic architecture of obesity-related hypertension: Adipose-vascular crosstalk, sympathetic memory, and precision therapeutics.",
     "authors": [
       "Ferder León",
-      "Menéndez Sebastián García",
+      "García Menéndez Sebastián",
       "Manucha Walter"
     ],
     "journal": "Life sciences",
@@ -1064,7 +1082,7 @@
     "abstract": "GLP-1 receptor agonists (GLP-1RAs) show promise for Parkinson's disease (PD), but their comprehensive efficacy and safety profiles remain unclear. We conducted a meta-analysis of 8 randomized trials (n = 850 PD patients) evaluating GLP-1RAs (Exenatide, Lixisenatide, Liraglutide, NLY01) versus placebo over treatment periods of 36-52 weeks and follow-up durations of 8-12 weeks (except one study with a 12-month follow-up). Outcomes included motor/non-motor symptoms assessed by validated scales and adverse events. GLP-1RAs significantly improved motor function post-treatment (SMD = -0.21, 95% CI -0.35 to -0.07, p = 0.003; I 2 = 70.2%) and at follow-up (SMD = -0.32, 95% CI -0.55 to -0.08, p = 0.009; I 2 = 48.5%). Exploratory analyses suggested an association between GLP-1RA treatment and improved mood outcomes post-treatment (SMD = -0.36, 95% CI -0.58 to -0.14, p = 0.001; I 2 = 54.0%) and sustained at follow-up (SMD = -0.27, 95% CI -0.48 to -0.06, p = 0.013; I 2 = 0.0%). Cognitive function improved during follow-up (SMD = -0.34, 95% CI -0.50 to -0.18, p < 0.001; I 2 = 1.1%). Weight loss (OR = 3.87, 95% CI 1.88 to 7.94, p < 0.001; I 2 = 47.7%) and gastrointestinal disorders (OR = 2.85, 95% CI 2.29 to 3.54, p < 0.001; I 2 = 32.4%) were more frequent with GLP-1RAs, but PD symptom exacerbation was reduced (OR = 0.60, 95% CI 0.38 to 0.94, p = 0.025; I 2 = 0.0%). GLP-1RAs provide multidimensional benefits in PD, extending beyond motor control to mood and cognition. These findings support their therapeutic repurposing, with side effects being manageable. https://www.crd.york.ac.uk/PROSPERO/view/CRD420251170531, CRD420251170531.",
     "publication_types": [
       "Journal Article",
-      "Systematic Review"
+      "Meta-Analysis"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42490867/",
     "screening_status": "não avaliado"

@@ -28,6 +28,130 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/43065563/
 ER  - 
 
 TY  - JOUR
+ID  - 43008461
+TI  - Alcohol consumption, lifestyle behaviors, and emotional well-being during GLP-1 receptor agonist therapy: a post hoc analysis of the several study.
+AU  - Seijas-Amigo José
+AU  - Salgado-Barreira Ángel
+AU  - Castelo-Dominguez Rosana
+AU  - Pérez-Álvarez María Teresa
+AU  - Ponce-Piñón Belén
+AU  - Fernández-Silva Marlén
+AU  - Rodríguez-Barreiro Marta
+AU  - Pereira-Pía Mercedes
+AU  - Iglesias-Moreno Jose Manuel
+AU  - Gago-García Mar
+AU  - Montáns-García Raquel
+AU  - Fernandez-Perez Agustina
+AU  - Fraga-Gayoso Dolores
+AU  - Fernandez-Montenegro Montse
+AU  - Riveiro-Barciela Beatriz
+AU  - Rilla-Villar Natalia
+AU  - Cardeso-Paredes Begoña
+AU  - Ribeiro-Ferreiro Marta
+AU  - Rodriguez-Penas Diego
+AU  - Cordero Alberto
+AU  - Rodríguez-Mañero Moisés
+AU  - González-Juanatey José R
+JO  - Addictive behaviors
+PY  - 2027
+DO  - 10.1016/j.addbeh.2026.108905
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have been associated with alcohol-related and other behavioral outcomes, although much of the observational evidence derives from retrospective studies. We prospectively evaluated longitudinal changes in self-reported alcohol-consumption categories, lifestyle behaviors, and emotional well-being during GLP-1 RA therapy in routine clinical practice. This post hoc analysis of the prospective multicenter SEVERAL study included adults with obesity and type 2 diabetes receiving GLP-1 RAs over 44 weeks. Alcohol consumption categories, dietary adherence, and physical activity were assessed at baseline and weeks 4, 12, and 44. Emotional well-being was evaluated using the EuroQol 5-Dimension questionnaire (EQ-5D) and the 12-Item Short Form Health Survey (SF-12). Paired comparisons were performed using Wilcoxon signed-rank and McNemar tests. A total of 135 participants were included. At baseline, 87.7% of participants with available alcohol data (114/130) were already in the lowest alcohol-consumption category (0-1 standard drink units/day; 1 unit = 10 g of pure alcohol). This proportion increased to 96.2% at week 44, while the proportion reporting more than 2 units/day decreased from 5.4% to 0%, indicating a statistically significant shift toward lower categories (p = 0.003). Dietary adherence increased from 47.7% to 63.2% (p = 0.001). No significant long-term change was observed in physical activity (p = 0.392). Neither the SF-12 Mental Component Summary (MCS) score (p = 0.114) nor the EQ-5D anxiety/depression dimension (p = 0.055) changed significantly. Exploratory item-level analyses showed an increase in the proportion reporting feeling calm and peaceful all or most of the time (51.9% to 69.2%; p = 0.002).. During 44 weeks of GLP-1 RA therapy, a shift toward lower self-reported alcohol-consumption categories and improved dietary adherence were observed. Changes in selected emotional well-being items were exploratory and were not accompanied by significant improvements in global mental health measures. These observational findings warrant confirmation in studies designed to assess alcohol-related behaviors and their potential underlying mechanisms.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43008461/
+ER  - 
+
+TY  - JOUR
+ID  - 42957437
+TI  - Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.
+AU  - Winter Eitan
+AU  - Wolff Sagy Yael
+AU  - Reges Orna
+AU  - Feldhamer Ilan
+AU  - Abu Ahmad Wiessam
+AU  - Arbel Ronen
+AU  - Dicker Dror
+AU  - Lavie Gil
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71488
+AB  - To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42957437/
+ER  - 
+
+TY  - JOUR
+ID  - 42935221
+TI  - Efficacy and Safety of CagriSema in Type 2 Diabetes: A Dose- and Comparator-Specific Systematic Review and Bayesian Meta-Analysis.
+AU  - Kow Chia Siang
+AU  - Zaihan Abdullah Faiz
+AU  - Ramachandram Dinesh Sangarran
+AU  - Thiruchelvam Kaeshaelya
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71485
+AB  - CagriSema combines cagrilintide with semaglutide and may improve glycaemic control and body weight in Type 2 diabetes. We evaluated its dose- and comparator-specific efficacy and safety. PubMed, Embase, CENTRAL and ClinicalTrials.gov were searched through 30 June 2026 for randomized controlled trials. Analyses were stratified by CagriSema dose and comparator. For HbA1c and body weight, efficacy/trial-product estimands were aligned where sufficiently reported, with treatment-policy estimates examined in sensitivity analyses. Bayesian random-effects models generated posterior medians and 95% credible intervals (CrIs). Six trials representing 4554 potentially eligible participants with Type 2 diabetes were included. Compared with placebo, CagriSema 2.4 mg produced between-group differences of -1.87 percentage points in HbA1c (95% CrI, -2.08 to -1.62) and -12.69 percentage points in percentage body-weight change (95% CrI, -13.78 to -11.61). Versus semaglutide 2.4 mg, the additional HbA1c reduction was modest and uncertain (-0.21 percentage points; 95% CrI, -0.62 to 0.11), whereas additional body-weight reduction remained probable (-5.84 percentage points; 95% CrI, -10.08 to -2.15). Gastrointestinal adverse events and adverse-event-related discontinuation were increased versus placebo (RR, 2.27 [95% CrI, 1.81 - 3.00] and 3.16 [1.50 to 6.87], respectively), while estimates versus semaglutide were less precise. CagriSema provides substantial glycaemic and body-weight benefits versus placebo. Its incremental advantage over dose-matched semaglutide is more evident for body-weight reduction, while comparative gastrointestinal tolerability and discontinuation risk remain uncertain.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42935221/
+ER  - 
+
+TY  - JOUR
+ID  - 42897121
+TI  - Real-World Semaglutide Initiation Behaviours in the United States: Impact on Early Treatment Discontinuation and on 1-Year Persistence.
+AU  - Belalcazar L Maria
+AU  - Gao Daoqi
+AU  - Modi Saman
+AU  - Meer Aima
+AU  - Kuo Yong-Fang
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71448
+AB  - Little is known about how glucagon-like peptide-1 receptor agonists (GLP-1RA) are initiated in real-world settings and whether prescribing behaviours in routine care contribute to the high discontinuation rates seen in practice. We examined prescribing behaviours for injectable semaglutide at treatment initiation and evaluated their impact on early medication discontinuation and on 1-year persistence among US adults. Using MarketScan data (2018-2021), this retrospective cohort study identified US adults with diabetes and/or obesity on no prior incretin therapy starting injectable semaglutide. Initiating dose was categorized as low or high (≤ 0.5 and ≥ 1.0 mg/week, respectively); treatment status was followed for 12 months. Medication persistence was estimated using Kaplan-Meier analysis. Piecewise Cox proportional hazards regression assessed early discontinuation risk, logistic regression assessed the odds of high-dose initiation. Among this cohort of 48 658 adults, 14.5% were started on semaglutide using high doses. The off-label high-dose regimen was associated with decreased 1-year persistence (p = 0.01), and a 25% increase in early discontinuation risk (HR: 1.25, 95% CI: 1.17-1.34, p < 0.001) independently of age, obesity status, co-morbidity measures and cost. Odds of high-dose initiation were increased in the West and South (p < 0.001), for endocrinologists (p = 0.02), for patients who were male (p < 0.001), younger (p = 0.02), with obesity versus overweight (p = 0.002), and for treatment initiation in 2018 compared with 2019-2021 (p < 0.001). Initiation of injectable semaglutide therapy using high doses is common in real-world settings. High-dose initiation represents a modifiable risk factor for early medication discontinuation and decreased 1-year persistence.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42897121/
+ER  - 
+
+TY  - JOUR
+ID  - 42897104
+TI  - Beyond Drugs or Surgery: Precision and Equity in Obesity Care.
+AU  - Varghese Ron T
+AU  - Petridis Samuele F
+AU  - Kapoor Nitin
+AU  - Varghese Cherian
+AU  - Bernal-Mizrachi Ernesto
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71450
+AB  - GLP‐1 receptor agonists and metabolic bariatric surgery are complementary tools in chronic obesity care, not simple substitutes. Trial efficacy, real‐world effectiveness, durability, affordability, indirect costs and implementation capacity need separate assessment. Surgery can produce durable weight loss and cardiometabolic benefit in selected patients, but requires operative capacity, multidisciplinary preparation, recovery time and lifelong nutritional and metabolic follow‐up. Incretin‐based pharmacotherapy has transformed obesity treatment, but real‐world persistence, price, supply and clinical support remain central determinants of value. Effective obesity pharmacotherapy usually requires long‐term continuation to sustain clinical benefit; inadequate response or treatment discontinuation should prompt an individualised transition plan rather than passive observation. Policy should be tailored to local disease burden, primary‐care capacity, surgical services, medicines access, financing and equity constraints.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42897104/
+ER  - 
+
+TY  - JOUR
+ID  - 42897091
+TI  - Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.
+AU  - Zitzmann Michael
+AU  - Bosnyak Zsolt
+AU  - Jones Richard
+AU  - Caliber Monica
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71384
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs), dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1RA and triple (GIP)/GLP-1RA/glucagon agonists achieve placebo-subtracted weight loss of 15% to 22%. Their long-term value depends on how well the weight loss is maintained and on the composition of weight loss, not only amount of weight loss. Part of incretin-induced weight loss is lean tissue. It is unknown whether the proportion of lean mass, and especially, muscle mass loss is greater than with other weight-loss interventions, and whether it may cause clinically meaningful harm. Men with obesity commonly have low or low-normal testosterone, which is associated with reduced muscle mass, increased visceral adiposity, impaired insulin sensitivity, and increased cardiovascular risk. We propose, as an exploratory hypothesis, that in men with obesity and low testosterone, combining incretin therapy with testosterone therapy may preserve muscle mass, increase the proportion of weight lost as fat mass, and reduce fat-predominant weight regain after incretin discontinuation. Resistance exercise and adequate protein intake are first-line measures for preserving muscle mass during weight loss. No lifestyle measure reliably prevents the fat-predominant weight regain that follows diet discontinuation, and long-term adherence to lifestyle interventions is poor. We position testosterone therapy as a pharmacological adjunct for weight loss maintenance in men with obesity and low testosterone, to be evaluated in clinical trials. The only direct human data come from a small, non-randomized pilot study and are hypothesis-generating. The clinical consequences of incretin-associated loss of lean mass, and particularly muscle mass, should be investigated in future studies. The hypothesis requires evaluation in randomized controlled trials that properly assess changes in lean mass and muscle mass, along with safety monitoring, before it can inform clinical practice.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42897091/
+ER  - 
+
+TY  - JOUR
+ID  - 42850058
+TI  - GLP-1 Receptor Agonist Therapy for Glucocorticoid-Induced Dysglycaemia: A Systematic Review.
+AU  - Jędrasek Aleksandra
+AU  - Ulicka Wiktoria
+AU  - Lisowska Karolina
+AU  - Fabiańska Anna
+AU  - Małyszko Jolanta
+AU  - Czupryniak Leszek
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71418
+AB  - Glucocorticoids (GCs) commonly induce glycaemic disturbance, from transient steroid-induced hyperglycaemia to steroid-induced diabetes and contribute to post-transplant diabetes mellitus (PTDM). Insulin remains the standard treatment for GC-induced glycaemic dysregulation. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have a mechanistic rationale here, but their efficacy and safety in GC-induced dysglycaemia have not been systematically appraised. A systematic review was conducted in accordance with PRISMA 2020 guidelines (registration number: CRD420251183082). Embase, PubMed/MEDLINE and the Cochrane Library were searched up to May 2026. A structured narrative synthesis was the primary method. Thirteen studies were included, predominantly retrospective cohort studies; 10 enrolled solid organ transplant recipients with PTDM or pre-existing type 2 diabetes. GLP-1 RA therapy, either as monotherapy or as an adjunct to insulin, was associated with reductions in HbA1c and body weight, and a low rate of hypoglycaemia in the majority of included studies. GLP-1 RAs led to insulin dose reduction or discontinuation, reducing injection frequency and treatment burden. Five studies contributed to at least one pooled estimate, and no outcome was informed by more than three studies; given substantial heterogeneity and very low GRADE certainty, these estimates are exploratory and are presented in Supplementary Material 2. Individual studies reported reductions in HbA1c, body weight and insulin dose, with a low rate of hypoglycaemia episodes. However, available data specific to GC-induced dysglycaemia remain insufficient. Prospective controlled trials with explicit characterisation of GC exposure are required.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42850058/
+ER  - 
+
+TY  - JOUR
 ID  - 42674194
 TI  - Engineering 3'-UTR hairpin structures to modulate mRNA stability and recombinant protein production in Escherichia coli.
 AU  - Khasanshina Zukhra
@@ -40,6 +164,198 @@ PY  - 2027
 DO  - 10.1016/j.pep.2026.106993
 AB  - Engineering mRNA stability is a promising yet underexplored approach for improving recombinant protein production in bacterial systems. In this study, we evaluated the effect of synthetic 3'-UTR hairpin structures on mRNA stability and protein yield in Escherichia coli using two SUMO-fusion expression systems. Hairpin elements with defined structural features were introduced downstream of the coding sequence. In all constructs, 3'-UTR hairpins increased mRNA half-life, with stabilization ranging from approximately 2-fold to 3-fold (n = 3 biological replicates). In the SUMO-SARS-CoV-2-derived peptide system, enhanced transcript stability was accompanied by a marked increase in specific cellular fusion-protein content, reaching up to 6.8-fold relative to the control (n = 3). In the SUMO-liraglutide-derived peptide system, mRNA stabilization was also pronounced, and the increase in specific cellular fusion-protein content reached approximately 3-fold (p < 0.001, n = 6). These findings show that 3'-UTR engineering is an effective strategy for modulating mRNA stability in *E. coli*, but the quantitative relationship between transcript persistence and protein accumulation is context-dependent and likely influenced by additional factors, including translation efficiency. Overall, engineering of 3'-terminal RNA structures provides a practical tool for post-transcriptional tuning of recombinant expression systems.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42674194/
+ER  - 
+
+TY  - JOUR
+ID  - 43147789
+TI  - Glucagon-like peptide-1 receptor agonists in pediatric healthcare.
+AU  - Jacob Jessica
+AU  - Amin Ghadir
+AU  - Singla Madhav
+AU  - Monafo Angela M
+AU  - Booz George W
+AU  - Biondi-Zoccai Giuseppe
+JO  - Journal of cardiovascular pharmacology
+PY  - 2026
+DO  - 10.1097/FJC.0000000000001905
+AB  - Pediatric obesity and youth-onset type 2 diabetes (T2D) are increasingly prevalent chronic diseases linked to high cardiometabolic morbidity and long-term cardiovascular risks. To complement lifestyle changes, glucagon-like peptide-1 receptor agonists (GLP-1RAs)-such as liraglutide and semaglutide-have emerged as powerful tools for pediatric weight and glycemic management. Clinical evidence confirms that these agents drive significant weight loss in adolescents, and liraglutide is effective in children as young as six. Furthermore, GLP-1RAs improve glycemic control in youth with T2D through glucose-dependent insulin and glucagon regulation, delayed gastric emptying, and central appetite modulation. Safe clinical integration requires precise patient selection, gradual dose titration, and behavioral support. Clinicians must screen for strict precautions like medullary thyroid carcinoma, multiple endocrine neoplasia type 2, and pregnancy. Continuous monitoring is essential to track gastrointestinal side effects, gallbladder disease, nutritional adequacy, growth, pubertal development, and psychological well-being. Beyond direct clinical care, significant hurdles remain regarding equitable access, insurance coverage, treatment persistence, and psychosocial factors. While current evidence supports their implementation, critical knowledge gaps persist regarding optimal treatment duration, comparative effectiveness, and the role of emerging incretin-based therapies. The chronic administration of these agents in pediatric obesity and type 2 diabetes mandates rigorous longitudinal surveillance of their effects on reproductive health, next-generation outcomes, and prolonged off-target safety.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43147789/
+ER  - 
+
+TY  - JOUR
+ID  - 43140741
+TI  - Efficacy and Safety of Oral GLP-1 Receptor Agonists for Weight Loss in Adults Without Diabetes: An Updated Meta-Analysis.
+AU  - Patel Parthkumar Ghanshyambhai
+AU  - Masood Minahil
+AU  - Chughtai Muhammad Aamir
+AU  - Masood Qureshi Sandhia
+AU  - Wajid Haseeb
+AU  - Ali Aasim
+AU  - Shahzaib Muhammad
+AU  - Rehman Zia Ur
+AU  - Shafique Rimsha
+AU  - Sarfraz Waqar
+AU  - Abdullah Ali Muhammad
+AU  - Abdullah Armaghana
+AU  - Sharma Mukesh Kumar
+JO  - Clinical medicine insights. Endocrinology and diabetes
+PY  - 2026
+DO  - 10.1177/11795514261512616
+AB  - Oral glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are emerging as non-injectable options for weight management, but their overall efficacy and safety in adults without diabetes require clearer synthesis. To evaluate the efficacy and safety of oral GLP-1 RAs for weight management in adults with overweight or obesity without diabetes. Randomized, double-blind, placebo-controlled trials evaluating oral GLP-1 RAs in adults with overweight or obesity without diabetes were included in this systematic review and pairwise meta-analysis. Percent change in body weight was the primary outcome. Secondary outcomes included achievement of ≥5% weight loss, gastrointestinal (GI) adverse events, and GI adverse events leading to treatment discontinuation. Random-effects models were used for pooled analyses. Eight trials involving 5,774 participants were included. Oral GLP-1 RAs significantly reduced body weight compared with placebo (mean difference -11.06%, 95% CI -12.33 to -9.79) and increased the likelihood of achieving ≥5% weight loss (RR 3.09, 95% CI 2.31-4.13). Gastrointestinal adverse events were more frequent with oral GLP-1 RAs (RR 1.72, 95% CI 1.42-2.09). GI-related treatment discontinuation was also higher (RR 4.28, 95% CI 1.57-11.69), although the wide confidence interval indicates substantial uncertainty around the magnitude of this effect. Oral GLP-1 RAs provide clinically meaningful weight loss and represent an effective non-injectable treatment option for adults with overweight or obesity without diabetes. Gastrointestinal adverse events remain an important tolerability consideration. Head-to-head comparisons and longer-term studies assessing cardiovascular outcomes, treatment durability, and safety are needed.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43140741/
+ER  - 
+
+TY  - JOUR
+ID  - 43139977
+TI  - Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes.
+AU  - Verboven Kenneth
+AU  - Jensen Emma
+AU  - Madsen Lærke B
+AU  - Torekov Signe S
+AU  - Machado Felipe V C
+JO  - Current obesity reports
+PY  - 2026
+DO  - 10.1007/s13679-026-00779-4
+AB  - This narrative review critically examines the effects of obesity management medications (OMMs) on body composition and their clinical relevance, distinguishing changes in lean mass from skeletal muscle characteristics and functional outcomes. Particular emphasis is placed on integrating evidence on body composition, muscle strength, physical function, and cardiorespiratory fitness, while critically evaluating direct and indirect evidence supporting structured exercise during and after OMM treatment. Recent advances in pharmacotherapy, particularly entero-pancreatic hormone-based agents and multi-agonist approaches, have substantially improved the efficacy of weight-loss interventions. However, weight reduction induced by these therapies is frequently accompanied by reductions in lean mass, the clinical relevance of which remains uncertain. Importantly, changes in lean mass do not necessarily reflect changes in skeletal muscle size or composition, nor do they necessarily correspond to changes in muscle strength, physical function, or cardiorespiratory fitness. The long-term consequences of treatment discontinuation and weight regain for body composition and functional outcomes also remain unclear. Evidence from non-pharmacological weight-loss interventions supports structured exercise, particularly resistance training, for attenuating lean mass loss. Direct randomised evidence remains limited but indicates that structured exercise can provide complementary benefits during OMM treatment. OMMs represent a major advancement in obesity treatment, enabling clinically meaningful weight loss and improved cardiometabolic outcomes. Changes in lean mass should be interpreted alongside skeletal muscle characteristics, muscle strength, physical function, and cardiorespiratory fitness rather than in isolation. Exercise training remains an important component of comprehensive obesity management, although the optimal exercise prescription during and after OMM treatment has yet to be established. Future research should determine how exercise can best complement pharmacological treatment to optimise body composition, functional outcomes, and long-term weight management.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43139977/
+ER  - 
+
+TY  - JOUR
+ID  - 43132521
+TI  - 18F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM.
+AU  - Kang Yu Mi
+AU  - Varrone Andrea
+AU  - Oldan Jorge D
+AU  - Caobelli Federico
+AU  - Eichhorn Joshua
+AU  - Eshghi Anna
+AU  - Eshghi Naghmeh
+AU  - Gotthardt Martin
+AU  - Jacene Heather A
+AU  - Klitzke Alan K
+AU  - Könik Arda
+AU  - Palermo Nadine E
+AU  - Sibley R Carson
+AU  - Schuster David M
+AU  - Solnes Lilja B
+AU  - Hudson Margo S
+AU  - Rowe Steven P
+JO  - Journal of nuclear medicine : official publication, Society of Nuclear Medicine
+PY  - 2026
+DO  - 10.2967/jnumed.126.274185
+AB  - The rapidly expanding use of glucagon-like peptide-1 (GLP-1) receptor agonists (RAs), dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 RAs, and fixed-ratio combinations of insulin and GLP-1 RAs may have important implications for 18F-FDG PET imaging. These agents influence glucose metabolism, insulin secretion, gastric emptying, body composition, and, potentially, tissue-specific 18F-FDG biodistribution, with possible implications for quantitative imaging metrics. As a result, imaging specialists and referring clinicians may increasingly encounter atypical imaging patterns, including diffuse skeletal muscle or myocardial uptake and retention of gastric contents. However, current clinical evidence remains limited, and the magnitude, frequency, and clinical relevance of such effects are not yet fully established. This consensus statement reviews the biologic mechanisms of GLP-1-based therapies, summarizes the emerging imaging literature, and provides practical recommendations for radiology and nuclear medicine teams interpreting 18F-FDG PET studies in patients receiving these agents. We recommend systematic screening for GLP-1 RA, GIP/GLP-1 RA, and insulin/GLP-1 RA combination use during the prescan medication review. Imaging findings potentially related to such therapies should be interpreted cautiously and correlated clinically, rather than automatically attributed to malignancy, inflammation, or infection. If a scan is nondiagnostic and drug-related 18F-FDG redistribution is suspected, repeat imaging and any temporary washout should be individualized through discussion among the imaging specialist, the ordering clinician, and the prescribing clinician. Routine discontinuation of therapy is not recommended without a clear clinical rationale.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132521/
+ER  - 
+
+TY  - JOUR
+ID  - 43132343
+TI  - Harmonizing Obesity Frameworks in the Era of Increasingly Effective Anti-Obesity Medications.
+AU  - González-Rivas Juan P
+AU  - Cabrera Serina S
+AU  - Mechanick Jeffrey I
+JO  - Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists
+PY  - 2026
+DO  - 10.1016/j.eprac.2026.11.016
+AB  - The advent of high-efficacy anti-obesity medications (AOMs) achieving 15% to >25% weight loss challenges traditional body mass index (BMI)-based diagnostic and treatment paradigms, which inadequately capture obesity's biological heterogeneity, cardiometabolic risk, and social vulnerability. Current frameworks remain fragmented across anthropometric screening (WHO), consequence-oriented staging (Edmonton Obesity Staging System [EOSS] and Cardiometabolic Staging System [CMSS]), and differing disease definitions (European Association for the Study of Obesity [EASO] and Lancet Commission). This review proposes the pathophysiology-based Adiposity-Based Chronic Disease (ABCD) model as a unifying framework for complications-centric obesity care. The four-stage ABCD continuum integrates existing classifications: Stages 1 (Risk Factors) and 2 (Predisease) operationalize preclinical obesity prevention; Stage 3 (Disease) aligns with CMSS Stage 0 and EASO criteria; and Stage 4 (Complications) distinguishes mild-to-moderate (CMSS Stage 1; EOSS Stage 2) from severe phenotypes (CMSS Stage 2; EOSS Stages 3-4). This harmonization represents a conceptual synthesis rather than an empirically validated equivalence. The ABCD model further integrates primary drivers (genetics, environmental exposures, and behaviors) with secondary pathophysiological mechanisms to identify early intervention targets. Stage-matched strategies encompass primordial through tertiary prevention, transcultural lifestyle medicine, early pharmacotherapy, metabolic and bariatric surgery, and skeletal muscle preservation. Implementation considerations include medication discontinuation, dose tapering, weight recurrence, and prospective validation of prognostic performance, reproducibility, and clinical utility. Mechanistic and complications-centric harmonization may advance personalized, prevention-oriented obesity care.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132343/
+ER  - 
+
+TY  - JOUR
+ID  - 43132342
+TI  - Body composition in adults with obesity treated with flexible-dose semaglutide up to 2.4 mg: a multicenter real-world study.
+AU  - Pantanetti Paola
+AU  - Terzoni Stefano
+AU  - Petrelli Fabio
+AU  - Pampanelli Simone
+AU  - Badiali Cristina
+AU  - Benenativ Nicoletta
+AU  - Di Loreto Chiara
+AU  - Mazzieri Alessio
+AU  - Alberti Sara
+AU  - Parozzi Mauro
+AU  - Kowalcze Karolina
+AU  - Krysiak Robert
+AU  - Censi Roberta
+AU  - Cangelosi Giovanni
+JO  - Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists
+PY  - 2026
+DO  - 10.1016/j.eprac.2026.10.017
+AB  - Obesity is a major global health challenge associated with significant metabolic and cardiovascular burden. This real-world study assessed the associations between treatment with flexible-dose semaglutide up to 2.4 mg and changes on body composition in individuals with obesity, focusing on changes in different titration and maintenance regimens. The study enrolled adults with obesity treated with once-weekly subcutaneous semaglutide at flexible doses up to 2.4 mg at five endocrinology centers. Mainly longitudinal changes in body weight (BW), body mass index (BMI) were observed. Bioelectrical impedance analysis-derived body composition parameters were analyzed using linear mixed-effects models. Multivariate mixed models jointly assessed trajectories of outcomes considered, and long-term paired and treatment discontinuation analyses were also performed. 60 individuals included in the study. The T0-T3 analyses of 30 participants showed a BMI trajectory from 37.4 (23.3, 62.2) at T0 to 34.8 (23.0, 50.2) at T3; the paired T0-T6 comparison of an additional 30 participants showed that median Fat Mass (%) and Lean Mass (%) changed from 48.0 to 43.0% and from 52.9 to 56.6%, respectively (p = 0.0002 and p = 0.0012). Treatment discontinuation occurred in 8.3% of patients, with no discontinuations among individuals reaching the maximal 2.4 mg dose. flexible-dose semaglutide was associated with clinically meaningful reductions in BW, BMI, and favorable body composition remodeling. These findings support evaluating obesity pharmacotherapy not only by total WL, but also by the weight loss profile in terms of body composition and body composition changes achieved during treatment. Please insert Graphical Abstract.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132342/
+ER  - 
+
+TY  - JOUR
+ID  - 43127017
+TI  - Updated evidence on the cardioprotective effects of GLP-1 receptor agonists and GIP/GLP-1 receptor agonist.
+AU  - Sawami Kosuke
+AU  - Tanaka Atsushi
+JO  - Hypertension research : official journal of the Japanese Society of Hypertension
+PY  - 2026
+DO  - 10.1038/s41440-026-02900-5
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and the dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonist (GIP/GLP-1RA) tirzepatide have expanded the treatment landscape for cardio-metabolic-kidney syndrome. Beyond glucose lowering and weight reduction, these agents prevent cardiovascular events through multifactorial metabolic, vascular, and anti-inflammatory effects. This review summarizes updated evidence regarding their roles in atherosclerotic cardiovascular disease (ASCVD) and heart failure, with particular attention to obesity-related heart failure with preserved ejection fraction (HFpEF) and Asian populations. Large clinical trials have established that GLP-1RAs reduce major adverse cardiovascular events (MACE) mainly in patients with type 2 diabetes who have established ASCVD or multiple cardiovascular risks. Tirzepatide is non-inferior to dulaglutide for MACE, but its superiority over GLP-1RAs remains unproven. In HFpEF with overweight or obesity, semaglutide improves symptoms and physical limitations and potentially reduce heart failure events. Tirzepatide also reduces the composite risk of cardiovascular death or worsening heart failure in obesity-related HFpEF. In contrast, evidence in heart failure with reduced ejection fraction remains insufficient, and caution is warranted. GLP-1RAs may provide greater ASCVD risk reduction in Asian populations, although evidence for race-specific effects on heart failure outcomes is limited. Treatment selection should be guided by established indications, metabolic and renal profiles, safety, and adherence. Summary on the cardioprotective effects of glucagon-like peptide 1 (GLP-1) receptor agonists and glucose-dependent insulinotropic polypeptide (GIP) /GLP-1 receptor agonist. ASCVD, atherosclerotic cardiovascular disease; CV, cardiovascular; GIP, glucose-dependent insulinotropic polypeptide; GLP-1RA, glucagon-like peptide 1 receptor agonist; HF, heart failure; HFpEF, heart failure with preserved ejection fraction; HFrEF, heart failure with reduced ejection fraction; MACE, major adverse cardiovascular event; T2DM, type 2 diabetes. Created in BioRender. Sawami, K. (2026) https://BioRender.com/rd574lt.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43127017/
+ER  - 
+
+TY  - JOUR
+ID  - 43117038
+TI  - Redefining dietary approaches in the era of nutrient-stimulated hormone therapies.
+AU  - Torbahn Gabriel
+AU  - Luszczki Edyta
+AU  - Oberauer Alina
+AU  - Müller Timo D
+AU  - Collins Clare Elizabeth
+AU  - Kelly Aaron S
+AU  - Vallis Michael
+AU  - Lister Natalie B
+AU  - Jansson Anna K
+AU  - Thivel David
+AU  - Luque Veronica
+AU  - Frelut Marie Laure
+AU  - Braet Caroline
+AU  - Tolvanen Liisa
+AU  - Verduci Elvira
+AU  - Kovalskys Irina
+AU  - Wójcik Malgorzata
+AU  - Koziol-Kozakowska Agnieszka
+AU  - Mazur Artur
+AU  - Koletzko Berthold
+AU  - Tucker Rhys Courtney
+AU  - Lischka Julia
+AU  - Mörwald Katharina
+AU  - Gomahr Julian
+AU  - Laimer Sandra
+AU  - Weghuber Daniel
+JO  - Annals of nutrition & metabolism
+PY  - 2026
+DO  - 10.1159/anm/abmag014
+AB  - Medical nutrition therapy (MNT) as a component of intensive health behaviour and lifestyle treatment (HBLT) is a cornerstone of management of obesity for children, adolescents and their families. With the advent of nutrient-stimulated hormone (NuSH) therapies recently approved by the United States Food and Drug Administration (liraglutide and semaglutide, aged ≥12 years) and European Medicines Agency (liraglutide, aged ≥6 years, and semaglutide, aged ≥12 years), the development of a supportive nutrition framework and priorities for lifestyle counselling content is necessary in order to improve adherence, treatment outcomes and manage possible side effects of NuSH therapies. The recommendations were developed by a multidisciplinary global group of experts consisting of paediatric obesity medicine specialists, nutritionists, registered dietitians, paediatricians, physiologists, psychologists, clinical trialists, basic researchers and patient representatives convened by the European Childhood Obesity Group from February to August 2025. The group discussion was moderated by one person. A consensus on the subjects under discussion was achieved through an informal iterative process. The recommendations were categorized into six topics: Nutritional and lifestyle assessment, Physical assessment (body composition and anthropometrics), Nutritional counselling, Management of gastrointestinal side effects, Monitoring, as well as Re-evaluation and continued obesity management. The content and focus of the various topics vary depending on the four different phases of NuSH therapy (Preparation and initiation, Weight loss, Weight maintenance, and Discontinuation phase). The recommendations thus focused on the avoidance of negative treatment effects such as malnutrition (e.g., by ensuring sufficient intake of macro- and micronutrients), severe loss of muscle mass (e.g., by ensuring sufficient intake of protein), and eating disorders (e.g., by conducting regular screening of disordered eating and eating disorders), managing gastrointestinal side effects, and supporting positive treatment effects (e.g., by increasing compliance and adherence). This statement provides expert consensus-based recommendations on medical nutrition therapy (MNT) for children and adolescents with obesity receiving NsHT. Given the current lack of robust paediatric evidence, recommendations are largely derived from clinical expert opinion and adapted from adult medicine. A patient-centred, health behaviour and lifestyle treatment (HBLT)-based approach remains essential throughout all phases of NuSH therapy - preparation and initiation, weight loss, weight maintenance, and discontinuation - to optimise adherence and outcomes. Recommendations are organised across six clinical domains: nutritional and lifestyle assessment, physical assessment, nutritional counselling, management of gastrointestinal side effects, monitoring, and re-evaluation and continued obesity management. Healthcare professionals, patients, and families should be aware that these recommendations are preliminary and must be updated as emerging evidence from paediatric clinical trials becomes available.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43117038/
+ER  - 
+
+TY  - JOUR
+ID  - 43115668
+TI  - Obesity care in the glucagon-like peptide-1 era, part 1: Delays, barriers, and opportunities to improve access and patient engagement.
+AU  - Ard Jamy
+AU  - Grimsby Joseph
+AU  - Nadglowski Joseph
+AU  - Sellati Rosemarie
+JO  - Obesity pillars
+PY  - 2026
+DO  - 10.1016/j.obpill.2026.100356
+AB  - The obesity care journey is often characterized by delayed engagement, fragmented care, and limited treatment expectations. This study aimed to characterize the contemporary obesity care journey stages, reported factors associated with treatment initiation, barriers, and treatment-choice processes. This was a multimethod, cross-sectional study integrating 3 sources: (1) healthcare provider (HCP)-reported data from 640 HCPs and 1695 patient record forms (PRFs) collected in 2023 and 2024; (2) semistructured interviews with 16 adults living with obesity and 16 HCPs; and (3) social-listening analyses of publicly available online discussions. Quantitative data were analyzed descriptively; qualitative findings were synthesized manually, and social-listening data were analyzed using natural language processing/artificial intelligence methods and manual review. Findings were integrated using a triangulation approach. Among 440 evaluable fourth-quarter (Q4) 2023 PRFs, the mean HCP-recorded interval between documented experience of weight or weight-related condition(s) and the first weight management discussion was 7.5 years; 65% of all 720 PRFs were self-referred to the current HCP. Qualitative findings described repeated unsuccessful weight loss attempts, stigma, self-blame, and limited treatment expectations before widespread availability of glucagon-like peptide-1 (GLP-1)-based therapies, and greater treatment awareness and individual-initiated discussions later. Among 506 PRFs for individuals receiving prescription medication for weight loss, HCPs classified 298 treatment choices (59%) as joint individual-HCP decisions. Insurance coverage, affordability, and access barriers were reported to constrain treatment choice. This Part 1 manuscript describes delays, barriers, and opportunities to improve access and engagement across the obesity care journey; the companion Part 2 manuscript examines clinical, patient, and system factors shaping treatment decision-making. Awareness of GLP-1-based therapies was described alongside treatment seeking and treatment discussions, whereas structural barriers were reported to constrain treatment initiation and continuation. Clinical outcomes and long-term treatment persistence were not evaluated.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43115668/
+ER  - 
+
+TY  - JOUR
+ID  - 43115349
+TI  - Who is to do it? Actor specification in eight society statements on perioperative GLP-1 receptor agonists: a narrative review.
+AU  - Wei Juanjuan
+AU  - Li Qian
+JO  - Frontiers in endocrinology
+PY  - 2026
+DO  - 10.3389/fendo.2026.1986733
+AB  - Glucagon-like peptide-1 (GLP-1) receptor agonists delay gastric emptying, and since June 2023 at least eight society statements have addressed their management before elective surgery and endoscopy. The statements agree on less than is often assumed: they differ on whether to withhold the drug, on whether and how far to lengthen the fast from solids, on whether gastrointestinal symptoms can stratify aspiration risk, and on whether cancellation is a safeguard or a failure. This review asks a question the resulting debate has largely left aside: for each recommendation these statements issue, who is to carry it out? We read the statements against six domains of care they themselves create - medication-history taking, counselling on discontinuation, communication and verification of fasting, metabolic safety during a prolonged liquid-only period, day-of-procedure symptom screening and the gastric-ultrasound pathway, and escalation around cancellation - and recorded how specifically the acting party was identified. Across the eight statements, all ultimately read in full, no recommendation names an accountable role together with a timing and a record; where a professional role is named at all, it is as a party to a referral, a consultation or a decision - the prescribing physician, an endocrinologist, the surgical team - never as the executor of a preparatory task with a timing and a record. The most consequential case is metabolic: four statements replace solid food with a liquid-only period of twenty-four hours or longer whilst advising that glucose-lowering therapy continue. Three of the four are silent on glycaemia, hydration and co-prescribed glucose-lowering drugs during that period; the fourth addresses them - outside its graded recommendations, in the agentless voice, with no role, timing or record - and the remaining operational content in the set sits in the two documents that do not lengthen the fast. We argue that this is a reporting problem as much as a clinical one, that established appraisal instruments already name what is missing, and that the next statement in this sequence should specify, for each recommendation, an accountable role, a timing and a minimum record.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43115349/
 ER  - 
 
 TY  - JOUR
@@ -645,38 +961,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/43011784/
 ER  - 
 
 TY  - JOUR
-ID  - 43008461
-TI  - Alcohol consumption, lifestyle behaviors, and emotional well-being during GLP-1 receptor agonist therapy: a post hoc analysis of the several study.
-AU  - Seijas-Amigo José
-AU  - Salgado-Barreira Ángel
-AU  - Castelo-Dominguez Rosana
-AU  - Pérez-Álvarez María Teresa
-AU  - Ponce-Piñón Belén
-AU  - Fernández-Silva Marlén
-AU  - Rodríguez-Barreiro Marta
-AU  - Pereira-Pía Mercedes
-AU  - Iglesias-Moreno Jose Manuel
-AU  - Gago-García Mar
-AU  - Montáns-García Raquel
-AU  - Fernandez-Perez Agustina
-AU  - Fraga-Gayoso Dolores
-AU  - Fernandez-Montenegro Montse
-AU  - Riveiro-Barciela Beatriz
-AU  - Rilla-Villar Natalia
-AU  - Cardeso-Paredes Begoña
-AU  - Ribeiro-Ferreiro Marta
-AU  - Rodriguez-Penas Diego
-AU  - Cordero Alberto
-AU  - Rodríguez-Mañero Moisés
-AU  - González-Juanatey José R
-JO  - Addictive behaviors
-PY  - 2026
-DO  - 10.1016/j.addbeh.2026.108905
-AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have been associated with alcohol-related and other behavioral outcomes, although much of the observational evidence derives from retrospective studies. We prospectively evaluated longitudinal changes in self-reported alcohol-consumption categories, lifestyle behaviors, and emotional well-being during GLP-1 RA therapy in routine clinical practice. This post hoc analysis of the prospective multicenter SEVERAL study included adults with obesity and type 2 diabetes receiving GLP-1 RAs over 44 weeks. Alcohol consumption categories, dietary adherence, and physical activity were assessed at baseline and weeks 4, 12, and 44. Emotional well-being was evaluated using the EuroQol 5-Dimension questionnaire (EQ-5D) and the 12-Item Short Form Health Survey (SF-12). Paired comparisons were performed using Wilcoxon signed-rank and McNemar tests. A total of 135 participants were included. At baseline, 87.7% of participants with available alcohol data (114/130) were already in the lowest alcohol-consumption category (0-1 standard drink units/day; 1 unit = 10 g of pure alcohol). This proportion increased to 96.2% at week 44, while the proportion reporting more than 2 units/day decreased from 5.4% to 0%, indicating a statistically significant shift toward lower categories (p = 0.003). Dietary adherence increased from 47.7% to 63.2% (p = 0.001). No significant long-term change was observed in physical activity (p = 0.392). Neither the SF-12 Mental Component Summary (MCS) score (p = 0.114) nor the EQ-5D anxiety/depression dimension (p = 0.055) changed significantly. Exploratory item-level analyses showed an increase in the proportion reporting feeling calm and peaceful all or most of the time (51.9% to 69.2%; p = 0.002).. During 44 weeks of GLP-1 RA therapy, a shift toward lower self-reported alcohol-consumption categories and improved dietary adherence were observed. Changes in selected emotional well-being items were exploratory and were not accompanied by significant improvements in global mental health measures. These observational findings warrant confirmation in studies designed to assess alcohol-related behaviors and their potential underlying mechanisms.
-UR  - https://pubmed.ncbi.nlm.nih.gov/43008461/
-ER  - 
-
-TY  - JOUR
 ID  - 43003902
 TI  - Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial.
 AU  - Green Daniel J
@@ -1116,24 +1400,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42960245/
 ER  - 
 
 TY  - JOUR
-ID  - 42957437
-TI  - Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.
-AU  - Winter Eitan
-AU  - Wolff Sagy Yael
-AU  - Reges Orna
-AU  - Feldhamer Ilan
-AU  - Abu Ahmad Wiessam
-AU  - Arbel Ronen
-AU  - Dicker Dror
-AU  - Lavie Gil
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71488
-AB  - To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42957437/
-ER  - 
-
-TY  - JOUR
 ID  - 42953658
 TI  - Research progress on bowel preparation regimens before colonoscopy: a narrative review.
 AU  - Liao Xiang
@@ -1331,20 +1597,6 @@ PY  - 2026
 DO  - 10.1177/23800844261491724
 AB  - As the clinical use of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) continues to grow for the management of type 2 diabetes, cardiovascular and renal protection, noncirrhotic fatty liver disease, and weight management, their potential implications for oral health need to be considered. This study examined oral health-related adverse events (AEs) associated with GLP-1 RAs using postmarketing data from the US Food and Drug Administration Adverse Event Reporting System (FAERS). FAERS reports for available GLP-1 RAs, exenatide, liraglutide, semaglutide, dulaglutide, and tirzepatide, were screened from their initial market introduction through December 2025, identifying 364,274 total AE reports, of which 31,195 (8.6%) involved oral, craniofacial, or dental manifestations. Tirzepatide, despite being one of the most recently approved GLP-1 RAs, accounted for the highest overall AE volume, and semaglutide demonstrated the largest proportion of oral health-related AEs. A disproportionality analysis revealed a significant drug-specific signal for dry mouth of semaglutide, while vomiting, regurgitation, and reflux-related events produced a significant signal across all 5 drugs. Sensory disorders, including dysgeusia and taste disturbances, also demonstrated significant proportional reporting ratios (PRRs) and reporting odds ratios (RORs) for several GLP-1 RAs. Association analysis of AEs showed significant associations between vomiting and taste disturbances, as well as between dry mouth and dysgeusia, particularly with semaglutide and dulaglutide. This analysis highlights emerging safety signals in oral health and underscores the need for heightened clinical awareness and prospective studies to characterize the incidence, timing, and mechanisms of oral AEs associated with GLP-1 RA therapy.Knowledge Transfer Statement:Understanding the oral adverse effects associated with GLP-1 receptor agonists allows clinicians and dental providers to more effectively counsel patients initiating or continuing these medications. By recognizing early symptoms such as dry mouth, dysgeusia, and reflux-related irritation, providers can implement targeted preventive strategies-including hydration guidance, salivary substitutes, dietary modifications, and closer oral health monitoring-to reduce complications and improve patient comfort, adherence, and overall treatment outcomes. This knowledge enhances interdisciplinary management of individuals using GLP-1 RAs.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42935458/
-ER  - 
-
-TY  - JOUR
-ID  - 42935221
-TI  - Efficacy and Safety of CagriSema in Type 2 Diabetes: A Dose- and Comparator-Specific Systematic Review and Bayesian Meta-Analysis.
-AU  - Kow Chia Siang
-AU  - Zaihan Abdullah Faiz
-AU  - Ramachandram Dinesh Sangarran
-AU  - Thiruchelvam Kaeshaelya
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71485
-AB  - CagriSema combines cagrilintide with semaglutide and may improve glycaemic control and body weight in Type 2 diabetes. We evaluated its dose- and comparator-specific efficacy and safety. PubMed, Embase, CENTRAL and ClinicalTrials.gov were searched through 30 June 2026 for randomized controlled trials. Analyses were stratified by CagriSema dose and comparator. For HbA1c and body weight, efficacy/trial-product estimands were aligned where sufficiently reported, with treatment-policy estimates examined in sensitivity analyses. Bayesian random-effects models generated posterior medians and 95% credible intervals (CrIs). Six trials representing 4554 potentially eligible participants with Type 2 diabetes were included. Compared with placebo, CagriSema 2.4 mg produced between-group differences of -1.87 percentage points in HbA1c (95% CrI, -2.08 to -1.62) and -12.69 percentage points in percentage body-weight change (95% CrI, -13.78 to -11.61). Versus semaglutide 2.4 mg, the additional HbA1c reduction was modest and uncertain (-0.21 percentage points; 95% CrI, -0.62 to 0.11), whereas additional body-weight reduction remained probable (-5.84 percentage points; 95% CrI, -10.08 to -2.15). Gastrointestinal adverse events and adverse-event-related discontinuation were increased versus placebo (RR, 2.27 [95% CrI, 1.81 - 3.00] and 3.16 [1.50 to 6.87], respectively), while estimates versus semaglutide were less precise. CagriSema provides substantial glycaemic and body-weight benefits versus placebo. Its incremental advantage over dose-matched semaglutide is more evident for body-weight reduction, while comparative gastrointestinal tolerability and discontinuation risk remain uncertain.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42935221/
 ER  - 
 
 TY  - JOUR
@@ -1597,21 +1849,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42898660/
 ER  - 
 
 TY  - JOUR
-ID  - 42897121
-TI  - Real-World Semaglutide Initiation Behaviours in the United States: Impact on Early Treatment Discontinuation and on 1-Year Persistence.
-AU  - Belalcazar L Maria
-AU  - Gao Daoqi
-AU  - Modi Saman
-AU  - Meer Aima
-AU  - Kuo Yong-Fang
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71448
-AB  - Little is known about how glucagon-like peptide-1 receptor agonists (GLP-1RA) are initiated in real-world settings and whether prescribing behaviours in routine care contribute to the high discontinuation rates seen in practice. We examined prescribing behaviours for injectable semaglutide at treatment initiation and evaluated their impact on early medication discontinuation and on 1-year persistence among US adults. Using MarketScan data (2018-2021), this retrospective cohort study identified US adults with diabetes and/or obesity on no prior incretin therapy starting injectable semaglutide. Initiating dose was categorized as low or high (≤ 0.5 and ≥ 1.0 mg/week, respectively); treatment status was followed for 12 months. Medication persistence was estimated using Kaplan-Meier analysis. Piecewise Cox proportional hazards regression assessed early discontinuation risk, logistic regression assessed the odds of high-dose initiation. Among this cohort of 48 658 adults, 14.5% were started on semaglutide using high doses. The off-label high-dose regimen was associated with decreased 1-year persistence (p = 0.01), and a 25% increase in early discontinuation risk (HR: 1.25, 95% CI: 1.17-1.34, p < 0.001) independently of age, obesity status, co-morbidity measures and cost. Odds of high-dose initiation were increased in the West and South (p < 0.001), for endocrinologists (p = 0.02), for patients who were male (p < 0.001), younger (p = 0.02), with obesity versus overweight (p = 0.002), and for treatment initiation in 2018 compared with 2019-2021 (p < 0.001). Initiation of injectable semaglutide therapy using high doses is common in real-world settings. High-dose initiation represents a modifiable risk factor for early medication discontinuation and decreased 1-year persistence.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42897121/
-ER  - 
-
-TY  - JOUR
 ID  - 42897097
 TI  - Patient-Reported Outcomes Following Initiation or Simplification of Treatment With iGlarLixi in Adults With Type 2 Diabetes: A Narrative Review.
 AU  - Giorgino Francesco
@@ -1629,20 +1866,6 @@ PY  - 2026
 DO  - 10.1111/dom.71436
 AB  - Given the significant burden that diabetes self-management poses, it is important to assess patient-reported outcomes (PROs) for Type 2 diabetes (T2D) treatments in clinical trials and real-world studies. Complex insulin regimens are associated with increased risk of hypoglycaemia and body weight gain, which could negatively impact treatment adherence and, therefore, achievement of glycaemic targets. iGlarLixi is a once-daily fixed-ratio combination of insulin glargine 100 U/mL and the glucagon-like peptide-1 receptor agonist (GLP-1 RA), lixisenatide. iGlarLixi is an effective treatment alternative to complex insulin regimens, with a favourable between-group difference in body weight and reduced risk of hypoglycaemia. This is the first review to summarise data from multiple validated PRO measures for recent iGlarLixi studies (Soli-CGM, SoliMix, Soli-SWITCH, IDEAL, SUCCESS and SIMPLIFY JP), including: Global Treatment Effectiveness Evaluation, Audit of Diabetes Dependent Quality of Life, Diabetes Medication Satisfaction Tool, Diabetes Therapy-Related Quality of Life, Diabetes Treatment Satisfaction Questionnaire, Hypoglycaemic Attitudes and Behaviour Scale and Treatment-Related Impact Measure Diabetes. In clinical studies, once-daily iGlarLixi was associated with numerical improvements in selected treatment satisfaction measures in those who switched from: complex insulin regimens (once- or twice-daily premixed insulin and basal-bolus insulin), basal insulin or oral glucose-lowering medications. Additionally, in real-world studies, iGlarLixi was generally associated with improvements in treatment satisfaction and quality of life outcomes in adults with T2D who previously received basal-bolus insulin or oral glucose-lowering medications ± basal insulin or GLP-1 RAs. In conclusion, a once-daily injection of iGlarLixi may offer a clinically beneficial, simplified treatment option for adults with T2D compared with complex insulin-based regimens.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42897097/
-ER  - 
-
-TY  - JOUR
-ID  - 42897091
-TI  - Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.
-AU  - Zitzmann Michael
-AU  - Bosnyak Zsolt
-AU  - Jones Richard
-AU  - Caliber Monica
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71384
-AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs), dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1RA and triple (GIP)/GLP-1RA/glucagon agonists achieve placebo-subtracted weight loss of 15% to 22%. Their long-term value depends on how well the weight loss is maintained and on the composition of weight loss, not only amount of weight loss. Part of incretin-induced weight loss is lean tissue. It is unknown whether the proportion of lean mass, and especially, muscle mass loss is greater than with other weight-loss interventions, and whether it may cause clinically meaningful harm. Men with obesity commonly have low or low-normal testosterone, which is associated with reduced muscle mass, increased visceral adiposity, impaired insulin sensitivity, and increased cardiovascular risk. We propose, as an exploratory hypothesis, that in men with obesity and low testosterone, combining incretin therapy with testosterone therapy may preserve muscle mass, increase the proportion of weight lost as fat mass, and reduce fat-predominant weight regain after incretin discontinuation. Resistance exercise and adequate protein intake are first-line measures for preserving muscle mass during weight loss. No lifestyle measure reliably prevents the fat-predominant weight regain that follows diet discontinuation, and long-term adherence to lifestyle interventions is poor. We position testosterone therapy as a pharmacological adjunct for weight loss maintenance in men with obesity and low testosterone, to be evaluated in clinical trials. The only direct human data come from a small, non-randomized pilot study and are hypothesis-generating. The clinical consequences of incretin-associated loss of lean mass, and particularly muscle mass, should be investigated in future studies. The hypothesis requires evaluation in randomized controlled trials that properly assess changes in lean mass and muscle mass, along with safety monitoring, before it can inform clinical practice.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42897091/
 ER  - 
 
 TY  - JOUR
@@ -1901,22 +2124,6 @@ PY  - 2026
 DO  - 10.1021/acsomega.6c05930
 AB  - Type 2 diabetes mellitus and obesity are closely linked metabolic disorders driven by insulin and leptin resistance. Current long-acting therapies capable of addressing both conditions are dominated by incretin-based agents, which primarily achieve efficacy through appetite suppression and are frequently associated with tolerability limitations and metabolic rebound after treatment discontinuation. Alternative strategies that correct underlying signaling defects without suppressing food intake remain lacking. Protein tyrosine phosphatases PTPN1 and PTPN2 act as coordinated intracellular negative regulators of insulin and leptin signaling by dephosphorylating key molecules within the IRS-AKT and JAK2-STAT3 pathways. Although genetic studies have established these phosphatases as attractive therapeutic targets, translation has been hindered by the absence of long-acting inhibitors with robust in vivo efficacy. Here we report the rational design of Y5, a chemically engineered BimBH3-derived peptide analogue that functions as a dual inhibitor of PTPN1 and PTPN2. Fatty-acid conjugation and hapten modification confer high enzymatic potency, enhanced proteolytic stability, strong albumin binding, and prolonged half-life and systemic exposure. Y5 restores cellular insulin and leptin signaling in vitro, leading to coordinated activation of IRS-1, AKT, and STAT3 under resistant conditions. In diabetic db/db mice, Y5 once-weekly administration induces sustained glycemic control, improves glucose tolerance, and reduces circulating insulin levels, consistent with enhanced insulin sensitivity. In DIO mice, Y5 induces pronounced and sustained weight loss while preserving food intake, demonstrating a potential mechanism distinct from incretin-based therapies. Y5 selectively reduces adiposity, improves hepatic steatosis, and is well tolerated across dosing regimens. These findings establish long-acting dual inhibition of PTPN1 and PTPN2 as a mechanistically distinct therapeutic strategy for T2DM and obesity. By reversing hormone resistance rather than suppressing appetite, Y5 defines an alternative paradigm for achieving long-acting glycemic control and weight loss in vivo.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42851992/
-ER  - 
-
-TY  - JOUR
-ID  - 42850058
-TI  - GLP-1 Receptor Agonist Therapy for Glucocorticoid-Induced Dysglycaemia: A Systematic Review.
-AU  - Jędrasek Aleksandra
-AU  - Ulicka Wiktoria
-AU  - Lisowska Karolina
-AU  - Fabiańska Anna
-AU  - Małyszko Jolanta
-AU  - Czupryniak Leszek
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71418
-AB  - Glucocorticoids (GCs) commonly induce glycaemic disturbance, from transient steroid-induced hyperglycaemia to steroid-induced diabetes and contribute to post-transplant diabetes mellitus (PTDM). Insulin remains the standard treatment for GC-induced glycaemic dysregulation. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have a mechanistic rationale here, but their efficacy and safety in GC-induced dysglycaemia have not been systematically appraised. A systematic review was conducted in accordance with PRISMA 2020 guidelines (registration number: CRD420251183082). Embase, PubMed/MEDLINE and the Cochrane Library were searched up to May 2026. A structured narrative synthesis was the primary method. Thirteen studies were included, predominantly retrospective cohort studies; 10 enrolled solid organ transplant recipients with PTDM or pre-existing type 2 diabetes. GLP-1 RA therapy, either as monotherapy or as an adjunct to insulin, was associated with reductions in HbA1c and body weight, and a low rate of hypoglycaemia in the majority of included studies. GLP-1 RAs led to insulin dose reduction or discontinuation, reducing injection frequency and treatment burden. Five studies contributed to at least one pooled estimate, and no outcome was informed by more than three studies; given substantial heterogeneity and very low GRADE certainty, these estimates are exploratory and are presented in Supplementary Material 2. Individual studies reported reductions in HbA1c, body weight and insulin dose, with a low rate of hypoglycaemia episodes. However, available data specific to GC-induced dysglycaemia remain insufficient. Prospective controlled trials with explicit characterisation of GC exposure are required.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42850058/
 ER  - 
 
 TY  - JOUR
@@ -2550,6 +2757,22 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42570411/
 ER  - 
 
 TY  - JOUR
+ID  - 42551699
+TI  - Safety and Efficacy of Glucagon Like Peptide-1 Receptor Agonism-Based Therapies in End-Stage Renal Disease: A Systematic Review and Meta-Analysis.
+AU  - Dutta Deep
+AU  - Jena Sweekruti
+AU  - Mahajan Kunal
+AU  - Kamrul-Hasan Abul Bashar Mohammad
+AU  - Bhattacharya Saptarshi
+AU  - Mohindra Ritin
+JO  - Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists
+PY  - 2026
+DO  - 10.1016/j.eprac.2026.07.018
+AB  - No systematic review and meta-analysis has analyzed the safety and efficacy of glucagon like peptide-1 receptor agonism-based therapies (GLP1RA-BTs) in people with end stage renal disease (ESRD) [GFR<15 ml/min/1.73 m2 or on renal replacement therapy]. Hence this systematic review and meta-analysis analyzed the safety and efficacy of GLP1RA-BT in ESRD. Electronic databases were searched for articles evaluating the use of GLP1RA-BT in ESRD. Primary outcome was mean reduction in body weight from baseline following treatment with GLP1RA-BT. Secondary outcomes were changes in body mass index (BMI), glycaemia, and safety profile. Data from 388 patients [semaglutide(266), liraglutide(66), dulaglutide(47), and tirzepatide(9); 19 studies] with ESRD (91.5% on renal replacement therapy) having baseline weight, BMI, and glycated hemoglobin of 97.7 ± 23.8 kg, 34.4 ± 6.8kg/m2, and 7.26 ± 1.53%, respectively were analyzed. Weight reduction with semaglutide after 3-, 6-, and 12-months therapy were -3.09 kg (95% confidence interval [CI]: -5.95, -0.24; I2 = 58.1%), -3.68 kg (95% CI: -5.71, -1.65; I2 = 0.0%), and -7.00 kg (95% CI: -11.38, -2.61; I2 = 79.2%), respectively. BMI reduction with semaglutide after 3-, 6-, and 12-months therapy were -1.42 kg/m2 (95% CI: -2.92, 0.09; I2 = 0.0%), -1.26 kg/m2 (95% CI: -1.90, -0.62; I2 = 0.0%), and -3.09 kg/m2 (95% CI: -5.28, -0.89; I2 = 95.9%), respectively. Pooled glycated hemoglobin reduction with semaglutide after 6 and 12 months of therapy were -0.50% (95% CI: -1.20, 0.20; I2 = 0.0%) and -0.75% (95% CI: -1.07, -0.43; I2 = 61.6%), respectively. Pooled body-weight reduction with liraglutide after 3 and 6 months therapy were -2.24 kg (95% CI: -7.73, 3.26; I2 = 0.0%) and -4.50 kg (95% CI: -11.26, 2.27; I2 = 0.0%), respectively. With semaglutide, total adverse events (AEs) occurred in 44% patients (95% CI: 24%, 66%; I2 = 58.3%). Gastrointestinal AEs were observed in 39% (95% CI: 25%, 55%; I2 = 48.8%), including nausea in 36% (95% CI: 3%, 91%; I2 = 73.6%) and vomiting in 13% (95% CI: 2%, 53%; I2 = 0.0%). Hypoglycaemia occurred in 9% (95% CI: 0%, 82%; I2 = 0.0%). Discontinuation due to AEs was observed in 9% (95% CI: 4%, 20%; I2 = 60.3%). GLP1RA-BT specifically semaglutide, may be considered for use in ESRD. The results are primarily hypothesis generating, and prospective RCTs are urgently needed.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42551699/
+ER  - 
+
+TY  - JOUR
 ID  - 42503575
 TI  - A Cost-Effectiveness Model of Semaglutide 2.4 mg, Resmetirom 80 mg, and Resmetirom 100 mg Versus Standard of Care for the Treatment of Metabolic Dysfunction-Associated Steatohepatitis in the United States.
 AU  - McGovern Aidan J
@@ -2621,6 +2844,67 @@ PY  - 2026
 DO  - 10.1016/j.numecd.2026.104872
 AB  - Overweight and obesity are major global health challenges and key drivers of cardiovascular disease (CVD), yet patients with established CVD and excess body weight remain systematically under-recognized and undertreated. This consensus paper, developed by an Italian multidisciplinary panel of cardiology, endocrinology and obesity experts, aims to characterize the clinical phenotype of CVD patients most likely to benefit from semaglutide therapy, identify barriers to its implementation, and propose patient-centered strategies to optimize treatment pathways. The document reviews the pathophysiological relevance of adiposity in cardiovascular risk, and discusses the evolving diagnostic framework beyond body mass index (e.g., waist-to-height ratio). Evidence from SELECT trial is contextualized to support semaglutide as a disease-modifying therapy with benefits largely independent of weight loss. The expert panel highlights persistent barriers related to reimbursement, organizational limitations, cultural bias, and therapeutic inertia. To address these gaps, a flexible multidisciplinary care model is proposed, centered on systematic patient identification, shared follow-up responsibilities among cardiologists, general practitioners and obesity specialists, structured clinical pathways, and digital or automated tools to reduce missed opportunities for treatment. Emphasis is placed on consistent clinician education and patient empowerment as essential components for long-term adherence and cardiometabolic risk reduction. Integrating semaglutide into routine cardiovascular care requires a coordinated, patient-centered approach supported by specialty networking, aligned educational frameworks, and organizational tools to streamline identification, initiation, and monitoring. Implementing these strategies can strengthen secondary prevention, reduce therapeutic inertia, and ensure that patients with CVD and excess adiposity receive timely, evidence-based, and holistic management.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42469146/
+ER  - 
+
+TY  - JOUR
+ID  - 42399086
+TI  - Glucagon-like peptide-1 receptor agonists versus dipeptidyl peptidase-4 inhibitors after liver resection for hepatocellular carcinoma in patients with type 2 diabetes: a target trial emulation study.
+AU  - Xiang Yan-Jun
+AU  - Liu Zong-Han
+AU  - Feng Jin-Kai
+AU  - Qin Ying-Yi
+AU  - Yu Hong-Ming
+AU  - Cheng Yu-Qiang
+AU  - Chen Gang
+AU  - Wu Jia-Yi
+AU  - Zeng Yong-Yi
+AU  - Tang Yu-Fu
+AU  - Rao Jian-Hua
+AU  - Zhang Feng-Min
+AU  - Yang Shi-Ye
+AU  - Wang Gui-Ran
+AU  - Ye Lin-Sen
+AU  - Lang Ren
+AU  - Lin Jian-Hua
+AU  - Zheng Yi-Tao
+AU  - Mao Ye-Fan
+AU  - Zhou Hong-Kun
+AU  - Yan Mao-Lin
+AU  - Liang Chao
+AU  - Ren Si-Si
+AU  - Wang Kang
+AU  - Gong Lin
+AU  - Xu Shuai
+AU  - Xu Yun-Fei
+AU  - Ni Qing-Qiang
+AU  - Wang Kai
+AU  - Fan Rui-Fang
+AU  - Hu Yi-Lin
+AU  - Jiang Tao
+AU  - Lin Chao
+AU  - Gao Qing-Lun
+AU  - Wang Zhi-Qiang
+AU  - Lu Yi-Meng
+AU  - Zou Wen-Bo
+AU  - Wang Xiao
+AU  - Feng Chen
+AU  - Wang Zi-Cheng
+AU  - Liu Peng-Jiong
+AU  - Wei Wen-Jing
+AU  - Zhang Fan
+AU  - Wu Wei
+AU  - Lu Hao-Feng
+AU  - Huang Jing-Yi
+AU  - Liang Xin
+AU  - Li Jing-Jing
+AU  - Shan Yun-Feng
+AU  - Zhang Xiu-Ping
+AU  - Cheng Shu-Qun
+JO  - Gut
+PY  - 2026
+DO  - 10.1136/gutjnl-2026-338462
+AB  - Recurrence after curative-intent resection remains common in hepatocellular carcinoma (HCC), and whether postoperative incretin-based treatment choice influences outcomes in patients with type 2 diabetes (T2D) is unclear. To determine whether postoperative initiation of glucagon-like peptide-1 receptor agonists (GLP-1RAs), compared with dipeptidyl peptidase-4 inhibitors (DPP-4is), is associated with improved recurrence-free and overall survival after curative-intent resection for HCC. Active-comparator, new-user target trial emulation using electronic medical records from 36 hospitals across China from 2014 to 2023, with follow-up through 1 October 2025. Eligible adults had histologically confirmed HCC and T2D, underwent R0 resection and initiated a GLP-1RA or DPP-4i within postoperative days 0 to 90. Time zero was the first qualifying prescription or order date. The primary estimand was intention-to-treat; a prespecified per-protocol analysis assessed sustained adherence. The primary outcome was recurrence-free survival (RFS), treating death without recurrence as a competing event; overall survival (OS) was secondary. The study was registered with the Chinese Clinical Trial Registry (ChiCTR2600118495). Among 42 855 patients with HCC and T2D who underwent liver resection, 1249 were included in the final analytical cohort, including 723 DPP-4i initiators and 526 GLP-1RA initiators; median follow-up was 50.8 months. In weighted intention-to-treat analyses, GLP-1RA versus DPP-4i initiation was associated with longer RFS (cause-specific HR 0.80, 95% CI 0.67 to 0.96; p=0.016) and OS (HR 0.58, 95% CI 0.47 to 0.71; p<0.001). Per-protocol analyses were directionally consistent. Postoperative GLP-1RA initiation, compared with DPP-4i initiation, was associated with delayed recurrence and longer OS; prospective confirmation is warranted. ChiCTR2600118495.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42399086/
 ER  - 
 
 TY  - JOUR

@@ -1,5 +1,73 @@
 [
   {
+    "pmid": "43140309",
+    "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Zhang Naiyuan",
+      "Sun Qian",
+      "Chen Bokun",
+      "Meng Li",
+      "Zhang Yukun",
+      "Zhang Ting",
+      "Liu Xiuju"
+    ],
+    "journal": "Cardiovascular therapeutics",
+    "year": "2026",
+    "doi": "10.1155/cdr/7347139",
+    "abstract": "Randomized trials of glucagon-like peptide-1 (GLP-1)-based therapies have reported improvements in health status, exercise capacity, and body weight in obesity-related heart failure with preserved ejection fraction (HFpEF), but direct randomized evidence across heart failure phenotypes remains uncertain. PubMed, Embase, Web of Science, and CENTRAL were searched from inception through November 5, 2026, for RCTs evaluating four prespecified GLP-1-based agents (semaglutide, tirzepatide, liraglutide, and albiglutide) in adults with established heart failure. gov, reference lists, and forward citations were also screened. Effects were synthesized separately for HFpEF and HFrEF using random-effects models or narrative synthesis, as appropriate. Six RCTs involving 2474 participants were included. In obesity-related HFpEF, GLP-1-based therapies improved KCCQ-CSS (MD, 7.38 points; DL 95% CI, 5.51-9.26; modified HK 95% CI, 3.26-11.51), 6MWD (MD, 17.60 m; DL 95% CI, 11.86-23.35; modified HK 95% CI, 5.00-30.21), and body-weight change (MD, -9.56 percentage points; DL 95% CI, -12.75 to -6.38; modified HK 95% CI, -16.47 to -2.65). Worsening HF estimates favored treatment but were synthesized narratively because of differences in event definitions and follow-up. HFrEF evidence was limited and heterogeneous, without consistent clinical or functional benefit. Among the four prespecified agents, semaglutide and tirzepatide were associated with improvements in health status, exercise capacity, and body weight in obesity-related HFpEF, whereas evidence for liraglutide and albiglutide in HFrEF remains limited and heterogeneous. These findings should not be generalized to all GLP-1-based therapies.",
+    "publication_types": [
+      "Systematic Review",
+      "Journal Article",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140309/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43139977",
+    "title": "Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes.",
+    "authors": [
+      "Verboven Kenneth",
+      "Jensen Emma",
+      "Madsen Lærke B",
+      "Torekov Signe S",
+      "Machado Felipe V C"
+    ],
+    "journal": "Current obesity reports",
+    "year": "2026",
+    "doi": "10.1007/s13679-026-00779-4",
+    "abstract": "This narrative review critically examines the effects of obesity management medications (OMMs) on body composition and their clinical relevance, distinguishing changes in lean mass from skeletal muscle characteristics and functional outcomes. Particular emphasis is placed on integrating evidence on body composition, muscle strength, physical function, and cardiorespiratory fitness, while critically evaluating direct and indirect evidence supporting structured exercise during and after OMM treatment. Recent advances in pharmacotherapy, particularly entero-pancreatic hormone-based agents and multi-agonist approaches, have substantially improved the efficacy of weight-loss interventions. However, weight reduction induced by these therapies is frequently accompanied by reductions in lean mass, the clinical relevance of which remains uncertain. Importantly, changes in lean mass do not necessarily reflect changes in skeletal muscle size or composition, nor do they necessarily correspond to changes in muscle strength, physical function, or cardiorespiratory fitness. The long-term consequences of treatment discontinuation and weight regain for body composition and functional outcomes also remain unclear. Evidence from non-pharmacological weight-loss interventions supports structured exercise, particularly resistance training, for attenuating lean mass loss. Direct randomised evidence remains limited but indicates that structured exercise can provide complementary benefits during OMM treatment. OMMs represent a major advancement in obesity treatment, enabling clinically meaningful weight loss and improved cardiometabolic outcomes. Changes in lean mass should be interpreted alongside skeletal muscle characteristics, muscle strength, physical function, and cardiorespiratory fitness rather than in isolation. Exercise training remains an important component of comprehensive obesity management, although the optimal exercise prescription during and after OMM treatment has yet to be established. Future research should determine how exercise can best complement pharmacological treatment to optimise body composition, functional outcomes, and long-term weight management.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139977/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43119458",
+    "title": "GLP-1-based therapies in COPD: Benefits, risks, and unanswered questions.",
+    "authors": [
+      "Attaway Amy H",
+      "Hatipoğlu Umur",
+      "Rotroff Daniel M",
+      "Wells J Michael",
+      "Bon Jessica",
+      "Bowler Russell P"
+    ],
+    "journal": "Cleveland Clinic journal of medicine",
+    "year": "2026",
+    "doi": "10.3949/ccjm.93a.26026",
+    "abstract": "Many patients with chronic obstructive pulmonary disease (COPD) are receiving glucagon-like peptide (GLP) 1 receptor agonists and related compounds to treat concomitant diabetes, obesity, and cardiovascular risk. In theory, these drugs could improve COPD through their weight-loss and anti-inflammatory effects, but they could also cause harm by reducing lean muscle and bone mass. Clinical trials are needed to determine the overall clinical impact of GLP-1 drugs on COPD, with pulmonary, muscle, and bone end points, including direct assessments of muscle strength, physical performance, and exercise capacity.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119458/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43091016",
     "title": "Contemporary Management of Heart Failure Across the Ejection Fraction Spectrum Including Improved Ejection Fraction: A Narrative Review Aligned with the 2026 ESC Guidelines.",
     "authors": [

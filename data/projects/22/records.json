@@ -23,6 +23,32 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42887682",
+    "title": "Metabolic reprogramming by time-restricted feeding confers resistance to PM2.5-induced metabolic disturbances in adipose tissue.",
+    "authors": [
+      "Yuan Xiangyi",
+      "Ge Chengyang",
+      "Zheng Mingmeng",
+      "Zhou Yulu",
+      "Zhou Zhaoyi",
+      "Zhang Zhengyong",
+      "Qin Li",
+      "Zhang Lu",
+      "Hou Tong",
+      "Liu Cuiqing",
+      "Li Ran"
+    ],
+    "journal": "The Journal of nutritional biochemistry",
+    "year": "2027",
+    "doi": "10.1016/j.jnutbio.2026.110521",
+    "abstract": "Recent research indicates that exposure to fine particulate matter (PM2.5) not only impairs the respiratory system but also disturbs adipose tissue homeostasis, contributing to rising obesity rates and systemic metabolic disturbances. Time-restricted feeding (TRF), a dietary approach that confines daily food consumption to specific time windows, has demonstrated significant potential in preventing and managing metabolic disorders. However, it remains unclear if TRF can alleviate PM2.5-induced adipose tissue dysfunction, and the mechanisms involved require investigation. We established a PM2.5-exposed male mouse model and randomly assigned the animals to four groups: filtered air (FA), PM2.5 exposure, TRF+FA, and TRF+PM2.5. The PM2.5 and TRF+PM2.5 groups underwent whole-body PM2.5 exposure in inhalation chambers, while the remaining groups were maintained under FA conditions. Mice in the TRF+FA and TRF+PM2.5 groups were subjected to an 8-h feeding window during the active phase (ZT16-ZT24). Our results indicated that PM2.5 exposure induced systemic energy metabolism dysregulation and obesity, characterized by reduced heat production and metabolic rate, along with adipocyte hypertrophy, lipid droplet expansion, adipokine dysregulation, and inflammatory activation in both inguinal white adipose tissue (iWAT) and brown adipose tissue (BAT). Furthermore, PM2.5 significantly suppressed thermogenesis, impaired oxidative phosphorylation, disrupted mitochondrial quality control networks, and downregulated the AMPK/SIRT1/PGC-1α signaling pathway. Notably, TRF intervention reactivated these signaling pathways, systematically reversed the multi-level pathological alterations, and restored mitochondrial homeostasis and energy metabolic balance. This study suggests for the first time that TRF counteracts adipose tissue dysfunction caused by PM2.5, offering a promising lifestyle intervention strategy against environment-related metabolic diseases.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42887682/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42628587",
     "title": "HACD3 integrates central leptin sensitivity and peripheral thermogenesis to oppositely regulate energy balance.",
     "authors": [
@@ -42,6 +68,132 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42628587/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43147444",
+    "title": "A cell membrane-permeable phytic acid prodrug ameliorates hyperglycaemia and fat accumulation with enhancement of thermogenesis-related mRNA expression.",
+    "authors": [
+      "Toma Tsugumasa",
+      "Masunaga Takuya",
+      "Miyakawa Nobukazu",
+      "Arakaki Yuiichi",
+      "Todaka Mikio",
+      "Ohsugi Takeo",
+      "Kondo Tatsuya",
+      "Otsuka Masami",
+      "Fujita Mikako",
+      "Araki Eiichi",
+      "Tateishi Hiroshi"
+    ],
+    "journal": "Molecular biology reports",
+    "year": "2026",
+    "doi": "10.1007/s11033-026-13268-7",
+    "abstract": "People with diabetes and obesity are increasing worldwide. Phytic acid (IP6) is known to have anti-diabetic and anti-obesity effects; however, its dense negative charge makes it difficult to penetrate the cell membrane. To address this issue, we developed a cell membrane-permeable phytic acid derivative, Pro-IP6. In this study, we investigated the effects and underlying mechanisms of action of Pro-IP6 in diabetes and obesity. Cellular experiments showed that Pro-IP6 (10 µM) promotes glucose transporter type 4 (GLUT4) translocation via AMP-activated protein kinase (AMPK) activation and enhances cellular glucose uptake. The effects of Pro-IP6 (10 µM) on insulin resistance and suppression of lipid accumulation were observed. Metformin exerted these effects at a higher concentration of 2 mM. Notably, lactic acid production in a cell line treated with Pro-IP6 was lower than that in the cell treated with metformin. Experiments using high-fat diet (HFD)-induced obese mice showed that Pro-IP6 (100 mg/kg) reduced body weight gain, improved glucose homeostasis, and activated AMPK. Furthermore, experiments in mice demonstrated that Pro-IP6 attenuated fat accumulation in the liver, which was stronger than that of metformin (300 mg/kg). This effect can be explained by the uniquely enhanced thermogenesis-related mRNA expression in the muscles of Pro-IP6-treated mice. Additionally, Pro-IP6 clearly improved fibrosis in the liver and epididymal fat. This study will lead to the development of new medications with anti-diabetic and anti-obesity effects based on Pro-IP6.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147444/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43141711",
+    "title": "Neuregulin 4 at the adipose-cardiovascular interface: endocrine signaling, biomarker potential, and translational evidence.",
+    "authors": [
+      "Qi Nenghua",
+      "Liu Wenwu"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.2020879",
+    "abstract": "Neuregulin 4 (NRG4) has emerged as a candidate mediator of adipose-cardiovascular communication, but the evidence supporting its clinical relevance remains uneven. This narrative review reassesses NRG4 from a cardiovascular translational perspective using an author-defined five-level evidence-mapping hierarchy: Level 1, prospective or interventional human cardiovascular evidence; Level 2, human observational or genetic evidence; Level 3, cardiovascular-specific NRG4 experiments; Level 4, cross-tissue NRG4 mechanistic studies; and Level 5, canonical ErbB4 or downstream-pathway evidence without direct NRG4 validation. Cardiovascular-specific experiments support context-dependent effects of NRG4 on cardiac remodeling, autophagy, metabolic stress, ferroptosis, and acute ischemic injury. Recent preclinical work also implicates an NRG4-ErbB4/aryl hydrocarbon receptor (AHR)/cytochrome P450 1A1 (CYP1A1) axis linking brown adipose tissue (BAT) to the liver in experimental atherosclerosis. In contrast, human evidence is dominated by small observational studies, with limited prospective validation, uncertain assay comparability, and substantial metabolic confounding. Discordant human metabolic observations, receptor-isoform complexity, and the context-dependent oncologic biology of ErbB4 further constrain therapeutic interpretation. Circulating NRG4 may therefore be more informative as a state-dependent marker of adipose-organ communication than as a disease-specific cardiovascular biomarker. Reported discriminatory performance in individual cohorts should be regarded as exploratory and population-dependent rather than evidence of established diagnostic or prognostic utility. Clinical translation will require standardized assays, independent prospective cardiovascular cohorts, demonstration of incremental value beyond established metabolic and cardiovascular markers, human-relevant mechanistic models, direct target-engagement studies, and long-term safety evaluation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141711/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43137301",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "authors": [
+      "Barros Wellinghton",
+      "Moschen Henrique",
+      "Lopes Nathasha P",
+      "Vilela Wembley",
+      "Sousa Ana Beatriz",
+      "Domingues Daniel",
+      "Trape Jair",
+      "Bellozi Paula",
+      "Oliveira Jade",
+      "Vieira Angelica",
+      "Amato Angélica",
+      "de Bem Andreza F"
+    ],
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "year": "2026",
+    "doi": "10.1002/alz71965_010447",
+    "abstract": "Obesity represents a systemic dysregulation of neuro-metabolic integration, characterized by coordinated dysfunction of adipose tissue, neural circuits, and the gut microbiome. In this study, we investigated whether intermittent cold exposure can mitigate high-fat diet (HFD)-induced metabolic and behavioral impairments. Adult male and female C57BL/6 mice were subjected to a chronic HFD protocol combined with intermittent cold exposure. Comprehensive metabolic assessments were performed, including brown adipose tissue (BAT) bioenergetics, gut microbiota composition, and behavioral analyses. Intermittent cold exposure effectively reversed the obese phenotype in male mice but not in females. Notably, HFD-induced cognitive impairment was fully abolished in both sexes following cold exposure. This cold-driven systemic metabolic rescue was accompanied by BAT recruitment, as evidenced by increased surface temperature and enhanced UCP1-dependent mitochondrial respiration. Parallel 16S rRNA sequencing revealed that cold exposure reshaped the dysbiotic gut microbiome into a distinct \"cold-adapted\" configuration, characterized by enrichment of short-chain fatty acid-producing taxa (Lachnospiraceae) and suppression of Clostridium sensu stricto 1. To further explore the role of the gut microbiota, a second cohort underwent microbiota depletion via antibiotic treatment. Microbial suppression abolished the metabolic benefits of cold exposure, preventing fat loss and blunting in vivo thermogenesis. Collectively, these findings demonstrate that intermittent cold exposure reprograms the neuro-metabolic-microbial network and identify the gut microbiota as a critical regulator of BAT-mediated metabolic resilience in obesity.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137301/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43135387",
+    "title": "Metabolic memory and metabolic remodeling during weight loss: mechanistic research progress.",
+    "authors": [
+      "Li Jianwei",
+      "Dai Jingyi",
+      "Lv Wenbo",
+      "Liao Liang",
+      "Feng Yingqi",
+      "Tan Yanxuan",
+      "Li Jiarong",
+      "Wang Juan",
+      "Wu Shuangxi",
+      "Chen Lu",
+      "Ma Jingtao",
+      "Ge Linfeng",
+      "Zhong Chi",
+      "Zou Wenhui",
+      "Xiang Keming",
+      "Wang Rutong"
+    ],
+    "journal": "Frontiers in nutrition",
+    "year": "2026",
+    "doi": "10.3389/fnut.2026.1966131",
+    "abstract": "Obesity is a chronic metabolic disease, and although weight loss improves metabolic health, weight regain is common. This review distinguishes two processes that together favor regain: metabolic memory, the molecular and cellular changes acquired during obesity that persist after weight loss, and metabolic remodeling, structural and functional changes that are reversed only partially. Post-weight-loss changes are not uniform: some are persistent obesity-encoded memory, some are incomplete remodeling, some are compensatory adaptations to the weight-reduced state, and a few are protective responses that emerge only after weight loss. The strongest evidence for memory comes from adipose tissue, where obesity-induced epigenetic marks persist and are associated with an amplified response to a later energy surplus, and from adipocyte precursor and stem cells, which retain defects that limit regeneration. Immune cells combine persistent inflammation, innate trained immunity, and adaptive memory, whereas a CD7 + monocyte population that appears after weight loss is a protective response that later becomes quiescent. Mitochondrial and endoplasmic-reticulum remodeling are often incomplete; increased skeletal-muscle mitochondrial efficiency and reduced leptin are better viewed as compensatory adaptations than retained memory. The hypothalamus, gut, extracellular matrix, senescent-cell pool, and circadian system also normalize only partially. Direct causal evidence for weight regain is strongest where intervention or re-challenge experiments alter regain, whereas many abnormalities have so far only been shown to persist. These processes provide a rationale for evaluating long-term, multimodal strategies to maintain weight loss.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135387/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43123025",
+    "title": "An Allosterically Activated Phosphotransfer-Mimicking DNAzyme Signal Amplification System Based on Self-Perpetuating Catalysis for CLCF1 mRNA Detection.",
+    "authors": [
+      "Chao Murilege",
+      "Chen Jinhua",
+      "He Miao",
+      "Pan Han",
+      "Cai Yongliang",
+      "Cheng Wenting",
+      "Wang Zhongyun",
+      "Xiang Yang"
+    ],
+    "journal": "Analytical chemistry",
+    "year": "2026",
+    "doi": "10.1021/acs.analchem.6c05875",
+    "abstract": "Cardiotrophin-like cytokine factor 1 (CLCF1) plays an important role in obesity by promoting the whitening of brown adipose tissue, suppressing energy expenditure, and promoting lipid accumulation. Herein, we developed a novel self-perpetuating catalysis (SPC)-mediated isothermal amplification strategy and integrated it with an allosterically activated phosphotransfer-mimicking DNAzyme (CrPt-D) to establish a label-free fluorescence sensing platform using an unmodified fluorogenic substrate, DiFMUP, for highly sensitive CLCF1 mRNA detection. Upon target recognition, the SPC reaction is initiated, during which the target is continuously released to participate in successive amplification cycles while simultaneously generating target analogs (aT). The recycled target and the generated aT contribute to the allosteric activation of CrPt-D, promoting the catalytic conversion of DiFMUP into a fluorescent product. Compared with direct target-mediated activation of CrPt-D, the incorporation of SPC significantly improves signal amplification efficiency without requiring any chemical labeling or modification of nucleic acid probes. Under the optimized conditions, the proposed sensing platform achieved a limit of detection of 9.6 pM, together with excellent selectivity and reliable analytical performance in complex biological matrices. This method provides an efficient amplification strategy with superior signal amplification capability compared with the single-recognition system, enabling sensitive CLCF1 mRNA detection for obesity-related molecular research.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123025/",
     "screening_status": "não avaliado"
   },
   {
@@ -152,6 +304,7 @@
     "doi": "10.3390/nu18223880",
     "abstract": "Background/Objectives: This study aimed to evaluate infrared thermography (IRT)-assessed thermal responses during a sequential carbohydrate gel and caffeine protocol across body mass index and sex groups. We also investigated whether absolute supraclavicular temperature (Tscv) alone is sufficient to interpret brown adipose tissue (BAT)-related thermal responses and examined the contribution of reference-adjusted thermal parameters. Methods: Our study included 36 participants, with 12 individuals in each group: those with normal weight, overweight, and obesity. The experimental protocol lasted 120 min. Participants received carbohydrate gel, followed by 200 mg of caffeine at 45 min. We assessed Tscv, reference temperature (Tref), relative temperature (Trel), delta temperature (ΔT), estimated core temperature, blood pressure, and heart rate. Neither BAT activity nor energy expenditure was measured directly. The study was retrospectively registered at ClinicalTrials.gov (NCT07868302). Results: Mean Tscv increased from baseline during the carbohydrate phase (median increase at 45 min: 0.72 °C; p < 0.001), with no further significant change after caffeine administration. At 90-120 min, participants with obesity had lower Tscv and Tref than those with normal weight, whereas Trel, ΔT, and changes after caffeine administration did not differ, indicating differences in absolute temperature rather than in thermal responses. Mixed-effects models showed no significant time-by-group interactions. No consistent sex or hemodynamic differences were observed. Conclusions: Supraclavicular skin temperature may be influenced by regional adiposity and heat transfer and should not be interpreted as an independent indicator of BAT activity. Controlled studies are needed to clarify the utility of IRT in assessing diet-induced thermogenesis.",
     "publication_types": [
+      "Clinical Trial",
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43092998/",
@@ -734,7 +887,8 @@
     "abstract": "Brown adipose tissue (BAT) is a potential therapeutic target for cardiometabolic diseases and is activated by β-adrenergic receptor (β-AR) signaling. Two randomized, single-blind, placebo-controlled crossover trials examined responses to non-selective intravenous β-AR stimulation in healthy adults, with co-administration of an oral β3-AR agonist (mirabegron; Study 1) or an intravenous antioxidant (vitamin C; Study 2). Placebo data were pooled (n = 28, 14 M/14F). Thermogenesis was assessed (graded isoproterenol infusion, 6, 12, and 24 ng/kg fat-free mass/min, 30 min each). Energy expenditure and supraclavicular and reference-region skin temperatures were measured using indirect calorimetry and infrared thermography (IRT), respectively. Baseline energy expenditure was 1.06 ± 0.26 kcal/min. Isoproterenol increased energy expenditure at each dose (0.09 [0.05, 0.13], 0.13 [0.09, 0.18], and 0.20 [0.13, 0.26] kcal/min; mean differences [95% CIs]; all p < 0.001). Supraclavicular skin warming was not regionally specific: although it warmed at the highest dose (0.56°C [0.24, 0.88], p < 0.001), the sternum warmed more, exceeding it by 0.70°C [0.28, 1.12] (p < 0.001). Mirabegron increased energy expenditure (0.07 [0.04, 0.10] kcal/min, p < 0.001) without raising supraclavicular skin temperature (p = 0.29); vitamin C did not augment thermogenesis. Isoproterenol increased whole-body thermogenesis, but supraclavicular skin IRT did not isolate a BAT-specific thermal signal. Supraclavicular skin warming alone should be interpreted cautiously as evidence of β-AR-mediated BAT activation under room-temperature conditions.",
     "publication_types": [
       "Journal Article",
-      "Randomized Controlled Trial"
+      "Randomized Controlled Trial",
+      "Research Support, U.S. Gov't, Non-P.H.S."
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42995650/",
     "screening_status": "não avaliado"
@@ -1202,32 +1356,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42888446/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42887682",
-    "title": "Metabolic reprogramming by time-restricted feeding confers resistance to PM2.5-induced metabolic disturbances in adipose tissue.",
-    "authors": [
-      "Yuan Xiangyi",
-      "Ge Chengyang",
-      "Zheng Mingmeng",
-      "Zhou Yulu",
-      "Zhou Zhaoyi",
-      "Zhang Zhengyong",
-      "Qin Li",
-      "Zhang Lu",
-      "Hou Tong",
-      "Liu Cuiqing",
-      "Li Ran"
-    ],
-    "journal": "The Journal of nutritional biochemistry",
-    "year": "2026",
-    "doi": "10.1016/j.jnutbio.2026.110521",
-    "abstract": "Recent research indicates that exposure to fine particulate matter (PM2.5) not only impairs the respiratory system but also disturbs adipose tissue homeostasis, contributing to rising obesity rates and systemic metabolic disturbances. Time-restricted feeding (TRF), a dietary approach that confines daily food consumption to specific time windows, has demonstrated significant potential in preventing and managing metabolic disorders. However, it remains unclear if TRF can alleviate PM2.5-induced adipose tissue dysfunction, and the mechanisms involved require investigation. We established a PM2.5-exposed male mouse model and randomly assigned the animals to four groups: filtered air (FA), PM2.5 exposure, TRF+FA, and TRF+PM2.5. The PM2.5 and TRF+PM2.5 groups underwent whole-body PM2.5 exposure in inhalation chambers, while the remaining groups were maintained under FA conditions. Mice in the TRF+FA and TRF+PM2.5 groups were subjected to an 8-h feeding window during the active phase (ZT16-ZT24). Our results indicated that PM2.5 exposure induced systemic energy metabolism dysregulation and obesity, characterized by reduced heat production and metabolic rate, along with adipocyte hypertrophy, lipid droplet expansion, adipokine dysregulation, and inflammatory activation in both inguinal white adipose tissue (iWAT) and brown adipose tissue (BAT). Furthermore, PM2.5 significantly suppressed thermogenesis, impaired oxidative phosphorylation, disrupted mitochondrial quality control networks, and downregulated the AMPK/SIRT1/PGC-1α signaling pathway. Notably, TRF intervention reactivated these signaling pathways, systematically reversed the multi-level pathological alterations, and restored mitochondrial homeostasis and energy metabolic balance. This study suggests for the first time that TRF counteracts adipose tissue dysfunction caused by PM2.5, offering a promising lifestyle intervention strategy against environment-related metabolic diseases.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42887682/",
     "screening_status": "não avaliado"
   },
   {

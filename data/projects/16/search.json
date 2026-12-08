@@ -2,7 +2,7 @@
   "project_id": 16,
   "title": "GLP-1 e sistema nervoso autônomo",
   "query": "(\"Glucagon-Like Peptide-1 Receptor Agonists\"[Mesh] OR semaglutide[tiab] OR liraglutide[tiab] OR tirzepatide[tiab] OR dulaglutide[tiab] OR exenatide[tiab] OR retatrutide[tiab] OR \"GLP-1\"[tiab] OR incretin*[tiab]) AND (autonomic[tiab] OR orthostatic[tiab] OR heart rate variability[tiab] OR baroreflex[tiab]) AND (\"2025/01/01\"[Date - Publication] : \"3000\"[Date - Publication])",
-  "last_run_utc": "2026-12-01T00:08:26.261535+00:00",
+  "last_run_utc": "2026-12-08T00:34:03.546150+00:00",
   "pubmed_total_matching": 84,
   "retrieved_in_latest_run": 84,
   "stored_unique_records": 83,

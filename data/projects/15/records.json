@@ -1,5 +1,92 @@
 [
   {
+    "pmid": "42962407",
+    "title": "Incretin-based therapies in psychiatry: A landscape analysis of ongoing randomized trials registered on ClinicalTrials.gov.",
+    "authors": [
+      "Fagiolini Andrea",
+      "Cuomo Alessandro"
+    ],
+    "journal": "Journal of psychiatric research",
+    "year": "2027",
+    "doi": "10.1016/j.jpsychires.2026.10.039",
+    "abstract": "Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42962407/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43133103",
+    "title": "From Metabolism to Mind: Repurposing GLP-1 Receptor Agonists for Substance Use Disorders.",
+    "authors": [
+      "Shi Yuxi",
+      "Lin Chu",
+      "Cai Xiaoling",
+      "Lv Fang",
+      "Yang Wenjia",
+      "Ji Linong"
+    ],
+    "journal": "Current neuropharmacology",
+    "year": "2026",
+    "doi": "10.2174/011570159X509705261121061114",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) are established therapies for diabetes and obesity. Emerging evidence suggests they may also modulate addictive behaviors. This review summarizes preclinical and clinical findings on the effects of GLP- 1RAs on alcohol, opioid, cocaine, and tobacco use disorders and discusses the underlying mechanisms. We conducted a narrative review of the literature, using PubMed/MEDLINE searches and screening of the reference lists of relevant publications. Studies addressing the role of GLP-1RAs in alcohol, opioid, cocaine, and tobacco use disorders, including mechanistic pathways and behavioral outcomes, were identified and summarized qualitatively. Preclinical evidence demonstrates that GLP-1RAs reduce drug-seeking behavior, conditioned place preference, and dopamine release in key reward regions (ventral tegmental area, nucleus accumbens, prefrontal cortex) through central GLP-1 receptor signaling and vagal gut-brain pathways. Clinical studies show promising but heterogeneous results: evidence is encouraging for alcohol use disorder, contradictory for tobacco use disorder, and very limited for opioid and cocaine use disorders. Exenatide reduced alcohol intake in individuals with obesity but not in lean participants, while semaglutide significantly decreased heavy drinking and craving in randomized trials. Preliminary observational data suggest a promising signal in opioid use disorder, whereas no positive efficacy data have yet been reported for cocaine use disorder. The convergence of preclinical and translational evidence positions GLP-1RAs as a novel class of agents targeting the neurobiological overlap between metabolic and addictive disorders. However, several critical gaps remain: (1) clinical data remain limited and derive largely from trials with small sample sizes, secondary analyses, or observational studies, with heterogeneous results across indications, (2) optimal dosing and treatment duration for addiction indications are undefined, (3) mechanisms distinguishing effects on caloric versus non-caloric reinforcers require further elucidation, and (4) safety and efficacy in comorbid populations (e.g., addiction with diabetes or obesity) need dedicated trials. The gut-brain vagal pathway and mesolimbic dopamine modulation represent the most promising mechanistic targets for future therapeutic development. GLP-1RAs represent a promising but as yet heterogeneous therapeutic approach for addictive behaviors. Current clinical evidence is encouraging for alcohol use disorder, contradictory for tobacco use disorder, and very limited for opioid and cocaine use disorders. High-quality randomized trials, optimized dosing strategies, and safety assessments in diverse populations are needed to establish their role in addiction medicine.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133103/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43123804",
+    "title": "Evaluating the Effects of GLP-1 Receptor Agonists on Psychiatric Burden and Quality of Life Metrics in Hidradenitis Suppurativa.",
+    "authors": [
+      "Adler Robert",
+      "Kozlov Michael",
+      "Asrani Arushi",
+      "Schiraldi Nicole",
+      "Tsang Lori",
+      "Mehta Manan D",
+      "Cowen Emily",
+      "Svigos Katerina",
+      "Marson Justin Wu",
+      "Feig Jessica Lori"
+    ],
+    "journal": "Journal of drugs in dermatology : JDD",
+    "year": "2026",
+    "doi": "10.36849/JDD.10102",
+    "abstract": "Hidradenitis suppurativa (HS) is a chronic inflammatory skin disease associated with substantial psychiatric comorbidity and impaired quality of life. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) may provide anti-inflammatory and neuropsychiatric benefits, but their effects in HS are not well characterized. To evaluate the association between GLP-1 RA exposure and incident psychiatric, behavioral, and medication-related outcomes among patients with HS. We performed a retrospective cohort study using the TriNetX Research Network. Adults with HS who initiated GLP-1 RA therapy were compared with matched HS controls without GLP-1 RA exposure. Propensity score matching (1:1) balanced demographics and comorbidities. Outcomes included incident psychiatric diagnoses, self-harm/suicidality, pain- and fatigue-related diagnoses, and psychotropic or opioid medication use. After matching, 24,556 patients were included per cohort. GLP-1 RA exposure was associated with significantly lower risks of depression (RR 0.75), anxiety (RR 0.80), bipolar disorder (RR 0.60), psychotic disorders (RR 0.42), substance use disorders (RR 0.49), opioid-related disorders (RR 0.54), self-harm/suicidality (RR 0.55), chronic pain (RR 0.81), fatigue (RR 0.82), antidepressant use (RR 0.86), anxiolytic/sedative use (RR 0.70), and opioid prescriptions (RR 0.71). Eating disorders were modestly increased (RR 1.37). GLP-1 RA exposure was associated with reduced psychiatric burden and improved outcomes associated with quality-of-life in HS. &nbsp.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123804/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43123770",
+    "title": "GLP-1 Receptor Agonists as Emerging Therapeutics in Pain Management: Mechanistic Pathways and Clinical Applications.",
+    "authors": [
+      "Fattouh Osama",
+      "Garrido-Cortes Emmanuel",
+      "Pelaez Iii Michael",
+      "Clark Kathleen",
+      "Laudadio Quinton",
+      "Qureshi Ali A",
+      "Kaye Alan D",
+      "Abd-Elsayed Alaa A"
+    ],
+    "journal": "Pain physician",
+    "year": "2026",
+    "doi": "",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are widely used for managing type 2 diabetes and obesity. Recently, accumulating evidence has shown that these drugs have therapeutic benefits extending beyond glycemic control. These benefits include cardiovascular protection, weight reduction, and potential neuroprotective effects. To examine the mechanisms and clinical evidence supporting GLP-1 RAs as potential therapies for chronic pain. Comprehensive narrative review. A comprehensive narrative review was conducted in MEDLINE (PubMed), the Cochrane Library, Embase, Scopus, and the Web of Science for English-language articles published through April 15, 2026. Studies were included if they evaluated GLP-1 Ras for chronic pain conditions. Mechanistic evidence has shown how GLP-1 receptor activation may influence pain pathways by reducing systemic inflammation, modulating microglial activation, improving metabolic dysfunction, and promoting neuroprotective signaling. In addition, we summarized preclinical and clinical data evaluating the effects of GLP-1 RAs for chronic pain conditions. These conditions include osteoarthritis, spinal stenosis, neuropathic pain, fibromyalgia, centralized pain syndromes, degenerative joint disease, and other inflammatory musculoskeletal disorders. This is a literature review on the topic with emerging new results and data; therefore, the present investigation is limited to information currently available at the time of writing. Collectively, evidence suggests that GLP-1 RAs may be a promising treatment for managing chronic pain through mechanisms affecting inflammation, neural signaling, and tissue degeneration. Further clinical studies are needed to clarify analgesic efficacy, optimal indications, and long-term safety. Continued investigation may provide a novel strategy to address the growing burden of chronic pain while reducing reliance on opioid-based therapies.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123770/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43106976",
     "title": "Beyond appetite: GLP-1 receptor drugs at the crossroads of pain, opioid reward, and overdose risk.",
     "authors": [
@@ -190,23 +277,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42998653/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42962407",
-    "title": "Incretin-based therapies in psychiatry: A landscape analysis of ongoing randomized trials registered on ClinicalTrials.gov.",
-    "authors": [
-      "Fagiolini Andrea",
-      "Cuomo Alessandro"
-    ],
-    "journal": "Journal of psychiatric research",
-    "year": "2026",
-    "doi": "10.1016/j.jpsychires.2026.10.039",
-    "abstract": "Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42962407/",
     "screening_status": "não avaliado"
   },
   {

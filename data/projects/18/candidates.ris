@@ -1,4 +1,18 @@
 TY  - JOUR
+ID  - 43063617
+TI  - Beyond weight loss: GLP-1-based therapies and the reversal of type 2 diabetes pathophysiology.
+AU  - Rossatto Thales
+AU  - de Andrade Oliveira Ricardo
+AU  - Manica Aline
+AU  - Cardoso Andréia Machado
+JO  - Journal of diabetes and its complications
+PY  - 2027
+DO  - 10.1016/j.jdiacomp.2026.109453
+AB  - Glucagon-like peptide-1 (GLP-1)-based therapies have transformed the treatment of type 2 diabetes (T2D), producing substantial improvements in glycemic control and, with newer agents, unprecedented reductions in body weight. However, their effects extend beyond these conventional outcomes and include reductions in visceral and hepatic fat, improved insulin sensitivity, attenuation of glucolipotoxicity, and enhancement of β-cell function. These actions overlap with mechanisms implicated in the reversal of T2D following substantial weight loss, raising the possibility that GLP-1-based therapies may modify the underlying pathophysiology of the disease rather than simply control its metabolic manifestations. In this review, we integrate evidence linking ectopic fat accumulation, hepatic insulin resistance, altered lipid trafficking, oxidative and inflammatory stress, and β-cell dysfunction with the development and reversibility of T2D. We then examine how GLP-1 receptor agonists and dual GIP/GLP-1 receptor agonism remodel these metabolic and cellular abnormalities and discuss whether such changes may facilitate β-cell functional recovery. Particular attention is given to the distinction between treatment-induced normoglycemia and medication-free remission. Although current evidence indicates that GLP-1-based therapies can profoundly modify the diabetic metabolic phenotype, durability after treatment withdrawal remains uncertain. We propose that the potential for disease modification may depend on the interaction between the magnitude of metabolic unloading and residual β-cell functional reserve. Prospective withdrawal studies incorporating detailed assessments of β-cell function, insulin sensitivity, and ectopic adiposity are needed to determine whether early and profound incretin-based intervention can translate metabolic normalization into durable, medication-independent remission of T2D.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43063617/
+ER  - 
+
+TY  - JOUR
 ID  - 43011228
 TI  - GLP-1 based therapy of obesity and type 2 diabetes.
 AU  - Holst Jens Juul
@@ -10,6 +24,24 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/43011228/
 ER  - 
 
 TY  - JOUR
+ID  - 42977546
+TI  - Semaglutide, Tirzepatide and Clinically Recorded Alcohol-Related Outcomes in Type 2 Diabetes: A Target Trial Emulation.
+AU  - Tang Huilin
+AU  - Zhang Bingyu
+AU  - Lu Ying
+AU  - Lu Yiwen
+AU  - Wang Haoyuan
+AU  - Davis Christal N
+AU  - Kranzler Henry R
+AU  - Chen Yong
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71470
+AB  - To compare the risk of incident alcohol use disorder (AUD) among adults with Type 2 diabetes (T2D) initiating semaglutide, tirzepatide or sodium-glucose cotransporter-2 inhibitors (SGLT2i). We conducted a target trial emulation using de-identified electronic health record data from the TriNetX research network (June 2022-January 2025). Adults with T2D newly initiating semaglutide, tirzepatide or an SGLT2i were included. The primary outcome was clinically recorded hospitalization or emergency department (ED) visits for AUD. Cox proportional hazards models with 1:1 propensity score matching (PSM) estimated hazard ratios (HRs) and 95% CIs. Sensitivity and subgroup analyses as well as secondary outcomes assessed the robustness of the findings. During a mean follow-up of 0.81-1.02 years, the incidence rates (IRs) of clinically recorded hospitalization or ED visits for AUD were 2.42 versus 4.53 per 1000 person-years for semaglutide versus SGLT2i, with an HR of 0.54 (95% CI, 0.45-0.64). Similarly, the IRs were 2.34 versus 3.98 per 1000 person-years for tirzepatide versus SGLT2i, with an HR of 0.61 (95% CI, 0.46-0.83). In the direct comparison of semaglutide versus tirzepatide, IRs were 2.43 and 2.36 per 1000 person-years, respectively, with no difference in risk (HR, 0.98; 95% CI, 0.73-1.31). Results were consistent across sensitivity and subgroup analyses and secondary outcomes. In adults with T2D, semaglutide and tirzepatide were associated with lower rates of clinically recorded AUD-related outcomes than SGLT2i, with no difference between the two GLP-1RA medications.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42977546/
+ER  - 
+
+TY  - JOUR
 ID  - 42968811
 TI  - Baseline monocyte GIP receptor mRNA expression is associated with reductions in body weight and FIB-4 index after switching to tirzepatide in patients with type 2 diabetes.
 AU  - Okuma Hideyuki
@@ -18,6 +50,41 @@ PY  - 2027
 DO  - 10.1007/s13340-026-00940-3
 AB  - Tirzepatide improves body weight and glycemic control in patients with type 2 diabetes, but factors associated with inter-individual differences after switching remain unclear. We examined whether baseline monocyte glucose-dependent insulinotropic polypeptide receptor (GIPR) mRNA expression was associated with changes in body weight and the fibrosis-4 (FIB-4) index after switching from glucagon-like peptide-1 receptor agonists (GLP-1RAs) to tirzepatide. This single-center retrospective study included 90 patients with type 2 diabetes who had received a GLP-1RA for at least 6 months before switching. Baseline monocyte GIPR mRNA expression was measured by quantitative real-time polymerase chain reaction. Associations with percentage body-weight change and FIB-4 index change during the 6 months after tirzepatide initiation were assessed by correlation and multivariable regression. Exploratory ex vivo assays were performed to assess monocyte responses to native GIP. Higher baseline monocyte GIPR mRNA expression was associated with greater reductions in body weight and the FIB-4 index and remained significant in multivariable models. The association with the FIB-4 index remained significant after additional adjustment for percentage body-weight change at 6 months after tirzepatide initiation. GIPR mRNA expression was not associated with body-weight change during the preceding 6 months of GLP-1RA therapy. Native GIP suppressed lipopolysaccharide-induced interleukin-6 and tumor necrosis factor-alpha responses in monocytes. Baseline monocyte GIPR mRNA expression was associated with body-weight and FIB-4 index reductions after switching to tirzepatide. It may represent an exploratory marker of clinical changes, but treatment specificity, causal GIPR-dependent mechanisms, and structural liver fibrosis regression were not established. Summary of the study design and main finding. Baseline GIPR mRNA expression in peripheral blood monocytes was associated with reductions in body weight and the FIB-4 index after switching to tirzepatide in patients with type 2 diabetes. In exploratory ex vivo assays, native GIP suppressed LPS-induced inflammatory responses, supporting monocyte GIPR expression as a candidate exploratory marker requiring further validation. The online version contains supplementary material available at https://doi.org/10.1007/s13340-026-00940-3.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42968811/
+ER  - 
+
+TY  - JOUR
+ID  - 42957437
+TI  - Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.
+AU  - Winter Eitan
+AU  - Wolff Sagy Yael
+AU  - Reges Orna
+AU  - Feldhamer Ilan
+AU  - Abu Ahmad Wiessam
+AU  - Arbel Ronen
+AU  - Dicker Dror
+AU  - Lavie Gil
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71488
+AB  - To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42957437/
+ER  - 
+
+TY  - JOUR
+ID  - 42951303
+TI  - Tirzepatide Use Resulted in Clinically Meaningful Weight Reduction in Individuals With Obesity or Overweight: 12-Month Real-World Results.
+AU  - Chinthammit Chanadda
+AU  - Gibble Theresa Hunter
+AU  - Dehghan Melody
+AU  - Mojdami Donna
+AU  - Huang Ahong
+AU  - Schapiro David
+AU  - Bays Harold
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71480
+AB  - This study assessed the real-world effectiveness of tirzepatide in commercially insured individuals without diabetes, eligible for obesity medications (OMs), including glucagon like-peptide-1 receptor agonist (GLP-1 RA)-naïve individuals (i.e., no GLP-1 RA prescription during the 12-month pre-index period) and GLP-1 RA-experienced individuals. This retrospective, observational cohort study used Optum's de-identified Market Clarity Data (Optum Market Clarity). Adults with ≥ 1 prescription claim for tirzepatide between November 2023 and March 2024, with continuous medical/pharmacy enrollment for ≥ 12 months pre-index and post-index and available pre- and post-index data were included. Baseline demographics, clinical characteristics, and treatment effectiveness (change from baseline in weight, body mass index, and cardiometabolic risk factors) were assessed among OM-eligible individuals who were persistent on tirzepatide for ≥ 12 months. The GLP-1 RA-naïve and experienced cohorts included 230 individuals (mean age: 49.5 years, 72.2% female) and 123 individuals (mean age: 48.9 years, 81.3% female), respectively, who were persistent on tirzepatide for 12 months with documented pre- and post-index weight measurements. At baseline, more than 85% of individuals in each cohort had ≥ 1 obesity-related complication, most commonly dyslipidemia, hypertension, and prediabetes. At 12 months post-index, the GLP-1 RA-naïve cohort achieved a mean weight reduction of 19.3%, while the GLP-1 RA-experienced cohort achieved a mean weight reduction of 13.1%. After 12 months of persistent tirzepatide use, individuals experienced clinically meaningful weight reduction, comparable to outcomes reported in clinical trials. These real-world findings were observed both in GLP-1 RA-naïve and experienced individuals.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42951303/
 ER  - 
 
 TY  - JOUR
@@ -39,6 +106,35 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42892471/
 ER  - 
 
 TY  - JOUR
+ID  - 42880142
+TI  - Exploring semaglutide for alcohol use disorder: A review of clinical efficacy and neurobiological mechanisms.
+AU  - Nittur Arundhati
+AU  - Belzar Ava
+AU  - Rai Chandra
+JO  - Addictive behaviors
+PY  - 2027
+DO  - 10.1016/j.addbeh.2026.108878
+AB  - To examine emerging clinical evidence, real-world data, and neurobiological mechanisms supporting the repurposing of semaglutide as a novel treatment for alcohol use disorder (AUD) METHODS: Of records identified, articles were selected based on clinical relevance to AUD outcomes and mechanisms of action. Included studies ranged from hypothesis-generating designs to confirmatory randomized controlled trials in non-treatment-seeking individuals and patients diagnosed with AUD, with several cohorts enriched for comorbid obesity. Randomized controlled trials demonstrated that once-weekly semaglutide significantly reduced alcohol cravings and drinks per drinking day, even in non-treatment-seeking populations. Large-scale cohort studies showed a reduction in AUD-related hospitalizations for patients on semaglutide compared to non-users. Dual agonists like tirzepatide also showed significant reductions in binge drinking odds and AUDIT scores, with reductions in alcohol craving and consumption appearing most pronounced among individuals with comorbid obesity or metabolic disease. Mechanistically, preclinical and early human data indicate GLP-1 receptor activity in the VTA and nucleus accumbens modulates mesolimbic reward circuitry to attenuate dopamine-mediated reinforcement, alongside indirect behavioral and satiety effects. GLP-1 receptor agonists show early promise in reducing alcohol craving and consumption, particularly in individuals with comorbid metabolic disease. No GLP-1 receptor agonist currently carries FDA approval for alcohol use disorder, and all discussed clinical applications still remain investigational. Definitive randomized trials in AUD-only populations are still needed. Current evidence remains limited by small sample sizes, brief follow-up periods, self-reported outcomes, and potential confounding from weight loss.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42880142/
+ER  - 
+
+TY  - JOUR
+ID  - 42842950
+TI  - Kidney Outcomes With GLP-1 Receptor Agonists and Tirzepatide Versus Finerenone in Type 2 Diabetes and Chronic Kidney Disease: A Real-World Cohort Study.
+AU  - Sehtman-Shachar Dvora R
+AU  - Fishkin Alisa
+AU  - Leibowitz Gil
+AU  - Mosenzon Ofri
+AU  - Schechter Meir
+AU  - Aharon-Hananel Genya
+JO  - Diabetes, obesity & metabolism
+PY  - 2027
+DO  - 10.1111/dom.71402
+AB  - To compare kidney outcomes after GLP-1 receptor agonists (RA) or tirzepatide (GLP-1/GIP RAs) versus finerenone initiation in adults with Type 2 diabetes (T2D) and moderate chronic kidney disease (CKD). In a retrospective TriNetX global network study (July 2021-November 2025), adults with T2D and CKD stages 3-4 initiating GLP-1/GIP RAs or finerenone were 1:1 propensity-score matched and followed ≤ 2.5 years. The primary endpoint was a composite of ESKD, Stage 5 CKD, or dialysis initiation. Secondary analyses compared annual total (0-2.5 years) and chronic (0.5-2.5 years) estimated glomerular filtration rate (eGFR) slopes. Sensitivity analyses included positive/negative controls, extended follow-up, and stratification by age, sex, baseline kidney function, glycated haemoglobin A1c, BMI, specific GLP-1/GIP RA, and baseline medications. Among 4554 individuals (43.3% women, mean age 70.7 years, mean eGFR 39.4 mL/min/1.73 m2), the primary endpoint occurred in 110 (4.8%) GLP-1/GIP RAs and 136 (6.0%) finerenone initiators (hazard ratio: 0.71 [95% CI: 0.55-0.91]; 2.5-year absolute risk difference: -1.14% [-2.45 to 0.17]). Between-group differences in total and chronic eGFR slope with GLP-1/GIP RA versus finerenone were 1.04 mL/min/1.73 m2/year [95% CI: 0.32 to 1.75] and -0.08 mL/min/1.73 m2/year [95% CI, -1.27 to 1.12], respectively. Sensitivity analyses were consistent. Baseline albuminuria data were missing for most participants. In a real-world cohort, GLP-1/GIP RAs versus finerenone initiation was associated with a lower relative hazard of adverse kidney outcomes, without evidence of a difference in absolute risk. This was accompanied by total, but not chronic, eGFR slope mitigation. Residual confounding from under-sampled albuminuria is possible, and findings should be interpreted within this specific matched population.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42842950/
+ER  - 
+
+TY  - JOUR
 ID  - 42800499
 TI  - Suitability of the ICH S1B(R1) weight-of-evidence framework to evaluate glucagon-like protein-1 receptor agonist (GLP-1RA) carcinogenicity risk.
 AU  - Roach Katherine A
@@ -52,6 +148,336 @@ PY  - 2027
 DO  - 10.1016/j.yrtph.2026.106252
 AB  - Glucagon-like peptide 1 receptor agonists (GLP-1RAs) are an established treatment for management of type 2 diabetes mellitus (T2DM) and obesity. While these agents provide clinical benefits, chronic rodent bioassays have shown a consistent increase in thyroid C-cell tumors, raising regulatory concerns for human carcinogenicity risk and resulting in a boxed warning for medullary thyroid carcinoma (MTC). However, the human relevance of the rodent tumors is unclear due to species differences in GLP-1 receptor (GLP-1R) biology. Carcinogenicity testing of pharmaceuticals is described in ICH S1 guidelines. ICH S1B(R1) outlines experimental approaches to carcinogenicity evaluation including a weight-of-evidence (WoE) framework to determine whether long-term rat carcinogenicity studies add value to human cancer risk assessments. This manuscript applies that framework across seven approved GLP-1RAs: lixisenatide, exenatide, liraglutide, dulaglutide, semaglutide, tirzepatide, and albiglutide, to evaluate the relevance of rodent thyroid tumors and the utility of 2-year bioassays for this drug class. Across all six WoE domains, the evidence supports concluding that GLP1-RAs are tumorigenic in rats via a known human-irrelevant mechanism. Thus, within the S1B(R1) WoE framework, future carcinogenicity testing in rats is unlikely to provide additional value for regulatory decision-making for this class of pharmaceuticals.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42800499/
+ER  - 
+
+TY  - JOUR
+ID  - 43145878
+TI  - [Corrigendum: Safety management of incretin-based obesity therapy: expert consensus on the use of semaglutide and tirzepatide (Problems of Endocrinology. 2026;72(3):36-43. https://doi.org/10.14341/probl13784)].
+AU  - Troshina E A
+AU  - Antsiferov M B
+AU  - Ametov A S
+AU  - Bakulin I G
+AU  - Galstyan G R
+AU  - Markova T N
+AU  - Romantsova T I
+AU  - Mazurina N V
+AU  - Koteshkova O M
+JO  - Problemy endokrinologii
+PY  - 2026
+DO  - 10.14341/probl13844
+AB  - Correction regarding the article "Safety Management of Incretin-Based Therapy for Obesity: Expert Consensus on the Use of Semaglutide and Tirzepatide" by the author group comprising Troshina E.A., Antsiferov M.B., Ametov A.S., Bakulin I.G., Galstyan G.R., Markova T.N., Romantsova T.I., Mazurina N.V., and Koteshkova O.M., published in the journal "Problems of Endocrinology" (2026;72(3):36-43; https://doi.org/10.14341/probl13784). An error occurred in the article: the affiliation of I.G. Bakulin was stated incorrectly in the final text. Correct affiliation: North-Western State Medical University named after I.I. Mechnikov, St. Petersburg, Russia.The editorial office regrets the error. The original version of the article will be replaced.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43145878/
+ER  - 
+
+TY  - JOUR
+ID  - 43145603
+TI  - Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.
+AU  - Mitchell Imogen G
+AU  - Hall Angela
+AU  - Henry John A
+AU  - Rider Oliver J
+AU  - Mitchell Andrew R J
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71645
+AB  - Incretin-based therapies can produce substantial weight loss, and semaglutide is now recommended for cardiovascular risk reduction in the United Kingdom. However, 25%-45% of the weight lost in trials can be lean tissue, and the largest UK real-world tirzepatide cohorts have not measured body composition. We evaluated both in a nurse-led service. Retrospective service evaluation of 136 consecutive adults at a nurse-led clinic in Jersey, Channel Islands (February 2025-July 2026; mean BMI 32.9 kg/m2; 96% tirzepatide, 4% semaglutide). Weight and multi-frequency bioelectrical impedance (InBody 580) were measured at each visit. Outcomes were percentage total body-weight loss (%TBWL) at 6 months and the fat-versus-fat-free composition of weight lost between paired assessments. Of 119 patients able to reach the 6-month window before data-lock, 74 attended: mean %TBWL was -12.9% (95% CI: -14.3 to -11.6) and 93% lost ≥ 5%. Among 123 patients with paired composition data (median interval 8.0 months), fat accounted for 74.0% (95% CI: 71.4%-76.7%) of weight lost, a fat-free fraction of 26.0% (27.7% with all 124 pairs retained). Skeletal-muscle mass fell 1.9 kg (6.0% of baseline) against a 13.3% fall in body weight. Waist fell 12.5 cm and systolic blood pressure fell 10.9 mmHg by 6 months. At last review, 68% were receiving ≤ 5 mg tirzepatide. In routine nurse-led practice, predominantly tirzepatide therapy achieved near-trial weight loss with preferential fat loss and less-than-proportional skeletal-muscle loss, mostly at ≤ 5 mg.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43145603/
+ER  - 
+
+TY  - JOUR
+ID  - 43142442
+TI  - Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.
+AU  - Aboelela Omar
+AU  - Hazim Chanelle
+AU  - Kabalan James
+AU  - Macfarlane Ben
+AU  - Ching Charlie
+AU  - Palm David
+AU  - Jansiz Sam
+AU  - De Rubis Gabriele
+JO  - European journal of clinical pharmacology
+PY  - 2026
+DO  - 10.1007/s00228-026-04234-0
+AB  - To examine why glucagon-like peptide-1 receptor agonists (GLP-1RAs) and next-generation incretin co-agonists produce different glycaemic and weight outcomes despite broadly similar dosing intervals and systemic exposure profiles, and to identify the pharmacokinetic and pharmacodynamic determinants of these differences. A structured comparative review was conducted integrating clinical pharmacology studies, population pharmacokinetic modelling, exposure-response analyses and pivotal randomised controlled trials. The review included semaglutide, liraglutide, dulaglutide, exenatide, tirzepatide, retatrutide and orforglipron. Evidence relating to pharmacokinetic architecture, molecular protraction strategies, receptor signalling, and dose-response relationships was synthesised within a unified PK-PD framework. Long-acting peptide agonists achieve prolonged exposure primarily through albumin binding or Fc-fusion, resulting in absorption-limited kinetics and extended half-lives, whereas short-acting peptides are characterised by renal clearance-driven elimination. Oral semaglutide has very low absolute bioavailability but maintains efficacy through sustained time-above-threshold receptor engagement, while orforglipron exhibits more conventional high-bioavailability oral kinetics. Across agents, glycaemic response generally follows a saturable Emax relationship, whereas weight reduction shows a broader dynamic range. Dual and triple agonists extend metabolic efficacy beyond selective GLP-1 receptor activation. Functional receptor engagement, rather than nominal systemic exposure alone, appears to be the principal determinant of therapeutic outcome. Integrating PK, receptor pharmacology and clinical response provides a more informative framework for comparing current and emerging incretin-based therapies.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43142442/
+ER  - 
+
+TY  - JOUR
+ID  - 43142389
+TI  - Too much of a good thing? The influence of pre-injury BMI reduction, treatment duration, and GLP-1 potency on outcomes following hip fracture surgery.
+AU  - Goldstein Amelia
+AU  - Vu Natalie
+AU  - Kerut Christian
+AU  - Ganta Abhishek
+AU  - Konda Sanjit
+AU  - Egol Kenneth
+JO  - European journal of orthopaedic surgery & traumatology : orthopedie traumatologie
+PY  - 2026
+DO  - 10.1007/s00590-026-05022-3
+AB  - Glucagon-like peptide-1 (GLP-1) receptor agonists are increasingly prescribed for the management of type 2 diabetes mellitus and obesity. While these agents improve cardiometabolic health, their effects on postoperative recovery following orthopedic trauma remain incompletely understood. Specifically, concerns have emerged regarding the potential impact of prolonged GLP-1 exposure on lean muscle mass and physiologic reserve. Additionally, newer GLP-1 receptor agonists demonstrate greater pharmacologic potency and metabolic effects than earlier agents, providing a basis for evaluating whether potency differences influence surgical outcomes. A retrospective cohort analysis of a prospectively maintained hip fracture registry at a multi-site urban academic medical center between 2014 and 2025. Patients actively prescribed a GLP-1 receptor agonist at the time of injury were identified. Percent BMI change and duration of pre-injury therapy were each evaluated as continuous predictors of postoperative outcomes using binary logistic regression adjusted for age and age-unadjusted Charlson Comorbidity Index (CCI), with Firth penalized regression as a sensitivity analysis. Second, patients were stratified by pharmacologic potency into high-potency agents (semaglutide, tirzepatide), low-potency agents (liraglutide, dulaglutide, exenatide, albiglutide), and obese controls not receiving GLP-1 therapy. Outcomes included major and minor postoperative complications, 30- and 90-day readmission, and 30-day and one-year mortality. Eighty-one patients receiving GLP-1 therapy were included in the duration analysis and 79 in the BMI change analysis. Mean duration of therapy prior to injury was 1021 ± 990 days, and mean BMI change was - 10.3 ± 12.0%. After adjustment for age and age-unadjusted CCI, percent BMI change was independently associated with 1-year mortality (OR 0.864, 95% CI 0.763-0.978, p = 0.021). A trend toward an association was observed for 90-day readmission (OR 0.938, 95% CI 0.876-1.003, p = 0.063). Percent BMI change was not associated with 30-day readmission (OR 0.945, p = 0.125), major complications (OR 0.962, p = 0.192), minor complications (OR 1.025, p = 0.357), or 30-day mortality (OR 0.729, p = 0.101). Duration of GLP-1 exposure was not associated with major complications, minor complications, 30-day readmission, 90-day readmission, 30-day mortality, or 1-year mortality (all p > 0.20). In the potency analysis, 317 patients were evaluated: 236 obese controls, 55 low-potency users, and 26 high-potency users. High-potency users had less pre-injury BMI reduction than low-potency users (- 7.0 ± 10.9% vs. - 11.9 ± 12.2%, p = 0.078) and a shorter duration of therapy (686 ± 630 vs. 1180 ± 1090 days, p = 0.012). Minor complications occurred in 42.8% of controls, 27.3% of low-potency users, and 19.2% of high-potency users (p = 0.012). Major complications, readmission, and 30-day mortality did not differ significantly across groups; 1-year mortality was 14.0%, 7.3%, and 0.0%, respectively (p = 0.050). No outcome differed significantly between high- and low-potency agents, although this comparison was underpowered. Among patients receiving GLP-1 receptor agonists, greater pre-injury BMI reduction was associated with higher 1-year mortality, whereas treatment duration was not associated with postoperative outcomes. GLP-1 users had fewer minor complications than obese controls. No statistically significant differences were detected between high- and low-potency agents, although the study was not powered to exclude clinically meaningful differences. These findings suggest that the magnitude of pre-injury weight loss, rather than duration of therapy or pharmacologic potency, may be more closely associated with postoperative outcomes following hip fracture surgery.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43142389/
+ER  - 
+
+TY  - JOUR
+ID  - 43136002
+TI  - Incretin Therapy in Obesity-Related Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Meta-Analysis.
+AU  - Jundi Issa
+AU  - Gaines Holly
+AU  - Patsias Iani
+JO  - ESC heart failure
+PY  - 2026
+DO  - 10.1093/eschf/xvag291
+AB  - Incretin-based therapies improve symptoms in obesity-related heart failure with mildly reduced or preserved ejection fraction (HFmrEF/HFpEF). Whether benefit on hard clinical events extends across incretin molecular classes has not been synthesized. PRISMA 2020-compliant systematic review and meta-analysis of randomized placebo-controlled trials of GLP-1 and dual GIP/GLP-1 receptor agonists in obesity-related HFmrEF/HFpEF. The primary composite of cardiovascular death or worsening heart failure events was pooled by inverse-variance fixed-effect synthesis in datasets meeting a prespecified event-density threshold. Functional outcomes were pooled across three dedicated trials. Certainty was rated with GRADE. Two datasets met the hard-endpoint criteria (SUMMIT and the prespecified SELECT heart failure subgroup; K=2, n=3,004), pooled hazard ratio 0.69 (95% CI 0.53-0.91; p=0.008). With Hartung-Knapp random-effects adjustment the interval widened to 0.21-2.29 (p=0.16); heterogeneity cannot be estimated at K=2. The signal reflects worsening heart failure, not mortality. Across three dedicated trials (n=1,876), pooled estimates were +7.4 points (95% CI 5.5-9.3) for KCCQ-CSS, +17.6 m (95% CI 11.9-23.3) for 6-minute walking distance, and 0.64 (95% CI 0.58-0.71) for the hsCRP ratio. Body weight was not pooled (I²=95%) but reported by trial. GRADE certainty was low for the composite, moderate for functional outcomes. In obesity-related HFmrEF/HFpEF, incretin-based therapy is associated with fewer cardiovascular death or worsening heart failure events, driven by morbidity reduction. With a two-dataset pool and low certainty, this evidence is suggestive, not definitive. Published subgroup analyses are insufficient to establish or exclude effect modification by diabetes status or sex. Mortality-powered and head-to-head trials are required.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43136002/
+ER  - 
+
+TY  - JOUR
+ID  - 43135622
+TI  - Eustachian Tube Disorders in Patients Prescribed Glucagon-Like Peptide-1 (GLP-1) Agonists: A Propensity Score Matching Analysis.
+AU  - Hori Kaitlin
+AU  - Thompson Zachary
+AU  - Cobian Alexander
+AU  - Ayo-Ajibola Oluwatobiloba
+AU  - Wei Eric
+AU  - Choi Janet S
+JO  - OTO open
+PY  - 2026
+DO  - 10.1002/oto2.70326
+AB  - Glucagon-like Peptide-1 (GLP-1) receptor agonists (RAs) are commonly used for type 2 diabetes mellitus (T2DM) management and weight loss. This study investigates the incidence and odds of eustachian tube dysfunction (ETD), including patulous eustachian tube (PET), associated with GLP-1RAs. Retrospective cohort study using the TriNetX research database. Multi-institutional, US-based network. Adults (≥18 years) with T2DM were identified by ICD-10 code and categorized by GLP-1RA use. The cohorts underwent propensity score matching by demographics and comorbidities. Analyses were conducted for GLP-1RAs as a class and by agent (Dulaglutide, Exenatide, Liraglutide, Semaglutide, Tirzepatide). Additional analysis was performed for non-diabetic patients with obesity. Outcomes identified by ICD-10 code included ETD, PET, and Obstructive ETD. Odds ratios (OR) were calculated. The initial cohort included 825,439 GLP-1RA users and 6,467,930 non-users. After matching, each cohort included 712,113 patients. Incidence of ETD was 1.32% in users and 1.03% in non-users; PET incidence was 0.014% versus 0.010% (average follow up 3.07 [S.D. 2.75] years). GLP-1RA use in T2DM patients was associated with increased odds of ETD (OR 1.28, 95% CI:1.24-1.32) and PET (OR 1.39, 95% CI:1.02-1.88). All GLP-1RAs were associated with increased odds of ETD. Among 174,618 non-diabetic patients with obesity, GLP-1RA use was associated with increased odds of ETD (OR 1.41, 95% CI:1.35-1.47) and PET (OR 2.96, 95% CI:1.90-4.62). GLP-1RA use was associated with increased odds of ETD and PET in diabetic and obese non-diabetic populations. Medication history should be considered in patients with ETD symptoms.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43135622/
+ER  - 
+
+TY  - JOUR
+ID  - 43132595
+TI  - Safety, Pharmacokinetics and Pharmacodynamics of HDM1005 in Adults With Overweight or Obesity: A Randomised, Double-Blind, Placebo-Controlled Phase 1b Dose-Finding Study.
+AU  - Zhang Qian
+AU  - Wang Zhiqiang
+AU  - Xia Jun
+AU  - Ding Jie
+AU  - Zhang Qin
+AU  - Yang Jingjing
+AU  - Lu Hai
+AU  - Cong Xiangfeng
+AU  - Zhong Liping
+AU  - Xu Junfang
+AU  - Du Yijun
+AU  - Hu Wei
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71649
+AB  - To assess the safety, tolerability, pharmacokinetics, pharmacodynamics and immunogenicity of HDM1005, a synthetic polypeptide that acts as a dual glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1 receptor agonist in adults with overweight or obesity. This single-centre, randomised, double-blind, placebo-controlled Phase 1b study comprised a 4-week multiple-ascending-dose part (Part 1: 0.5, 1, 2 and 4 mg; n = 40) and a 16-week part with stepwise titration to 4 mg (Part 2: n = 40), with HDM1005 administered by subcutaneous injection. Safety and tolerability were the primary outcomes; pharmacokinetics, pharmacodynamics and anti-drug antibodies were secondary outcomes. All 80 randomised participants received study treatment. Treatment-emergent adverse events occurred in 75.0%-100% of HDM1005 recipients and 50.0% of placebo recipients in Part 1, and in 96.7% and 90.0%, respectively, in Part 2. Events were mainly mild gastrointestinal disorders; no severe or serious adverse events, deaths or adverse-event-related discontinuations were reported. In Part 1, the geometric mean terminal half-life was 75.5-87.6 h. At Day 29, statistically significantly greater body-weight reductions versus placebo were observed with 1, 2 and 4 mg (least-squares mean differences: -3.84, -4.64 and -3.63 kg, respectively). At Day 113 in Part 2, the least-squares mean difference for 4 mg versus placebo was -5.53 kg (95% confidence interval, -8.04 to -3.02). The HDM1005 dosing regimens evaluated, comprising 0.5, 1, 2 and 4 mg over 4 weeks and gradual dose escalation to 4 mg over 16 weeks, were generally well tolerated. The long elimination half-life and overall pharmacokinetic profile were compatible with once-weekly administration. The favourable exploratory findings regarding body weight and metabolic outcomes require confirmation in larger and longer-duration trials. ClinicalTrials.gov NCT06637020.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43132595/
+ER  - 
+
+TY  - JOUR
+ID  - 43130492
+TI  - Efficacy and safety of oral VK2735, a GIP/GLP-1 receptor dual agonist, for weight management in participants without diabetes: 13-week VENTURE-Oral study.
+AU  - Apovian Caroline M
+AU  - Hedges Parke
+AU  - Bays Harold E
+AU  - Freilich Bradley
+AU  - Neutel Bradley
+AU  - Ji Summer
+AU  - Steele Becky
+AU  - Modesto Karen
+AU  - Lian Brian
+JO  - The Journal of clinical endocrinology and metabolism
+PY  - 2026
+DO  - 10.1210/clinem/dgag392
+AB  - Obesity is a global health crisis, driving long-term cardiometabolic, mechanical, and economic burdens. Oral alternatives are needed to achieve greater access for those who suffer from obesity and to ensure long-term use in a convenient, cost-effective manner. To evaluate the safety, tolerability, efficacy, and dose-response dynamics of once-daily oral VK2735 (glucagon-like peptide 1/glucose-dependent insulinotropic polypeptide agonist) for weight management. VENTURE-Oral is a phase 2, randomized, double-blind, placebo-controlled, dose-finding study conducted between December 18, 2024, and August 15, 2025, at 15 US clinical specialized research sites. The study enrolled 280 adults with obesity (body mass index [BMI] ≥ 30 kg/m2), or overweight (BMI ≥ 27 kg/m2) with ≥1 weight-related comorbidity. Individuals with diabetes were excluded. Once-daily VK2735 (15 mg, 30 mg, 60 mg, 90 mg, 120 mg) or matching placebo was administered over 13 weeks. The primary outcome was percentage change in body weight from baseline. Key secondary outcomes were change from baseline weight (kg) and proportion of participants achieving ≥5% and ≥10% weight loss. Safety was also monitored. At week 13, dose-dependent, significant weight reduction from baseline was measured with all VK2735 doses (15 mg, -2.3%; 30 mg, -7.0%; 60 mg, -8.7%; 90 mg, -11.1%; 120 mg, -12.2%). Baseline weight loss was between -1.34 kg (placebo) and -12.11 kg (120 mg VK2735), with all doses >15 mg significantly better than placebo. All doses of VK2735 > 15 mg also had significantly more participants with ≥5% and ≥10% weight loss. Treatment-emergent adverse events (TEAEs) were generally mild to moderate. As expected with this class of drug, gastrointestinal occurrences (eg, nausea, vomiting) were the most common TEAEs and predominantly manifested during initial dose escalation steps and steadily declined post titration. Daily oral delivery of the dual receptor agonist VK2735 achieves progressive weight reduction with an acceptable tolerability profile. These 13-week data justify progression into phase 3 registrational studies.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43130492/
+ER  - 
+
+TY  - JOUR
+ID  - 43129919
+TI  - Effectiveness and Safety of Tirzepatide in Adults With Type 2 Diabetes Initiated Before Ramadan Fasting: A Phase 4 Study.
+AU  - Hassanein Mohamed
+AU  - Dhanwal Dinesh Kumar
+AU  - Isailovic Tatjana
+AU  - Bokhari Samia
+AU  - Jallo Mahir K
+AU  - Aldossari Khaled
+AU  - Alotaibi Metib
+AU  - Kenz Sami
+AU  - Jabbar Abdul
+AU  - Lessan Nader
+AU  - Ranta Kari
+AU  - Orozco Del Pino Pedro
+AU  - Sarkar Arijit
+AU  - Al-Sofiani Mohammed E
+AU  - Almehthel Mohammed
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71629
+AB  - Managing Type 2 diabetes (T2D) during Ramadan fasting is challenging. The study aimed to generate prospective evidence on tirzepatide initiated before Ramadan and used per label throughout fasting. This Phase 4, multicentre, single-arm study conducted in the United Arab Emirates and Saudi Arabia enrolled adult patients with uncontrolled T2D across two Ramadans (2025, 2026) and analysed together. Tirzepatide treatment started 20-8 weeks before Ramadan and lasted 4-8 weeks after its start (end of study [EoS]). The primary endpoint was glycated haemoglobin (HbA1c) change from baseline to EoS. Secondary endpoints included percentage weight change and weekly 7-point self-monitoring blood glucose (SMBG). Safety data were analysed. Of 166 screened participants, 138 were dosed. Participants were predominantly male (63.8%); the mean (standard deviation [SD]) age was 46.8 (11.4) years. Baseline HbA1c and weight were 8.8% (1.8) and 91.9 (19.6) kg, respectively. Treatment duration was 16.9 (7.3) weeks. Tirzepatide was successfully escalated during Ramadan, with 60 (43.5%) escalations and 8 (5.8%) de-escalations. The number of days fasted per month was 24.8 (6.6). Change from baseline HbA1c and weight were -2.7% (95% confidence interval: -2.9, -2.5) and -9.3% (-10.5, -8.1), respectively. SMBG was stable during Ramadan. Hypoglycaemic incidence remained low; 6 participants reported Level 1 events during Ramadan. Gastrointestinal events were primarily mild to moderate and less frequent during than before Ramadan. In patients with T2D who fasted during Ramadan, tirzepatide initiated before and escalated through Ramadan was associated with meaningful HbA1c and body weight reduction, with low hypoglycaemia rates and a generally favourable safety profile. ClinicalTrials.gov: NCT06635057.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43129919/
+ER  - 
+
+TY  - JOUR
+ID  - 43127806
+TI  - GLP-1 Receptor Agonist Initiation and Fragility Fracture Risk: A Risk-Set Matched and Overlap-Weighted Study.
+AU  - Wiener Joshua M
+AU  - Hamad Christopher D
+AU  - Golzar Autreen
+AU  - Henein Carolyn
+AU  - Kittredge Andrew P
+AU  - Mehany Joshua A
+AU  - Su Gabriel
+AU  - Chun Rene F
+AU  - Sheppard Tatiana K
+AU  - Kaelber David C
+AU  - Chan Liana C
+AU  - Yeaman Michael R
+AU  - Adams John S
+AU  - Bernthal Nicholas M
+AU  - Sheppard William L
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71594
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are increasingly prescribed for Type 2 diabetes and obesity, but their skeletal effects remain uncertain. We evaluated the association between GLP-1 RA initiation and fragility fracture risk and assessed heterogeneity by molecule, brand and diabetes status. We conducted a retrospective cohort study using the TriNetX Research Network of adults aged 50-90 years initiating tirzepatide, semaglutide, liraglutide or dulaglutide during 2015-2023. Initiators were risk-set matched to noninitiators on index date, age, sex and prior recorded care. Propensity-score overlap weighting addressed measured confounding. The primary outcome was first fragility fracture within 2 years. Sensitivity analyses used a four-fill landmark and a DPP-4 inhibitor active comparator. Among 298 441 matched pairs, GLP-1 RA initiation was associated with lower 2-year fracture hazard versus matched noninitiators (HR: 0.80, 95% CI: 0.77-0.84). Molecule-specific HRs ranged from 0.64 for tirzepatide to 0.85 for dulaglutide, without significant global heterogeneity (p for interaction = 0.057). Treatment-by-diabetes and treatment-by-brand interactions were not significant (p for interaction = 0.195 and 0.158, respectively). Results were similar versus DPP-4 inhibitor initiation (HR: 0.76, 95% CI: 0.72-0.79). The four-fill landmark estimate was attenuated and not significant (HR: 0.91, 95% CI: 0.81-1.02). GLP-1 RA initiation was associated with lower 2-year fragility fracture risk in primary and active-comparator analyses. Formal tests did not establish heterogeneity by diabetes status, molecule or brand. The attenuated landmark result and residual confounding warrant cautious interpretation.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43127806/
+ER  - 
+
+TY  - JOUR
+ID  - 43127017
+TI  - Updated evidence on the cardioprotective effects of GLP-1 receptor agonists and GIP/GLP-1 receptor agonist.
+AU  - Sawami Kosuke
+AU  - Tanaka Atsushi
+JO  - Hypertension research : official journal of the Japanese Society of Hypertension
+PY  - 2026
+DO  - 10.1038/s41440-026-02900-5
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and the dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonist (GIP/GLP-1RA) tirzepatide have expanded the treatment landscape for cardio-metabolic-kidney syndrome. Beyond glucose lowering and weight reduction, these agents prevent cardiovascular events through multifactorial metabolic, vascular, and anti-inflammatory effects. This review summarizes updated evidence regarding their roles in atherosclerotic cardiovascular disease (ASCVD) and heart failure, with particular attention to obesity-related heart failure with preserved ejection fraction (HFpEF) and Asian populations. Large clinical trials have established that GLP-1RAs reduce major adverse cardiovascular events (MACE) mainly in patients with type 2 diabetes who have established ASCVD or multiple cardiovascular risks. Tirzepatide is non-inferior to dulaglutide for MACE, but its superiority over GLP-1RAs remains unproven. In HFpEF with overweight or obesity, semaglutide improves symptoms and physical limitations and potentially reduce heart failure events. Tirzepatide also reduces the composite risk of cardiovascular death or worsening heart failure in obesity-related HFpEF. In contrast, evidence in heart failure with reduced ejection fraction remains insufficient, and caution is warranted. GLP-1RAs may provide greater ASCVD risk reduction in Asian populations, although evidence for race-specific effects on heart failure outcomes is limited. Treatment selection should be guided by established indications, metabolic and renal profiles, safety, and adherence. Summary on the cardioprotective effects of glucagon-like peptide 1 (GLP-1) receptor agonists and glucose-dependent insulinotropic polypeptide (GIP) /GLP-1 receptor agonist. ASCVD, atherosclerotic cardiovascular disease; CV, cardiovascular; GIP, glucose-dependent insulinotropic polypeptide; GLP-1RA, glucagon-like peptide 1 receptor agonist; HF, heart failure; HFpEF, heart failure with preserved ejection fraction; HFrEF, heart failure with reduced ejection fraction; MACE, major adverse cardiovascular event; T2DM, type 2 diabetes. Created in BioRender. Sawami, K. (2026) https://BioRender.com/rd574lt.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43127017/
+ER  - 
+
+TY  - JOUR
+ID  - 43126253
+TI  - Tirzepatide versus GLP-1 receptor agonists and risk of major adverse kidney and cardiovascular events, and mortality in patients with type 2 diabetes and chronic kidney disease: a target trial emulation cohort study.
+AU  - Huang Tzu-Shan
+AU  - Chang Ho-Hsiang
+AU  - Chao Jo-Yen
+AU  - Lin Wei-Ren
+AU  - Yang Chen-Yi
+AU  - Chang Yi-Hsin
+AU  - Ou Huang-Tz
+AU  - Lin Wei-Hung
+JO  - Diabetes research and clinical practice
+PY  - 2026
+DO  - 10.1016/j.diabres.2026.113699
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) provide established cardiorenal benefits, but the comparative effectiveness of tirzepatide, a dual GIP/GLP-1 receptor agonist, on hard outcomes in high-risk patients remains unclear. We compared major adverse kidney events (MAKE), cardiovascular outcomes, and mortality after tirzepatide versus GLP-1 RAs initiation in patients with type 2 diabetes (T2D) and chronic kidney disease (CKD). Using the TriNetX Global Network, we emulated a target trial among patients with T2D and CKD during 2021-2024. Users of tirzepatide or GLP-1 RAs were propensity-score matched 1:1 on demographics, comorbidities, medications, and laboratory measures. The primary outcome was MAKE. Secondary outcomes included kidney events, all-cause mortality, and major adverse cardiovascular events (MACE). Hazard ratios (HRs) and 95% confidence intervals (CIs) were estimated using Cox models. After matching, 9847 patients were included in each group. Compared with GLP-1 RAs, tirzepatide initiation was associated with lower risks of MAKE (HR, 0.76; 95% CI, 0.69-0.83), kidney events (HR, 0.86; 95% CI, 0.76-0.97), all-cause mortality (HR, 0.69; 95% CI, 0.62-0.77), and the composite of MACE and all-cause mortality (HR, 0.88; 95% CI, 0.82-0.94). Among patients with T2D and CKD, initiating tirzepatide was associated with lower MAKE and all-cause mortality risk than GLP-1 RAs, warranting prospective confirmation.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43126253/
+ER  - 
+
+TY  - JOUR
+ID  - 43122405
+TI  - Body composition and achieved doses of antiobesity pharmacoterapy after 24 weeks of treatment: a multicenter retrospective study in internal medicine clinics.
+AU  - Carretero Gómez Juana
+AU  - Pérez Soto María Isabel
+AU  - De Vega Santos Tomás
+AU  - Apel Dalia Elena
+AU  - Iribarnegaray Valenzuela Eduardo
+AU  - Arévalo Lorido José Carlos
+AU  - Miramontes González José Pablo
+AU  - González Soler Juan José
+JO  - Current medical research and opinion
+PY  - 2026
+DO  - 10.1080/03007995.2026.2770101
+AB  - Anti-obesity pharmacotherapy with semaglutide and tirzepatide induces substantial weight loss, but its real-world effects on body composition and skeletal muscle preservation in clinically complex patients remain insufficiently characterized. This multicenter retrospective study included 289 adults with obesity and without type 2 diabetes or overweight with at least one comorbidity different of Type 2 diabetes, followed in seven Spanish Internal Medicine outpatient clinics. Body composition was assessed by multifrequency bioelectrical impedance analysis before treatment and after 24 weeks of semaglutide or tirzepatide therapy. Patients were stratified according to whether they achieved the maximal dose considered in the study. Most patients did not reach maximal doses after 24 weeks. Patients receiving submaximal doses had a more adverse baseline profile, including higher BMI, greater visceral adiposity, lower skeletal muscle mass and a higher comorbidity burden. Treatment was associated with reductions in body weight, BMI, fat mass and visceral adiposity, with a slight and no significant decrease in muscle mass, regardless of the dose reached. Semaglutide showed greater reductions in adiposity among patients who achieved maximal doses, whereas tirzepatide produced relevant improvements even at submaximal doses. In real-world Internal Medicine practice, 24 weeks of semaglutide or tirzepatide therapy was associated with improved body composition with a slight decrease in muscle mass after 24 weeks. Clinically relevant benefits may be achieved even when maximal doses are not reached, particularly with tirzepatide.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43122405/
+ER  - 
+
+TY  - JOUR
+ID  - 43119116
+TI  - Association of Tirzepatide with Unintended Pregnancy, Reproductive System and Breast Disorders: A Real-World Pharmacovigilance Study Based on the FAERS Database.
+AU  - Xingyu Liu
+AU  - Zhiping Zhang
+JO  - Clinical medicine (London, England)
+PY  - 2026
+DO  - 10.1016/j.clinme.2026.100684
+AB  - Tirzepatide, the first-in-class dual glucose-dependent insulinotropic polypeptide (GIP)/glucagon-like peptide-1 (GLP-1) receptor agonist, has seen rapid adoption for type 2 diabetes mellitus and weight management(1). Real-world evidence regarding its potential association with unintended pregnancy and reproductive or breast disorders remains scarce. We conducted a retrospective disproportionality analysis of the U.S. FDA Adverse Event Reporting System (FAERS) database spanning Q2 2022 through Q2 2026. Reports listing tirzepatide as primary suspect drug were extracted. Safety signals were detected using four internationally recognized algorithms: reporting odds ratio (ROR), proportional reporting ratio (PRR), information component (IC) via Bayesian confidence propagation neural network (BCPNN), and empirical Bayes geometric mean (EBGM) via multi-item gamma-Poisson shrinker (MGPS). Case-fatality rates were estimated with 95% Wilson confidence intervals and Bayesian posterior estimates, and signals were further evaluated in sex-specific, age-stratified and contraceptive co-use subgroup analyses. Among 151,654 tirzepatide-related reports, 1,116 involved reproductive system and breast disorders and 270 involved pregnancy, puerperium and perinatal conditions. At the Preferred Term (PT) level, significant signals emerged for unwanted pregnancy (ROR 3.93, 95% CI 1.40-11.00), postmenopausal haemorrhage (ROR 6.87, 95% CI 5.68-8.31), pelvic haemorrhage (ROR 5.57, 95% CI 2.65-11.70), breast atrophy (ROR 6.05, 95% CI 2.56-14.31), and vulval haemorrhage (ROR 6.66, 95% CI 2.30-19.27). The serious-adverse-event proportion in the pregnancy/puerperium/perinatal cohort (16.30%) was nearly threefold that of the overall cohort (6.90%). No significant signals were identified for male reproductive disorders, breast cancer, gynaecological cancers, or prostate cancer. Reporting patterns in the European EudraVigilance database were concordant with these findings. Real-world FAERS data indicate that tirzepatide is associated with safety signals for unintended pregnancy and female reproductive and breast disorders. Women of reproductive age receiving tirzepatide should be advised to implement robust contraceptive measures, and clinicians should remain vigilant regarding reproductive and breast health monitoring.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43119116/
+ER  - 
+
+TY  - JOUR
+ID  - 43117480
+TI  - GLP-1-based Therapies in Obesity: Phenotype-first Care Across the Cardiovascular-kidney-liver-metabolic Continuum.
+AU  - Gao Xizhuang
+AU  - Zhang Junyan
+AU  - Li Jingyi
+AU  - He Yong
+AU  - Chen Zhongxiu
+AU  - Deng Bin
+JO  - Current obesity reports
+PY  - 2026
+DO  - 10.1007/s13679-026-00776-7
+AB  - Obesity contributes to cardiovascular, kidney, and liver disease, but trial evidence does not establish a single treatment strategy for all overlapping phenotypes. This narrative review examines glucagon-like peptide-1 (GLP-1)-based therapies through a cardiovascular-kidney-liver-metabolic (CKLM) framework, with attention to adiposity, hepatic fibrosis, competing treatment priorities, and nutritional vulnerability. Selected GLP-1 receptor agonists reduce atherosclerotic cardiovascular events. Semaglutide has dedicated kidney-outcome evidence in type 2 diabetes with chronic kidney disease, while semaglutide and tirzepatide improve health status in obesity-related heart failure with preserved ejection fraction; tirzepatide also reduced a composite of cardiovascular death or worsening heart failure. Semaglutide improved histological outcomes in noncirrhotic metabolic dysfunction-associated steatohepatitis with stage F2-F3 fibrosis. SURMOUNT-5 established greater weight reduction with tirzepatide than semaglutide at maximum tolerated obesity-treatment doses, not superior cardiovascular, kidney, or liver outcomes. Reduced energy intake and adiposity are important systemic pathways, but neither mediation analyses nor receptor-localisation studies establish a uniform mechanism across organs. CKLM is an analytical framework, not a replacement diagnosis or a validated treatment algorithm. Care should address imminent clinical events and shared adiposity-related drivers together, retain indication-specific background treatment, and adjust escalation to hydration, nutrition, and physical function. Whether this integrated strategy improves hard multi-organ outcomes remains untested.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43117480/
+ER  - 
+
+TY  - JOUR
+ID  - 43116574
+TI  - GLP-1 receptor agonists and cancer prevention: host-mediated mechanisms beyond weight loss.
+AU  - Fu Sidney W
+AU  - Sauter Edward R
+JO  - Journal of the National Cancer Institute
+PY  - 2026
+DO  - 10.1093/jnci/djag468
+AB  - Incretins are gut-derived hormones released after eating which stimulate insulin secretion, suppress glucagon, and slow gastric emptying. Pharmacologic agents have been developed which imitate (mimic) natural incretins. These incretin mimetics enhance glucose-dependent insulin secretion and suppress glucagon release. Initially developed for type 2 diabetes mellitus (T2DM) and now widely used for obesity, these agents have become central to long-term cardiometabolic risk reduction. Most approved incretin therapies are single-agent glucagon-like peptide-1 receptor agonists (GLP-1RAs), whereas tirzepatide is a dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP)-1RA. Whether these medicines also reduce cancer risk is an important clinical question. Weight loss likely mediates a substantial share of any benefit, but emerging data suggest additional host-mediated effects on insulin resistance, systemic inflammation, immune regulation, and gut-derived signaling. These mechanisms would matter not only during active weight loss but also during weight maintenance and in patients whose cancer risk is not fully influenced by body weight alone. This review focuses primarily on GLP-1RAs, because most mechanistic and clinical evidence concerns these agents, while also considering dual and triple incretin therapies when relevant data are available. We distinguish biologic plausibility from causal inference, summarize preclinical and human evidence, discuss safety signals and knowledge gaps, and outline priorities for biomarker development and prevention-trial design. We also emphasize where GLP-1-based therapies might fit as cancer-risk interception strategies at population scale, and how short-term real-world signals should be interpreted in light of latency, comparator selection, and other biases.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43116574/
+ER  - 
+
+TY  - JOUR
+ID  - 43114964
+TI  - Tirzepatide in Craniopharyngioma-Related Hypothalamic Obesity: A Matched-Control, Prospective, Pilot Study.
+AU  - De Alcubierre Dario
+AU  - Masi Davide
+AU  - Cerroni Lorenzo
+AU  - Sarisoy Deniz
+AU  - Vincenzi Ludovica
+AU  - Watanabe Mikiko
+AU  - Feola Tiziana
+AU  - Lubrano Carla
+AU  - Jaffrain-Rea Marie Lise
+AU  - Isidori Andrea M
+AU  - Gianfrilli Daniele
+AU  - Sbardella Emilia
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71571
+AB  - To assess tirzepatide-associated weight and body-composition changes in craniopharyngioma-related hypothalamic obesity (HO). Prospective pilot study including 9 adults with HO (6 men; median age 61 years; BMI 33.0 kg/m2; median 6 years from diagnosis; all with ACTH and TSH deficiency, 6 with AVP deficiency, 4 on growth hormone, on stable replacement) and 9 matched controls with essential obesity (EO). Tirzepatide was administered at 5 mg/week for 3 months, then titrated by response and tolerance. The primary endpoint was the within-pair difference in percentage weight change at 3 months. An exploratory analysis compared GLP-1RA-naïve patients (n = 5) with those switched from semaglutide for inadequate response (n = 4). At 3 months, weight change was -3.1% in HO versus -9.0% in EO (Hodges-Lehmann paired difference +4.9 percentage points [95% CI: 0.2-12.4]; Wilcoxon signed-rank p = 0.039); ≥ 5% and ≥ 10% weight-loss rates were 33% versus 89% and 11% versus 33%. At 6 months (HO n = 8, EO n = 9), weight change was -7.5% versus -10.1% (p = 0.328). Handgrip strength increased in HO at 3 months (between-group p = 0.013); metabolic outcomes did not differ. Exploratorily, switch patients showed no weight loss at 3 months (+2.0% vs. -7.6% in naïve patients; p = 0.016). One switch patient died of respiratory failure following acute bronchitis during follow-up, unrelated to treatment. Tirzepatide was associated with less early weight loss in HO than in EO, with a non-significant difference at 6 months. Patients switched from semaglutide for inadequate response showed little benefit, possibly reflecting prior exposure or a less responsive phenotype; larger studies are needed to clarify this.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43114964/
+ER  - 
+
+TY  - JOUR
+ID  - 43114904
+TI  - Comparative Gastrointestinal Safety of CagriSema, Survodutide, Mazdutide, Retatrutide and Cotadutide in Adults With Overweight or Obesity: A Systematic Review and Network Meta-Analysis.
+AU  - Akram Hamza Tariq
+AU  - Khan Bilal Wazir
+AU  - Amjad Muhammad Maaz
+AU  - Qazi Tayyaba Ikram
+AU  - Yahya Muhammad
+AU  - Obaid Humaira
+AU  - Khan Aneeq Mahmood
+AU  - Khan Sajjad
+AU  - Qamar Ihsan
+AU  - Khattak Muhammad Huzaifa
+AU  - Malik Aleena Amir
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71608
+AB  - Emerging GLP-1-based multi-agonists provide substantial weight-loss efficacy, but gastrointestinal (GI) adverse events remain a major tolerability concern. We conducted a network meta-analysis to compare GI adverse events associated with CagriSema, retatrutide, survodutide, mazdutide and cotadutide in adults with overweight or obesity. PubMed, Embase, Scopus, Cochrane Library and ClinicalTrials.gov were searched from inception to 8 September 2026. Randomized controlled trials evaluating the prespecified agents versus placebo were included. The primary outcomes were nausea and diarrhoea. Frequentist random-effects network meta-analysis was performed using risk ratios (RRs) with 95% confidence intervals (CIs). Risk of bias was assessed using RoB 2, and certainty of evidence using CINeMA. Nineteen randomized controlled trials were included. For nausea, all five active agents significantly increased risk compared with placebo: Retatrutide (RR: 2.97; 95% CI: 1.61-5.45), cotadutide (RR: 3.20; 95% CI: 2.01-5.09), survodutide (RR: 3.51; 95% CI: 2.83-4.36), CagriSema (RR: 4.19; 95% CI: 3.58-4.91) and mazdutide (RR: 8.42; 95% CI: 5.48-12.94). Mazdutide also had significantly greater nausea risk than retatrutide (RR: 0.35; 95% CI: 0.17-0.74), cotadutide (RR: 0.38; 95% CI: 0.20-0.72), survodutide (RR: 0.42; 95% CI: 0.26-0.67) and CagriSema (RR: 0.50; 95% CI: 0.32-0.79). For diarrhoea, risk was significantly increased with survodutide (RR: 2.16; 95% CI: 1.28-3.65), CagriSema (RR: 3.24; 95% CI: 1.81-5.82) and mazdutide (RR: 4.07; 95% CI: 2.34-7.09), but not retatrutide or cotadutide. GI tolerability varied across emerging multi-agonists, particularly for nausea and diarrhoea. The absence of direct head-to-head comparisons and variable certainty of evidence warrants cautious interpretation.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43114904/
+ER  - 
+
+TY  - JOUR
+ID  - 43114083
+TI  - Comparative Efficacy and Safety of Approved and Near-Approval Pharmacotherapies for Non-Cirrhotic MASH with F2-F3 Fibrosis: A Systematic Review and Network Meta-Analysis.
+AU  - Epelde Francisco
+JO  - Current pharmaceutical design
+PY  - 2026
+DO  - 10.2174/0113816128523003261116113528
+AB  - Metabolic Dysfunction-Associated Steatohepatitis (MASH) is a progressive cardiometabolic liver disease associated with obesity, type 2 diabetes, cardiovascular risk, and fibrosis-related outcomes. The therapeutic landscape now includes two approved agents for non-cirrhotic MASH with moderateto- advanced fibrosis and several late-stage investigational therapies, but comparative interpretation remains constrained by heterogeneous trial populations, treatment durations, and safety reporting. A focused systematic review and network-based comparative synthesis of randomised controlled trials evaluating approved and late-stage pharmacotherapies in adults with biopsy-confirmed non-cirrhotic MASH/NASH and clinically significant fibrosis was performed, following PRISMA 2020 and PRISMANMA guidance. The protocol was registered in PROSPERO (CRD420261391417). Dose-specific placebo comparisons were primary; a drug-level sensitivity analysis collapsed dose arms within individual multi-arm trials. Safety was synthesised qualitatively because adverse-event definitions were not sufficiently harmonised for valid cross-trial pooling. Eight core trials were included qualitatively, and seven contributed to the quantitative synthesis. The evidence network was predominantly star-shaped around placebo. Active therapies were generally favoured over placebo for both histological outcomes, but indirect comparability was limited by differences in fibrosis stage, diabetes prevalence, baseline body mass index, treatment duration, missing-biopsy methods and endpoint definitions. Drug-level sensitivity analyses preserved the direction of the dose-level findings. Follow-up for the primary biopsy endpoints ranged from 24 to 72 weeks, limiting conclusions about durability and late safety. Approved and late-stage therapies provide meaningful histological benefit in non-cirrhotic MASH, but the current evidence does not support a definitive treatment hierarchy. Clinical interpretation should integrate efficacy with treatment duration, metabolic phenotype, safety profile, and the substantial uncertainty inherent in indirect comparisons.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43114083/
 ER  - 
 
 TY  - JOUR
@@ -571,20 +997,6 @@ PY  - 2026
 DO  - 10.1007/s11255-026-05499-1
 AB  - Rapid weight loss with GLP-1 receptor agonists removes lean mass, and whether this weakens the pelvic floor and causes incontinence is under prospective study. We examined lower urinary tract event reporting and whether its patterns fit a pelvic floor or diabetic bladder explanation. Disproportionality analysis of FAERS with replication in Canada Vigilance, using diabetes and obesity drug comparators, adjusted reporting odds ratios (ROR), SGLT2 inhibitors as positive control and a sensitivity analysis without them, and exploratory analyses of indication, brand, dose, onset and co-reported terms. The GLP-1 receptor agonist class was not disproportionately reported with lower urinary tract events in FAERS or Canada Vigilance (adjusted ROR 0.43 and 0.50). With SGLT2 inhibitor comparators, semaglutide was neutral for the composite (0.94, 95%CI 0.85-1.04), with an incontinence signal in women (1.44, 1.14-1.81). Without them, semaglutide and DPP-4 inhibitors showed excess reporting of several urinary outcomes, tirzepatide did not. Semaglutide incontinence was reported less often with obesity than diabetes use (OR 0.66, 0.34-1.28) and with Wegovy than Ozempic (0.64, 0.36-1.16), neither significant after correction, did not rise with dose, and was co-reported with urinary tract infection, other urinary symptoms and, in six reports, muscle weakness. No class-level excess reporting was detected. Semaglutide findings depended on the comparator set, and DPP-4 inhibitors shared its incontinence signal without SGLT2 comparators. The pattern is compatible with diabetes-related urinary morbidity, but exploratory data cannot separate this from pelvic floor weakening, confounding or reporting artefacts.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43069381/
-ER  - 
-
-TY  - JOUR
-ID  - 43063617
-TI  - Beyond weight loss: GLP-1-based therapies and the reversal of type 2 diabetes pathophysiology.
-AU  - Rossatto Thales
-AU  - de Andrade Oliveira Ricardo
-AU  - Manica Aline
-AU  - Cardoso Andréia Machado
-JO  - Journal of diabetes and its complications
-PY  - 2026
-DO  - 10.1016/j.jdiacomp.2026.109453
-AB  - Glucagon-like peptide-1 (GLP-1)-based therapies have transformed the treatment of type 2 diabetes (T2D), producing substantial improvements in glycemic control and, with newer agents, unprecedented reductions in body weight. However, their effects extend beyond these conventional outcomes and include reductions in visceral and hepatic fat, improved insulin sensitivity, attenuation of glucolipotoxicity, and enhancement of β-cell function. These actions overlap with mechanisms implicated in the reversal of T2D following substantial weight loss, raising the possibility that GLP-1-based therapies may modify the underlying pathophysiology of the disease rather than simply control its metabolic manifestations. In this review, we integrate evidence linking ectopic fat accumulation, hepatic insulin resistance, altered lipid trafficking, oxidative and inflammatory stress, and β-cell dysfunction with the development and reversibility of T2D. We then examine how GLP-1 receptor agonists and dual GIP/GLP-1 receptor agonism remodel these metabolic and cellular abnormalities and discuss whether such changes may facilitate β-cell functional recovery. Particular attention is given to the distinction between treatment-induced normoglycemia and medication-free remission. Although current evidence indicates that GLP-1-based therapies can profoundly modify the diabetic metabolic phenotype, durability after treatment withdrawal remains uncertain. We propose that the potential for disease modification may depend on the interaction between the magnitude of metabolic unloading and residual β-cell functional reserve. Prospective withdrawal studies incorporating detailed assessments of β-cell function, insulin sensitivity, and ectopic adiposity are needed to determine whether early and profound incretin-based intervention can translate metabolic normalization into durable, medication-independent remission of T2D.
-UR  - https://pubmed.ncbi.nlm.nih.gov/43063617/
 ER  - 
 
 TY  - JOUR
@@ -1369,24 +1781,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42977781/
 ER  - 
 
 TY  - JOUR
-ID  - 42977546
-TI  - Semaglutide, Tirzepatide and Clinically Recorded Alcohol-Related Outcomes in Type 2 Diabetes: A Target Trial Emulation.
-AU  - Tang Huilin
-AU  - Zhang Bingyu
-AU  - Lu Ying
-AU  - Lu Yiwen
-AU  - Wang Haoyuan
-AU  - Davis Christal N
-AU  - Kranzler Henry R
-AU  - Chen Yong
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71470
-AB  - To compare the risk of incident alcohol use disorder (AUD) among adults with Type 2 diabetes (T2D) initiating semaglutide, tirzepatide or sodium-glucose cotransporter-2 inhibitors (SGLT2i). We conducted a target trial emulation using de-identified electronic health record data from the TriNetX research network (June 2022-January 2025). Adults with T2D newly initiating semaglutide, tirzepatide or an SGLT2i were included. The primary outcome was clinically recorded hospitalization or emergency department (ED) visits for AUD. Cox proportional hazards models with 1:1 propensity score matching (PSM) estimated hazard ratios (HRs) and 95% CIs. Sensitivity and subgroup analyses as well as secondary outcomes assessed the robustness of the findings. During a mean follow-up of 0.81-1.02 years, the incidence rates (IRs) of clinically recorded hospitalization or ED visits for AUD were 2.42 versus 4.53 per 1000 person-years for semaglutide versus SGLT2i, with an HR of 0.54 (95% CI, 0.45-0.64). Similarly, the IRs were 2.34 versus 3.98 per 1000 person-years for tirzepatide versus SGLT2i, with an HR of 0.61 (95% CI, 0.46-0.83). In the direct comparison of semaglutide versus tirzepatide, IRs were 2.43 and 2.36 per 1000 person-years, respectively, with no difference in risk (HR, 0.98; 95% CI, 0.73-1.31). Results were consistent across sensitivity and subgroup analyses and secondary outcomes. In adults with T2D, semaglutide and tirzepatide were associated with lower rates of clinically recorded AUD-related outcomes than SGLT2i, with no difference between the two GLP-1RA medications.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42977546/
-ER  - 
-
-TY  - JOUR
 ID  - 42977258
 TI  - Discovery, optimization, and phase 1 evaluation of a novel, orally available GLP-1R/GIPR dual agonist.
 AU  - Mowery Stephanie A
@@ -1608,24 +2002,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42958899/
 ER  - 
 
 TY  - JOUR
-ID  - 42957437
-TI  - Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.
-AU  - Winter Eitan
-AU  - Wolff Sagy Yael
-AU  - Reges Orna
-AU  - Feldhamer Ilan
-AU  - Abu Ahmad Wiessam
-AU  - Arbel Ronen
-AU  - Dicker Dror
-AU  - Lavie Gil
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71488
-AB  - To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42957437/
-ER  - 
-
-TY  - JOUR
 ID  - 42957176
 TI  - Neuropsychiatric Safety of GLP-1 Receptor Agonists and Tirzepatide in Adults with Type 2 Diabetes Mellitus or Obesity.
 AU  - Jani Het Tushar
@@ -1666,23 +2042,6 @@ PY  - 2026
 DO  - 10.1080/14656566.2026.2756017
 AB  - Currently, there are no available guidelines for switching from semaglutide to tirzepatide, since the mechanisms of action and pharmacokinetics differ, thus posing a challenge for continuous treatment of obesity. A narrative review of PubMed, Embase, and ClinicalTrials.gov (to May 2026) evaluated trials and cohorts comparing semaglutide (0.25-7.2 mg) and tirzepatide (2.5-15 mg). We synthesized indirect treatment comparisons to outline dose-response relationships and develop approximate efficacy‑matched switching dose bands. Estimation of clinical efficacy-matched switching doses is more practical than mandatory lowest-dose initiation, which naturally risks a 'therapeutic gap' and subsequent weight regain. Until prospective switching trials validate exact conversions, clinicians should utilize the proposed equivalence bands and the five-step clinical decision algorithm to guide seamless transitions, titrating doses every 4-8 weeks based on individual tolerability and metabolic outcomes.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42952336/
-ER  - 
-
-TY  - JOUR
-ID  - 42951303
-TI  - Tirzepatide Use Resulted in Clinically Meaningful Weight Reduction in Individuals With Obesity or Overweight: 12-Month Real-World Results.
-AU  - Chinthammit Chanadda
-AU  - Gibble Theresa Hunter
-AU  - Dehghan Melody
-AU  - Mojdami Donna
-AU  - Huang Ahong
-AU  - Schapiro David
-AU  - Bays Harold
-JO  - Diabetes, obesity & metabolism
-PY  - 2026
-DO  - 10.1111/dom.71480
-AB  - This study assessed the real-world effectiveness of tirzepatide in commercially insured individuals without diabetes, eligible for obesity medications (OMs), including glucagon like-peptide-1 receptor agonist (GLP-1 RA)-naïve individuals (i.e., no GLP-1 RA prescription during the 12-month pre-index period) and GLP-1 RA-experienced individuals. This retrospective, observational cohort study used Optum's de-identified Market Clarity Data (Optum Market Clarity). Adults with ≥ 1 prescription claim for tirzepatide between November 2023 and March 2024, with continuous medical/pharmacy enrollment for ≥ 12 months pre-index and post-index and available pre- and post-index data were included. Baseline demographics, clinical characteristics, and treatment effectiveness (change from baseline in weight, body mass index, and cardiometabolic risk factors) were assessed among OM-eligible individuals who were persistent on tirzepatide for ≥ 12 months. The GLP-1 RA-naïve and experienced cohorts included 230 individuals (mean age: 49.5 years, 72.2% female) and 123 individuals (mean age: 48.9 years, 81.3% female), respectively, who were persistent on tirzepatide for 12 months with documented pre- and post-index weight measurements. At baseline, more than 85% of individuals in each cohort had ≥ 1 obesity-related complication, most commonly dyslipidemia, hypertension, and prediabetes. At 12 months post-index, the GLP-1 RA-naïve cohort achieved a mean weight reduction of 19.3%, while the GLP-1 RA-experienced cohort achieved a mean weight reduction of 13.1%. After 12 months of persistent tirzepatide use, individuals experienced clinically meaningful weight reduction, comparable to outcomes reported in clinical trials. These real-world findings were observed both in GLP-1 RA-naïve and experienced individuals.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42951303/
 ER  - 
 
 TY  - JOUR
@@ -2098,6 +2457,19 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42849689/
 ER  - 
 
 TY  - JOUR
+ID  - 42848353
+TI  - Re: Hong et al.: Ocular outcomes with tirzepatide versus glucagon-like peptide-1 receptor agonists in type 2 diabetes (Ophthalmol Retina. 2026;10:625-632).
+AU  - Guang Xin
+AU  - Zhang Guoyu
+AU  - Wang Yuqing
+AU  - Chai Hua
+JO  - Ophthalmology. Retina
+PY  - 2026
+DO  - 10.1016/j.oret.2026.08.021
+UR  - https://pubmed.ncbi.nlm.nih.gov/42848353/
+ER  - 
+
+TY  - JOUR
 ID  - 42840232
 TI  - Cardiovascular outcomes with tirzepatide versus semaglutide in type 2 diabetes.
 AU  - Al-Nusair Mohammed
@@ -2110,6 +2482,18 @@ PY  - 2026
 DO  - 10.1007/s40200-026-02087-z
 AB  - tirzepatide is associated with greater glycemic control and weight reduction compared to semaglutide in patients with T2D. Tirzepatide has also been recently shown to be non-inferior to dulaglutide in cardiovascular risk reduction among patients with T2D. Whether tirzepatide is more or less effective than semaglutide for cardioprotection is underexplored. The Research Collaborative Network of the TriNetX platform was accessed to collect de-identified, real world data on patients with T2D and compare the incidence of a composite of cardiovascular outcomes including acute myocardial infarction, stroke and acute heart failure, as well as all-cause mortality between patients who used tirzepatide and patients who used semaglutide during the period May 13, 2022 to Aug 11, 2026. One-to-one propensity score matching was applied to control for possible confounding covariates. two well-matched cohorts (N = 271,685 for each) were analyzed. Compared to the semaglutide group, the tirzepatide group had lower incidences of the primary composite outcome (4.6% vs. 5.5%; absolute risk difference [ARD] -0.9%, 95% confidence interval [CI] -1.01 to -0.77; hazard ratio [HR] 0.9, 95% CI 0.92─0.96) and all-cause mortality (0.6% vs. 0.9%; ARD - 0.3%, 95% CI -0.33 to -0.24; HR 0.8, 95% CI 0.74─0.84). Tirzepatide was associated with lower risk of a composite of outcome of cardiovascular events as well as all-cause mortality compared to semaglutide in patients with T2D. Clinical trial number: not applicable. The online version contains supplementary material available at https://doi.org/10.1007/s40200-026-02087-z.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42840232/
+ER  - 
+
+TY  - JOUR
+ID  - 42832185
+TI  - Practical Considerations for the Use of GLP-1 and Dual GIP/GLP-1 Receptor Agonists in Obesity: A Clinician-Oriented Guide.
+AU  - Alp Gizem Tuğçe
+AU  - Gökçay Canpolat Asena
+JO  - Turk Kardiyoloji Dernegi arsivi : Turk Kardiyoloji Derneginin yayin organidir
+PY  - 2026
+DO  - 10.5543/tkda.2026.41542
+AB  - Obesity is a chronic and frequently relapsing disease associated with a substantial burden of cardiometabolic morbidity and mortality. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), along with newer dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GIP/GLP-1 RAs), have emerged as effective pharmacological treatments for obesity, producing clinically meaningful weight loss and improving several markers of metabolic health. However, the effective use of these agents requires more than prescribing alone: patients must be selected appropriately, contraindications must be assessed, counseling must be provided, doses must be titrated gradually, side effects must be managed, and long-term follow-up must be maintained. This practical guideline offers clinicians a step-by-step framework, from determining eligibility and performing baseline evaluation to initiating therapy, monitoring response, managing commonly encountered side effects, and maintaining weight loss in the months and years that follow. Practical differences between semaglutide and tirzepatide are also summarized to support day-to-day prescribing decisions.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42832185/
 ER  - 
 
 TY  - JOUR
@@ -2186,6 +2570,47 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42823075/
 ER  - 
 
 TY  - JOUR
+ID  - 42820639
+TI  - Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes.
+AU  - Wharton Sean
+AU  - le Roux Carel W
+AU  - Startseva Elena
+AU  - Kloer Isabel M
+AU  - Alhussein Ahmad
+AU  - Hussain Samina Ajaz
+AU  - Unseld Anna
+AU  - Bozkurt Biykem
+AU  - Ard Jamy D
+AU  - Bays Harold E
+AU  - Bogdański Paweł
+AU  - Butt Jawad H
+AU  - Ekinci Elif I
+AU  - Jastreboff Ania M
+AU  - Ji Linong
+AU  - Schou Morten
+AU  - Tinahones Francisco J
+AU  - Kokkinos Alexander D
+AU  - Merkely Béla
+AU  - Ogawa Wataru
+AU  - Pedersen Sue D
+AU  - Pietiläinen Kirsi H
+AU  - Quinn Dean
+AU  - Sattar Naveed
+AU  - Seufert Jochen
+AU  - Stenlöf Kaj
+AU  - van Beek André P
+AU  - Vangoitsenhoven Roman
+AU  - Brueckmann Martina
+AU  - Younes Ramy
+AU  - Kaplan Lee M
+JO  - The New England journal of medicine
+PY  - 2026
+DO  - 10.1056/NEJMoa2607219
+AB  - For persons living with both type 2 diabetes and obesity, weight management may be the most effective therapy for type 2 diabetes. Glucagon-like peptide-1 (GLP-1) receptor agonists have potent weight-reducing effects, and other mechanisms may confer additional benefits. Survodutide is an investigational glucagon receptor-GLP-1 receptor dual agonist with potential weight-reducing and metabolic benefits. In this multinational, double-blind, phase 3 trial involving adults with type 2 diabetes and a body-mass index (BMI; the weight in kilograms divided by the square of the height in meters) of 27 or more, we randomly assigned participants in a 1:1:1 ratio to receive once-weekly subcutaneous survodutide (3.6 mg or 6.0 mg) or placebo. The two primary end points were the percent change in body weight and a reduction in body weight of at least 5% from baseline to week 76. Among 752 participants (250 in the 3.6-mg survodutide group, 251 in the 6.0-mg survodutide group, and 251 in the placebo group), the mean age at baseline was 55.7 years, and the mean BMI was 36.5; 49.3% were men. The mean weight change at week 76 according to the treatment-regimen estimand (which assessed effects regardless of whether the trial regimen was discontinued or interrupted or whether other antiobesity therapies were used) was -8.2% (95% confidence interval [CI], -9.2 to -7.2) in the 3.6-mg group, -9.8% (95% CI, -10.8 to -8.8) in the 6.0-mg group, and -3.9% (95% CI, -4.9 to -2.9) in the placebo group; weight reduction of at least 5% occurred in 57.6%, 64.5%, and 35.1% of the participants, respectively (P<0.001 for all comparisons with placebo). The mean change in the glycated hemoglobin level (from a baseline level of 7.4%) was -0.9 percentage points in the 3.6-mg group, -0.8 percentage points in the 6.0-mg group, and -0.2 percentage points in the placebo group. The most common adverse events were gastrointestinal (generally mild to moderate and transient), which occurred in 182 participants (72.8%) in the 3.6-mg group, 195 (77.7%) in the 6.0-mg group, and 97 (38.6%) in the placebo group. In adults with obesity and type 2 diabetes, survodutide at a weekly dose of 3.6 mg or 6.0 mg resulted in significantly greater weight reduction than placebo. (Funded by Boehringer Ingelheim; SYNCHRONIZE-2 ClinicalTrials.gov number, NCT06066528.).
+UR  - https://pubmed.ncbi.nlm.nih.gov/42820639/
+ER  - 
+
+TY  - JOUR
 ID  - 42814954
 TI  - Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity.
 AU  - Jastreboff Ania M
@@ -2232,6 +2657,19 @@ PY  - 2026
 DO  - 10.1111/dom.71400
 AB  - Dual glucagon-like peptide-1/glucagon receptor (GLP-1/GCGR) agonists represent a novel obesity treatment class, but existing meta-analyses often conflate them with GIP-containing agents (tirzepatide, retatrutide) or restrict analysis to one or two drugs, leaving class-specific efficacy and safety incompletely characterized. We systematically searched PubMed, Embase, Cochrane Library, Scopus and ClinicalTrials.gov through 20 July 2026 for randomized controlled trials of mazdutide, survodutide, cotadutide, and efinopegdutide in adults with overweight/obesity (PROSPERO CRD420261456447). Random-effects meta-analysis pooled mean differences (MDs) and risk ratios (RRs) with 95% CIs; heterogeneity, subgroup, sensitivity, GRADE and publication bias analyses were performed. Nineteen RCTs were included. Dual agonists significantly reduced absolute body weight (MD: -6.65 kg, moderate certainty), relative weight (MD: -7.15%), and increased likelihood of ≥ 5% weight loss (RR: 4.75, low certainty), with mazdutide and survodutide showing the largest effects. Significant improvements occurred in HbA1c, BMI, waist circumference, systolic blood pressure and triglycerides. Any adverse events were more frequent with dual agonists (RR: 1.16), while serious adverse events did not differ from controls (RR: 0.90, high certainty). Dual GLP-1/GCGR agonists produce meaningful weight loss and metabolic improvements with acceptable short-term safety, though longer head-to-head trials are needed to confirm durability and cardiovascular safety.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42811393/
+ER  - 
+
+TY  - JOUR
+ID  - 42810204
+TI  - Tirzepatide among patients with psoriasis and obesity.
+AU  - Nicolau Joana
+AU  - Sanchís Pilar
+AU  - Nadal Antoni
+AU  - Masmiquel Lluís
+JO  - Medicina clinica
+PY  - 2026
+DO  - 10.1016/j.medcli.2026.107618
+UR  - https://pubmed.ncbi.nlm.nih.gov/42810204/
 ER  - 
 
 TY  - JOUR
@@ -2895,6 +3333,19 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42507846/
 ER  - 
 
 TY  - JOUR
+ID  - 42493254
+TI  - Retatrutide and the urinary tract infection signal: Is the answer hidden in timing?
+AU  - Koufakis Theocharis
+AU  - Argyrakopoulou Georgia
+AU  - Kokkinos Alexander
+AU  - le Roux Carel W
+JO  - European journal of internal medicine
+PY  - 2026
+DO  - 10.1016/j.ejim.2026.107099
+UR  - https://pubmed.ncbi.nlm.nih.gov/42493254/
+ER  - 
+
+TY  - JOUR
 ID  - 42492687
 TI  - One receptor, two opposite approaches: efficacy and tolerability of GIPR agonism and antagonism in obesity pharmacotherapy.
 AU  - Gao Serena X
@@ -2987,6 +3438,21 @@ PY  - 2026
 DO  - 10.1007/s10557-026-07897-0
 AB  - GLP1 receptor agonists (GLP-1 RAs) improve cardiorenal outcomes in chronic kidney disease (CKD) patients with obesity or type 2 diabetes. Whether GLP-1 RAs reduce risk of atrial fibrillation (AF) in CKD patients, especially in absence of diabetes or obesity, is unclear. Investigate association between GLP-1 RA use and AF in patients with CKD. Using the TriNetX US Collaborative Network, we identified patients with CKD without prior AF or kidney failure. First use of GLP-1 RA (exposure) served as index event. For non-users, an outpatient visit after chronic kidney disease diagnosis served as pseudo-index event. After 1:1 propensity score matching of users to non-users for baseline risk factors, the cohort was followed up from index/pseudo-index event up to 3 years, death, or end of study period. Primary outcome was incident AF; secondary outcomes were AF-related interventions (a composite of ablation therapy, left atrial appendage occlusion, cardioversion, or pacemaker implantation), heart failure exacerbation, use of antiarrhythmic therapy, major adverse cardiovascular events, kidney failure, major adverse kidney events, and death. Survival analyses were performed. After propensity score matching, each cohort-GLP-1 RA and non-GLP-1 RA-had 37,768 patients with CKD without prior AF or kidney failure. Mean age was 67 ± 11 years; 55% female; 21% Black; 63% diabetic; mean body mass index, 34 ± 7 kg/m2; and mean eGFR, 49 ± 20 mL/min/1.73 m². GLP-1 RA cohort developed fewer atrial fibrillation (6.9%) than non-GLP-1 RA cohort (12.4%) with HR 0.59, 95% CI 0.56-0.62. Associations remained consistent in non-obese (HR 0.63, 95% CI 0.57-0.70), non-diabetic (HR 0.42, 95% CI 0.36-0.49), and non-diabetic + non-obese (HR 0.59, 95% CI 0.46-0.77) subgroups. Use of GLP-1 RA was also associated with lower risk of composite AF-related interventions (HR 0.58, 95% CI 0.55-0.61), heart failure exacerbation (HR 0.48, 95% CI 0.46-0.49), antiarrhythmic therapy (HR 0.6, 95% CI 0.56-0.65), major adverse cardiovascular events (HR 0.58, 95% CI 0.56-0.59), progression to kidney failure (HR 0.70, 95% CI 0.66-0.74), major adverse kidney events (HR 0.55, 95% CI 0.53-0.56), and death (HR 0.52; 95% CI, 0.49-0.55). In this retrospective cohort, use of GLP-1 RAs was associated with lower risk of AF in non-dialysis CKD patients, even those without diabetes or obesity.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42397479/
+ER  - 
+
+TY  - JOUR
+ID  - 42397318
+TI  - Current Concepts in Perioperative Guidance and Outcomes in Hand Surgery Patients Taking Glucagon-Like Peptide-1 Receptor Agonists.
+AU  - Song Ethan Y
+AU  - Melton M Stephen
+AU  - Hammert Warren
+AU  - Li Neill Y
+AU  - Saltzman Eliana B
+JO  - The Journal of hand surgery
+PY  - 2026
+DO  - 10.1016/j.jhsa.2026.05.008
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), such as semaglutide and tirzepatide, have rapidly increased in use for diabetes management and weight loss, coinciding with the rising prevalence of obesity and diabetes among patients undergoing hand surgery. Growing perioperative concerns of delayed gastric emptying and aspiration risk have prompted evolving guideline recommendations and clinical uncertainty surrounding surgical planning. Current evidence on GLP-1 RA usage and outcomes in hand and orthopedic literature remains limited, but multiple studies report no notable increase in postoperative complications. There may be potential benefits to GLP-1 RA in surgical outcomes, possibly related to reduced systemic medical morbidity and improved metabolic control. As there still are substantial limitations in the medical literature on the effects of GLP-1 RA, questions remain regarding optimal perioperative medication management, effects on bone and wound healing in the context of rapid weight loss, and anesthesia-related risk. Yet, as GLP-1 RA exposure becomes increasingly common, hand surgeons must understand the pharmacology, risk profile, and emerging evidence to guide individualized decision-making and ensure safe perioperative management for patients.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42397318/
 ER  - 
 
 TY  - JOUR
@@ -3088,6 +3554,25 @@ PY  - 2026
 DO  - 10.1016/j.amjsurg.2026.117027
 AB  - With the increasing use of glucagon-like peptide receptor agonists and declining bariatric surgery referrals for patients with morbid obesity and chronic kidney disease (CKD), it is unclear whether this strategy optimizes long-term survival. A Markov state transition model simulated the life of 30,000 patients with morbid obesity and stage 5 CKD after three weight loss interventions: diet and exercise (DE), sleeve gastrectomy (SG), and tirzepatide treatment. Base case patients were 45 years old with a pre-intervention body mass index (BMI) of 45 kg/m2. SG patients were exposed to a mortality risk in the first three months. Sensitivity analysis was conducted on pre-intervention BMI. Patients who underwent SG or treatment with tirzepatide experienced similar survival for pre-intervention BMIs below 38 kg/m2. However, as baseline BMI increased, SG was associated with progressively greater projected survival compared with tirzepatide. At a BMI of 40 kg/m2, SG was associated with an additional 0.6 life-years relative to tirzepatide, increasing to 3.2 life-years at a BMI of 50 kg/m2. For all BMIs above 37 kg/m2, SG and tirzepatide improved survival over DE. In this decision-analytic model, greater and more sustained weight loss was the primary driver of improved long-term survival among patients with stage 5 CKD and morbid obesity. While tirzepatide may offer comparable outcomes at lower BMIs, sleeve gastrectomy was associated with significantly increased survival benefit for those with BMIs above 40 kg/m2. These findings highlight the importance of individualized, weight loss-focused strategies when counseling patients with advanced CKD.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42173727/
+ER  - 
+
+TY  - JOUR
+ID  - 42055675
+TI  - Impact of Tirzepatide on FIB-4 in Patients with Type 2 Diabetes: A Comparison between GLP-1RA-naïve and GLP-1RA Switch Initiation in a Retrospective Cohort.
+AU  - Ito Hiroyuki
+AU  - I Chiaki
+AU  - Matsushita Mizuki
+AU  - Kusano Eiji
+AU  - Matsumoto Suzuko
+AU  - Inoue Hideyuki
+AU  - Antoku Shinichi
+AU  - Yamasaki Tomoko
+AU  - Mori Toshiko
+JO  - Internal medicine (Tokyo, Japan)
+PY  - 2026
+DO  - 10.2169/internalmedicine.6886-25
+AB  - Objective Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has been shown to improve hepatic inflammation and steatosis in patients with type 2 diabetes. However, whether its effects on Fibrosis-4 (FIB-4), a surrogate marker of liver fibrosis, differ between patients naïve to GLP-1 receptor agonists (GLP-1RAs) and those who have switched from a GLP-1RA remains unclear. Methods In this single-center retrospective study, 65 Japanese patients with type 2 diabetes received tirzepatide for ≥6 months (GLP-1RA-naïve: n=15; GLP-1RA-treated: n=50). The primary outcome was change in the FIB-4. The secondary endpoints included changes in glycated hemoglobin (HbA1c), body weight, urinary protein, and estimated glomerular filtration rate (eGFR). Multivariable analyses were performed to identify the predictors of FIB-4 improvement. Results FIB-4 significantly decreased in the GLP-1RA-naïve group (from 1.55±1.01 to 1.25±0.74, Δ-0.26±0.32, p<0.01) but not in the GLP-1RA-treated group (Δ-0.02±0.23), with a significant between-group difference (p<0.05). HbA1c decreased in both groups, with a greater reduction in GLP-1RA-naïve patients (Δ-2.0±1.3% vs. -1.0±1.3%, p<0.01). Body weight decreased significantly in both groups (-3.5±5.5 kg vs. -2.2±3.5 kg), with no between-group difference. A multivariable analysis identified age, baseline FIB-4, and GLP-1RA-naïve status as independent predictors of FIB-4 reduction. Conclusion Tirzepatide significantly reduced FIB-4, particularly in patients who were GLP-1RA-naïve, and produced substantial reductions in HbA1c and body weight. As an exploratory and hypothesis-generating analysis, these findings suggest that initiating tirzepatide in GLP-1RA-naïve patients may be associated with favorable changes in fibrosis-related risk markers in patients with type 2 diabetes at a high risk of liver fibrosis.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42055675/
 ER  - 
 
 TY  - JOUR

@@ -1,21 +1,21 @@
 {
-  "last_run_utc": "2026-12-01T00:09:00.451515+00:00",
+  "last_run_utc": "2026-12-08T00:34:41.813982+00:00",
   "source": "PubMed (NCBI E-utilities)",
   "summary": [
     {
       "id": 1,
       "title": "Exercício + GLP-1",
-      "total": 185,
-      "stored": 117,
-      "new": 6,
+      "total": 188,
+      "stored": 121,
+      "new": 4,
       "folder": "data/projects/01/"
     },
     {
       "id": 2,
       "title": "GLP-1 e capacidade cardiorrespiratória",
-      "total": 47,
-      "stored": 48,
-      "new": 1,
+      "total": 50,
+      "stored": 51,
+      "new": 3,
       "folder": "data/projects/02/"
     },
     {
@@ -23,23 +23,23 @@
       "title": "Exercício e tecido adiposo",
       "total": 202,
       "stored": 108,
-      "new": 3,
+      "new": 0,
       "folder": "data/projects/03/"
     },
     {
       "id": 4,
       "title": "Composição corporal com incretinas",
-      "total": 73,
-      "stored": 73,
-      "new": 2,
+      "total": 75,
+      "stored": 76,
+      "new": 3,
       "folder": "data/projects/04/"
     },
     {
       "id": 5,
       "title": "GLP-1 e sarcopenia",
-      "total": 219,
-      "stored": 115,
-      "new": 5,
+      "total": 224,
+      "stored": 121,
+      "new": 6,
       "folder": "data/projects/05/"
     },
     {
@@ -47,79 +47,79 @@
       "title": "GLP-1 e função cardiovascular",
       "total": 179,
       "stored": 116,
-      "new": 9,
+      "new": 0,
       "folder": "data/projects/06/"
     },
     {
       "id": 7,
       "title": "Intervenções para preservar massa muscular",
-      "total": 267,
-      "stored": 125,
-      "new": 9,
+      "total": 272,
+      "stored": 131,
+      "new": 6,
       "folder": "data/projects/07/"
     },
     {
       "id": 8,
       "title": "GLP-1 e cognição",
-      "total": 216,
-      "stored": 118,
-      "new": 8,
+      "total": 217,
+      "stored": 119,
+      "new": 1,
       "folder": "data/projects/08/"
     },
     {
       "id": 9,
       "title": "GLP-1 e doença de Alzheimer",
-      "total": 257,
-      "stored": 115,
-      "new": 1,
+      "total": 264,
+      "stored": 122,
+      "new": 7,
       "folder": "data/projects/09/"
     },
     {
       "id": 10,
       "title": "GLP-1 e risco de demência",
-      "total": 182,
-      "stored": 110,
+      "total": 183,
+      "stored": 111,
       "new": 1,
       "folder": "data/projects/10/"
     },
     {
       "id": 11,
       "title": "GLP-1 e câncer",
-      "total": 581,
-      "stored": 128,
-      "new": 10,
+      "total": 591,
+      "stored": 139,
+      "new": 11,
       "folder": "data/projects/11/"
     },
     {
       "id": 12,
       "title": "GLP-1 e câncer de tireoide",
-      "total": 78,
-      "stored": 78,
-      "new": 0,
+      "total": 80,
+      "stored": 80,
+      "new": 2,
       "folder": "data/projects/12/"
     },
     {
       "id": 13,
       "title": "GLP-1 e álcool",
-      "total": 288,
-      "stored": 123,
-      "new": 7,
+      "total": 296,
+      "stored": 131,
+      "new": 8,
       "folder": "data/projects/13/"
     },
     {
       "id": 14,
       "title": "GLP-1 e tabagismo",
-      "total": 196,
-      "stored": 108,
-      "new": 2,
+      "total": 198,
+      "stored": 111,
+      "new": 3,
       "folder": "data/projects/14/"
     },
     {
       "id": 15,
       "title": "GLP-1 e dependência de opioides/estimulantes",
-      "total": 137,
-      "stored": 110,
-      "new": 2,
+      "total": 140,
+      "stored": 113,
+      "new": 3,
       "folder": "data/projects/15/"
     },
     {
@@ -127,103 +127,103 @@
       "title": "GLP-1 e sistema nervoso autônomo",
       "total": 84,
       "stored": 83,
-      "new": 2,
+      "new": 0,
       "folder": "data/projects/16/"
     },
     {
       "id": 17,
       "title": "GLP-1 e apneia obstrutiva do sono",
-      "total": 309,
-      "stored": 107,
-      "new": 5,
+      "total": 310,
+      "stored": 108,
+      "new": 1,
       "folder": "data/projects/17/"
     },
     {
       "id": 18,
       "title": "Novos agonistas múltiplos",
-      "total": 1897,
-      "stored": 188,
-      "new": 33,
+      "total": 1922,
+      "stored": 216,
+      "new": 28,
       "folder": "data/projects/18/"
     },
     {
       "id": 19,
       "title": "Interrupção de GLP-1",
-      "total": 851,
-      "stored": 152,
-      "new": 9,
+      "total": 860,
+      "stored": 163,
+      "new": 11,
       "folder": "data/projects/19/"
     },
     {
       "id": 20,
       "title": "Resposta heterogênea ao GLP-1",
-      "total": 870,
-      "stored": 158,
-      "new": 21,
+      "total": 881,
+      "stored": 173,
+      "new": 15,
       "folder": "data/projects/20/"
     },
     {
       "id": 21,
       "title": "Tecido adiposo e saúde metabólica",
-      "total": 184,
-      "stored": 106,
-      "new": 2,
+      "total": 186,
+      "stored": 109,
+      "new": 3,
       "folder": "data/projects/21/"
     },
     {
       "id": 22,
       "title": "Tecido adiposo termogênico",
-      "total": 1009,
-      "stored": 140,
-      "new": 11,
+      "total": 1016,
+      "stored": 145,
+      "new": 5,
       "folder": "data/projects/22/"
     },
     {
       "id": 23,
       "title": "GLP-1 e função renal",
-      "total": 1637,
-      "stored": 175,
-      "new": 23,
+      "total": 1655,
+      "stored": 205,
+      "new": 30,
       "folder": "data/projects/23/"
     },
     {
       "id": 24,
       "title": "GLP-1 e doença hepática metabólica",
-      "total": 731,
-      "stored": 130,
-      "new": 8,
+      "total": 740,
+      "stored": 142,
+      "new": 12,
       "folder": "data/projects/24/"
     },
     {
       "id": 25,
       "title": "GLP-1 e desigualdade de acesso",
-      "total": 652,
-      "stored": 138,
-      "new": 14,
+      "total": 664,
+      "stored": 151,
+      "new": 13,
       "folder": "data/projects/25/"
     },
     {
       "id": 26,
       "title": "Custo-efetividade dos GLP-1",
-      "total": 163,
-      "stored": 104,
-      "new": 1,
+      "total": 165,
+      "stored": 106,
+      "new": 2,
       "folder": "data/projects/26/"
     },
     {
       "id": 27,
       "title": "GLP-1 e adesão",
-      "total": 1044,
-      "stored": 159,
+      "total": 1055,
+      "stored": 172,
       "new": 13,
       "folder": "data/projects/27/"
     },
     {
       "id": 28,
       "title": "GLP-1 e qualidade de vida",
-      "total": 569,
-      "stored": 133,
-      "new": 12,
+      "total": 575,
+      "stored": 140,
+      "new": 7,
       "folder": "data/projects/28/"
     }
   ],

@@ -1,5 +1,49 @@
 [
   {
+    "pmid": "42928425",
+    "title": "Neuropsychiatric Outcomes Associated With GLP-1 Receptor Agonist Use in Medicare Beneficiaries With Type 2 Diabetes: Variation by Treatment Pattern and Obesity Status.",
+    "authors": [
+      "Baik Seo Hyon",
+      "Baye Fitsum",
+      "Xian Haotian",
+      "Fung Kin Wah",
+      "McDonald Clement J"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2027",
+    "doi": "10.1111/dom.71459",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptors are expressed in brain regions governing mood, reward and stress, yet the neuropsychiatric effects of GLP-1 receptor agonist (GLP-1 RA) therapy remain poorly characterized. We estimated associations between GLP-1 RA use and neuropsychiatric disorders and variation by obesity status and treatment pattern. This population-based cohort study used claims data from Medicare enrolees with Type 2 diabetes mellitus. GLP-1 RAs were compared with other second-line glucose-lowering medications and evaluated across four treatment patterns: monotherapy, switch, escalation and augmentation. Eight neuropsychiatric outcomes were examined using 1:1 propensity score-matched, covariate-adjusted stratified Cox regression with time-varying covariates. GLP-1 RA use was associated with a small increase in aggregate psychiatric disorder risk (Hazard Ratio [HR] = 1.04; 95% Confidence Interval: 1.03-1.06; 1.7 excess events/1000 person-years), of uncertain clinical significance given the large cohort size. Risk was elevated for depression (HR = 1.11; 3.0 excess events/1000 person-years) but reduced for substance use disorders (HR = 0.84; 4.1 fewer events/1000 person-years), dementia (HR = 0.87; 2.8 fewer) and suicidal/self-harm (HR = 0.81; 0.4 fewer events/1000 person-years). Associations varied by treatment pattern: monotherapy showed elevated psychiatric (HR = 1.43) and elevated emotional symptom (HR = 1.32) risks; escalation also exhibited elevated psychiatric risk, whereas switch and augmentation demonstrated reduced or null risks. Rather than a uniform class effect, the neuropsychiatric profile of GLP-1 RA appears context-dependent, differing by treatment pattern, obesity status and outcome examined. Elevated risk with monotherapy or escalation may reflect baseline clinical differences rather than pharmacological effect. Reduced risks of substance use disorders, dementia and suicidal/self-harm are reassuring.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42928425/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42695230",
+    "title": "Glycolytic Reprogramming in Parkinson's Disease: From Bioenergetic Crosstalk to Therapeutic Modulation.",
+    "authors": [
+      "Yi Ying",
+      "Chen Cen",
+      "He You",
+      "Sun Yu-Zhou",
+      "Cheng Rui",
+      "Liu Ming-Xuan",
+      "Liu Zhao-Guo",
+      "Zhang Xiao-Ling"
+    ],
+    "journal": "Medicinal research reviews",
+    "year": "2027",
+    "doi": "10.1002/med.70103",
+    "abstract": "Parkinson's disease (PD) is increasingly recognized not merely as a localized proteinopathy, but as a systemic metabolic disorder driven by bioenergetic failure. While mitochondrial dysfunction is a well-established pathological hallmark, the compensatory reprogramming of glycolysis has emerged as a critical, yet double-edged, determinant of neuronal survival. This review critically examines the molecular and spatial architecture of glucose metabolism in the parkinsonian brain. We systematically dissect how upstream genetic regulators, including PTEN and PARK7/DJ-1, alongside downstream rate-limiting enzymes orchestrate the glycolytic shift in response to mitochondrial collapse and α-synuclein proteotoxicity. Moving beyond a neuron-centric view, we highlight cell-specific metabolic compartmentalization, emphasizing the disruption of the astrocyte-neuron lactate shuttle and the divergent glycolytic phenotypes of reactive microglia. Crucially, we evaluate the dual nature of glycolytic metabolites by demonstrating that a moderate flux sustains basal energy requirements and prevents apoptosis, whereas unchecked hyperglycolysis drives secondary pathological cascades through methylglyoxal-induced protein crosslinking and lactate-mediated neuroinflammation. By bridging these mechanistic insights with cross-disease metabolic links to type 2 diabetes and oncology, we evaluate the therapeutic potential of emerging metabolic modulators, including terazosin, cordycepin, and GLP-1 receptor agonists. Finally, we outline the pressing translational bottlenecks, particularly blood-brain barrier penetrance and cell-specific targeting, which must be overcome to successfully harness glycolytic modulation as a disease-modifying strategy for neurodegenerative disorders.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42695230/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42545731",
     "title": "Oxidative stress, aging, metabolism, SIRT1, and the gut microbiota: the neurocardiac basis of cognitive loss.",
     "authors": [
@@ -14,6 +58,57 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42545731/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43145911",
+    "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Raza Syed Abbas",
+      "Ahmad Ibrar",
+      "Sheikh Aisha",
+      "Qureshi Faisal Masood",
+      "Rizwan Azra",
+      "Khan Yaqoob",
+      "Hafeez Saba",
+      "Kumar Suresh",
+      "Akram Javed",
+      "Aziz Ur Rehman",
+      "Mohsin Aftab",
+      "Waseem Tariq",
+      "Abaidullah Sajid",
+      "Iqtadar Somia",
+      "Numan Ahsan",
+      "Sherin Akhtar",
+      "Siddiqui Maimoona",
+      "Shahbaz Naila",
+      "Akhunzada Wajid Ali",
+      "Azeemi Mian Mukhtar Ul Haq",
+      "Khan Hazrat Ali",
+      "Afridi Muhammad Iqbal",
+      "Rasool Ghulam",
+      "Kalra Sanjay",
+      "Somasundaram Noel",
+      "Hasan A B M Kamrul",
+      "Shrestha Dina",
+      "Lateef Ali",
+      "Murad Moosa",
+      "Sumanatilleke Manilka",
+      "Sahay Rakesh",
+      "Maskey Robin",
+      "Afsana Faria",
+      "Naseri Mohammad Wali",
+      "Raza Syed Ikram"
+    ],
+    "journal": "Current Alzheimer research",
+    "year": "2026",
+    "doi": "10.2174/0115672050531865261113052433",
+    "abstract": "Alzheimer's Disease, Vascular Dementia, Cognitive Impairment, and diabetes are commonly reported in aging populations. This meta-analysis aimed to assess the prevalence, etiological factors, diagnostic methods, and management strategies for dementia among patients with diabetes. In accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, a comprehensive literature search was conducted across PubMed, EMBASE, and the Cochrane Library to examine studies on the prevalence, etiology, diagnosis, or management of dementia in diabetic populations. Eligible study designs included cross-sectional, cohort, and randomized controlled trials. The methodological quality of the studies was evaluated using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. A total of 55 studies met the inclusion criteria, comprising 13 cross-sectional, 34 cohort, and 8 randomized controlled trials. Across the six T2DM prevalence studies, reported dementia prevalence ranged from 5.18% to 9.81%, demonstrating variation across the included study populations. The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) were the most frequently employed cognitive screening instruments, with MoCA demonstrating superior sensitivity for mild cognitive impairment. Neuroimaging modalities, including MRI, SPECT, and PET, provided valuable structural and functional diagnostic information, while cerebrospinal fluid and blood biomarkers contributed to confirmatory diagnosis; however, cost and limited accessibility remain barriers in resourcelimited settings. Management strategies focus on maintaining glycemic stability, preserving vascular health, treating sleep disorders, and employing pharmacological agents including pioglitazone, metformin, DPP-4 inhibitors, and GLP- 1 receptor agonists, complemented by structured lifestyle modifications. Dementia in T2DM is associated with interrelated metabolic, vascular, and lifestyle factors. Pharmacological interventions and lifestyle modification have been associated with dementia-related outcomes; however, the available evidence is heterogeneous and does not establish uniform causal effects. Cost and access barriers also constitute significant challenges in clinical implementation. Several world regions, including South Asia, remain substantially underrepresented. Large-scale, standardized, longitudinal studies with diverse populations are needed to optimize diagnostic and therapeutic strategies for dementia in diabetic patients. Dementia and cognitive impairment are important clinical concerns in people with T2DM. Early detection and individualized, cost-conscious management may support clinical care, although the heterogeneity and variable certainty of the available evidence warrant cautious interpretation.",
+    "publication_types": [
+      "Journal Article",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145911/",
     "screening_status": "não avaliado"
   },
   {
@@ -316,26 +411,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952261/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42928425",
-    "title": "Neuropsychiatric Outcomes Associated With GLP-1 Receptor Agonist Use in Medicare Beneficiaries With Type 2 Diabetes: Variation by Treatment Pattern and Obesity Status.",
-    "authors": [
-      "Baik Seo Hyon",
-      "Baye Fitsum",
-      "Xian Haotian",
-      "Fung Kin Wah",
-      "McDonald Clement J"
-    ],
-    "journal": "Diabetes, obesity & metabolism",
-    "year": "2026",
-    "doi": "10.1111/dom.71459",
-    "abstract": "Glucagon-like peptide-1 (GLP-1) receptors are expressed in brain regions governing mood, reward and stress, yet the neuropsychiatric effects of GLP-1 receptor agonist (GLP-1 RA) therapy remain poorly characterized. We estimated associations between GLP-1 RA use and neuropsychiatric disorders and variation by obesity status and treatment pattern. This population-based cohort study used claims data from Medicare enrolees with Type 2 diabetes mellitus. GLP-1 RAs were compared with other second-line glucose-lowering medications and evaluated across four treatment patterns: monotherapy, switch, escalation and augmentation. Eight neuropsychiatric outcomes were examined using 1:1 propensity score-matched, covariate-adjusted stratified Cox regression with time-varying covariates. GLP-1 RA use was associated with a small increase in aggregate psychiatric disorder risk (Hazard Ratio [HR] = 1.04; 95% Confidence Interval: 1.03-1.06; 1.7 excess events/1000 person-years), of uncertain clinical significance given the large cohort size. Risk was elevated for depression (HR = 1.11; 3.0 excess events/1000 person-years) but reduced for substance use disorders (HR = 0.84; 4.1 fewer events/1000 person-years), dementia (HR = 0.87; 2.8 fewer) and suicidal/self-harm (HR = 0.81; 0.4 fewer events/1000 person-years). Associations varied by treatment pattern: monotherapy showed elevated psychiatric (HR = 1.43) and elevated emotional symptom (HR = 1.32) risks; escalation also exhibited elevated psychiatric risk, whereas switch and augmentation demonstrated reduced or null risks. Rather than a uniform class effect, the neuropsychiatric profile of GLP-1 RA appears context-dependent, differing by treatment pattern, obesity status and outcome examined. Elevated risk with monotherapy or escalation may reflect baseline clinical differences rather than pharmacological effect. Reduced risks of substance use disorders, dementia and suicidal/self-harm are reassuring.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42928425/",
     "screening_status": "não avaliado"
   },
   {
@@ -689,30 +764,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42737751/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42695230",
-    "title": "Glycolytic Reprogramming in Parkinson's Disease: From Bioenergetic Crosstalk to Therapeutic Modulation.",
-    "authors": [
-      "Yi Ying",
-      "Chen Cen",
-      "He You",
-      "Sun Yu-Zhou",
-      "Cheng Rui",
-      "Liu Ming-Xuan",
-      "Liu Zhao-Guo",
-      "Zhang Xiao-Ling"
-    ],
-    "journal": "Medicinal research reviews",
-    "year": "2026",
-    "doi": "10.1002/med.70103",
-    "abstract": "Parkinson's disease (PD) is increasingly recognized not merely as a localized proteinopathy, but as a systemic metabolic disorder driven by bioenergetic failure. While mitochondrial dysfunction is a well-established pathological hallmark, the compensatory reprogramming of glycolysis has emerged as a critical, yet double-edged, determinant of neuronal survival. This review critically examines the molecular and spatial architecture of glucose metabolism in the parkinsonian brain. We systematically dissect how upstream genetic regulators, including PTEN and PARK7/DJ-1, alongside downstream rate-limiting enzymes orchestrate the glycolytic shift in response to mitochondrial collapse and α-synuclein proteotoxicity. Moving beyond a neuron-centric view, we highlight cell-specific metabolic compartmentalization, emphasizing the disruption of the astrocyte-neuron lactate shuttle and the divergent glycolytic phenotypes of reactive microglia. Crucially, we evaluate the dual nature of glycolytic metabolites by demonstrating that a moderate flux sustains basal energy requirements and prevents apoptosis, whereas unchecked hyperglycolysis drives secondary pathological cascades through methylglyoxal-induced protein crosslinking and lactate-mediated neuroinflammation. By bridging these mechanistic insights with cross-disease metabolic links to type 2 diabetes and oncology, we evaluate the therapeutic potential of emerging metabolic modulators, including terazosin, cordycepin, and GLP-1 receptor agonists. Finally, we outline the pressing translational bottlenecks, particularly blood-brain barrier penetrance and cell-specific targeting, which must be overcome to successfully harness glycolytic modulation as a disease-modifying strategy for neurodegenerative disorders.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42695230/",
     "screening_status": "não avaliado"
   },
   {

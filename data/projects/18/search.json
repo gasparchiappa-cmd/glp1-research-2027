@@ -2,10 +2,10 @@
   "project_id": 18,
   "title": "Novos agonistas múltiplos",
   "query": "(tirzepatide[tiab] OR retatrutide[tiab] OR dual agonist[tiab] OR triple agonist[tiab]) AND (obesity[tiab] OR diabetes[tiab]) AND (\"2025/01/01\"[Date - Publication] : \"3000\"[Date - Publication])",
-  "last_run_utc": "2026-12-01T00:08:32.046265+00:00",
-  "pubmed_total_matching": 1897,
+  "last_run_utc": "2026-12-08T00:34:09.779250+00:00",
+  "pubmed_total_matching": 1922,
   "retrieved_in_latest_run": 100,
-  "stored_unique_records": 188,
+  "stored_unique_records": 216,
   "retrieval_limit_per_run": 100,
   "note": "Candidatos automáticos não equivalem a artigos incluídos. Estratégia exploratória, requer validação por revisores."
 }

@@ -28,6 +28,35 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42800499/
 ER  - 
 
 TY  - JOUR
+ID  - 43147789
+TI  - Glucagon-like peptide-1 receptor agonists in pediatric healthcare.
+AU  - Jacob Jessica
+AU  - Amin Ghadir
+AU  - Singla Madhav
+AU  - Monafo Angela M
+AU  - Booz George W
+AU  - Biondi-Zoccai Giuseppe
+JO  - Journal of cardiovascular pharmacology
+PY  - 2026
+DO  - 10.1097/FJC.0000000000001905
+AB  - Pediatric obesity and youth-onset type 2 diabetes (T2D) are increasingly prevalent chronic diseases linked to high cardiometabolic morbidity and long-term cardiovascular risks. To complement lifestyle changes, glucagon-like peptide-1 receptor agonists (GLP-1RAs)-such as liraglutide and semaglutide-have emerged as powerful tools for pediatric weight and glycemic management. Clinical evidence confirms that these agents drive significant weight loss in adolescents, and liraglutide is effective in children as young as six. Furthermore, GLP-1RAs improve glycemic control in youth with T2D through glucose-dependent insulin and glucagon regulation, delayed gastric emptying, and central appetite modulation. Safe clinical integration requires precise patient selection, gradual dose titration, and behavioral support. Clinicians must screen for strict precautions like medullary thyroid carcinoma, multiple endocrine neoplasia type 2, and pregnancy. Continuous monitoring is essential to track gastrointestinal side effects, gallbladder disease, nutritional adequacy, growth, pubertal development, and psychological well-being. Beyond direct clinical care, significant hurdles remain regarding equitable access, insurance coverage, treatment persistence, and psychosocial factors. While current evidence supports their implementation, critical knowledge gaps persist regarding optimal treatment duration, comparative effectiveness, and the role of emerging incretin-based therapies. The chronic administration of these agents in pediatric obesity and type 2 diabetes mandates rigorous longitudinal surveillance of their effects on reproductive health, next-generation outcomes, and prolonged off-target safety.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43147789/
+ER  - 
+
+TY  - JOUR
+ID  - 43126814
+TI  - GLP-1 Receptor Agonists and Cancer Risk Among Older Americans With Diabetes Mellitus.
+AU  - Ahmed Shyfuddin
+AU  - Kitahara Cari M
+AU  - Engels Eric A
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71554
+AB  - Evaluate the association between glucagon-like peptide-1 receptor agonists (GLP-1RAs) and cancer risk among older Americans with diabetes mellitus. We conducted a case-control study using the United States SEER-Medicare database (2011-2019). Eligible cancer cases (N = 325 640) and controls (N = 989 579) were aged 70+ years with Type 2 diabetes and had 5+ years of Medicare coverage before cancer diagnosis/control selection. Exposure to GLP-1RAs before diagnosis/selection was defined as having 2+ prescription claims separated by 6+ months. Associations with overall cancer and 34 site-specific cancers were evaluated using generalized linear mixed models to estimate odds ratios (ORs), adjusted for sociodemographic factors and medical comorbidities including obesity. GLP-1RA use was observed in 3.3% of cases and 3.0% of controls (overall OR 1.02, 95% CI: 0.99-1.05). Thyroid cancer risk was elevated overall (N = 3232 cases, OR 1.36, 95% CI: 1.14-1.64; p = 0.0009), including for the two most common subtypes-papillary adenocarcinoma (OR 1.33, 95% CI: 1.08-1.64) and follicular adenocarcinoma (1.93, 1.13-3.33)-and for localized stage cancer (1.42, 1.14-1.78) and distant stage cancer (1.78, 1.06-2.99). We observed nominally significant positive associations for melanoma and cancers of the anus, uterus, prostate, bladder and renal pelvis/ureter, and inverse associations for rectal, liver and pancreatic cancers; however, these associations were not significant after multiple comparisons correction. GLP-1-RAs were not associated with elevated overall cancer risk. However, these medications were associated with increased thyroid cancer risk, and the association with distant stage cancer suggests this association is not simply due to overdiagnosis from increased screening.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43126814/
+ER  - 
+
+TY  - JOUR
 ID  - 43063527
 TI  - Cancer risk with glucagon-like peptide-1 receptor agonists: An umbrella review of meta-analyses.
 AU  - Petrelli Fausto

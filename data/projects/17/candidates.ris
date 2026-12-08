@@ -37,6 +37,22 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42629209/
 ER  - 
 
 TY  - JOUR
+ID  - 43147800
+TI  - SSTR2 as a potential off-target candidate in tirzepatide-associated gastrointestinal adverse events in Obstructive Sleep Apnea: Integrating FAERS database with network toxicology and molecular docking.
+AU  - Li Wen
+AU  - Wan Zhonghua
+AU  - Lu Jiaxin
+AU  - Lv Xiuzhi
+AU  - Wan Zifen
+AU  - Zhao Dan
+JO  - PloS one
+PY  - 2026
+DO  - 10.1371/journal.pone.0364055
+AB  - To systematically evaluate the characteristics of adverse drug events (ADEs) associated with tirzepatide in cases with obstructive sleep apnea (OSA) listed as the treatment indication in the FAERS database and explore its potential toxicological mechanisms through network toxicology approaches. A total of 67,305 tirzepatide-related ADE reports were retrieved from the FAERS database (Q1 2022-Q2 2025), of which 221 reports (155 under 'sleep apnea syndrome' and 66 under 'obstructive sleep apnea syndrome') were identified as the sleep apnea indication cohort for signal analysis. Risk signal analysis was performed using signal mining methods including reporting odds ratio (ROR), proportional reporting ratio (PRR), and information component (IC). Potential toxic targets of tirzepatide were predicted by integrating databases including SEA, TargetNet, DrugBank, DGIdb, and GeneCards, and molecular docking technology was employed to validate the binding capacity between key targets and tirzepatide. Among 221 sleep apnea indication reports analyzed, major ADEs included medication errors (incorrect dose: 137 cases), injection site reactions (pain: 62 cases), and gastrointestinal reactions (nausea: 46 cases, diarrhea: 26 cases, constipation: 24 cases). Signal analysis showed positive signals for gastrointestinal disorders (ROR = 2.78, IC = 1.75) and general disorders and administration site conditions (ROR = 9.24, IC = 0.97). Network toxicology analysis identified 81 potential toxic targets, with core pathways including growth hormone synthesis, secretion and action, cAMP signaling pathway, FoxO signaling pathway, p53 signaling pathway, and neuroactive ligand-receptor interaction. GHSR, SSTR1, SSTR2, and SSTR5 were identified as key hub targets. Molecular docking confirmed that all four receptors bound tirzepatide with certain binding free energies, among which SSTR2 exhibited the strongest binding affinity (-6.38 kcal/mol) and the largest number of hydrogen bonds, with key contacts involving residues ILE179, SER27, and THR30. Tirzepatide use in OSA treatment primarily manifests as gastrointestinal reactions and injection site reactions. SSTR2 emerges as a candidate off-target requiring further experimental validation; it may potentially participate in gastrointestinal adverse event mechanisms through regulation of the growth hormone axis, cAMP signaling pathway, and neuroactive ligand-receptor interactions, though functional confirmation through receptor binding assays and in vivo studies is necessary.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43147800/
+ER  - 
+
+TY  - JOUR
 ID  - 43103959
 TI  - Predictors of weight recurrence after sleeve gastrectomy conversion to Roux-en-Y gastric bypass: a single-center retrospective cohort study.
 AU  - Pontecorvo Agustina A

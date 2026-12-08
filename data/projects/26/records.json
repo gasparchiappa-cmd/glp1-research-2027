@@ -1,5 +1,45 @@
 [
   {
+    "pmid": "42897104",
+    "title": "Beyond Drugs or Surgery: Precision and Equity in Obesity Care.",
+    "authors": [
+      "Varghese Ron T",
+      "Petridis Samuele F",
+      "Kapoor Nitin",
+      "Varghese Cherian",
+      "Bernal-Mizrachi Ernesto"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2027",
+    "doi": "10.1111/dom.71450",
+    "abstract": "GLP‐1 receptor agonists and metabolic bariatric surgery are complementary tools in chronic obesity care, not simple substitutes. Trial efficacy, real‐world effectiveness, durability, affordability, indirect costs and implementation capacity need separate assessment. Surgery can produce durable weight loss and cardiometabolic benefit in selected patients, but requires operative capacity, multidisciplinary preparation, recovery time and lifelong nutritional and metabolic follow‐up. Incretin‐based pharmacotherapy has transformed obesity treatment, but real‐world persistence, price, supply and clinical support remain central determinants of value. Effective obesity pharmacotherapy usually requires long‐term continuation to sustain clinical benefit; inadequate response or treatment discontinuation should prompt an individualised transition plan rather than passive observation. Policy should be tailored to local disease burden, primary‐care capacity, surgical services, medicines access, financing and equity constraints.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42897104/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43122555",
+    "title": "Long-term cost-effectiveness analysis of mazdutide vs. dulaglutide in patients with type 2 diabetes in China.",
+    "authors": [
+      "Dong Zhuhua",
+      "Zhao Youmei",
+      "Song Jingwen",
+      "Wu Xiaoran",
+      "Zhao Longshan"
+    ],
+    "journal": "British journal of clinical pharmacology",
+    "year": "2026",
+    "doi": "10.1002/bcp.70954",
+    "abstract": "To evaluate the long-term cost-effectiveness of once-weekly mazdutide 4 mg and 6 mg compared with dulaglutide 1.5 mg in Chinese patients with type 2 diabetes mellitus (T2DM) and to determine the cost-effectiveness price threshold for mazdutide from the Chinese healthcare system perspective. The cost-effectiveness analysis over a 40-year time horizon was conducted using the UK Prospective Diabetes Study Outcomes Model 2.2. Baseline characteristics and treatment efficacy were derived from the DREAMS-2 trial. One-way and probabilistic sensitivity analyses were performed to assess parameter uncertainty. Scenario analyses on time horizon and utility values and a price threshold analysis were also conducted. Compared with dulaglutide 1.5 mg, mazdutide 4 mg provided an additional 0.0651 life-years and 0.0685 quality-adjusted life years (QALYs) at an incremental cost of $3972, resulting in an incremental cost-effectiveness ratio (ICER) of $57985.30/QALY. Similarly, mazdutide 6 mg yielded an additional 0.1088 life-years and 0.1058 QALYs with an incremental cost of $5555, corresponding to an ICER of $52507.96/QALY. Both ICERs exceeded $41 859 per QALY (three times 2025 per capita GDP). Sensitivity analyses confirmed the robustness of the results, with treatment duration identified as the most influential parameter. Price threshold analysis indicated that price reductions of 16.43% and 13.63% for mazdutide 4 mg and 6 mg, respectively, would render both strategies cost-effective. Mazdutide provides greater clinical benefits than dulaglutide but is unlikely to be cost-effective at current prices in China. Moderate price reductions may improve its economic value, providing important evidence for healthcare decision-making.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122555/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43089250",
     "title": "Economic Burden of Obesity in Italy.",
     "authors": [
@@ -938,7 +978,8 @@
     "doi": "10.1371/journal.pone.0351059",
     "abstract": "From the perspective of China's basic medical insurance, to evaluate the cost-effectiveness of semaglutide versus dulaglutide for type 2 diabetes mellitus (T2DM) in China, informing clinical and health policy decisions. This study employed a Markov model to simulate the disease progression of T2DM over a 25-year time horizon. Transition probabilities between health states were sourced from the UK Prospective Diabetes Study Outcomes Model (UKPDS 82) and the SUSTAIN 7 clinical trial, while health utility values were obtained from published literature using the Chinese EQ-5D-5L value set. Long-term cost-effectiveness was projected through cohort simulation, with both one-way sensitivity analysis and probabilistic sensitivity analysis (PSA) conducted to evaluate the robustness of the model. After 25 years of simulation, the total cost for dulaglutide was ¥193,353.07, with 11.628 quality-adjusted life-years (QALYs) gained. The total cost for semaglutide was ¥240,925.08, yielding 11.900 QALYs. Compared with dulaglutide, semaglutide had an incremental cost-effectiveness ratio (ICER) of ¥174,904 per QALY gained, approximately twice China's 2023 per capita GDP (¥89,358). According to the Chinese Guidelines for Pharmacoeconomic Evaluation (2020), this result falls within the economically acceptable range (1 × GDP < ICER ≤ 3 × GDP). One-way sensitivity analysis showed that although health state utility values were the most influential parameter, the model results remained robust. PSA indicated that at a willingness-to-pay (WTP) threshold of 3 times the per capita GDP (¥268,074), semaglutide had an 89.6% probability of being considered economically acceptable. From the perspective of China's basic medical insurance, semaglutide demonstrates cost-acceptable outcomes compared to dulaglutide in managing type 2 diabetes. This analysis provides crucial evidence for clinical decision-making and health policy formulation.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42268869/",
     "screening_status": "não avaliado"

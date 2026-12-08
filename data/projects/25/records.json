@@ -23,6 +23,49 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42957437",
+    "title": "Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.",
+    "authors": [
+      "Winter Eitan",
+      "Wolff Sagy Yael",
+      "Reges Orna",
+      "Feldhamer Ilan",
+      "Abu Ahmad Wiessam",
+      "Arbel Ronen",
+      "Dicker Dror",
+      "Lavie Gil"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2027",
+    "doi": "10.1111/dom.71488",
+    "abstract": "To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42957437/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42897104",
+    "title": "Beyond Drugs or Surgery: Precision and Equity in Obesity Care.",
+    "authors": [
+      "Varghese Ron T",
+      "Petridis Samuele F",
+      "Kapoor Nitin",
+      "Varghese Cherian",
+      "Bernal-Mizrachi Ernesto"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2027",
+    "doi": "10.1111/dom.71450",
+    "abstract": "GLP‐1 receptor agonists and metabolic bariatric surgery are complementary tools in chronic obesity care, not simple substitutes. Trial efficacy, real‐world effectiveness, durability, affordability, indirect costs and implementation capacity need separate assessment. Surgery can produce durable weight loss and cardiometabolic benefit in selected patients, but requires operative capacity, multidisciplinary preparation, recovery time and lifelong nutritional and metabolic follow‐up. Incretin‐based pharmacotherapy has transformed obesity treatment, but real‐world persistence, price, supply and clinical support remain central determinants of value. Effective obesity pharmacotherapy usually requires long‐term continuation to sustain clinical benefit; inadequate response or treatment discontinuation should prompt an individualised transition plan rather than passive observation. Policy should be tailored to local disease burden, primary‐care capacity, surgical services, medicines access, financing and equity constraints.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42897104/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42834213",
     "title": "AA in Obesity and Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD) Nonalcoholic Fatty Liver Disease (NAFLD).",
     "authors": [
@@ -40,6 +83,290 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43147789",
+    "title": "Glucagon-like peptide-1 receptor agonists in pediatric healthcare.",
+    "authors": [
+      "Jacob Jessica",
+      "Amin Ghadir",
+      "Singla Madhav",
+      "Monafo Angela M",
+      "Booz George W",
+      "Biondi-Zoccai Giuseppe"
+    ],
+    "journal": "Journal of cardiovascular pharmacology",
+    "year": "2026",
+    "doi": "10.1097/FJC.0000000000001905",
+    "abstract": "Pediatric obesity and youth-onset type 2 diabetes (T2D) are increasingly prevalent chronic diseases linked to high cardiometabolic morbidity and long-term cardiovascular risks. To complement lifestyle changes, glucagon-like peptide-1 receptor agonists (GLP-1RAs)-such as liraglutide and semaglutide-have emerged as powerful tools for pediatric weight and glycemic management. Clinical evidence confirms that these agents drive significant weight loss in adolescents, and liraglutide is effective in children as young as six. Furthermore, GLP-1RAs improve glycemic control in youth with T2D through glucose-dependent insulin and glucagon regulation, delayed gastric emptying, and central appetite modulation. Safe clinical integration requires precise patient selection, gradual dose titration, and behavioral support. Clinicians must screen for strict precautions like medullary thyroid carcinoma, multiple endocrine neoplasia type 2, and pregnancy. Continuous monitoring is essential to track gastrointestinal side effects, gallbladder disease, nutritional adequacy, growth, pubertal development, and psychological well-being. Beyond direct clinical care, significant hurdles remain regarding equitable access, insurance coverage, treatment persistence, and psychosocial factors. While current evidence supports their implementation, critical knowledge gaps persist regarding optimal treatment duration, comparative effectiveness, and the role of emerging incretin-based therapies. The chronic administration of these agents in pediatric obesity and type 2 diabetes mandates rigorous longitudinal surveillance of their effects on reproductive health, next-generation outcomes, and prolonged off-target safety.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147789/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43145911",
+    "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Raza Syed Abbas",
+      "Ahmad Ibrar",
+      "Sheikh Aisha",
+      "Qureshi Faisal Masood",
+      "Rizwan Azra",
+      "Khan Yaqoob",
+      "Hafeez Saba",
+      "Kumar Suresh",
+      "Akram Javed",
+      "Aziz Ur Rehman",
+      "Mohsin Aftab",
+      "Waseem Tariq",
+      "Abaidullah Sajid",
+      "Iqtadar Somia",
+      "Numan Ahsan",
+      "Sherin Akhtar",
+      "Siddiqui Maimoona",
+      "Shahbaz Naila",
+      "Akhunzada Wajid Ali",
+      "Azeemi Mian Mukhtar Ul Haq",
+      "Khan Hazrat Ali",
+      "Afridi Muhammad Iqbal",
+      "Rasool Ghulam",
+      "Kalra Sanjay",
+      "Somasundaram Noel",
+      "Hasan A B M Kamrul",
+      "Shrestha Dina",
+      "Lateef Ali",
+      "Murad Moosa",
+      "Sumanatilleke Manilka",
+      "Sahay Rakesh",
+      "Maskey Robin",
+      "Afsana Faria",
+      "Naseri Mohammad Wali",
+      "Raza Syed Ikram"
+    ],
+    "journal": "Current Alzheimer research",
+    "year": "2026",
+    "doi": "10.2174/0115672050531865261113052433",
+    "abstract": "Alzheimer's Disease, Vascular Dementia, Cognitive Impairment, and diabetes are commonly reported in aging populations. This meta-analysis aimed to assess the prevalence, etiological factors, diagnostic methods, and management strategies for dementia among patients with diabetes. In accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, a comprehensive literature search was conducted across PubMed, EMBASE, and the Cochrane Library to examine studies on the prevalence, etiology, diagnosis, or management of dementia in diabetic populations. Eligible study designs included cross-sectional, cohort, and randomized controlled trials. The methodological quality of the studies was evaluated using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. A total of 55 studies met the inclusion criteria, comprising 13 cross-sectional, 34 cohort, and 8 randomized controlled trials. Across the six T2DM prevalence studies, reported dementia prevalence ranged from 5.18% to 9.81%, demonstrating variation across the included study populations. The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) were the most frequently employed cognitive screening instruments, with MoCA demonstrating superior sensitivity for mild cognitive impairment. Neuroimaging modalities, including MRI, SPECT, and PET, provided valuable structural and functional diagnostic information, while cerebrospinal fluid and blood biomarkers contributed to confirmatory diagnosis; however, cost and limited accessibility remain barriers in resourcelimited settings. Management strategies focus on maintaining glycemic stability, preserving vascular health, treating sleep disorders, and employing pharmacological agents including pioglitazone, metformin, DPP-4 inhibitors, and GLP- 1 receptor agonists, complemented by structured lifestyle modifications. Dementia in T2DM is associated with interrelated metabolic, vascular, and lifestyle factors. Pharmacological interventions and lifestyle modification have been associated with dementia-related outcomes; however, the available evidence is heterogeneous and does not establish uniform causal effects. Cost and access barriers also constitute significant challenges in clinical implementation. Several world regions, including South Asia, remain substantially underrepresented. Large-scale, standardized, longitudinal studies with diverse populations are needed to optimize diagnostic and therapeutic strategies for dementia in diabetic patients. Dementia and cognitive impairment are important clinical concerns in people with T2DM. Early detection and individualized, cost-conscious management may support clinical care, although the heterogeneity and variable certainty of the available evidence warrant cautious interpretation.",
+    "publication_types": [
+      "Journal Article",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145911/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43142774",
+    "title": "Exploring the behavioural implications of GLP-1 medications: A cross-sectional survey of adults using GLP-1 and dual GLP-1/GIP receptor agonists in the United States.",
+    "authors": [
+      "Read Daniel",
+      "Zadel Anže",
+      "Smith Aaron Ct"
+    ],
+    "journal": "Public health",
+    "year": "2026",
+    "doi": "10.1016/j.puhe.2026.106566",
+    "abstract": "GLP-1 receptor agonists are being adopted at scale and increasingly used beyond diabetes and weight management, yet their effects on everyday behaviour are poorly understood. This study explored adverse and other unintended behavioural changes accompanying GLP-1 use among US adults. Cross-sectional online survey. A 40-item questionnaire covering demographics, GLP-1 use and access, and self-reported change in eating habits, grocery shopping, alcohol use, physical activity, socialising and wellbeing was completed by current US GLP-1 users recruited via Prolific in April 2026 (n = 552). Participants were mostly women (64%) and employed full-time (58%), most commonly aged 35-44 (30%). Data (n=517 after data quality checks) were analysed using descriptive statistics, chi-square analysis and qualitative content analysis. Most participants reported weight loss (91%), improved wellbeing (78%) and reduced hunger, snacking, and portion sizes. Change extended beyond eating including reduced alcohol consumption (60%) and spending (67%) among drinkers, as well as lower grocery (41%), dining out (74%) and fast-food (79%) spending. Open responses described attenuation of other reward-driven behaviours (gambling, smoking, compulsive shopping), alongside diminished pleasure in previously enjoyed activities. Overall, 32% reported at least moderate difficulty accessing medication, most often because of cost, and 6% obtained medication from friends or family or online without a prescription. Behavioural outcomes did not differ significantly by reason for use, unlike access routes and barriers. GLP-1 medications appear to dampen reward-driven behaviours, with potential consequences across health, consumer, fiscal, and equity domains. Policymakers should treat their diffusion as a cross-sectoral phenomenon requiring coordinated, rather than health-siloed, responses.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142774/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43139872",
+    "title": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape.",
+    "authors": [
+      "Ding Wenlong",
+      "Wei Leiting",
+      "Chen Yulin",
+      "Lao Lihui",
+      "Ma Suze",
+      "Miao Dan",
+      "Hu Linzhen",
+      "Yan Zhijian",
+      "Liu Chao",
+      "Lin Shixian"
+    ],
+    "journal": "Nature chemistry",
+    "year": "2026",
+    "doi": "10.1038/s41557-026-02313-4",
+    "abstract": "The structural diversity of natural proteins is fundamentally constrained by the Ramachandran landscapes accessible to canonical L-amino acids. While genetic code expansion has successfully diversified protein side chains, efforts to directly reprogramme the backbone conformational space of ribosomally synthesized proteins in vivo have only recently begun to emerge. Here we establish a robust platform to systematically expand this accessible landscape in living cells. By leveraging α-aminoisobutyric acid as an evolutionary bridge, we evolved orthogonal aminoacyl-tRNA synthetases to achieve efficient, site-specific incorporation of a diverse panel of α,α-disubstituted amino acids, including α-aminoisobutyric acid, cyclic analogues and α-methyl-D-amino acids. These residues provide programmable access to non-canonical Ramachandran regions beyond the natural folding landscape. We show that the incorporation of these backbone constraints substantially enhances protease resistance and thermodynamic stability, as exemplified by the biosynthesis of proteolytically stable glucagon-like peptide-1 (GLP-1) analogues and hyper-stable human growth hormone variants featuring mixed-chirality disulfide bonds. Aib is presented as an evolutionary bridge to achieve genetical encoding of cyclic alpha, alpha-disubstituted amino acids and alpha-methyl-D-amino acids, both linked to an expanded Ramachandran landscape. The schematic also lists three applications: protease resistance, biosynthesis of GLP-1 receptor agonists and thermostable mixed-chirality proteins.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139872/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43139733",
+    "title": "The Impact of Funding Restrictions on the Prescribing of Sodium-Glucose Cotransporter 2 Inhibitors in Adult Heart Failure Management.",
+    "authors": [
+      "Sun Athena",
+      "Li Stephen",
+      "Lee Mildred",
+      "Ahn John",
+      "Han Dug Yeo",
+      "Turaga Mansi"
+    ],
+    "journal": "Heart, lung & circulation",
+    "year": "2026",
+    "doi": "10.1016/j.hlc.2026.07.1155",
+    "abstract": "Sodium-glucose cotransporter 2 inhibitors (SGLT2is) form a part of guideline-directed medical therapy for heart failure (HF) management. It is recommended for all patients with HF unless contraindicated. In New Zealand (NZ), many patients have restricted access to SGLT2is due to the Special Authority (SA) criteria that requires fulfilment for government finding, as set by government body called the Pharmaceutical Management Agency. Empagliflozin first became funded in NZ in 2021 for the treatment of type 2 diabetes mellitus (T2DM), subject to certain access criteria (called the SA criteria). After the updates from the European Society of Cardiology and the publication of the EMPEROR-Reduced (Empagliflozin Outcome Trial in Patients With Chronic Heart Failure With Reduced Ejection Fraction) and the EMPEROR-Preserved (Empagliflozin Outcome Trial in Patients With Chronic Heart Failure With Preserved Ejection Fraction) trials, its benefits in HF, independent of diabetes status, became more widely known. The SA criteria at the time of initiating this study (early 2024) included \"target glycated haemoglobin of 53 mmol/mol or less has not been achieved despite the regular use of at least one blood glucose-lowering agent (e.g., metformin, vildagliptin, or insulin) for at least 3 months\", with no funding option for patients with HF without T2DM. We aimed to assess SGLT2i prescribing at discharge following HF admission, including the proportion of patients unable to access empagliflozin due to SA funding restrictions and the proportion meeting SA criteria but not prescribed treatment for an unclear reason. We retrospectively reviewed adult patients discharged from Middlemore Hospital with HF between 1 July and 31 December 2023. Demographic and clinical data, HbA1c, eGFR, echocardiogram findings, and preadmission and discharge medicines were reviewed and assessed against the SA criteria applicable during the study period. Of 646 patients identified, 566 were included and 548 were included in the final analysis. Only 67 patients (12%) were prescribed empagliflozin at discharge. Of the 548 patients, 388 (71%) had HbA1c ≤53 mmol/mol and therefore did not meet the SA criteria; 200 (52%) of these had LVEF ≤40%. Of 93 patients with HbA1c >53 mmol/mol who were not prescribed empagliflozin, 82 (88%) had no documented reason for non-prescribing. Eleven (12%) were receiving concurrent dulaglutide, which precluded funding at the time. Significant funding and prescribing gaps for SGLT2i therapy were identified. Funding restrictions prevented many patients with HF, including those with LVEF ≤40%, from accessing empagliflozin because they did not meet T2DM-based SA criteria. A substantial proportion of patients who met the criteria were also not prescribed empagliflozin for a documented reason.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139733/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43137854",
+    "title": "GLP-1 receptor agonists as potential multi-level modulators of gut-brain inflammation in major depressive disorder: a narrative review.",
+    "authors": [
+      "Zaki Sara T"
+    ],
+    "journal": "Pharmacological reports : PR",
+    "year": "2026",
+    "doi": "10.1007/s43440-026-00932-9",
+    "abstract": "Major depressive disorder (MDD) affects approximately 280-300 million people worldwide; many patients do not achieve remission with monoaminergic therapies. A putative inflammatory subtype of MDD has been described, characterised by elevated C-reactive protein, interleukin-6 and tumour necrosis factor-α; gut-derived inflammation is one possible contributor among several, including adiposity, infection, lifestyle, and chronic stress. Dysbiosis may increase intestinal permeability, permitting lipopolysaccharide (LPS) translocation and Toll-like receptor 4-mediated nuclear factor-κB (NF-κB) activation. Resulting cytokine signals may compromise blood-brain barrier integrity, promote pro-inflammatory microglial states and impair neurogenesis, synaptic plasticity and serotonergic neurotransmission. Glucagon-like peptide-1 receptors are expressed in the gastrointestinal tract, on vagal afferents and in several brain regions, positioning their agonists (GLP-1RAs) to modulate this cascade. However, receptor expression, pharmacological access and functional engagement are distinct requirements; direct, circuit-mediated and peripheral contributions remain undetermined. This narrative review examines four candidate, partly parallel mechanisms: (1) putative modulation of intestinal barrier function; (2) attenuation of NF-κB signalling and of NOD-like receptor protein 3 inflammasome-associated readouts; (3) possible preservation of blood-brain barrier integrity; and (4) shifts toward homeostatic microglial states. A possible link between GLP-1RA-associated AMP-activated protein kinase activation and interferon-γ/signal transducer and activator of transcription 1 signalling remains an exploratory hypothesis. Evidence is chiefly preclinical; clinical data in primary MDD remain limited and mixed, while observational studies raise psychiatric-risk signals. Randomised trials in MDD with systemic inflammatory enrichment and embedded mechanistic assessments are needed to determine whether GLP-1RAs confer antidepressant benefit and whether any benefit is mediated through the gut-brain pathway.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137854/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43133565",
+    "title": "Glucagon-like peptide-1 receptor agonists for Alzheimer's disease: translational challenges and future therapeutic strategies.",
+    "authors": [
+      "Nam Yunkwon",
+      "Kumar Vijay",
+      "Jang Sinae",
+      "Kim Na-Hyun",
+      "Kim Hyeon Soo",
+      "Lee Minseok",
+      "Park Yong Ho",
+      "Moon Minho"
+    ],
+    "journal": "Translational neurodegeneration",
+    "year": "2026",
+    "doi": "10.1186/s40035-026-00604-x",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs) have attracted considerable interest as potential therapeutic agents for Alzheimer's disease (AD). Accumulating evidence from individuals with type 2 diabetes mellitus or related metabolic dysfunction suggests that GLP-1RAs are associated with a reduced risk of AD and related dementias and may slow cognitive decline. Moreover, preclinical studies in AD animal models have reported beneficial effects of GLP-1RAs on cognitive impairment and AD-related pathologies. However, to date, clinical trials of GLP-1RAs in patients with AD have not demonstrated disease-modifying efficacy. The absence of demonstrated efficacy does not necessarily indicate that GLP-1 receptor signaling lacks biological relevance to AD. Instead, these outcomes may reflect several translational limitations, including limited central nervous system (CNS) exposure, uncertainty regarding the relative contributions of direct actions within the CNS and indirect systemic effects, insufficient capacity of current GLP-1RAs to slow disease progression after onset of symptomatic AD, and biological heterogeneity among patients with AD. In this review, we provide a comprehensive overview of the association between endogenous circulating GLP-1 availability and cognitive impairment in AD-relevant human populations, clinical outcomes of current GLP-1RAs in AD, and their pharmacokinetic properties and available CNS exposure data. We also discuss preclinical evidence on the effects of GLP-1RAs after central and systemic administration, including conflicting findings following systemic administration. Finally, we assess the preventive potential of GLP-1RAs and discuss implications for future AD clinical trial design, including earlier intervention and patient selection.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133565/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43130492",
+    "title": "Efficacy and safety of oral VK2735, a GIP/GLP-1 receptor dual agonist, for weight management in participants without diabetes: 13-week VENTURE-Oral study.",
+    "authors": [
+      "Apovian Caroline M",
+      "Hedges Parke",
+      "Bays Harold E",
+      "Freilich Bradley",
+      "Neutel Bradley",
+      "Ji Summer",
+      "Steele Becky",
+      "Modesto Karen",
+      "Lian Brian"
+    ],
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": "2026",
+    "doi": "10.1210/clinem/dgag392",
+    "abstract": "Obesity is a global health crisis, driving long-term cardiometabolic, mechanical, and economic burdens. Oral alternatives are needed to achieve greater access for those who suffer from obesity and to ensure long-term use in a convenient, cost-effective manner. To evaluate the safety, tolerability, efficacy, and dose-response dynamics of once-daily oral VK2735 (glucagon-like peptide 1/glucose-dependent insulinotropic polypeptide agonist) for weight management. VENTURE-Oral is a phase 2, randomized, double-blind, placebo-controlled, dose-finding study conducted between December 18, 2024, and August 15, 2025, at 15 US clinical specialized research sites. The study enrolled 280 adults with obesity (body mass index [BMI] ≥ 30 kg/m2), or overweight (BMI ≥ 27 kg/m2) with ≥1 weight-related comorbidity. Individuals with diabetes were excluded. Once-daily VK2735 (15 mg, 30 mg, 60 mg, 90 mg, 120 mg) or matching placebo was administered over 13 weeks. The primary outcome was percentage change in body weight from baseline. Key secondary outcomes were change from baseline weight (kg) and proportion of participants achieving ≥5% and ≥10% weight loss. Safety was also monitored. At week 13, dose-dependent, significant weight reduction from baseline was measured with all VK2735 doses (15 mg, -2.3%; 30 mg, -7.0%; 60 mg, -8.7%; 90 mg, -11.1%; 120 mg, -12.2%). Baseline weight loss was between -1.34 kg (placebo) and -12.11 kg (120 mg VK2735), with all doses >15 mg significantly better than placebo. All doses of VK2735 > 15 mg also had significantly more participants with ≥5% and ≥10% weight loss. Treatment-emergent adverse events (TEAEs) were generally mild to moderate. As expected with this class of drug, gastrointestinal occurrences (eg, nausea, vomiting) were the most common TEAEs and predominantly manifested during initial dose escalation steps and steadily declined post titration. Daily oral delivery of the dual receptor agonist VK2735 achieves progressive weight reduction with an acceptable tolerability profile. These 13-week data justify progression into phase 3 registrational studies.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130492/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43123288",
+    "title": "Implementation challenges and facilitators of a fully oral combination strategy in type 2 diabetes: a clinician-based SWOT analysis of oral semaglutide and SGLT2i.",
+    "authors": [
+      "Acquati Silvia",
+      "Battaiola Claudia",
+      "Bianco Maurizio",
+      "Bruglia Matteo",
+      "Corona Giovanni",
+      "Dei Cas Alessandra",
+      "Di Dalmazi Guido",
+      "Di Luzio Raffaella",
+      "Fiorini Stefania",
+      "Gnarini Valentina Luisa",
+      "Guberti Antonella",
+      "Haddoub Silvia",
+      "Lo Preiato Valentina",
+      "Luberto Alessandra",
+      "Lugli Francesca",
+      "Maiello Massimiliano",
+      "Manicardi Elisa",
+      "Manini Rita",
+      "Marcellini Marco Marcello",
+      "Monesi Marcello",
+      "Montesi Luca",
+      "Musio Alessandra",
+      "Pagliani Ugo Aldo",
+      "Pellicano Francesca",
+      "Trianni Rosa Maria",
+      "Vacirca Anna",
+      "Nicolucci Antonio",
+      "Di Bartolo Paolo"
+    ],
+    "journal": "Acta diabetologica",
+    "year": "2026",
+    "doi": "10.1007/s00592-026-02818-x",
+    "abstract": "Therapeutic inertia, organizational constraints, and health policy barriers remain major obstacles to timely treatment intensification in type 2 diabetes (T2D), despite the availability of therapies with proven cardiometabolic benefits. A fully oral combination strategy including oral semaglutide and sodium-glucose cotransporter-2 inhibitors (SGLT2i) may help address these barriers. This study explored factors influencing its implementation in clinical practice. A structured Strengths, Weaknesses, Opportunities, Threats (SWOT) analysis evaluated the implementation of oral semaglutide plus SGLT2i therapy. Twenty-eight diabetologists from Emilia-Romagna, Italy, participated in a multi-step consensus process. Forty-five items identified through focus group discussions were rated using a nine-point Likert scale, and consensus was assessed using the RAND/UCLA Appropriateness Method. Consensus on relevance was achieved for all strengths and opportunities. Key strengths included improved glycemic control, body weight, and cardiometabolic parameters, low hypoglycemia risk, treatment simplification, and reduced therapeutic inertia. Opportunities included greater achievement of treatment targets, potential reductions in cardiovascular events, improved quality of life, and healthcare resource optimization. Relevant weaknesses included gastrointestinal adverse events, limited randomized evidence on combined cardiovascular and renal outcomes, and higher drug acquisition costs. Major threats included pharmaceutical expenditure and regional variability in prescribing and reimbursement policies. Rather than evaluating drug efficacy, this study highlights organizational, decisional, and policy-related factors influencing implementation. A fully oral combination strategy was perceived as an option to facilitate treatment intensification, particularly in patients at high cardiometabolic risk. Findings support early combination strategies to address therapeutic inertia and the need for long-term and health economic studies.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123288/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43115668",
+    "title": "Obesity care in the glucagon-like peptide-1 era, part 1: Delays, barriers, and opportunities to improve access and patient engagement.",
+    "authors": [
+      "Ard Jamy",
+      "Grimsby Joseph",
+      "Nadglowski Joseph",
+      "Sellati Rosemarie"
+    ],
+    "journal": "Obesity pillars",
+    "year": "2026",
+    "doi": "10.1016/j.obpill.2026.100356",
+    "abstract": "The obesity care journey is often characterized by delayed engagement, fragmented care, and limited treatment expectations. This study aimed to characterize the contemporary obesity care journey stages, reported factors associated with treatment initiation, barriers, and treatment-choice processes. This was a multimethod, cross-sectional study integrating 3 sources: (1) healthcare provider (HCP)-reported data from 640 HCPs and 1695 patient record forms (PRFs) collected in 2023 and 2024; (2) semistructured interviews with 16 adults living with obesity and 16 HCPs; and (3) social-listening analyses of publicly available online discussions. Quantitative data were analyzed descriptively; qualitative findings were synthesized manually, and social-listening data were analyzed using natural language processing/artificial intelligence methods and manual review. Findings were integrated using a triangulation approach. Among 440 evaluable fourth-quarter (Q4) 2023 PRFs, the mean HCP-recorded interval between documented experience of weight or weight-related condition(s) and the first weight management discussion was 7.5 years; 65% of all 720 PRFs were self-referred to the current HCP. Qualitative findings described repeated unsuccessful weight loss attempts, stigma, self-blame, and limited treatment expectations before widespread availability of glucagon-like peptide-1 (GLP-1)-based therapies, and greater treatment awareness and individual-initiated discussions later. Among 506 PRFs for individuals receiving prescription medication for weight loss, HCPs classified 298 treatment choices (59%) as joint individual-HCP decisions. Insurance coverage, affordability, and access barriers were reported to constrain treatment choice. This Part 1 manuscript describes delays, barriers, and opportunities to improve access and engagement across the obesity care journey; the companion Part 2 manuscript examines clinical, patient, and system factors shaping treatment decision-making. Awareness of GLP-1-based therapies was described alongside treatment seeking and treatment discussions, whereas structural barriers were reported to constrain treatment initiation and continuation. Clinical outcomes and long-term treatment persistence were not evaluated.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115668/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43115124",
+    "title": "Systemic inflammatory markers after GLP-1 receptor agonist versus DPP-4 inhibitor initiation in type 2 diabetes: an overlap-weighted active-comparator cohort study.",
+    "authors": [
+      "Nagy Attila",
+      "Ghanem Amr Sayed",
+      "Ulambayar Battamir",
+      "Jendrek Vivien",
+      "Sztanek Ferenc"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1959709",
+    "abstract": "Glucagon-like peptide-1 receptor agonists may influence systemic inflammation beyond their glucose-lowering effects, but direct comparative evidence against other incretin-based therapies remains limited. We conducted a retrospective active-comparator, new-user cohort study using routinely collected electronic health-record data from the Clinical Center of the University of Debrecen, Hungary. Patients with type 2 diabetes initiating a glucagon-like peptide-1 receptor agonist or a dipeptidyl peptidase-4 inhibitor between January 2001 and December 2024 after a 12-month washout were included. Baseline markers were summarized during months -12 to -1 and follow-up markers during months 4-12. The follow-up window was selected to reduce the influence of very early post-initiation testing while allowing assessment of a sustained biomarker difference. Propensity-score overlap weighting was used to balance demographic, metabolic, renal, cardiovascular, medication, and healthcare-observation characteristics. The propensity-score cohort included 1,973 patients, including 1,322 glucagon-like peptide-1 receptor agonist and 651 dipeptidyl peptidase-4 inhibitor initiators; 838 had paired C-reactive protein measurements. The adjusted geometric mean ratio for follow-up C-reactive protein was 0.80 (95% confidence interval, 0.66-0.97; P = 0.024). The neutrophil-to-lymphocyte ratio was also lower (adjusted ratio, 0.92; 95% confidence interval, 0.87-0.97; P = 0.003; q=0.007), whereas platelet count was higher by 12.12×109/L (95% confidence interval, 4.65-19.59; P = 0.001; q=0.007). The C-reactive protein estimate remained similar after upper-tail winsorization, propensity-score re-estimation within the paired-CRP cohort, and patient-level bootstrap re-estimation of the propensity score. Restriction to patients with baseline CRP <10 mg/L yielded a directionally similar but less precise estimate, whereas stabilized inverse-probability-of-treatment weighting did not statistically support the association. GLP-1 receptor agonist initiation was associated with lower follow-up CRP and NLR than DPP-4 inhibitor initiation among patients with available paired measurements in the propensity-score overlap population. However, the CRP association was attenuated in the 12-month survivor-restricted analysis and varied across other sensitivity analyses. Residual confounding by adiposity, treatment-associated weight changes, and selection related to survival and laboratory availability limit causal interpretation. The findings should be considered exploratory comparative biomarker associations rather than evidence of a direct or weight-independent anti-inflammatory effect.",
+    "publication_types": [
+      "Journal Article",
+      "Comparative Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115124/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43110247",
     "title": "Thermogenic adipocytes sustain glucose homeostasis and hepatic adaptation during acute cold.",
     "authors": [
@@ -53,7 +380,7 @@
     "journal": "Molecular metabolism",
     "year": "2026",
     "doi": "10.1016/j.molmet.2026.102480",
-    "abstract": "Brown adipose tissue (BAT) drives non-shivering thermogenesis, but how thermogenic adipocytes coordinate systemic metabolic adaptation to acute cold stress remains incompletely understood. We established a near-complete adult UCP1+ adipocyte ablation model and combined acute cold exposure (6°C, 3 h) with hepatic bulk RNA sequencing, glucagon receptor antagonism, thermogenic adipocyte regeneration, tissue-specific glucose uptake analyses, and metabolic rescue experiments. Basal metabolism was assessed at 22°C. During acute cold exposure, UCP1+ cell-ablated mice developed severe cold intolerance, profound hypoglycemia, marked hyperglucagonemia, elevated circulating free fatty acids, and rapid depletion of hepatic and skeletal muscle glycogen. Increased skeletal muscle glucose uptake and partial rescue by glucose administration identified glucose availability as a limiting factor for thermogenic compensation in the absence of BAT. Hepatic transcriptomics revealed preserved glucagon-responsive gene activation but impaired induction of downstream metabolic programs, including Fgf21, despite robust hormonal stimulation. Circulating triglycerides and ketone bodies remained comparable between groups, indicating preserved lipid mobilization and ketogenesis. Glucagon receptor antagonism had modest effects in controls but caused profound cold intolerance in ablated mice, demonstrating that glucagon-dependent hepatic signaling becomes critical when BAT thermogenesis is absent. Regeneration of thermogenic adipocytes restored hepatic transcriptional responses, normalized glucagonemia, and rescued cold tolerance. At 22°C, UCP1+ cell ablation reduced energy expenditure but preserved basal glucose homeostasis, while improved oral glucose tolerance resulted from enhanced incretin signaling. Thermogenic adipocytes are essential for coordinated metabolic adaptation to acute cold by preserving glucose homeostasis and enabling appropriate hepatic responses to increased glucagon during periods of high energetic demand.",
+    "abstract": "Brown adipose tissue (BAT) drives non-shivering thermogenesis, but how thermogenic adipocytes coordinate systemic metabolic adaptation to acute cold stress remains incompletely understood. We established a near-complete adult UCP1+ adipocyte ablation model and combined acute cold exposure (6 °C, 3 h) with hepatic bulk RNA sequencing, glucagon receptor antagonism, thermogenic adipocyte regeneration, tissue-specific glucose uptake analyses, and metabolic rescue experiments. Basal metabolism was assessed at 22 °C. During acute cold exposure, UCP1+ cell-ablated mice developed severe cold intolerance, profound hypoglycemia, marked hyperglucagonemia, elevated circulating free fatty acids, and rapid depletion of hepatic and skeletal muscle glycogen. Increased skeletal muscle glucose uptake and partial rescue by glucose administration identified glucose availability as a limiting factor for thermogenic compensation in the absence of BAT. Hepatic transcriptomics revealed preserved glucagon-responsive gene activation but impaired induction of downstream metabolic programs, including Fgf21, despite robust hormonal stimulation. Circulating triglycerides and ketone bodies remained comparable between groups, indicating preserved lipid mobilization and ketogenesis. Glucagon receptor antagonism had modest effects in controls but caused profound cold intolerance in ablated mice, demonstrating that glucagon-dependent hepatic signaling becomes critical when BAT thermogenesis is absent. Regeneration of thermogenic adipocytes restored hepatic transcriptional responses, normalized glucagonemia, and rescued cold tolerance. At 22 °C, UCP1+ cell ablation reduced energy expenditure but preserved basal glucose homeostasis, while improved oral glucose tolerance resulted from enhanced incretin signaling. Thermogenic adipocytes are essential for coordinated metabolic adaptation to acute cold by preserving glucose homeostasis and enabling appropriate hepatic responses to increased glucagon during periods of high energetic demand.",
     "publication_types": [
       "Journal Article"
     ],
@@ -991,29 +1318,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42960702/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42957437",
-    "title": "Early Treatment Trajectory and Long-Term Persistence to Semaglutide for Obesity: A Population-Based Cohort Study.",
-    "authors": [
-      "Winter Eitan",
-      "Wolff Sagy Yael",
-      "Reges Orna",
-      "Feldhamer Ilan",
-      "Abu Ahmad Wiessam",
-      "Arbel Ronen",
-      "Dicker Dror",
-      "Lavie Gil"
-    ],
-    "journal": "Diabetes, obesity & metabolism",
-    "year": "2026",
-    "doi": "10.1111/dom.71488",
-    "abstract": "To assess semaglutide persistence in obesity management, identify factors associated with discontinuation and examine early tirzepatide adoption. This retrospective cohort study used Clalit Health Services records of adults without diabetes initiating Wegovy between January and May 2025. Discontinuation was defined as a gap exceeding 60 days after medication coverage ended. Multivariable Cox models, including a Day-90 landmark analysis, assessed discontinuation. Tirzepatide adoption was evaluated following its December 2025 coverage introduction. Among 34 309 participants (67.0% women; mean age 44.6 years), cumulative discontinuation reached 36.5% at 180 days and 67.6% at 365 days. Arab population sector (hazard ratio [HR] 1.65, 95% CI 1.59-1.72), low socioeconomic status (HR 1.13, 95% CI 1.09-1.17) and current smoking (HR 1.13, 95% CI 1.09-1.17) were associated with discontinuation. In the day-90 landmark cohort (n = 28 218), remaining on 0.25 versus 1.0 mg was associated with subsequent discontinuation (HR 1.88, 95% CI 1.72-2.06), substantially attenuated after adjustment for early refill adherence. Each percentage-point smaller BMI reduction was associated with 3% higher discontinuation hazard (HR 1.03, 95% CI 1.03-1.04). Following tirzepatide availability, 2908 of 33 936 eligible participants (8.6%) initiated treatment over a median 3.1-month observation period. Adoption was associated with higher socioeconomic status and baseline BMI. Semaglutide discontinuation was common and associated with sociodemographic and early treatment characteristics. Day-90 dose and early weight-loss response may help identify discontinuation risk. Socioeconomic differences suggest inequalities in sustained obesity pharmacotherapy access.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42957437/",
     "screening_status": "não avaliado"
   },
   {
@@ -2696,6 +3000,55 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42251798/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42246488",
+    "title": "Adjunctive Treatment with GLP-1 and Dual GLP-1/GIP Receptor Agonists for People with Type 1 Diabetes: Consensus Report and Practical Guidelines for Safe Use.",
+    "authors": [
+      "Garg Satish K",
+      "Akturk Halis K",
+      "Garg Samita",
+      "Beck Roy W",
+      "Bellini Natalie J",
+      "Bjornstad Petter",
+      "Carlson Anders L",
+      "Carroll Jim",
+      "Close Kelly",
+      "De Block Christophe",
+      "Dovc Klemen",
+      "Forlenza Gregory P",
+      "Giorgino Francesco",
+      "Heverly Julie",
+      "Hirsch Irl B",
+      "Lewer Mareda",
+      "Marks Brynn E",
+      "Mathieu Chantal",
+      "Nimri Revital",
+      "Beatson Christie",
+      "Nørgaard Kirsten",
+      "O'Neal David N",
+      "Pasquel Francisco J",
+      "Phillip Moshe",
+      "Polsky Sarit",
+      "Saboo Banshi",
+      "Shah Viral N",
+      "Shao Hui",
+      "Sherr Jennifer L",
+      "Snell-Bergeon Janet K",
+      "Ueki Kohjiro",
+      "Battelino Tadej"
+    ],
+    "journal": "Diabetes technology & therapeutics",
+    "year": "2026",
+    "doi": "10.1177/15209156261449879",
+    "abstract": "Among the most impactful therapeutic advances in the management of diabetes over the past two decades has been the development of incretin-based therapies, specifically glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) and in combination with glucose-dependent insulinotropic polypeptide (GIP) RAs. Since the introduction of exenatide in 2005, a growing number of these drugs has transformed the management of type 2 diabetes (T2D). Their pleiotropic effects include weight loss, reduced insulin resistance, improved glucose regulation, and reductions in known risk markers for diabetic kidney disease and cardiovascular disease. To date, these important noninsulin glucose-lowering therapies have only received regulatory approval for use in T2D, obesity, sleep apnea, and metabolic dysfunction-associated steatohepatitis with moderate-advanced fibrosis, supported by randomized controlled trials (RCTs) and real-world data that demonstrate efficacy and safety. Regulatory approval for use of weekly GLP-1 and GLP-1/GIP RAs in type 1 diabetes (T1D) has not yet been achieved, in part because of the limited number of inconsistent, small-scale, RCTs and real-world studies for glycemic impacts of these agents in T1D. Larger RCTs are ongoing or planned in participants with T1D. Potential safety risks include hypoglycemia and hyperglycemia-related ketosis in T1D after initiation of GLP-1/GIP RA drugs. While RCTs are ongoing to further investigate GLP-1 and GLP-1/GIP RA agents as adjunct therapy for people with T1D, access to these drugs is already possible, based on their use to treat overweight and obesity. However, without regulatory approval for the T1D indication, access and opportunities for people with T1D to engage with important education regarding the safety of GLP-1 and GLP-1/GIP RA therapy may be limited. This precludes support from diabetes health care professionals to optimize diabetes management of these agents alongside expected insulin dose changes. The purpose of this consensus report is to review the current literature and provide guidelines for diabetes clinicians and people with T1D to facilitate the safe use of GLP-1/GIP RAs in the management of T1D. This consensus statement has been endorsed by the following professional associations: Advanced Technologies & Treatments for Diabetes (ATTD), International Diabetes Federation-Europe, American Association of Clinical Endocrinologists (AACE), Breakthrough T1D, International Society for Pediatric and Adolescent Diabetes (ISPAD), Association of Diabetes Care and Education Specialists (ADCES).",
+    "publication_types": [
+      "Journal Article",
+      "Consensus Statement",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42246488/",
     "screening_status": "não avaliado"
   },
   {
