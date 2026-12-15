@@ -25,6 +25,39 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43014327",
+    "title": "Safety and efficacy of weekly pemvidutide versus placebo for metabolic dysfunction-associated steatohepatitis (IMPACT): 48-week results from a multicentre, randomised, double-blind, phase 2b study.",
+    "authors": [
+      "Noureddin Mazen",
+      "Alkhouri Naim",
+      "Loomba Rohit",
+      "Chalasani Naga",
+      "Sheikh Muhammad Y",
+      "Tomah Shaheen",
+      "Gutierrez Julio A",
+      "Urbina Silvia",
+      "Suschak John J",
+      "Yang Jay",
+      "Garner Rachel",
+      "Roberts M Scot",
+      "Browne Sarah K",
+      "Arbet-Engels Christophe",
+      "Harris M Scott"
+    ],
+    "journal": "The lancet. Gastroenterology & hepatology",
+    "year": "2027",
+    "doi": "10.1016/S2468-1253(26)00263-3",
+    "abstract": "Glucagon-GLP-1 dual receptor agonists have shown promise in treating metabolic dysfunction-associated steatohepatitis (MASH). The aim of the IMPACT trial was to assess the effects of one such agent, pemvidutide, in patients with MASH and stage F2 or F3 fibrosis. We previously reported the 24-week primary endpoints of MASH resolution and fibrosis improvement. Here we report the secondary endpoints following 48 weeks of treatment. IMPACT was a 48-week, randomised, placebo-controlled, double-blind, phase 2b trial in patients with biopsy-confirmed MASH and fibrosis stage F2 or F3. Patients from 83 sites, including academic and community hospitals and private clinical research clinics, in the USA and Australia were randomly assigned (1:2:2) using an interactive web response system to receive once-weekly subcutaneous pemvidutide (1·2 mg or 1·8 mg), administered without dose titration, or placebo. Patients, investigators, the funder, and all other staff, were masked to treatment assignments throughout the study. The dual primary endpoints of MASH resolution without worsening of fibrosis or at least one stage liver fibrosis improvement without worsening of MASH were assessed at week 24. Liver biopsies were not collected at week 48, and only secondary endpoints were assessed at this timepoint. All analyses were conducted in the intention-to-treat population consisting of all randomly assigned patients. The trial was registered with ClinicalTrials.gov (NCT05989711) and is complete. From July 27, 2023, to Nov 21, 2025, 1557 patients were screened and 212 patients were randomly assigned to pemvidutide 1·2 mg (n=41), pemvidutide 1·8 mg (n=85), or placebo (n=86). Mean age was 53·4 years (SD 12·4), mean BMI was 38·7 kg/m2 (7·8), 123 (58%) patients were female, 89 (42%) were male, and 90 (42%) had type 2 diabetes. At week 48, least-squares mean relative changes in liver fat content were -45·2% (95% CI -56·0 to -34·5; difference from placebo -37·1 percentage points [95% CI -50·6 to -23·5]; p<0·0001) in the pemvidutide 1·2 mg group, -54·7% (-62·3 to -47·1; difference from placebo -46·5 percentage points [-57·7 to -35·3]; p<0·0001) in the pemvidutide 1·8 mg group, and -8·2% (-16·5 to 0·2) in the placebo group. The least-squares mean absolute change in corrected T1 relaxation time was -124·2 ms (95% CI -157·1 to -91·4; difference from placebo -103·8 [95% CI -143·9 to -63·6]; p<0·0001) in the pemvidutide 1·2 mg group, -139·5 ms (-161·7 to -117·3; difference from placebo -119·0 [-151·2 to -86·9]; p<0·0001) in the pemvidutide 1·8 mg group, and -20·5 ms (-44·5 to 3·6) in the placebo group. Least-squares mean changes in alanine aminotransferase were -37·8 IU/L (95% CI -44·5 to -31·1; difference from placebo -27·5 [95% CI -35·8 to -19·2]; p<0·0001) in the pemvidutide 1·2 mg group and -37·4 IU/L (-42·1 to -32·7; difference from placebo -27·1 [-33·9 to -20·3]; p<0·0001) in the pemvidutide 1·8 mg group versus -10·3 IU/L (-15·2 to -5·4) for the placebo group. Least-squares mean changes in enhanced liver fibrosis score were -0·49 (95% CI -0·71 to -0·28; difference from placebo -0·65 [95 % CI -0·92 to -0·38]; p<0·0001) in the pemvidutide 1·2 mg group, -0·58 (-0·74 to -0·43; difference from placebo -0·74 [-0·97 to -0·52]; p<0·0001) in the pemvidutide 1·8 mg group, and 0·16 (-0·01 to 0·32) for the placebo group. The most frequent pemvidutide-related adverse events were nausea (occurring in nine [22%] of 41 patients in the pemvidutide 1·2 mg group, 35 [41%] of 85 patients in the pemvidutide 1·8 mg group, and 15 [17%] of 86 patients in the placebo group), diarrhoea (five [12%] in the pemvidutide 1·2 mg group, 19 [22%] in the pemvidutide 1·8 mg group, and seven [8%] in the placebo group), and constipation (five [12%] in the pemvidutide 1·2 mg group, 15 [18%] in the pemvidutide 1·8 mg group, and ten [12%] in the placebo group). No severe or serious adverse events were defined as study medication related. Discontinuations due to adverse events occurred in no patients in the pemvidutide 1·2 mg group, one (1%) in the pemvidutide 1·8 mg group, and three (3%) in the placebo group. In patients with MASH, 48 weeks of pemvidutide treatment led to significant reductions in non-invasive tests of MASH inflammation and fibrosis, suggesting continued improvement in liver health. These data warrant the continued investigation of pemvidutide in a phase 3 trial. Altimmune.",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study",
+      "Clinical Trial, Phase II"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43014327/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42968811",
     "title": "Baseline monocyte GIP receptor mRNA expression is associated with reductions in body weight and FIB-4 index after switching to tirzepatide in patients with type 2 diabetes.",
     "authors": [
@@ -128,6 +161,283 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42503322/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43176004",
+    "title": "Incretin-Based Therapies and Skeletal Muscle Health in Chronic Liver Disease: From Body Composition to Sarcopenia.",
+    "authors": [
+      "Gallo Paolo",
+      "Di Cola Simone",
+      "Terracciani Francesca",
+      "Flagiello Valentina",
+      "Vignone Anthony",
+      "Ardigò Beatrice",
+      "Falcomatà Andrea",
+      "Valsecchi Alessandro",
+      "Maddaloni Ernesto",
+      "Picardi Antonio",
+      "Vespasiani-Gentilucci Umberto"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272310563",
+    "abstract": "Incretin-based therapies have transformed the management of obesity and type 2 diabetes and are increasingly used in metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Their marked weight-reducing effects, however, are accompanied by variable reductions in lean mass, raising concerns about skeletal muscle preservation, particularly in patients with chronic liver disease, in whom sarcopenia, myosteatosis and nutritional vulnerability are highly prevalent. Importantly, loss of lean mass should not be equated with loss of skeletal muscle or with sarcopenia. Available evidence indicates that fat mass generally decreases to a greater extent than lean mass, that muscle fat infiltration may improve, and that muscle strength and physical performance may remain preserved in selected populations. These apparently divergent responses likely reflect the combined effects of reduced adiposity, improved insulin sensitivity and substrate partitioning, altered muscle perfusion and proteostasis, and treatment-related reductions in energy and protein intake. Their clinical relevance may differ substantially according to baseline anabolic reserve and liver disease severity. In cirrhosis, accelerated starvation, anabolic resistance, frailty and malnutrition may increase susceptibility to clinically meaningful muscle loss. Direct muscle-specific evidence in cirrhosis remains scarce, and the proposed clinical framework should therefore be considered hypothesis-generating. This narrative review examines the clinical and mechanistic evidence linking incretin-based therapies, skeletal muscle and chronic liver disease, and proposes a framework for patient selection, nutritional management, exercise and multidimensional muscle monitoring.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176004/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43175095",
+    "title": "Metabolic Dysfunction-Associated Steatotic Liver Disease and Thyroid Cancer: Epidemiological Associations, Proposed Mechanisms, and Clinical Implications.",
+    "authors": [
+      "Clim Mihai",
+      "Brata Vlad Dumitru",
+      "Suciu Șoimița-Mihaela",
+      "Dobrotă Ioana",
+      "Borbei Rahela",
+      "Ceteraș Ligia-Maria",
+      "Leach Nicoleta-Valentina",
+      "Cozma Angela",
+      "Orășan Olga-Hilda"
+    ],
+    "journal": "Journal of clinical medicine",
+    "year": "2026",
+    "doi": "10.3390/jcm15239139",
+    "abstract": "Observational studies suggest that thyroid cancer is diagnosed more frequently in people with metabolic dysfunction-associated steatotic liver disease (MASLD). This narrative review examines the epidemiological evidence, proposed mechanisms, and clinical implications, drawing on literature identified in PubMed/MEDLINE and Web of Science through July 2026. Estimates vary across definitions of hepatic steatosis and derive largely from East Asian populations. Evidence on steatotic liver disease after thyroid cancer treatment remains limited. Insulin resistance, chronic inflammation, and altered adipokine signaling are plausible biological links. Shared cardiometabolic risk factors and possible differences in the use of thyroid imaging complicate assessment of whether hepatic steatosis independently contributes to thyroid cancer risk. Current evidence does not support routine thyroid cancer screening solely on the basis of MASLD. Thyroid cancer management follows standard indications, including active surveillance for selected patients with low-risk papillary microcarcinoma, with liver fibrosis stage informing perioperative risk assessment when surgery is planned. After thyroid cancer treatment, MASLD care should account for levothyroxine requirements and thyroid-related considerations when prescribing resmetirom or glucagon-like peptide-1 receptor agonists. Future studies should document imaging frequency, mode of detection, tumor size, and stage to clarify whether the association extends to clinically significant thyroid cancer.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175095/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43174854",
+    "title": "Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH-A Mechanistic and Clinical Commentary from the Editor.",
+    "authors": [
+      "Guéant Jean-Louis"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18233887",
+    "abstract": "Obesity and type 2 diabetes are major drivers of metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Recent articles published in Nutrients highlight the complex interactions between dietary patterns, gut microbiota-derived short-chain fatty acids (SCFAs), ketone bodies, skeletal muscle metabolism, and neuroendocrine signaling. This editorial commentary integrates these findings with emerging clinical evidence on incretin-based therapies and critically examines ketogenic and fiber-rich dietary strategies in patients with obesity, diabetes, and MASLD/MASH. Although ketogenic diets may improve short-term weight loss, glycemic control, and noninvasive measures of hepatic steatosis, their long-term sustainability and safety remain uncertain, particularly in patients receiving insulin, insulin secretagogues, or sodium-glucose cotransporter-2 inhibitors. Moreover, evidence supporting additional histological benefits of ketogenic diets when combined with GLP-1 receptor agonists remains insufficient. Conversely, fiber-rich dietary patterns may favorably influence gut microbial metabolism, intestinal barrier function, insulin sensitivity, and inflammatory pathways, although direct evidence for histological MASH resolution remains limited. The histological benefits demonstrated with semaglutide and tirzepatide reinforce the importance of identifying nutritional strategies that optimize treatment outcomes without compromising muscle mass or nutritional adequacy. In the absence of robust randomized trials supporting ketogenic-incretin combinations, routine promotion of nutritional ketosis in obese patients with diabetes and MASH appears premature. A sustainable dietary approach emphasizing fermentable fiber, individualized protein adequacy, and resistance exercise provides a pragmatic foundation for metabolic health and muscle-function preservation during incretin-based treatment, not a proven strategy for histological MASH reversal. Prospective comparative trials incorporating liver histology, body composition, metabolic biomarkers, and long-term safety outcomes are needed to establish the optimal dietary strategy.",
+    "publication_types": [
+      "Comment",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43172596",
+    "title": "Pharmacological targeting of the INHBE/Activin E-ALK7 axis in obesity: human genetic evidence, therapeutic strategies and context-dependent adipose-liver divergence.",
+    "authors": [
+      "Hou Guizhang",
+      "Gao Tianshu"
+    ],
+    "journal": "Pharmacological research",
+    "year": "2026",
+    "doi": "10.1016/j.phrs.2026.109825",
+    "abstract": "The therapeutic value of targeting adipose tissue in obesity depends on fat distribution and the fate of mobilized lipid, rather than weight loss alone. INHBE encodes inhibin βE, which forms the liver-derived ligand Activin E. Activin E signals through activin receptor-like kinase 7 (ALK7), encoded by ACVR1C, to restrain adipocyte lipolysis. Human variants nominate INHBE and ACVR1C as potential therapeutic targets, but do not establish the consequences of pharmacological inhibition in adults. In this narrative review, we examine ligand-receptor pharmacology, insulin-regulated adipose-liver lipid flux, human genetic evidence, experimental perturbations and emerging INHBE- or ALK7-directed treatments. We distinguish established effects on adipocyte lipolysis from proposed downstream consequences for hepatic glucose production, lipid oxidation and systemic lipoprotein handling. In mouse models, pathway disruption can produce context-dependent adipose-liver divergence, with reduced adiposity accompanied by hepatic steatosis and impaired insulin action. Early human RNA interference disclosures provide evidence of target engagement and preliminary body-composition changes, while hepatic outcomes remain supported by limited exploratory findings. Incretin-based therapies influence insulin secretion, food intake and peripheral substrate handling, potentially altering the metabolic context of pathway inhibition, but direct signaling interactions and additional clinical benefit remain unproven. We examine intervention characteristics and biological context as candidate explanations for divergent outcomes, with mouse-to-human translation considered throughout. Establishing therapeutic value will require matched treatment comparisons and longitudinal assessment of fat distribution, hepatic lipid burden, insulin sensitivity and systemic lipid handling.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172596/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169564",
+    "title": "Therapeutic advances in metabolic dysfunction-associated steatotic liver disease and metabolic dysfunction-associated steatohepatitis: Current evidence and emerging strategies.",
+    "authors": [
+      "Palanisamy Sampathkumar",
+      "Mani Manoj",
+      "Tajudheen Nargis Begum",
+      "Nair Aneesh",
+      "Anita Poornima Prasad",
+      "Arumugam Vijaya Anand"
+    ],
+    "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+    "year": "2026",
+    "doi": "10.4292/wjgpt.128230",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease and its advanced stage, metabolic dysfunction-associated steatohepatitis (MASH), represent a complex disease group that includes metabolic dysfunction, genetic predisposition, inflammation, and fibrosis. This mini-review highlights both existing and novel potential approaches for the therapy of metabolic dysfunction-associated steatotic liver disease/MASH and discusses the current level of their scientific validation and readiness. Lifestyle changes, body weight control, and risk factor management are critical aspects of therapy for these conditions. Resmetirom and semaglutide are United States Food and Drug Administration-approved drugs for adult patients with non-cirrhotic MASH with moderate-to-advanced fibrosis (F2-F3). Pioglitazone and vitamin E can be considered for certain patients; however, these are not Food and Drug Administration-approved treatments specifically for MASH. Tirzepatide and fibroblast growth factor receptor agonists show promising histological results in clinical studies and are yet under investigation as MASH therapies. There is a wide range of anti-inflammatory, antifibrotic, RNA, gene editing, microbiome, and regenerative approaches in various levels of pre-clinical or clinical testing. The review also highlights combination approaches as well as the possible role of biomarkers and multi-omics and artificial intelligence in MASH stratification and treatment monitoring.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169564/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169546",
+    "title": "Is tirzepatide the next molecule for metabolic dysfunction-associated steatotic liver disease: A narrative review.",
+    "authors": [
+      "Zacharia George Sarin",
+      "Yendluri Sai Harsha",
+      "Shah Lav",
+      "Jacob Anu",
+      "Patel Reyansh",
+      "Lajara Priscilla Hallal",
+      "Shehi Elona",
+      "Patel Harish"
+    ],
+    "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+    "year": "2026",
+    "doi": "10.4292/wjgpt.126919",
+    "abstract": "Tirzepatide, a dual agonist of glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide, is increasingly evaluated and used to manage metabolic disorders. It was first approved for the treatment of type 2 diabetes mellitus and subsequently for weight management and obstructive sleep apnea. Semaglutide, an isolated GLP-1 analog, was associated with significant improvements, culminating in its approval for selected patients with metabolic dysfunction-associated steatohepatitis (MASH). This narrative review analyzes and summarizes the published literature on the utility of tirzepatide in patients with metabolic dysfunction-associated steatotic liver disease (MASLD)/MASH. We conducted a comprehensive PubMed search to identify relevant literature and extracted pertinent information to prepare the manuscript, with an emphasis on tirzepatide pharmacology, pharmacokinetics, dosing, its utility in metabolic liver diseases, and adverse drug reactions. Published literature to date has consistently reported improvements in multiple facets of MASLD/MASH, including improvements in transaminase levels and steatosis/steatohepatitis on magnetic resonance imaging and histology. The side-effect profile was largely comparable to that of semaglutide. The most frequent side effects include gastrointestinal intolerance such as nausea, vomiting, abdominal pain, and diarrhea. Biliary and pancreatic adverse reactions are less frequent. A major limitation is that currently available data on tirzepatide in MASH/MASLD come from subanalyses of studies on other metabolic diseases that include MASH/MASLD. Furthermore, the optimal dosing, duration, and long-term effects of tirzepatide for hepatic benefits remain unclear. Therefore, further confirmation and validation are needed from large-scale, multicenter, randomized controlled trials in patients with MASH/MASLD. Ongoing trials of tirzepatide in patients with MASH are expected to shed further light on this perspective.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169546/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169183",
+    "title": "Treatment patterns, weight loss, and liver outcomes in a multidisciplinary metabolic dysfunction-associated steatotic liver disease cohort from 2018-2025.",
+    "authors": [
+      "Zimmerman Zoe Elizabeth",
+      "Srivastava Saumya",
+      "Deng Yanhong D",
+      "Li Fang-Yong",
+      "Ilagan-Ying Ysabel C",
+      "Bollinger Bryan",
+      "Tseng Robert",
+      "Yeboah Emmanuel",
+      "Perez Walkiria",
+      "Morton John M",
+      "Zhou Randal",
+      "Do Albert",
+      "Lim Joseph K",
+      "Mehal Wajahat Z",
+      "Banini Bubu A"
+    ],
+    "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+    "year": "2026",
+    "doi": "10.4292/wjgpt.126208",
+    "abstract": "Weight loss is the cornerstone treatment for metabolic dysfunction-associated steatotic liver disease (MASLD) and associated liver fibrosis, yet real-world data on the use and effectiveness of available weight loss strategies and associated outcomes remains limited. To describe treatment patterns, weight loss, and liver-related outcomes over time for adults with MASLD attending a multidisciplinary clinic. We conducted a retrospective cohort study of adults evaluated at a multidisciplinary, MASLD clinic from 2018-2025. Demographic, clinical, and weight loss strategy data were extracted from the electronic medical record. Time to achieve ≥ 5%, ≥ 7%, and ≥ 10% total body weight loss (TBWL) was estimated using Kaplan-Meier methods. Changes in alanine aminotransferase (ALT) as well as imaging measures of steatosis and fibrosis using vibration-controlled transient elastography (VCTE) were assessed. A total of 2892 patients were evaluated with a mean age of 53 years, median body mass index of 35 kg/m² (interquartile range: 30.1-40.0), and median VCTE liver stiffness measurement of 6.4 kPa (interquartile range: 4.9-9.2) at baseline. Over a mean follow-up period of 2.9 years (standard deviation 1.9 years), 51% (n = 1488) of patients utilized ≥ 2 weight-loss strategies, with the most common being incretin-based (52%) and non-incretin-based (44%) pharmacotherapies. Over follow-up, 3.3% of patients underwent bariatric surgery. Achievement of ≥ 5% TBWL by 12 months, 24 months, and 36 months was 44.6% (95%CI: 42.7%-46.5%), 62.5% (95%CI: 60.5%-64.4%), and 73.7% (95%CI: 71.6%-75.6%), respectively; while achievement of ≥ 10% loss by those timepoints was 20.6% (19.0%-22.2%), 36.3% (34.3%-38.3%), and 47.5% (45.1%-49.7%), respectively. In patients with elevated baseline ALT (> 20 IU/L for women, > 30 IU/L for men), achievement of ≥ 5% TBWL by month 6 was associated with shorter time to achieve clinically meaningful decreases in ALT (log-rank P < 0.0001). Paired analyses demonstrated significant improvements in VCTE liver stiffness measurement and controlled attenuation parameter. In this large cohort of patients with MASLD managed in a multidisciplinary clinic, many patients with available data achieved clinically meaningful weight loss, with decrease in ALT and improvement in steatosis and fibrosis. Findings illuminate MASLD care and outcomes in the real-world setting.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169183/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169175",
+    "title": "Myths and facts about diet in metabolic dysfunction-associated steatotic liver disease-part II: Nutrition during incretin-based therapy.",
+    "authors": [
+      "Fernandes Sabrina Alves",
+      "Araujo-Neto João Marcello"
+    ],
+    "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+    "year": "2026",
+    "doi": "10.4292/wjgpt.128040",
+    "abstract": "Incretin-based therapies, including glucagon-like peptide-1 (GLP-1) receptor agonists and GLP-1-based co-agonists, have shown histological benefit in metabolic dysfunction-associated steatotic liver disease (MASLD); semaglutide has received regulatory approval for non-cirrhotic steatohepatitis with F2-F3 fibrosis, and current guidance recommends nutritional and sarcopenia assessment during treatment. However, marked appetite suppression may compromise diet quality and increase the risk of inadequate protein and micronutrient intake and of lean mass loss, particularly when weight loss is rapid or unsupervised. In this review, part II of our myths-and-facts series, we address a single myth: That incretin therapy makes nutritional care unnecessary. Withdrawal trials show that weight and cardiometabolic benefits are not maintained after discontinuation and that lifestyle intervention alone does not replace the drug's effect; whether structured nutritional care limits weight regain remains unknown. We propose 11 literature-informed, risk-stratified practical recommendations covering baseline nutritional and body-composition assessment; alcohol screening; a Mediterranean-style pattern adapted to local foods; individualized protein targets (usually 1.2-1.5 g/kg/day) with progressive resistance training; micronutrient and bone monitoring; hydration and fiber strategies; and dietary management of gastrointestinal events. These are not consensus-based guidelines and are mostly extrapolated from obesity and general incretin-treated populations. Patient experience and lean MASLD remain underexplored in incretin research.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169175/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43168143",
+    "title": "Emerging Incretin Receptor Polyagonists for the Management of Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+    "authors": [
+      "Polyzos Stergios A",
+      "Kountouras Jannis"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71613",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a highly prevalent disease with only limited approved pharmaceutical options currently available for its advanced phenotype, that is, metabolic dysfunction-associated steatohepatitis (MASH) and fibrosis stage 2-3. These options include semaglutide, a glucagon-like peptide-1 receptor (GLP-1R) agonist (GLP-1RA) and resmetirom, a selective thyroid hormone receptor-β agonist. Since MASLD is a multifactorial disease, the management of affected individuals with polyagonists, which are medications that combine the properties of multiple molecules into a single molecule, is gaining increasing research and clinical interest. The aim of this narrative review was to critically summarize available clinical data regarding the effects of incretin receptor polyagonists on MASLD. A literature search was conducted in PubMed with no publication date restriction. Many incretin receptor polyagonists, including dual GLP-1R and glucose-dependent insulinotropic polypeptide receptor (GIPR) agonists (e.g., tirzepatide), dual GLP-1R and glucagon receptor (GCGR) agonists (e.g., survodutide, pemvidutide, mazdutide, efinopegdutide, zabopegdutide) and triple GLP-1R, GIPR and GCGR agonists (e.g., retatrutide, efocipegtrutide), as well as other polyagonists containing GLP-1RAs have been investigated in advanced clinical trials for MASLD and MASH. Some of them have shown encouraging results in improving hepatic steatosis, inflammation and possibly fibrosis. Many emerging dual or triple incretin receptor agonists have provided favourable results beyond weight loss and glucose control, thereby extending their potential utility in MASLD and MASH.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168143/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43163021",
+    "title": "Regulation of Hepatocyte Function by Membrane Contact Sites: Role of Glucagon Signalling and Implications for MASLD.",
+    "authors": [
+      "Thongnak Laongdao",
+      "Austin Gregory",
+      "Tomas Alejandra"
+    ],
+    "journal": "Contact (Thousand Oaks (Ventura County, Calif.))",
+    "year": "2026",
+    "doi": "10.1177/25152564261513982",
+    "abstract": "Membrane contact sites (MCSs) are specialised regions of close apposition between organelles that facilitate inter-organelle communication processes including Ca2+ signalling, lipid flux, and metabolite transfer, important for maintaining hepatocyte metabolic homeostasis. In metabolic dysfunction-associated steatotic liver disease (MASLD), alterations in these interfaces-particularly endoplasmic reticulum (ER) - mitochondria membrane contact sites (ERMCSs) and lipid droplet (LD) - organelle contacts-are associated with disturbances in Ca2+ homeostasis, lipid trafficking, and mitochondrial function. Experimental evidence supports a bidirectional and context-dependent relationship in which disruption of specific MCS-associated processes may contribute to hepatic metabolic dysfunction, while lipid overload, ER stress and mitochondrial dysfunction can further perturb inter-organelle communication during disease progression. Within this framework, the glucagon receptor (GCGR) is of particular interest because of its effects on hepatocyte cAMP/PKA signalling, Ca2+ handling, lipid mobilisation and mitochondrial metabolism. Although direct evidence that GCGR activation remodels hepatic MCS architecture remains limited, emerging studies linking glucagon-responsive signalling to processes organised at ER-mitochondria and LD-mitochondria contacts provide a rationale for investigating GCGR regulation of MCSs and associated metabolic outputs. Dual and triple agonists targeting GCGR alongside incretin receptors provide a systems-level strategy for integrating hepatic and extrahepatic metabolic regulation. However, whether their therapeutic efficacy involves direct remodelling or restoration of hepatic MCS architecture and function remains to be established. Collectively, this review examines how MCS dysregulation contributes to MASLD pathogenesis and how GCGR signalling intersects with MCS-associated processes, highlighting inter-organelle communication as an emerging mechanistic framework and potential therapeutic research direction in liver disease.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163021/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43154387",
+    "title": "Synergistic efficacy of GLP-1-centered multi-target agonists: expanding the therapeutic horizon for obesity and metabolic-dysfunction associated steatotic liver disease.",
+    "authors": [
+      "Liu Ziqian",
+      "Ye Shengyao",
+      "Lin Yi",
+      "Zhang Deju",
+      "Liu Xiao",
+      "Xia Panpan",
+      "Zheng Xuehong",
+      "Huang Xin",
+      "Ouyang Chenhao",
+      "Cheng Jiang",
+      "Xiong Yan",
+      "Liu Jianping",
+      "Zhang Jing",
+      "Yu Peng"
+    ],
+    "journal": "Metabolism: clinical and experimental",
+    "year": "2026",
+    "doi": "10.1016/j.metabol.2026.156863",
+    "abstract": "Globally, the concurrent epidemics of obesity and metabolic-dysfunction associated steatotic liver disease (MASLD) constitute a major public health challenge, underpinned by shared pathophysiological mechanisms including insulin resistance and chronic inflammation. Treatment paradigms are transitioning from single-target interventions toward comprehensive strategies that systemically regulate metabolic networks. Among these, multi-target agonists centered on the glucagon-like peptide-1 (GLP-1) receptor-notably the innovative GLP-1/glucose-dependent insulinotropic polypeptide (GIP) /Glucagon (GCG) triple agonist-represent a groundbreaking therapeutic advance. These agents exert coordinated effects across multiple organ systems: they suppress appetite centrally, enhance insulin sensitivity and lipid utilization peripherally, directly stimulate hepatic fatty acid oxidation, and concurrently inhibit inflammatory and fibrotic pathways in the liver. Robust clinical evidence confirms their substantial efficacy not only in promoting weight loss and improving glycemic control, but also in reducing hepatic fat content and ameliorating histologic features of steatohepatitis and fibrosis. This review synthesizes current evidence regarding their molecular mechanisms, clinical benefits, and safety profiles, and examines their integrated role in managing obesity and MASLD. Future developments are expected to combine novel drug delivery systems, signaling-biased ligand design, artificial intelligence-aided discovery, and biomarker-guided personalized strategies, thereby advancing the field toward a more precise and systematically integrated therapeutic framework.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154387/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43153263",
+    "title": "Resmetirom activates AMPK and enhances the therapeutic effect of semaglutide in mice with MASH.",
+    "authors": [
+      "Banskota Suhrid",
+      "Gautam Jaya",
+      "Beharry Aruun",
+      "Djalalvandi Andre",
+      "Lally James Sv",
+      "Ahmadi Elham",
+      "Townsend Logan K",
+      "Saed Christina T",
+      "Di Pastena Fiorella",
+      "Singh Kanwaldeep",
+      "Fayyazi Russta",
+      "Berg Tobias",
+      "Wang Dongdong",
+      "Steinberg Gregory R"
+    ],
+    "journal": "The Journal of clinical investigation",
+    "year": "2026",
+    "doi": "10.1172/JCI203357",
+    "abstract": "Semaglutide and resmetirom are the first approved therapies for metabolic dysfunction-associated steatohepatitis (MASH), yet many patients fail to achieve complete resolution of MASH or fibrosis with either therapy alone. Because semaglutide primarily reduces energy intake and improves systemic metabolic control, whereas resmetirom directly enhances hepatic oxidative metabolism, we tested whether combining these therapies would produce greater metabolic and hepatic benefits than either monotherapy. Mice housed at thermoneutrality and fed a high-fat and fructose diet with established obesity, insulin resistance and MASH were treated with vehicle, semaglutide, resmetirom, or the combination of semaglutide and resmetirom. We assessed body composition, energy expenditure, glucose homeostasis, liver histology, hepatic mitochondrial function, and molecular signaling pathways using transcriptomics, immunoblotting, and targeted metabolic phenotyping. Combination therapy produced greater weight loss and more complete resolution of MASH and fibrosis than either treatment alone. These improvements were accompanied by increased energy expenditure, enhanced fatty acid oxidation, and restoration of hepatic mitochondrial content and function. Mechanistically, resmetirom rapidly activated hepatic AMPK signaling and, with chronic treatment, increased ACC and ULK1 phosphorylation and PGC1α abundance; these effects were enhanced by combination therapy and attenuated by hepatocyte-specific AMPK deletion. Importantly, hepatic AMPK deletion also blunted the effects of combination therapy on weight loss, energy expenditure, lipid oxidation and MASH, while improvements in glycemic control were largely preserved. These findings identify hepatic AMPK as an important mediator of the response to combination therapy and provide a mechanistic rationale for combining semaglutide and resmetirom in patients with MASH.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153263/",
     "screening_status": "não avaliado"
   },
   {
@@ -679,36 +989,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43014742/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43014327",
-    "title": "Safety and efficacy of weekly pemvidutide versus placebo for metabolic dysfunction-associated steatohepatitis (IMPACT): 48-week results from a multicentre, randomised, double-blind, phase 2b study.",
-    "authors": [
-      "Noureddin Mazen",
-      "Alkhouri Naim",
-      "Loomba Rohit",
-      "Chalasani Naga",
-      "Sheikh Muhammad Y",
-      "Tomah Shaheen",
-      "Gutierrez Julio A",
-      "Urbina Silvia",
-      "Suschak John J",
-      "Yang Jay",
-      "Garner Rachel",
-      "Roberts M Scot",
-      "Browne Sarah K",
-      "Arbet-Engels Christophe",
-      "Harris M Scott"
-    ],
-    "journal": "The lancet. Gastroenterology & hepatology",
-    "year": "2026",
-    "doi": "10.1016/S2468-1253(26)00263-3",
-    "abstract": "Glucagon-GLP-1 dual receptor agonists have shown promise in treating metabolic dysfunction-associated steatohepatitis (MASH). The aim of the IMPACT trial was to assess the effects of one such agent, pemvidutide, in patients with MASH and stage F2 or F3 fibrosis. We previously reported the 24-week primary endpoints of MASH resolution and fibrosis improvement. Here we report the secondary endpoints following 48 weeks of treatment. IMPACT was a 48-week, randomised, placebo-controlled, double-blind, phase 2b trial in patients with biopsy-confirmed MASH and fibrosis stage F2 or F3. Patients from 83 sites, including academic and community hospitals and private clinical research clinics, in the USA and Australia were randomly assigned (1:2:2) using an interactive web response system to receive once-weekly subcutaneous pemvidutide (1·2 mg or 1·8 mg), administered without dose titration, or placebo. Patients, investigators, the funder, and all other staff, were masked to treatment assignments throughout the study. The dual primary endpoints of MASH resolution without worsening of fibrosis or at least one stage liver fibrosis improvement without worsening of MASH were assessed at week 24. Liver biopsies were not collected at week 48, and only secondary endpoints were assessed at this timepoint. All analyses were conducted in the intention-to-treat population consisting of all randomly assigned patients. The trial was registered with ClinicalTrials.gov (NCT05989711) and is complete. From July 27, 2023, to Nov 21, 2025, 1557 patients were screened and 212 patients were randomly assigned to pemvidutide 1·2 mg (n=41), pemvidutide 1·8 mg (n=85), or placebo (n=86). Mean age was 53·4 years (SD 12·4), mean BMI was 38·7 kg/m2 (7·8), 123 (58%) patients were female, 89 (42%) were male, and 90 (42%) had type 2 diabetes. At week 48, least-squares mean relative changes in liver fat content were -45·2% (95% CI -56·0 to -34·5; difference from placebo -37·1 percentage points [95% CI -50·6 to -23·5]; p<0·0001) in the pemvidutide 1·2 mg group, -54·7% (-62·3 to -47·1; difference from placebo -46·5 percentage points [-57·7 to -35·3]; p<0·0001) in the pemvidutide 1·8 mg group, and -8·2% (-16·5 to 0·2) in the placebo group. The least-squares mean absolute change in corrected T1 relaxation time was -124·2 ms (95% CI -157·1 to -91·4; difference from placebo -103·8 [95% CI -143·9 to -63·6]; p<0·0001) in the pemvidutide 1·2 mg group, -139·5 ms (-161·7 to -117·3; difference from placebo -119·0 [-151·2 to -86·9]; p<0·0001) in the pemvidutide 1·8 mg group, and -20·5 ms (-44·5 to 3·6) in the placebo group. Least-squares mean changes in alanine aminotransferase were -37·8 IU/L (95% CI -44·5 to -31·1; difference from placebo -27·5 [95% CI -35·8 to -19·2]; p<0·0001) in the pemvidutide 1·2 mg group and -37·4 IU/L (-42·1 to -32·7; difference from placebo -27·1 [-33·9 to -20·3]; p<0·0001) in the pemvidutide 1·8 mg group versus -10·3 IU/L (-15·2 to -5·4) for the placebo group. Least-squares mean changes in enhanced liver fibrosis score were -0·49 (95% CI -0·71 to -0·28; difference from placebo -0·65 [95 % CI -0·92 to -0·38]; p<0·0001) in the pemvidutide 1·2 mg group, -0·58 (-0·74 to -0·43; difference from placebo -0·74 [-0·97 to -0·52]; p<0·0001) in the pemvidutide 1·8 mg group, and 0·16 (-0·01 to 0·32) for the placebo group. The most frequent pemvidutide-related adverse events were nausea (occurring in nine [22%] of 41 patients in the pemvidutide 1·2 mg group, 35 [41%] of 85 patients in the pemvidutide 1·8 mg group, and 15 [17%] of 86 patients in the placebo group), diarrhoea (five [12%] in the pemvidutide 1·2 mg group, 19 [22%] in the pemvidutide 1·8 mg group, and seven [8%] in the placebo group), and constipation (five [12%] in the pemvidutide 1·2 mg group, 15 [18%] in the pemvidutide 1·8 mg group, and ten [12%] in the placebo group). No severe or serious adverse events were defined as study medication related. Discontinuations due to adverse events occurred in no patients in the pemvidutide 1·2 mg group, one (1%) in the pemvidutide 1·8 mg group, and three (3%) in the placebo group. In patients with MASH, 48 weeks of pemvidutide treatment led to significant reductions in non-invasive tests of MASH inflammation and fibrosis, suggesting continued improvement in liver health. These data warrant the continued investigation of pemvidutide in a phase 3 trial. Altimmune.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43014327/",
     "screening_status": "não avaliado"
   },
   {
@@ -2143,6 +2423,33 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42728029",
+    "title": "International expert panel review for the use of resmetirom and semaglutide in the management of MASH-related fibrosis: clinical practice update.",
+    "authors": [
+      "Mironova Maria",
+      "Ratziu Vlad",
+      "Rinella Mary E",
+      "Bansal Meena B",
+      "Noureddin Mazen",
+      "Alkhouri Naim",
+      "Anstee Quentin M",
+      "Newsome Philip N",
+      "Schattenberg Jörn M",
+      "Sanyal Arun J",
+      "Loomba Rohit"
+    ],
+    "journal": "Gut",
+    "year": "2026",
+    "doi": "10.1136/gutjnl-2026-340031",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42728029/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42716188",
     "title": "Cell death-induced chronic inflammation as a therapeutic target for metabolic dysfunction-associated steatohepatitis.",
     "authors": [
@@ -2626,6 +2933,23 @@
       "Clinical Trial, Phase III"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42580587/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42575231",
+    "title": "First Approval of Semaglutide for MASH in India: A Paradigm Shift in MASLD Management?",
+    "authors": [
+      "Ezhilarasan Devaraj",
+      "Sharmila Muthusethupathi"
+    ],
+    "journal": "Drug discovery today",
+    "year": "2026",
+    "doi": "10.1016/j.drudis.2026.104762",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42575231/",
     "screening_status": "não avaliado"
   },
   {

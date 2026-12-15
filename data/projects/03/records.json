@@ -63,6 +63,136 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "41528387",
+    "title": "Multifactorial Mechanisms and Therapeutic Role of the Gut Microbiota in Sarcopenic Obesity: Role of Lifestyle and Gut Microbiota-Derived Metabolites.",
+    "authors": [
+      "Tao Yimei",
+      "Wang Zhaoxiang",
+      "Wang Qianqian",
+      "Zhong Shao"
+    ],
+    "journal": "Nutrition reviews",
+    "year": "2027",
+    "doi": "10.1093/nutrit/nuaf274",
+    "abstract": "Sarcopenic obesity (SO), a pathological interplay of muscle atrophy and excessive adiposity, poses increasing health risks in aging individuals. This review elucidates the multifactorial role of the gut microbiota (GM) in SO pathogenesis, emphasizing novel mechanisms linking GM dysbiosis to impaired muscle-lipid homeostasis. We emphasize how a Western diet and a sedentary lifestyle contribute to alterations in the GM composition, leading to changes in metabolic products, such as reduced short-chain fatty acids and increased production of lipopolysaccharides (LPS). These changes drive systemic inflammation, increased intestinal permeability, and metabolic dysfunction in adipose tissue and skeletal muscle. Emerging interventions, including next-generation probiotics, prebiotics, and glucagon-like peptide-1 receptor agonists (GLP-1RAs), demonstrate therapeutic potential. Our synthesis highlights GM as a pivotal therapeutic target, suggesting that personalized strategies combining microbiota modulation, dietary optimization, and exercise can be used to counteract SO. This work provides mechanistic insights into translational applications, offering a roadmap for innovative, microbiota-centric interventions to improve aging-related metabolic and muscle health.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41528387/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43187210",
+    "title": "High-protein diet and resistance training for fat-mass loss in adults with obesity (PRO-FIT): protocol for a randomised controlled trial.",
+    "authors": [
+      "Aukan Marthe Isaksen",
+      "Sørum Henrik Aale",
+      "van Eijndthoven Sophie Geertje Maria",
+      "Totland Njål Monsen",
+      "Haganes Kamilla La",
+      "Sangermani Matteo",
+      "Tanwar Ankit Singh",
+      "Ødegård Rønnaug Astri",
+      "Fimland Marius Steiro",
+      "Finlayson Graham",
+      "Martins Catia",
+      "Rehfeld Jens Frederik",
+      "Holst Jens Juul",
+      "Lydersen Stian",
+      "Moholdt Trine"
+    ],
+    "journal": "BMJ open",
+    "year": "2026",
+    "doi": "10.1136/bmjopen-2026-126574",
+    "abstract": "Although most individuals with obesity can achieve clinically meaningful weight loss, maintaining a reduced body weight remains a major challenge. Loss of fat-free mass during weight loss is associated with subsequent fat-mass regain; however, the underlying mechanisms remain poorly understood. Resistance training and increased protein intake are well-established strategies for preserving muscle mass during weight loss, yet few long-term randomised controlled trials have evaluated their combined effects on body composition in adults with obesity. The Effects of a High-Protein Diet and Resistance Training on Fat-Mass Loss Maintenance (PRO-FIT) is a randomised controlled trial with two parallel groups. 60 adults with obesity will be randomised (1:1) to either a high-protein diet combined with resistance training or a balanced diet alone (control). Both groups will follow low-energy diets for 10 weeks, followed by a weight-maintenance phase until the 12-month assessment. Participants will complete comprehensive assessments at baseline, after 10 weeks and at 12 months of follow-up. The primary endpoint is the between-group difference in the change in fat mass (kg) measured using dual-energy X-ray absorptiometry (DXA) from baseline to 12 months. Secondary endpoints include fat-free mass, adipose tissue distribution, resting metabolic rate, plasma concentration of gastrointestinal hormones (glucagon-like peptide 1, peptide YY, ghrelin and cholecystokinin), glucose and insulin metabolism, inflammation, appetite and eating behaviour and gut microbiota. The trial has been approved by the Regional Committee for Medical and Health Research Ethics in Central Norway (REK-midt, 592611). The results will be disseminated through peer-reviewed publications and scientific conferences. NCT07113561.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187210/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43180054",
+    "title": "Lifestyle modulation of endocrine-inflammatory crosstalk in metabolic syndrome: A narrative review of exercise, nutrition, and combined strategies.",
+    "authors": [
+      "Sandoval Viviana",
+      "Durán Samuel",
+      "Pourteymour Shirin",
+      "Hernáez Álvaro",
+      "Ruiz Jonatan R",
+      "Martínez-Huenchullán Sergio"
+    ],
+    "journal": "Molecular and cellular endocrinology",
+    "year": "2026",
+    "doi": "10.1016/j.mce.2026.112974",
+    "abstract": "Metabolic syndrome is characterized by central adiposity, dyslipidemia, elevated blood pressure, and impaired glucose regulation. Beyond these features, it involves endocrine-inflammatory crosstalk among adipose tissue, skeletal muscle, liver, gut, immune cells, and vascular endothelium. Lifestyle interventions remain central to its prevention and management, although their effects on inflammatory pathways are incompletely understood. This narrative review synthesizes clinical, observational, acute-response, and animal/mechanistic evidence on exercise, nutrition, and combined strategies (nutrition + exercise) in metabolic syndrome and related cardiometabolic-risk conditions. Exercise interventions, including high-intensity interval training, resistance training, concurrent training, and personalized exercise programs, generally improve cardiorespiratory fitness and metabolic health, with variable effects on systemic inflammation, adipokines, immune-cell responsiveness, and adipose tissue pathways. Nutritional interventions, including hypocaloric and Mediterranean-style diets, fiber-rich patterns, fermented foods, polyphenols, and functional foods, may reduce inflammatory burden through weight loss, improved diet quality, lipid remodeling, oxidative-stress modulation, and gut-derived mechanisms. Combined diet-exercise interventions appear to offer broad benefits for metabolic syndrome severity, adiposity, lipid profile, blood pressure, glucose regulation, oxidative stress, gut-related markers, and selected inflammatory outcomes. Nevertheless, effects vary with intervention dose, participant phenotype, adherence, and biomarker selection. Animal studies support biological plausibility by linking lifestyle factors to visceral adipose tissue inflammation, intestinal barrier integrity, metabolic endotoxemia, hepatic metabolism, and immune regulation. Future research should compare lifestyle modalities directly and incorporate standardized endocrine-inflammatory panels, sex-specific analyses, and long-term follow-up.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180054/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43162011",
+    "title": "Muscle-liver-adipose immunometabolic crosstalk in diabetic sarcopenia: Implications for amino acid-targeted nutrition.",
+    "authors": [
+      "Zulfiqar Amara",
+      "Yim Jung-Eun"
+    ],
+    "journal": "Asia Pacific journal of clinical nutrition",
+    "year": "2026",
+    "doi": "10.6133/apjcn.202612_35(6).0001",
+    "abstract": "Sarcopenia is a frequent complication of type 2 diabetes mellitus, yet a paradox remains unexplained: increasing protein or amino acid supply has repeatedly failed in diabetes whereas exercise and glycemic control succeed. This narrative review addresses that gap by proposing that impaired metabolic permissiveness arises from maladaptive nutrient partitioning across muscle, liver, and adipose tissue, with anabolic resistance representing its muscle-level functional manifestation. Evidence identified through a structured search of PubMed/MEDLINE, Web of Science, and Scopus from inception to August 2026, supplemented by reference-list hand-searching, was synthesized thematically around a proposed framework of compromised metabolic permissiveness. Within muscle, lipid overload and inflammatory signaling blunt insulin-dependent protein synthesis and accelerate proteasomal degradation, while leucine sensing is preserved but operates at a raised anabolic threshold. Beyond muscle, inflamed adipose tissue supplies lipotoxic and inflammatory input, and upregulated hepatic alanine aminotransferase diverts muscle-derived amino acids toward gluconeogenesis, a mechanism causal in rodents and correlative in humans, redirecting substrate to defend glycemia rather than build protein. This proposed link would explain why amino acid supplementation alone has failed in diabetes. The framework attributes the failure of supplementation not to inadequate supply but to a raised threshold and competing hepatic demand. Effective nutrition must deliver a leucine-rich stimulus large enough to cross that thresh-old, appropriately dosed and distributed, and coupled to measures that reduce inflammation and hepatic substrate demand. Whether relieving that demand improves muscle outcomes remains untested.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162011/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43160501",
+    "title": "Circadian regulation of glucose homeostasis and insulin resistance: From molecular clocks to chronotherapy in type 2 diabetes.",
+    "authors": [
+      "Mandal Debojyoti",
+      "Khan Wajid Aslam",
+      "Kumar Vanktesh",
+      "Kabra Dhiraj",
+      "Sharma Vikram",
+      "Gupta Jeena",
+      "Chowdhury Alok Kumar"
+    ],
+    "journal": "Frontiers in neuroendocrinology",
+    "year": "2026",
+    "doi": "10.1016/j.yfrne.2026.101312",
+    "abstract": "Type 2 diabetes (T2D) is a complex metabolic disorder characterized by impaired insulin action, progressive β-cell dysfunction, and disrupted glucose homeostasis. Beyond established metabolic risk factors, increasing evidence indicates that the temporal organization of metabolic processes is an important determinant of insulin sensitivity and glucose regulation. The circadian timing system, comprising a central clock in the SCN and autonomous peripheral clocks in metabolically active tissues, coordinates daily fluctuations in metabolic function with feeding, fasting, sleep, and activity cycles. At the molecular level, CLOCK/BMAL1, PER/CRY and ROR/REV-ERB feedback loops integrate circadian timing with cellular metabolic pathways. Circadian regulation influences hepatic glucose production, pancreatic insulin secretion, skeletal-muscle glucose uptake, adipose-tissue lipid metabolism, and gastrointestinal nutrient handling. Circadian disruption from shift work, irregular sleep, mistimed food intake, artificial light exposure, and other behavioral factors can create circadian-metabolic misalignment, potentially impairing insulin signaling and promoting hepatic glucose dysregulation, inflammation, oxidative stress, and insulin resistance. Evidence from human and experimental studies further suggests a bidirectional relationship between circadian dysfunction and metabolic disease. This review synthesizes the molecular and tissue-specific mechanisms linking circadian biology with insulin resistance and T2D and critically evaluates emerging interventions, including meal timing, time-restricted eating, exercise timing, sleep and light management, and clock-targeted pharmacological strategies. Understanding circadian-metabolic interactions may provide a foundation for temporally informed approaches to T2D prevention and management.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160501/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43157808",
+    "title": "Obesity in heart failure with preserved and reduced ejection fraction: distinct roles and differing therapeutic evidence.",
+    "authors": [
+      "Tokcan Mert",
+      "Girerd Nicolas",
+      "Kessler Thorsten",
+      "Böhm Michael"
+    ],
+    "journal": "European heart journal supplements : journal of the European Society of Cardiology",
+    "year": "2026",
+    "doi": "10.1093/eurheartjsupp/suag126",
+    "abstract": "Obesity is more than a comorbidity of heart failure (HF). In heart failure with preserved ejection fraction (HFpEF), it acts as a major pathophysiological driver of a distinct, potentially treatable cardiometabolic phenotype. Visceral adiposity, dysfunctional adipose tissue, inflammation, renal sodium retention, haemodynamic overload, and skeletal-muscle dysfunction interact to promote congestion and impair exercise tolerance, often despite low natriuretic peptide concentrations. Assessment should extend beyond body mass index to include fat distribution, volume status, functional reserve, and cardiometabolic and renal dysfunction. Treatment integrates guideline-directed HF therapy, non-steroidal mineralocorticoid receptor antagonists (MRA), incretin-based weight-loss therapy, decongestion, structured exercise, and nutritional support. Randomized trials now show that semaglutide improves symptoms, physical function, and body weight in obesity-related HFpEF. Tirzepatide promotes weight loss and reduces worsening HF events. Direct randomized evidence therefore supports incretin-based treatment in obesity-related HFpEF, whereas its efficacy as disease-modifying HFrEF therapy remains unestablished and its safety in advanced HFrEF requires further study. Bariatric surgery remains an option for selected patients, although evidence in established HF is limited. Maintaining muscle mass and monitoring kidney function, blood pressure, and nutritional status are essential. Ultimately, treatment success should be measured by function, congestion, and quality of life-not weight alone.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157808/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43090035",
     "title": "Endothelin-1 and the Fibrinolytic System in Obesity: A Mechanistic Account of Hypofibrinolysis and Cardiometabolic Risk.",
     "authors": [
@@ -284,7 +414,8 @@
     "abstract": "Obesity is associated with anabolic resistance, skeletal muscle dysfunction, adipose tissue dysregulation, chronic low-grade inflammation, and altered brain metabolism. Exercise is a primary strategy for counteracting these disturbances, while nutritional interventions may complement exercise-induced adaptations. Creatine and essential amino acids (EAAs) have established roles in muscle bioenergetics and protein synthesis, respectively, but their combined use with exercise and potential effects on the interconnected muscle-adipose-brain axis in obesity remain incompletely characterized. This review examines mechanistic and clinical evidence for creatine and EAA supplementation alongside exercise, with emphasis on muscle anabolism, body composition, adipose remodeling, immunometabolism, and muscle-adipose-brain communication. Exercise provides the principal physiological stimulus for muscle adaptation, whereas EAAs, particularly leucine, stimulate muscle protein synthesis through amino acid-sensing and mTORC1-related pathways. Creatine increases phosphocreatine availability and may enhance training capacity, strength, and lean mass when combined with resistance exercise. Available evidence suggests potentially complementary, rather than established synergistic, effects of creatine and EAAs with exercise on muscle preservation, functional capacity, and body composition. Beyond muscle, exercise-derived myokines, exerkines, adipokines, and metabolites provide plausible mechanisms linking peripheral adaptations to adipose tissue and the brain. Creatine may support cellular and cerebral bioenergetics, whereas EAAs influence amino acid availability and protein turnover. However, direct evidence that these interventions modify obesity-associated neuroinflammation, depression, or cognitive dysfunction remains limited. Overall, current evidence supports exercise as the central intervention, with creatine and EAAs representing potentially complementary nutritional strategies. Evidence for integrated effects on adipose-brain communication, immunometabolism, and neurobehavioral outcomes remains preliminary and is derived substantially from indirect or preclinical findings. Future randomized trials should directly compare individual and combined interventions, establish optimal dosing and timing, and integrate mechanistic biomarkers with clinically relevant metabolic and neurobehavioral outcomes.",
     "publication_types": [
       "Journal Article",
-      "Review"
+      "Review",
+      "Research Support, Non-U.S. Gov't"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42973920/",
     "screening_status": "não avaliado"

@@ -40,6 +40,52 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43175095",
+    "title": "Metabolic Dysfunction-Associated Steatotic Liver Disease and Thyroid Cancer: Epidemiological Associations, Proposed Mechanisms, and Clinical Implications.",
+    "authors": [
+      "Clim Mihai",
+      "Brata Vlad Dumitru",
+      "Suciu Șoimița-Mihaela",
+      "Dobrotă Ioana",
+      "Borbei Rahela",
+      "Ceteraș Ligia-Maria",
+      "Leach Nicoleta-Valentina",
+      "Cozma Angela",
+      "Orășan Olga-Hilda"
+    ],
+    "journal": "Journal of clinical medicine",
+    "year": "2026",
+    "doi": "10.3390/jcm15239139",
+    "abstract": "Observational studies suggest that thyroid cancer is diagnosed more frequently in people with metabolic dysfunction-associated steatotic liver disease (MASLD). This narrative review examines the epidemiological evidence, proposed mechanisms, and clinical implications, drawing on literature identified in PubMed/MEDLINE and Web of Science through July 2026. Estimates vary across definitions of hepatic steatosis and derive largely from East Asian populations. Evidence on steatotic liver disease after thyroid cancer treatment remains limited. Insulin resistance, chronic inflammation, and altered adipokine signaling are plausible biological links. Shared cardiometabolic risk factors and possible differences in the use of thyroid imaging complicate assessment of whether hepatic steatosis independently contributes to thyroid cancer risk. Current evidence does not support routine thyroid cancer screening solely on the basis of MASLD. Thyroid cancer management follows standard indications, including active surveillance for selected patients with low-risk papillary microcarcinoma, with liver fibrosis stage informing perioperative risk assessment when surgery is planned. After thyroid cancer treatment, MASLD care should account for levothyroxine requirements and thyroid-related considerations when prescribing resmetirom or glucagon-like peptide-1 receptor agonists. Future studies should document imaging frequency, mode of detection, tumor size, and stage to clarify whether the association extends to clinically significant thyroid cancer.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175095/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43171838",
+    "title": "The effect of glucagon-like peptide 1 receptor agonists and thyroid cancer.",
+    "authors": [
+      "Baughn Caroline",
+      "Den Jennifer",
+      "Klimberg V Suzanne",
+      "Tyler Douglas",
+      "Khanipov Kamil",
+      "Vaghjiani Raj"
+    ],
+    "journal": "American journal of surgery",
+    "year": "2026",
+    "doi": "10.1016/j.amjsurg.2026.117409",
+    "abstract": "Preclinical studies have suggested that glucagon-like peptide-1 receptor agonists (GLP-1RAs) may increase the risk of thyroid cancer. We hypothesized that GLP-1RA use does not increase the risk of thyroid cancer in the clinical setting. A retrospective cohort study conducted with the TriNetX database to compare outcomes among patients ≥18 years old with a BMI ≥ 30 kg/m2. Cohorts were those who took GLP-1RAs and those with no GLP-1RA exposure. Primary outcome was the 5-year risk of thyroid malignancy. Cohorts included 1,054,167 patients each following propensity matching. There was a significantly lower risk of thyroid malignancy in those who took GLP-1RAs; Odds Ratio of 0.791, 95% CI (0.667, 0.775), p-value < 0.0001. No association with GLP-1RA use and an increased likelihood of developing thyroid cancer or need for thyroidectomy due to subsequent malignancy was found. These findings support the safety and continued use of GLP-1RAs in this population.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171838/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43147789",
     "title": "Glucagon-like peptide-1 receptor agonists in pediatric healthcare.",
     "authors": [
@@ -127,7 +173,8 @@
     "doi": "10.1016/j.orcp.2026.11.001",
     "abstract": "To characterize serum calcitonin dynamics during six months of tirzepatide therapy for obesity and explore whether early changes are associated with subsequent biochemical behavior. This prospective observational study enrolled 77 adults with obesity initiating tirzepatide. One participant diagnosed with medullary thyroid carcinoma at baseline was excluded, leaving 76 participants for longitudinal analysis. Serum calcitonin was assessed at baseline, 3 months, and 6 months. Longitudinal changes were evaluated using non-parametric tests and mixed-effects models; prognostic analyses were exploratory. Median calcitonin increased modestly from 2.05 pg/mL at baseline to 2.12 pg/mL at 3 months and 2.25 pg/mL at 6 months, with a significant overall time effect (p < 0.001) but no further significant change between 3 and 6 months (p = 0.43). Two participants with baseline calcitonin < 12 pg/mL developed new-onset elevations ≥ 12 pg/mL during early follow-up; no additional cases occurred at 6 months. Early calcitonin change was strongly associated with six-month change (Spearman ρ=0.73, p < 0.001), although prognostic analyses were limited by only two threshold events. Median weight loss was 8.3% and 15.0% at 3 and 6 months, respectively. Tirzepatide was associated with a small early increase in serum calcitonin followed by stabilization through six months. Early calcitonin changes were associated with subsequent biochemical behavior, but the limited follow-up and small number of threshold events preclude conclusions regarding prognostic cutoffs or monitoring strategies.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Observational Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43009382/",
     "screening_status": "não avaliado"
@@ -197,6 +244,7 @@
     "abstract": "Rodent data prompted a boxed warning for medullary thyroid carcinoma (MTC) with glucagon-like peptide-1 receptor agonists (GLP-1RAs), yet human findings remain inconsistent and may reflect how intensively patients are screened. We mapped reported thyroid screening practices and detection bias reporting. Following JBI methodology and PRISMA-ScR reporting guidance, we searched PubMed, Scopus, Embase, CENTRAL, and ClinicalTrials.gov from 2010 to July 2026. Empirical studies and trial registry records reporting thyroid screening in adult GLP-1RA users were eligible. Records were charted and synthesised descriptively. Thirty-nine records were included (29 published studies, 10 registry records). Screening was predominantly biochemical. Calcitonin was reported in 16/29 studies (55.2%) and all registry records, whereas ultrasonography was reported in 13/29 (44.8%) and no trials. 19/29 studies (65.5%) described a screening protocol. Screening intensity was reported in 18/29 (62.1%) but detection bias in 11/29 (37.9%). All registry records excluded personal or family history of MTC or multiple endocrine neoplasia type 2 before screening. Thyroid screening in GLP-1RA users is heterogeneous, calcitonin-centred, and inconsistently reported, while patients at highest C-cell risk are excluded from trials. Detection bias is seldom addressed despite documented increases in imaging. Standardised reporting of screening intensity is needed to interpret thyroid cancer rates. OSF Protocol Registration Code: 10.17605/OSF.IO/PEBHS.",
     "publication_types": [
       "Journal Article",
+      "Scoping Review",
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42946058/",

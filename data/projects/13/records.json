@@ -69,6 +69,29 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43044564",
+    "title": "Development of alcohol-based reversed phase chromatography process for liraglutide purification.",
+    "authors": [
+      "Chen Kang-Nan",
+      "Wang Sheng-Jie",
+      "Ding Xu",
+      "Xie Hai-Song",
+      "Shi Ling-Chao",
+      "Mi Jian-Qiu",
+      "Yao Shan-Jing",
+      "Lin Dong-Qiang"
+    ],
+    "journal": "Journal of chromatography. A",
+    "year": "2027",
+    "doi": "10.1016/j.chroma.2026.467634",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists have emerged as important therapeutic agents for diabetes treatment and weight management. However, the purification of these peptides remains challenging due to the presence of numerous structurally-related impurities. Reversed phase chromatography (RPC) has been widely employed for impurity removal, but its industrial application commonly relies on acetonitrile (ACN), a solvent associated with high cost, toxicity and environmental concerns. In this study, an alcohol-based two-step RPC process was developed to reduce ACN consumption while maintaining high purification performance for liraglutide. First, a linear solvent strength (LSS) model was applied to characterize the retention behavior of liraglutide in different organic solvents. Overloaded preparative separations revealed that individual alcoholic solvents suffered from either limited selectivity or insufficient mass transfer efficiency. Therefore, a methanol (MeOH)/isopropanol (IPA) mixture (1:3, v/v) was selected as the organic phase to achieve a balance between elution strength and chromatographic efficiency. The selectivity limitation of the alcohol-based system was further improved by replacing the aqueous phase with 0.1% (v/v) trifluoroacetic acid (TFA) solution, which reduced secondary interactions through silanol masking and ion-pairing effects. The optimized first-step RPC increased liraglutide purity from 84.33% to 95.23% with a recovery of 83.56%. Subsequently, a second-step polishing RPC using an ACN mobile phase containing 20% (v/v) IPA achieved a final purity of 99.03% with an overall recovery of 65.13%. Compared with the conventional ACN-based process, the proposed sequential two-step RPC strategy reduced ACN consumption by 61% and organic solvent costs by 27%. This study provides a practical approach for developing more sustainable and scalable preparative RPC processes for liraglutide purification.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43044564/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43020264",
     "title": "Activation of GLP-1 receptors in the middle part of the paraventricular nucleus of thalamus suppresses alcohol-related responses.",
     "authors": [
@@ -162,6 +185,7 @@
     "doi": "10.1016/j.jpsychires.2026.10.039",
     "abstract": "Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.",
     "publication_types": [
+      "Evidence Synthesis",
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42962407/",
@@ -197,6 +221,27 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42906796",
+    "title": "Poly(vinyl alcohol) dissolving microneedles for transdermal semaglutide delivery and anti-obesity therapy in rats.",
+    "authors": [
+      "Cheng Xueqing",
+      "Wang Fei",
+      "Liu Hongwei",
+      "Li Feifei",
+      "Li Tongle",
+      "Liu Chaoyong"
+    ],
+    "journal": "International journal of pharmaceutics",
+    "year": "2027",
+    "doi": "10.1016/j.ijpharm.2026.127576",
+    "abstract": "Semaglutide is an effective anti-obesity peptide, but repeated subcutaneous injections may reduce its acceptability for long-term therapy. We prepared semaglutide-loaded poly(vinyl alcohol) (PVA) dissolving microneedles (Sema-MNs) by sequential vacuum-assisted molding and room-temperature drying. The 15 × 15 arrays concentrated Cy5-labelled semaglutide toward the needle tips, resisted axial compression, penetrated rat skin, and partially dissolved within 5 min; skin barrier function approached baseline within 4-6 h. Sema-MNs contained 29 ± 2 μg semaglutide per patch, with an apparent delivered amount of 18 ± 2 μg (63 ± 3%; n = 3), and released more than 90% of the Sema-Cy5-associated cargo within 30 min. In high-fat-diet-induced obese rats, once-daily Sema-MN treatment for 7 days reduced food intake and body weight. Treatment also decreased adipocyte size and hepatic lipid accumulation, improved glucose tolerance and serum metabolic indices, and reduced hypothalamic neuropeptide Y immunofluorescence relative to the disease and unloaded-microneedle controls. No evident renal biochemical or major-organ histopathological abnormalities were observed during the study. These findings support the feasibility of a compositionally simple, rapid-release PVA microneedle system for transdermal semaglutide administration.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42906796/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42880142",
     "title": "Exploring semaglutide for alcohol use disorder: A review of clinical efficacy and neurobiological mechanisms.",
     "authors": [
@@ -213,6 +258,166 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42880142/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43182868",
+    "title": "Do GLP-1 receptor agonists alter brain responses to reward-related cues? A systematic review.",
+    "authors": [
+      "Dang Vincent",
+      "Sambuco Nicola",
+      "Yammine Luba",
+      "Versace Francesco"
+    ],
+    "journal": "Journal of psychopharmacology (Oxford, England)",
+    "year": "2026",
+    "doi": "10.1177/02698811261506201",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are approved for type 2 diabetes and obesity and are under investigation for substance use disorders (SUD). Their central mechanisms, including effects on reward circuits, remain unclear. To systematically review functional magnetic resonance imaging (fMRI) studies of GLP-1 RA effects on brain responses to reward-related cues and to evaluate their methodological quality. Following PRISMA 2020 and a preregistered protocol, searches of eight databases were updated in January 2026. Risk of bias was assessed using the Cochrane RoB 2 tool, and reporting quality was evaluated with an fMRI-specific appraisal. Of 1209 records, 10 studies (11 publications) were included. Nine studies assessed food cues, and one assessed alcohol cues; none included non-food emotional stimuli as control conditions. One study was rated at low risk of bias, six raised some concerns, and three were rated at high risk. Most studies enrolled 20 or fewer participants per group, and fewer than half of the reports applied corrections for multiple comparisons to their primary imaging analyses. Agents and treatment durations, from single doses to 26 weeks, varied substantially. Reduced responses to food cues were reported most often in the insula and putamen, primarily after acute administration in region-of-interest analyses, although findings varied across studies. The available evidence is limited and heterogeneous but tentatively suggests that GLP-1 RAs may reduce brain reactivity to food cues. Effects on drug cues remain largely unexplored. Future studies should recruit larger samples, standardize agents and dosing, and include diverse motivationally relevant stimuli.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182868/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169175",
+    "title": "Myths and facts about diet in metabolic dysfunction-associated steatotic liver disease-part II: Nutrition during incretin-based therapy.",
+    "authors": [
+      "Fernandes Sabrina Alves",
+      "Araujo-Neto João Marcello"
+    ],
+    "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+    "year": "2026",
+    "doi": "10.4292/wjgpt.128040",
+    "abstract": "Incretin-based therapies, including glucagon-like peptide-1 (GLP-1) receptor agonists and GLP-1-based co-agonists, have shown histological benefit in metabolic dysfunction-associated steatotic liver disease (MASLD); semaglutide has received regulatory approval for non-cirrhotic steatohepatitis with F2-F3 fibrosis, and current guidance recommends nutritional and sarcopenia assessment during treatment. However, marked appetite suppression may compromise diet quality and increase the risk of inadequate protein and micronutrient intake and of lean mass loss, particularly when weight loss is rapid or unsupervised. In this review, part II of our myths-and-facts series, we address a single myth: That incretin therapy makes nutritional care unnecessary. Withdrawal trials show that weight and cardiometabolic benefits are not maintained after discontinuation and that lifestyle intervention alone does not replace the drug's effect; whether structured nutritional care limits weight regain remains unknown. We propose 11 literature-informed, risk-stratified practical recommendations covering baseline nutritional and body-composition assessment; alcohol screening; a Mediterranean-style pattern adapted to local foods; individualized protein targets (usually 1.2-1.5 g/kg/day) with progressive resistance training; micronutrient and bone monitoring; hydration and fiber strategies; and dietary management of gastrointestinal events. These are not consensus-based guidelines and are mostly extrapolated from obesity and general incretin-treated populations. Patient experience and lean MASLD remain underexplored in incretin research.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169175/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43166560",
+    "title": "Inverting the Translational Lens: Informing Preclinical Neuroscience with Frontiers in Clinical Alcohol Use Disorder Research.",
+    "authors": [
+      "Haass-Koffler Carolina L",
+      "Agabio Roberta",
+      "Bach Patrick",
+      "Capone Christy",
+      "Eaton Erica",
+      "Fernandez Anne C",
+      "Heilig Markus",
+      "Mitchell Mack C",
+      "Witkiewitz Katie"
+    ],
+    "journal": "Alcohol (Fayetteville, N.Y.)",
+    "year": "2026",
+    "doi": "10.1016/j.alcohol.2026.107514",
+    "abstract": "Alcohol use disorder (AUD) presents a monumental public health challenge, characterized by high morbidity, staggering under-treatment, and pervasive institutional and self-stigma. While preclinical neuroscience continues to examine intricate molecular cascades and neural circuitry pathways, traditional forward translation, moving from bench to bedside, has frequently stalled in the \"valley of death\". To address this stagnation, the 2026 Clinical Roundtable at the Alcoholism and Stress meeting in Volterra brought together world-leading clinical investigators and trial experts to invert the classic translational paradigm: leveraging human clinical trial targets, stratified phenotypes, and real-world data to directly inform back-translational preclinical neuroscience. Rather than treating human trials solely as endpoints, this paper presents a blueprint for building structurally harmonized animal models based on clinical realities. We illustrate this back-translational framework with concrete examples: using human fMRI striatal cue reactivity responder patterns to design rodent circuit-imaging paradigms (e.g., in vivo fiber photometry) during operant reinstatement, and back-translating population-level incretin signals into \"multi-hit\" animal models that evaluate GLP-1 receptor target engagement across the gut-liver-brain axis in the presence of hepatic pathology. Synthesizing clinical data across six core domains, gut-brain metabolic signaling, functional neuroimaging, precision genetics, psychedelic-assisted psychotherapies, adaptive trial designs, and artificial intelligence, this overview establishes an actionable roadmap for the next generation of mechanistically sound addiction science focused on alcohol and stress.",
+    "publication_types": [
+      "Editorial"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166560/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43166159",
+    "title": "GLP-1 receptor-acting and other selected glucose-lowering therapies and risk of alcohol-related clinical events: A systematic review, network meta-analysis, and triangulated evidence synthesis.",
+    "authors": [
+      "Chang Cheng-Ho",
+      "Wang Wen-Lung",
+      "Tseng Ping-Tao",
+      "Hung Chao-Ming",
+      "Hsu Chih-Wei",
+      "Liang Chih-Sung",
+      "Suen Mein-Woei",
+      "Chen Jiann-Jy",
+      "Takahashi Shun",
+      "Satogami Kazumi",
+      "Yang Wei-Chieh",
+      "Carvalho Andre F",
+      "Stubbs Brendon",
+      "Sun Cheuk-Kwan",
+      "Chen Yen-Wen",
+      "Chen Tien-Yu",
+      "Hsu Shih-Pin",
+      "Kuo Hung-Chang",
+      "Cheng Yu-Shian",
+      "Hung Kuo-Chuan",
+      "Li Dian-Jeng",
+      "Li Cheng-Ta",
+      "Wang Hung-Yu",
+      "Lei Wei-Te",
+      "Shiue Yow-Ling",
+      "Pan Cheng-Tang",
+      "Zeng Bing-Yan",
+      "Zeng Bing-Syuan",
+      "Tu Yu-Kang",
+      "Su Kuan-Pin"
+    ],
+    "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
+    "year": "2026",
+    "doi": "10.1016/j.euroneuro.2026.113914",
+    "abstract": "Alcohol-related clinical events (ARCEs) contribute substantially to neuropsychiatric and medical morbidity. Glucagon-like peptide-1 (GLP-1) receptor-acting therapies, originally developed for metabolic disorders, have demonstrated neuroendocrine and reward-circuit effects that may influence alcohol-related vulnerability. We conducted a systematic review, pairwise meta-analysis of observational studies, network meta-analysis of randomized clinical trials, and triangulated evidence synthesis to investigate associations between GLP-1 receptor-acting and other selected glucose-lowering therapies and the risk of ARCEs. PubMed, Embase, ClinicalKey, Cochrane CENTRAL, ProQuest, ScienceDirect, Web of Science, and ClinicalTrials.gov were searched from inception to April 7, 2026. Sixty studies were included: 6 observational studies, 29 randomized clinical trials, and 25 mechanistic, translational, or human bridge studies. Observational and randomized evidence included 541,953 participants. In observational analyses, GLP-1 receptor agonists were associated with lower risk of ARCEs than dipeptidyl peptidase-4 inhibitors (risk ratio [RR], 0.753; 95% confidence interval [CI], 0.608-0.933) and standard care (RR, 0.520; 95% CI, 0.427-0.633). In randomized evidence, GLP-1 receptor agonists (RR, 0.44; 95% CI, 0.21-0.93) and sodium-glucose cotransporter 2 inhibitors (RR, 0.38; 95% CI, 0.16-0.92) showed lower estimated risks than controls. Mechanistic and human bridge evidence provided complementary biological and behavioural plausibility, particularly regarding reward processing, alcohol reinforcement, and consumption-related pathways. However, observational heterogeneity, rare events, and non-prespecified ARCE ascertainment in randomized trials limit causal interpretation. Collectively, these findings suggest a potential prevention-related signal, particularly for GLP-1 receptor-acting therapies, warranting dedicated prospective trials with prespecified ARCE outcomes rather than establishing preventive efficacy.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166159/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43162360",
+    "title": "Impact of Semaglutide on Alcohol Use Among People with HIV in Clinical Care in the US.",
+    "authors": [
+      "Crane Heidi M",
+      "Ruderman Stephanie A",
+      "Haidar Lara",
+      "Nance Robin M",
+      "Whitney Bridget M",
+      "Zinsli Kaitlin",
+      "Mixson L Sarah",
+      "Hahn Andrew",
+      "Fredericksen Rob J",
+      "Fahey Carolyn",
+      "Drumright Lydia",
+      "Willig Amanda L",
+      "Webel Allison",
+      "Mayer Kenneth H",
+      "Hwang Y Joseph",
+      "Moore Richard D",
+      "Karris Maile",
+      "Napravnik Sonia",
+      "Alba Diana",
+      "Bamford Laura",
+      "Yendewa George",
+      "Peter Inga",
+      "Nicoletti Paola",
+      "Hunt Peter",
+      "Heath Sonya",
+      "Burkholder Greer",
+      "Cropsey Karen L",
+      "O'Cleirigh Conall",
+      "Rodriguez Allan E",
+      "Safren Steven A",
+      "Hutton Heidi E",
+      "Eltonsy Sherif",
+      "Landay Alan",
+      "McCaul Mary E",
+      "Kitahata Mari M",
+      "Saag Michael S",
+      "Delaney Joseph A",
+      "Chander Geetanjali"
+    ],
+    "journal": "Journal of acquired immune deficiency syndromes (1999)",
+    "year": "2026",
+    "doi": "10.1097/QAI.0000000000004011",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RA) like semaglutide reduce weight and glucose levels. In animal studies, GLP-1RA reduced alcohol use, although human data are limited in real-world settings and among people with HIV (PWH). We examined the impact of semaglutide used for weight/glucose management on alcohol use among PWH. Quasi-experimental (pre-post) study nested in a cohort. We included PWH in care at ten U.S. clinics who reported alcohol use and initiated semaglutide between 4/2018-11/2025. Mean alcohol use change was calculated using linear mixed models of AUDIT-C scores and days of use per month prior to and after initiating semaglutide, adjusted for age, sex, race/ethnicity, and follow-up time since initial alcohol assessment. We also stratified models by baseline at-risk versus low-risk alcohol use. 352 PWH reporting alcohol use received semaglutide. Mean age was 53 years, 21% were female, 40% were white, 38% black, and 18% Hispanic/Latine. Among 113 PWH with baseline at-risk alcohol use, mean AUDIT-C score was 5.0 (SD:1.5) and days of alcohol use per month was 9.7 (SD:8.4) vs. 1.8 (SD:0.8) and 2.3 (SD:2.5) respectively among 239 with low-risk alcohol use. In adjusted analyses, mean AUDIT-C scores (-1.4 points; 95%CI:-1.8,-0.9) and number of days of alcohol use per month (-3.9; 95%CI:-5.5,-2.2) decreased among PWH with baseline at-risk alcohol use. AUDIT-C scores remained unchanged among those with low-risk baseline alcohol use. PWH receiving semaglutide for weight loss/diabetes decreased alcohol use for multiple alcohol-related outcomes, providing support for evaluation of semaglutide for PWH with alcohol use disorder.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162360/",
     "screening_status": "não avaliado"
   },
   {
@@ -518,29 +723,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43046294/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43044564",
-    "title": "Development of alcohol-based reversed phase chromatography process for liraglutide purification.",
-    "authors": [
-      "Chen Kang-Nan",
-      "Wang Sheng-Jie",
-      "Ding Xu",
-      "Xie Hai-Song",
-      "Shi Ling-Chao",
-      "Mi Jian-Qiu",
-      "Yao Shan-Jing",
-      "Lin Dong-Qiang"
-    ],
-    "journal": "Journal of chromatography. A",
-    "year": "2026",
-    "doi": "10.1016/j.chroma.2026.467634",
-    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists have emerged as important therapeutic agents for diabetes treatment and weight management. However, the purification of these peptides remains challenging due to the presence of numerous structurally-related impurities. Reversed phase chromatography (RPC) has been widely employed for impurity removal, but its industrial application commonly relies on acetonitrile (ACN), a solvent associated with high cost, toxicity and environmental concerns. In this study, an alcohol-based two-step RPC process was developed to reduce ACN consumption while maintaining high purification performance for liraglutide. First, a linear solvent strength (LSS) model was applied to characterize the retention behavior of liraglutide in different organic solvents. Overloaded preparative separations revealed that individual alcoholic solvents suffered from either limited selectivity or insufficient mass transfer efficiency. Therefore, a methanol (MeOH)/isopropanol (IPA) mixture (1:3, v/v) was selected as the organic phase to achieve a balance between elution strength and chromatographic efficiency. The selectivity limitation of the alcohol-based system was further improved by replacing the aqueous phase with 0.1% (v/v) trifluoroacetic acid (TFA) solution, which reduced secondary interactions through silanol masking and ion-pairing effects. The optimized first-step RPC increased liraglutide purity from 84.33% to 95.23% with a recovery of 83.56%. Subsequently, a second-step polishing RPC using an ACN mobile phase containing 20% (v/v) IPA achieved a final purity of 99.03% with an overall recovery of 65.13%. Compared with the conventional ACN-based process, the proposed sequential two-step RPC strategy reduced ACN consumption by 61% and organic solvent costs by 27%. This study provides a practical approach for developing more sustainable and scalable preparative RPC processes for liraglutide purification.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43044564/",
     "screening_status": "não avaliado"
   },
   {
@@ -873,27 +1055,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42930907/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42906796",
-    "title": "Poly(vinyl alcohol) dissolving microneedles for transdermal semaglutide delivery and anti-obesity therapy in rats.",
-    "authors": [
-      "Cheng Xueqing",
-      "Wang Fei",
-      "Liu Hongwei",
-      "Li Feifei",
-      "Li Tongle",
-      "Liu Chaoyong"
-    ],
-    "journal": "International journal of pharmaceutics",
-    "year": "2026",
-    "doi": "10.1016/j.ijpharm.2026.127576",
-    "abstract": "Semaglutide is an effective anti-obesity peptide, but repeated subcutaneous injections may reduce its acceptability for long-term therapy. We prepared semaglutide-loaded poly(vinyl alcohol) (PVA) dissolving microneedles (Sema-MNs) by sequential vacuum-assisted molding and room-temperature drying. The 15 × 15 arrays concentrated Cy5-labelled semaglutide toward the needle tips, resisted axial compression, penetrated rat skin, and partially dissolved within 5 min; skin barrier function approached baseline within 4-6 h. Sema-MNs contained 29 ± 2 μg semaglutide per patch, with an apparent delivered amount of 18 ± 2 μg (63 ± 3%; n = 3), and released more than 90% of the Sema-Cy5-associated cargo within 30 min. In high-fat-diet-induced obese rats, once-daily Sema-MN treatment for 7 days reduced food intake and body weight. Treatment also decreased adipocyte size and hepatic lipid accumulation, improved glucose tolerance and serum metabolic indices, and reduced hypothalamic neuropeptide Y immunofluorescence relative to the disease and unloaded-microneedle controls. No evident renal biochemical or major-organ histopathological abnormalities were observed during the study. These findings support the feasibility of a compositionally simple, rapid-release PVA microneedle system for transdermal semaglutide administration.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42906796/",
     "screening_status": "não avaliado"
   },
   {

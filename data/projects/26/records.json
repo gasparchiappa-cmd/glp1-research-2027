@@ -1,5 +1,21 @@
 [
   {
+    "pmid": "43163892",
+    "title": "Economic evaluation of bariatric surgery versus semaglutide and tirzepatide for severe obesity in four Latin American countries.",
+    "authors": [
+      "Vera-Ponce Victor J"
+    ],
+    "journal": "Obesity pillars",
+    "year": "2027",
+    "doi": "10.1016/j.obpill.2026.100365",
+    "abstract": "We modeled the cost utility of usual care, sleeve gastrectomy, gastric bypass, semaglutide, and tirzepatide for adults potentially eligible for bariatric surgery in Peru, Mexico, Brazil, and Chile. This was a health economic cost-utility analysis using a lifetime Markov model populated with cross-sectional national survey profiles of 2009 adults and published clinical and cost data. From a payer perspective, costs and quality-adjusted life years (QALYs) were discounted at 3% annually. We evaluated 10 000 probabilistic draws and clinical and economic scenarios and compared two models in the same Peruvian participants. The model projected 2.50-2.72 additional QALYs with gastric bypass versus usual care, including 2.52 in Brazil (95% uncertainty interval, 2.01-3.03). At study valuations, bypass had the highest projected net benefit in Brazil and usual care in Peru, Mexico, and Chile. The Mexican and Chilean rankings used research-based QALY values and can change with different values. Semaglutide and tirzepatide lay outside the efficient frontier at reference prices. At 25% annual discontinuation, their maximum prices to match the best alternative were approximately 14%-19% of reference prices in Peru, Mexico, and Chile. Equalizing baseline mortality and removing survival benefits reduced the between-model difference to 0.015 QALYs. For adults meeting the study's bariatric eligibility criteria, the model identified when drug prices, service costs, and the duration of benefits would change the relative value of treatment. These benchmarks can inform price negotiations and care planning.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163892/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42897104",
     "title": "Beyond Drugs or Surgery: Precision and Equity in Obesity Care.",
     "authors": [
@@ -17,6 +33,27 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42897104/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43171092",
+    "title": "Cost-Effectiveness of Semaglutide and Tirzepatide for Weight Loss.",
+    "authors": [
+      "Neuman Taylor",
+      "Mellers Michelle",
+      "Corrado Richele",
+      "Wells Christian",
+      "Banaag Amanda",
+      "Koehlmoos Tracey Pérez"
+    ],
+    "journal": "JAMA network open",
+    "year": "2026",
+    "doi": "10.1001/jamanetworkopen.2026.48659",
+    "abstract": "To address the rising prevalence of overweight and obesity in the military health system (MHS), the use of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) has expanded significantly. In the setting of recent price reductions, a cost-effectiveness study of GLP-1 RAs using government-negotiated pricing is critical for policymakers. To evaluate the cost-effectiveness of semaglutide and tirzepatide for the treatment of overweight and obesity in the MHS. In this economic evaluation, a Markov simulation model, designed by the Institute for Clinical and Economic Review, was used to compare the cost-effectiveness of semaglutide and tirzepatide for the treatment of overweight and obesity vs lifestyle modifications alone over a lifetime horizon. Participants included adult beneficiaries receiving care in the MHS through the TRICARE Prime-Plus benefit from October 1, 2023, to September 30, 2024 (fiscal year 2024). Beneficiaries were included if they had a body mass index (BMI; calculated as weight in kilograms divided by height in meters squared) of 27.0 or greater with at least 1 obesity-related condition (prediabetes, metabolic syndrome, coronary artery disease, or obstructive sleep apnea) or a BMI of 30.0 or greater and without type 1 or type 2 diabetes. Data were analyzed from January 15 to September 15, 2026. Lifetime costs, number of strokes and myocardial infarctions prevented per person-years, and incremental cost-effectiveness ratios (ICERs) using a willingness-to-pay threshold of $100 000 per quality-adjusted life-year. A total of 372 666 adult beneficiaries were included in the analysis (59.0% [95% CI, 58.9%-59.2%] female; mean [SD] age, 46.1 [13.8] years). Of these, 354 978 individuals were aged 18 to 64 years with a mean (SD) age of 44.9 (13.0) years (59.4% [95% CI, 59.2%-59.6%] female; baseline mean [SD] BMI, 35.2 [4.5]) and 17 688 individuals were aged 65 to 75 years with a mean (SD) age of 70.3 (3.1) years (51.4% [95% CI, 50.7%-52.2%] female, baseline mean [SD] BMI, 35.4 [4.6]). All medications were cost-effective. In the cohort younger than 65 years, the ICER was $698 for tirzepatide, $10 838 for injectable semaglutide, and $14 118 for oral semaglutide. Tirzepatide prevented the most strokes and myocardial infarctions and yielded the lowest lifetime cost differences. In this economic evaluation of semaglutide and tirzepatide, both were estimated to be cost-effective for the treatment of overweight and obesity in the MHS. These findings suggest that expanding access to targeted pharmacotherapy as part of a comprehensive approach is a fiscally sound investment for the MHS to prevent disease, improve quality of life for its beneficiaries, and optimize readiness of military personnel.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171092/",
     "screening_status": "não avaliado"
   },
   {
@@ -437,7 +474,7 @@
   },
   {
     "pmid": "42705608",
-    "title": "Screening for Metabolic Dysfunction-Associated Steatohepatitis in Adults with Type 2 Diabetes in the U.S. and 5 European Countries: A Cost-Utility Analysis.",
+    "title": "Screening for metabolic dysfunction-associated steatohepatitis in adults with type 2 diabetes in the US and 5 European countries: A cost-utility analysis.",
     "authors": [
       "Noureddin Mazen",
       "Jones Calum",
@@ -452,7 +489,7 @@
     "journal": "JHEP reports : innovation in hepatology",
     "year": "2026",
     "doi": "10.1016/j.jhepr.2026.102018",
-    "abstract": "Despite growing consensus of guidelines supporting screening for MASLD using non-invasive tests (NITs) in high-risk populations, access to NITs remains limited across the U.S. and E.U. Cost-effectiveness analyses of multimodal NIT strategies are needed to support implementation, address access challenges and inform coverage decisions. A decision-analytic Markov model was developed to evaluate the cost-effectiveness of five multimodal NIT strategies for MASLD in hypothetical cohorts of patients with type 2 diabetes across six U.S. and European markets, compared with no screening; univariate and probabilistic sensitivity analyses were conducted to assess uncertainty. Multi-step non-invasive screening strategies were cost-effective compared with no screening across all countries, with ICERs ranging from dominance to £18,572 per QALY gained. In Germany, France, Italy and the US, at least one strategy dominated no screening. Probabilistic sensitivity analysis demonstrated robust cost-effectiveness, with multi-step non-invasive strategies demonstrating a 90-100% probability of cost-effectiveness across countries. Screening strategies involving liver biopsy were dominated by no screening in all settings. Multi-step non-invasive screening strategies represent a cost-effective approach to improving adherence to guideline-based MASLD care in high-risk populations. As therapeutics capable of reversing fibrosis stages enter the market, the value of screening may increase further. Future research should focus on evaluating the economic impacts of longer-term care and emerging MASH therapeutics. This paper uses a Markov model to evaluate five strategies for the screening and treatment of MASH in a hypothetical cohort of patients with T2DM in the UK, France, Germany, Spain, Italy, and the US. Despite professional guidelines recommending the use of non-invasive tests to screen and inform care delivery for patients high-risk for advanced fibrosis due to MASH, adoption and payer coverage of non-invasive tests remain limited in many markets. Clinicians, payers, and policymakers may consider the findings presented within this paper, which validate the cost-utility of guidelines-recommended non-invasive screening approaches in high-risk populations, when developing institutional protocols or coverage policies. As approved therapeutics (e.g., resmetirom, semaglutide) enter the market, the value proposition for cost-effective screening strategies will likely continue to grow.",
+    "abstract": "Despite growing consensus of guidelines supporting screening for metabolic dysfunction-associated steatotic liver disease (MASLD) using non-invasive tests (NITs) in high-risk populations, access to NITs remains limited across the USA and European Union. Cost-effectiveness analyses of multimodal NIT strategies are needed to support implementation, address access challenges and inform coverage decisions. A decision-analytic Markov model was developed to evaluate the cost-effectiveness of five multimodal NIT strategies for MASLD in hypothetical cohorts of patients with type 2 diabetes across six United States and European markets, compared with no screening; univariate and probabilistic sensitivity analyses were conducted to assess uncertainty. Multistep non-invasive screening strategies were cost-effective compared with no screening across all countries, with incremental cost-effectiveness ratios ranging from dominance to £18,572 per quality-adjusted life year gained. In Germany, France, Italy and the USA, at least one strategy dominated no screening. PSA demonstrated robust cost-effectiveness, with multistep non-invasive strategies demonstrating a 90-100% probability of cost-effectiveness across countries. Screening strategies involving liver biopsy were dominated by no screening in all settings. Multistep non-invasive screening strategies represent a cost-effective approach to improving adherence to guideline-based MASLD care in high-risk populations. As therapeutics capable of reversing fibrosis stages enter the market, the value of screening may increase further. Future research should focus on evaluating the economic impacts of longer-term care and emerging metabolic dysfunction-associated steatohepatitis (MASH) therapeutics. This paper uses a Markov model to evaluate five strategies for the screening and treatment of MASH in a hypothetical cohort of patients with type 2 diabetes mellitus in the UK, France, Germany, Spain, Italy, and the USA. Despite professional guidelines recommending the use of NITs to screen and inform care delivery for patients high-risk for advanced fibrosis caused by MASH, adoption and payer coverage of NITs remain limited in many markets. Clinicians, payers, and policymakers may consider the findings presented within this paper, which validate the cost-utility of guidelines-recommended non-invasive screening approaches in high-risk populations, when developing institutional protocols or coverage policies. As approved therapeutics (e.g. resmetirom, semaglutide) enter the market, the value proposition for cost-effective screening strategies will likely continue to grow.",
     "publication_types": [
       "Journal Article"
     ],

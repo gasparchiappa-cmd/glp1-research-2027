@@ -66,6 +66,27 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43167782",
+    "title": "Repurposed therapeutics in alzheimer's disease: a comparative analysis of generic and patent-protected agents (2016-2025).",
+    "authors": [
+      "Lindle Josie",
+      "Ortiz Andrew A",
+      "Zhou Yadi",
+      "Cheng Feixiong",
+      "Cummings Jeffrey L"
+    ],
+    "journal": "Alzheimer's research & therapy",
+    "year": "2026",
+    "doi": "10.1186/s13195-026-02175-5",
+    "abstract": "Repurposing approved drugs for Alzheimer's disease (AD) offers a cost-effective strategy to accelerate therapeutic development. This study characterizes the role of repurposed agents in the 2025 AD drug development pipeline. Data was obtained from clinicaltrials.gov using an automated and curated process and analyzed as of January 1, 2025. Trials were categorized by therapeutic intent-disease-targeted therapies (DTTs) or symptomatic treatments (STTs) and by proprietary versus generic status. DTTs are drugs designed to interfere with the disease processes. STTs aim to improve cognition and behavior symptoms without altering the underlying disease processes. Phase distribution, biomarker use, sponsorship, and participant enrollment were assessed. Historical trends from 2016 to 2025 were examined.On the index date, 138 agents were in 182 AD clinical trials. Repurposed agents accounted for 46 (33%) of drug therapies and 68 (37%) of trials. Among repurposed agents, 41 were DTTs, 8 were cognition enhancers, and 19 were neuropsychiatric symptom treatments. Proprietary drugs comprised 37% of DTTs and 68% of neuropsychiatric symptom treatments.Biomarker use was common among trials of repurposed disease‑targeted therapies (85%), with biomarkers required for enrollment in 19 (83%) trials of generic agents and 15 (83%) trials of proprietary agents. Repurposed trials were most well represented in phase 2, where they compromised nearly 50% of the trials. Proprietary representation increased in later phases (76% of repurposed agents in phase 3). Industry sponsored 34% of repurposed trials, concentrated in phase 3 (71%). Repurposed agents enrolled 15,583 participants (31% of pipeline enrollment), with proprietary agents accounting for 62% of these participants. Three proprietary repurposed agents-semaglutide ®, xanomeline + trospium ®, and dextromethorphan + bupropion ®-were in global phase 3 trials. Biomarker use in repurposed trials increased by 125% since 2016, reflecting a shift toward precision medicine.Repurposed agents represent a significant component of the AD pipeline, particularly in disease-targeted strategies. Proprietary agents dominate late-phase trials and industry sponsorship, while generics are concentrated in early-phase research. Increasing biomarker integration underscores the evolution toward personalized therapeutic approaches.",
+    "publication_types": [
+      "Journal Article",
+      "Comparative Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167782/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43137459",
     "title": "Abstract Supplement: Basic Science and Pathogenesis.",
     "authors": [
@@ -100,6 +121,36 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43110337/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43109210",
+    "title": "Semaglutide improves health-related quality of life in major depressive disorder: a secondary analysis of a randomized clinical trial.",
+    "authors": [
+      "Llach Cristian-Daniel",
+      "Badulescu Sebastian",
+      "Tabassum Aniqa",
+      "Shah Hiya",
+      "Gill Hartej",
+      "Brudner Ryan",
+      "Giorgi Riccardo De",
+      "Vinberg Maj",
+      "Penninx Brenda",
+      "Gomez Bonilla Bru",
+      "Vieta Eduard",
+      "McIntyre Roger S",
+      "Voineskos Daphne",
+      "Rosenblat Joshua D",
+      "Mansur Rodrigo B"
+    ],
+    "journal": "CNS spectrums",
+    "year": "2026",
+    "doi": "10.1017/S1092852926101357",
+    "abstract": "Health-related quality of life (HRQoL) is a key patient-centered outcome and a major unmet need in major depressive disorder (MDD). Glucagon-like peptide-1 receptor agonists (GLP-1RAs) such as semaglutide have been suggested to improve HRQoL in populations with obesity and diabetes, yet their impact on HRQoL in MDD remains unknown. This exploratory secondary analysis of a 16-week, double-blind, placebo-controlled randomized clinical trial evaluated the effects of adjunctive oral semaglutide on HRQoL, measured using the 36-Item Short Form Health Survey (SF-36), in adults with MDD. Models accounted for age, sex, and changes in depressive symptom severity (Hamilton Depression Rating Scale-17). In exploratory analyses, associations between changes in HRQoL and motivational function (Effort Expenditure for Rewards Task), global cognition, and metabolic parameters were also examined. Seventy-two participants were randomized (semaglutide = 35; placebo = 37). A significant treatment-by-time interaction was observed for SF-36 total scores (p = 0.027), with greater improvement in the semaglutide group at week 16 (+11.8 vs. +4.0 points; p = 0.015). Improvements in HRQoL were moderated by changes in motivation (β = -1.80, p = 0.038) and partially mediated by reductions in hemoglobin A1C (indirect effect = 5.20, 95% CI 0.77, 11.53). In this secondary analysis, adjunctive oral semaglutide was associated with greater improvements in HRQoL compared to placebo in adults with MDD, possibly through metabolic and motivational pathways, and after adjusting for mood symptoms. These findings should be interpreted as exploratory and support further investigation of metabolic interventions targeting recovery-oriented outcomes in depression.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109210/",
     "screening_status": "não avaliado"
   },
   {
@@ -865,7 +916,8 @@
     "abstract": "Type 2 diabetes mellitus (T2DM) increases vulnerability to cognitive decline through interacting disturbances in insulin signaling, mitochondrial energetics, redox and lipid homeostasis, neuroimmune regulation, neurovascular coupling, and experience-dependent plasticity. This review integrates molecular, cellular, preclinical, and clinical evidence linking these processes to altered gene expression, glial dysfunction, synaptic instability, and impaired cognition. We distinguish well-supported mechanisms from unresolved questions concerning causality, cell-type specificity, human hippocampal remodeling, context-dependent pharmacological effects, and the translational limitations of experimental models. On this basis, we propose an integrative framework in which metabolic flexibility acts as a permissive gatekeeper for neural adaptation. AMPK-centered signaling supports mitochondrial quality control, autophagy, antioxidant defenses, and restraint of NF-kB/NLRP3-associated inflammation, but is considered necessary rather than sufficient for cognitive recovery. Durable plasticity additionally requires activity-dependent CREB-BDNF signaling and adequate neurovascular support to match energy delivery with circuit demand. Exercise, cognitive training, environmental enrichment, metformin, and incretin-based therapies engage complementary components of this network, although their efficacy is likely to vary with age, metabolic state, inflammatory burden, vascular reserve, treatment timing, and adherence. The framework predicts that metabolic activation without circuit engagement will provide limited cognitive benefit, whereas plasticity-promoting interventions will be constrained by persistent metabolic or vascular dysfunction. We therefore argue for multimodal, biomarker-informed strategies that integrate metabolic stabilization, vascular support, and structured physical and cognitive stimulation. Long-term randomized studies combining neuroimaging with molecular and metabolic profiling are required to test these predictions and define precision approaches for preserving cognitive resilience in T2DM.",
     "publication_types": [
       "Journal Article",
-      "Review"
+      "Review",
+      "Research Support, Non-U.S. Gov't"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42648513/",
     "screening_status": "não avaliado"

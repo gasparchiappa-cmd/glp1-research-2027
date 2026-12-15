@@ -1,5 +1,24 @@
 [
   {
+    "pmid": "42962966",
+    "title": "The metabolic-brain axis: GLP-1 signaling, insulin resistance, and obesity pharmacotherapy in neurodegeneration.",
+    "authors": [
+      "Santerre Maryline",
+      "Shcherbik Natalia",
+      "Sawaya Bassel E"
+    ],
+    "journal": "Metabolism: clinical and experimental",
+    "year": "2027",
+    "doi": "10.1016/j.metabol.2026.156810",
+    "abstract": "The intersection of metabolic disease and neurodegeneration represents one of the most consequential frontiers in translational neuroscience. Converging epidemiological, mechanistic, and pharmacological evidence supports a bidirectional metabolic-brain axis in which systemic insulin resistance, obesity, and chronic metabolic inflammation are associated with and may contribute to alterations in neuronal survival, synaptic plasticity, and neuroimmune homeostasis. GLP-1 receptor agonists, originally developed for glycemic control and weight management, have therefore been investigated as potential disease-modifying therapies across Alzheimer's disease, Parkinson's disease, and related neurodegenerative conditions through mechanisms including neuronal PKA activation, microglial NLRP3 suppression, mitochondrial biogenesis, and restoration of AQP4 perivascular localization that may contribute to glymphatic waste clearance. Direct human evidence for these CNS mechanisms remains limited or absent, with current support derived primarily from preclinical models and indirect human data, warranting dedicated investigation in the context of GLP-1 receptor agonism. Importantly, the two pivotal phase 3 programs designed to test this hypothesis in humans - EVOKE/EVOKE+ in early Alzheimer's disease and Exenatide-PD3 in Parkinson's disease - have both now reported, and neither demonstrated a statistically significant benefit on its primary clinical endpoint, despite favorable biomarker and epidemiological signals preceding these results. This review synthesizes current knowledge on brain insulin signaling, GLP-1 neurobiology, obesity-driven neuroinflammation, and the translational evidence for metabolic therapeutics in neurodegeneration, and uses the dissociation between mechanistic plausibility, epidemiological association, and null confirmatory trial results to identify critical knowledge gaps and translational barriers related to CNS target engagement, optimal dosing, and disease-modifying efficacy of GLP-1 receptor agonists. The review is organized into four major themes: brain insulin signaling, central GLP-1 biology, obesity-associated neuroinflammation, and the translational evidence supporting metabolic therapies for neurodegenerative disease.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42962966/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42928425",
     "title": "Neuropsychiatric Outcomes Associated With GLP-1 Receptor Agonist Use in Medicare Beneficiaries With Type 2 Diabetes: Variation by Treatment Pattern and Obesity Status.",
     "authors": [
@@ -58,6 +77,121 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42545731/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43185782",
+    "title": "Abstract Supplement: Biomarkers.",
+    "authors": [
+      "Lenér Frida",
+      "Stankeviciute Laura",
+      "Sridhar Roshini",
+      "Bosch Iris",
+      "Öhman Fredrik",
+      "Franzmeier Nicolai",
+      "Berron David",
+      "Kern Silke",
+      "Zetterberg Henrik",
+      "Blennow Kaj",
+      "Poulakis Konstantinos",
+      "Schöll Michael"
+    ],
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "year": "2026",
+    "doi": "10.1002/alz71966_010334",
+    "abstract": "Addressing modifiable risk factors, many of which are pharmacologically treatable, may prevent up to 45% of dementia cases. Antihypertensives, statins, Sodium-glucose cotransporter 2 (SGLT2) inhibitors, and Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have been associated with reduced dementia risk, whereas anticholinergic drugs have yielded risk increases. Here, we investigate associations between systemic medication exposure and blood-based biomarkers (BBMs) of Alzheimer's disease (AD) in the population-based Swedish REAL AD study. N=3,058 REAL AD participants with available BBM data (pTau217, pTau181, GFAP, NfL; Roche Elecsys) were included. Prescription data were obtained from the Swedish Prescribed Drug Register, covering all dispensed prescriptions in Sweden between 2005 and 2025. Participants with >5 dispensed prescriptions of GLP-1 RAs and >10 dispensed prescriptions of anticholinergic drugs were classified as frequently treated. Associations between systemic medication exposure and BBM measures were assessed using robust linear regression models adjusted for age and sex with an additional model for GLP-1 RAs adjusted for BMI. Mean age was 65.1 (SD=7.4) years, N=2,166 (70.8%) participants were female, and 113 (3,7%) and 259 (8.5%) participants, respectively, were classified as frequently treated with GLP-1 RAs and anticholinergic drugs (Table 1). Table 2 displays an initial significant negative association between GLP-1 RAs and p-tau217 (β= -0.12, SE=0.049, z-score: -2.46, p-value: 0,014), that did not persist when correcting for BMI. No association was found between frequent GLP-1 RA treatment and p-tau181, NfL or GFAP. Frequent treatment with anticholinergic drugs was significantly associated with elevated levels of p-tau181 (β = 0.111, SE = 0.039, z-score = 2.83, p-value = 0.005**), but not p-tau217, NfL or GFAP. This preliminary analysis found no strong associations between the examined drug classes and AD-related BBMs. However, the results indicate relationships that are to be interpreted cautiously due to potential confounding by indication. Ongoing analyses will incorporate pharmaceutical indications and performance on digital cognitive assessment. Further, factor analysis will explore patterns of \"protective\" and relevant risk factors across rich datasets of demographic and health-related variables, with a focus on systemic pharmaceutical treatment in the general middle-aged and elderly population.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185782/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43185565",
+    "title": "Abstract Supplement: Biomarkers.",
+    "authors": [
+      "Ji Chenhui",
+      "Li Jianping",
+      "Wang Gang"
+    ],
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "year": "2026",
+    "doi": "10.1002/alz71966_004036",
+    "abstract": "Alzheimer's disease (AD) is a neurodegenerative disorder pathologically characterized by the accumulation of amyloid-β (Aβ) plaques, hyperphosphorylated tau tangles, and sustained neuroinflammation. Glucagon-like peptide-1 (GLP-1), originally identified as an incretin hormone, is also endogenously expressed in the brain. GLP-1 receptor agonists (GLP-1RAs) have shown compelling neuroprotective effects in preclinical models of AD; however, their efficacy in human clinical trials has thus far been limited and inconsistent. Furthermore, the physiological dynamics of endogenous GLP-1 in AD progression remain poorly understood, with studies reporting conflicting results across different patient cohorts. We analyzed two independent cohorts (Renji: n=123; SheMountain: n=127) including cognitively unimpaired, mild cognitive impairment, and AD dementia participants. Serum biomarkers (GLP-1, GFAP, Aβ40, Aβ42, pTau217) were quantified, along with APOE genotyping, neuropsychological assessments, brain MRI, and Aβ PET imaging. Post-mortem brain tissue GLP-1 expression was analyzed in prefrontal cortex and hippocampus. Statistical analyses included partial correlations, mediation analysis, and machine learning models. GLP-1 levels were significantly elevated in both brain tissue and serum of AD patients compared to controls, with concentrations increasing progressively from cognitively normal through MCI to AD dementia. Serum GLP-1 negatively correlated with cognitive performance (MoCA) and positively correlated with GFAP, pTau217, brain amyloid burden. Mediation analysis revealed that GLP-1 and GFAP levels show serial associations in the pathway between Aβ burden and tau pathology. Machine learning models combining GLP-1 with other biomarkers achieved diagnostic performance (AUC=0.938). Endogenous GLP-1 elevation in AD represents a compensatory but ultimately insufficient response to disease pathology. GLP-1 serves as a multidimensional biomarker reflecting neuroinflammatory burden, amyloid deposition, and disease severity, with potential value for diagnostic applications.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185565/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43176359",
+    "title": "Vildagliptin Ameliorates Experimental Autoimmune Encephalomyelitis in Association with Modulation of DPP-4/GLP-1 Signaling.",
+    "authors": [
+      "Xiu Xin",
+      "Wei Yu",
+      "Liu Yumei",
+      "Sun Bo",
+      "Li Hulun",
+      "Zhang Xiyu",
+      "Yang Xixi",
+      "Chen Zhiyi",
+      "Huang Wei",
+      "Lang Xiujuan",
+      "Kong Qingfei",
+      "Wang Guangyou",
+      "Chen Sijia",
+      "Liu Xijun"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272310921",
+    "abstract": "Multiple sclerosis (MS) is a chronic inflammatory and neurodegenerative disease of the central nervous system (CNS), and increasing evidence implicates the gut-immune axis in its pathogenesis. Dipeptidyl peptidase-4 (DPP-4) regulates the degradation of glucagon-like peptide-1 (GLP-1) and has emerged as an immunometabolic regulator. However, whether DPP-4 inhibition is associated with changes in intestinal and immune pathways during autoimmune neuroinflammation remains unclear. Here, we investigated the effects of the clinically approved DPP-4 inhibitor vildagliptin in experimental autoimmune encephalomyelitis (EAE). Vildagliptin was administered prophylactically or as an early intervention to female C57BL/6 mice with EAE, and disease severity, CNS pathology, peripheral T-cell responses, intestinal GLP-1-related signaling, gut microbiota composition, and short-chain fatty acids (SCFAs) were evaluated. Vildagliptin significantly reduced EAE severity, body weight loss, spinal cord inflammatory infiltration and demyelination. These effects were accompanied by reduced Th1 and Th17 responses and increased Treg proportions in vivo and in vitro. In the early-intervention experiment, vildagliptin treatment was initiated uniformly on day 8 after immunization, when the first mouse in the experimental cohort developed clinical signs and was associated with reduced EAE severity. Vildagliptin was associated with changes in the EAE-associated gut microbial profile and increased fecal acetate, propionate and butyrate levels. Antibiotic treatment substantially attenuated the protective and immunomodulatory effects of vildagliptin. Collectively, these findings suggest that the effects of vildagliptin in EAE are associated with changes in gut microbiota composition, microbial metabolites, intestinal GLP-1-related signaling and peripheral immune responses. The specific causal contributions of these factors remain to be established.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176359/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43166673",
+    "title": "Preoperative GLP-1 Receptor Agonist Use and Postoperative Cognitive Impairment After Surgery in Type 2 Diabetes: A Retrospective Multicenter Cohort Study.",
+    "authors": [
+      "Lin Chih-Lang",
+      "Lin Kuan-Chou",
+      "Yu Jung-Min",
+      "Chang Chia-Lun",
+      "Fang Chih-Yuan",
+      "Chen Wan-Ming",
+      "Wu Szu-Yuan"
+    ],
+    "journal": "Anaesthesia, critical care & pain medicine",
+    "year": "2026",
+    "doi": "10.1016/j.accpm.2026.102013",
+    "abstract": "Postoperative neurocognitive complications cause substantial morbidity in type 2 diabetes mellitus (T2DM). Whether preoperative glucagon-like peptide-1 receptor agonists (GLP-1 RAs) alter postoperative neurocognitive risk remains unclear. In this active-comparator retrospective multicentre cohort study using TriNetX (2016-2026), adults aged 18-90 years with T2DM undergoing surgical procedures were classified by GLP-1 RA or dipeptidyl peptidase-4 (DPP-4) inhibitor use within 90 days preoperatively and matched 1:1 across 61 baseline covariates. The primary outcome was 30-day diagnosis-code-based postoperative cognitive impairment (F06.7, G31.84, R41.8). Among 115,545 matched pairs, the primary outcome occurred in 748 (0.65%) GLP-1 RA users versus 1,003 (0.87%) DPP-4 inhibitor users (hazard ratio [HR] 0.74, 95% confidence interval [CI] 0.68-0.82; risk difference -0.22 percentage points; P <  0.001). Lower risks were also observed for 30-day mortality (0.37% vs. 0.46%; HR 0.80, 95% CI 0.70-0.91), disorientation (HR 0.59, 95% CI 0.50-0.69), newly coded dementia (HR 0.78, 95% CI 0.67-0.91), and 1-year cognitive impairment (HR 0.77, 95% CI 0.73-0.82), with consistent findings across major surgical categories. Preoperative GLP-1 RA use was associated with lower relative rates of coded postoperative cognitive impairment and 30-day mortality than DPP-4 inhibitor use in T2DM. However, the <1% coded incidence-reflecting routine under-coding and inclusion of minor procedures-and small absolute risk difference (-0.22 percentage points) limit direct clinical impact and warrant prospective validation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166673/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43160441",
+    "title": "Glucagon-like peptide-1 receptor agonists, sodium-glucose cotransporter-2 inhibitors and dementia risk in type 2 diabetes with kidney disease: A systematic review with exploratory meta-analysis.",
+    "authors": [
+      "Lázaro Álvaro",
+      "Escalada Javier",
+      "Ayis Salma"
+    ],
+    "journal": "Diabetes research and clinical practice",
+    "year": "2026",
+    "doi": "10.1016/j.diabres.2026.113728",
+    "abstract": "People with type 2 diabetes (T2D) and chronic kidney disease (CKD) or acute kidney injury (AKI) face elevated dementia risk. We synthesized evidence on glucagon-like peptide-1 receptor agonists (GLP-1RAs) and sodium-glucose cotransporter-2 inhibitors (SGLT2is) for dementia in this population. Following PRISMA 2020 (PROSPERO CRD420261477134), five databases, two trial registers and citation lists were searched to 25 November 2026. Risk of bias was assessed with ROBINS-I. Comparisons with at least three independent data sources were pooled in an exploratory random-effects meta-analysis; others were synthesized narratively. Nine cohort studies were included. In four independent sources, GLP-1RAs versus dipeptidyl peptidase-4 inhibitors were associated with lower dementia risk in CKD or haemodialysis (pooled HR 0.82, 95% CI 0.72-0.95; I2 0%), but omitting any study moved the upper limit to ≥1.00. Estimates for SGLT2is, for GLP-1RAs versus insulin and for head-to-head comparisons were imprecise. After dialysis-requiring AKI, one study reported lower degenerative-dementia risk with SGLT2is than GLP-1RAs (HR 0.78). Three studies tested effect modification by kidney function; none found it. Certainty was very low. Very-low-certainty evidence suggests GLP-1RAs may be associated with lower dementia risk than dipeptidyl peptidase-4 inhibitors in T2D with CKD. Randomized trials with cognitive endpoints are needed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160441/",
     "screening_status": "não avaliado"
   },
   {
@@ -369,25 +503,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42984478/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42962966",
-    "title": "The metabolic-brain axis: GLP-1 signaling, insulin resistance, and obesity pharmacotherapy in neurodegeneration.",
-    "authors": [
-      "Santerre Maryline",
-      "Shcherbik Natalia",
-      "Sawaya Bassel E"
-    ],
-    "journal": "Metabolism: clinical and experimental",
-    "year": "2026",
-    "doi": "10.1016/j.metabol.2026.156810",
-    "abstract": "The intersection of metabolic disease and neurodegeneration represents one of the most consequential frontiers in translational neuroscience. Converging epidemiological, mechanistic, and pharmacological evidence supports a bidirectional metabolic-brain axis in which systemic insulin resistance, obesity, and chronic metabolic inflammation are associated with and may contribute to alterations in neuronal survival, synaptic plasticity, and neuroimmune homeostasis. GLP-1 receptor agonists, originally developed for glycemic control and weight management, have therefore been investigated as potential disease-modifying therapies across Alzheimer's disease, Parkinson's disease, and related neurodegenerative conditions through mechanisms including neuronal PKA activation, microglial NLRP3 suppression, mitochondrial biogenesis, and restoration of AQP4 perivascular localization that may contribute to glymphatic waste clearance. Direct human evidence for these CNS mechanisms remains limited or absent, with current support derived primarily from preclinical models and indirect human data, warranting dedicated investigation in the context of GLP-1 receptor agonism. Importantly, the two pivotal phase 3 programs designed to test this hypothesis in humans - EVOKE/EVOKE+ in early Alzheimer's disease and Exenatide-PD3 in Parkinson's disease - have both now reported, and neither demonstrated a statistically significant benefit on its primary clinical endpoint, despite favorable biomarker and epidemiological signals preceding these results. This review synthesizes current knowledge on brain insulin signaling, GLP-1 neurobiology, obesity-driven neuroinflammation, and the translational evidence for metabolic therapeutics in neurodegeneration, and uses the dissociation between mechanistic plausibility, epidemiological association, and null confirmatory trial results to identify critical knowledge gaps and translational barriers related to CNS target engagement, optimal dosing, and disease-modifying efficacy of GLP-1 receptor agonists. The review is organized into four major themes: brain insulin signaling, central GLP-1 biology, obesity-associated neuroinflammation, and the translational evidence supporting metabolic therapies for neurodegenerative disease.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42962966/",
     "screening_status": "não avaliado"
   },
   {

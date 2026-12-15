@@ -60,6 +60,232 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43176377",
+    "title": "Beyond Proliferation: GLP-1 Receptor Agonists and Biliary Epithelial Regeneration.",
+    "authors": [
+      "Lee Arthur A",
+      "Khotina Victoria A",
+      "Kashirskikh Dmitry A",
+      "Gasanov Vagif A"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272310939",
+    "abstract": "Glucagon-like peptide-1 receptor (GLP-1R) agonists are widely used for type 2 diabetes and obesity, but their effects on biliary epithelial repair remain poorly characterized. This review examines cholangiocyte responses to GLP-1R agonism in relation to epithelial regeneration and biliary outcomes during treatment. Experimental studies using native glucagon-like peptide-1 (GLP-1) and exendin-4 report increased cholangiocyte proliferation, reduced apoptosis, and changes in bile duct mass in rodents. Human hepatic organoid studies and experimental cholestasis models additionally describe antisteatotic and antifibrotic responses, respectively. These cellular, metabolic, and tissue effects are distinguished from functional repair, which involves recovery of epithelial architecture, barrier integrity, and regulated secretion. Most direct cholangiocyte data concern native GLP-1 and exendin-4, limiting generalization to long-acting and dual agonists with distinct exposure, receptor trafficking, and signaling profiles. Clinical biliary studies primarily address gallstone-related complications, while cholangiocarcinoma studies concern malignant-cell responses and cancer incidence. GLP-1-associated signaling modulates cholangiocyte responses to injury in rodents, whereas receptor-dependent functional regeneration of human biliary epithelium remains unconfirmed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176377/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43175130",
+    "title": "Examining the Obesity-Chronic Rhinosinusitis Axis: Associations, Mechanisms, and Impact of Weight Loss.",
+    "authors": [
+      "Thatte Shvetali",
+      "Jiang Nathan",
+      "Elisha David H",
+      "Chaaban Mohamad R"
+    ],
+    "journal": "Journal of clinical medicine",
+    "year": "2026",
+    "doi": "10.3390/jcm15239175",
+    "abstract": "Obesity is a growing pandemic with several associated social, health, and economic consequences. Recent research has shown that in addition to previously associated comorbidities like cardiovascular disease, diabetes, and cancer, obesity is also associated with airway inflammation. While most research initially focused on the relationship between obesity and asthma, emerging research is now looking at the axis between obesity and chronic rhinosinusitis (CRS). In this narrative review, we synthesize the current evidence examining the relationship between obesity and CRS. Observational studies consistently associate a higher body mass index (BMI) with greater prevalence and incidence of CRS. Comparatively, associations between obesity and baseline symptom burden are heterogeneous, with some studies reporting worse measures in patients with obesity and others finding no association between BMI and symptom severity. When examining outcomes after CRS treatment, a higher recurrence risk is associated with an elevated BMI. The mechanisms underlying the relationship between obesity and CRS continue to be investigated, but within the scope of this narrative review, we discuss hypotheses related to an obesity-associated pro-inflammatory state, an adipose tissue-mediated adipokine imbalance, the influence of comorbid conditions like asthma and obstructive sleep apnea (OSA), and the emerging gut-airway microbiome interaction. Given the association between elevated BMI and increased CRS risk, recent retrospective studies have examined the relationship between weight loss interventions and CRS, reporting that GLP-1 receptor agonist (GLP-1RA) use and bariatric surgery are each associated with improved CRS outcomes. Further studies are needed to evaluate specific obesity-related mechanisms in the context of CRS and investigate the association between weight loss and CRS, including whether benefits are direct or mediated by comorbidities and whether they depend on the magnitude and duration of weight loss.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175130/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43175095",
+    "title": "Metabolic Dysfunction-Associated Steatotic Liver Disease and Thyroid Cancer: Epidemiological Associations, Proposed Mechanisms, and Clinical Implications.",
+    "authors": [
+      "Clim Mihai",
+      "Brata Vlad Dumitru",
+      "Suciu Șoimița-Mihaela",
+      "Dobrotă Ioana",
+      "Borbei Rahela",
+      "Ceteraș Ligia-Maria",
+      "Leach Nicoleta-Valentina",
+      "Cozma Angela",
+      "Orășan Olga-Hilda"
+    ],
+    "journal": "Journal of clinical medicine",
+    "year": "2026",
+    "doi": "10.3390/jcm15239139",
+    "abstract": "Observational studies suggest that thyroid cancer is diagnosed more frequently in people with metabolic dysfunction-associated steatotic liver disease (MASLD). This narrative review examines the epidemiological evidence, proposed mechanisms, and clinical implications, drawing on literature identified in PubMed/MEDLINE and Web of Science through July 2026. Estimates vary across definitions of hepatic steatosis and derive largely from East Asian populations. Evidence on steatotic liver disease after thyroid cancer treatment remains limited. Insulin resistance, chronic inflammation, and altered adipokine signaling are plausible biological links. Shared cardiometabolic risk factors and possible differences in the use of thyroid imaging complicate assessment of whether hepatic steatosis independently contributes to thyroid cancer risk. Current evidence does not support routine thyroid cancer screening solely on the basis of MASLD. Thyroid cancer management follows standard indications, including active surveillance for selected patients with low-risk papillary microcarcinoma, with liver fibrosis stage informing perioperative risk assessment when surgery is planned. After thyroid cancer treatment, MASLD care should account for levothyroxine requirements and thyroid-related considerations when prescribing resmetirom or glucagon-like peptide-1 receptor agonists. Future studies should document imaging frequency, mode of detection, tumor size, and stage to clarify whether the association extends to clinically significant thyroid cancer.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175095/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43173939",
+    "title": "GLP-1 Receptor Agonists in Colorectal Cancer: Emerging Evidence, Experimental Models, and Unanswered Mechanistic Questions.",
+    "authors": [
+      "Olejniczak-Kęder Agata",
+      "Rostkowska Olga",
+      "Literska Natalia",
+      "Kobiela Jarosław",
+      "Szaryńska Magdalena"
+    ],
+    "journal": "Cancers",
+    "year": "2026",
+    "doi": "10.3390/cancers18233889",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) are increasingly used to treat type 2 diabetes mellitus and obesity, metabolic conditions associated with colorectal cancer (CRC). Their potential implications for cancer risk and tumor biology have attracted growing attention; however, clinical findings remain inconsistent, and the biological effects of GLP-1-based therapies in CRC are incompletely understood. This narrative review examines clinical and experimental evidence on GLP-1/GLP-1R signaling in CRC, including receptor expression, drug-associated effects, and limitations affecting interpretation. Clinical studies have reported inconsistent associations between GLP-1RA use and CRC incidence, with findings varying according to study design, comparator, follow-up duration, and outcome definition. Evidence concerning CRC progression and outcomes in patients with established disease remains particularly limited. Experimental studies have likewise yielded conflicting results regarding GLP-1R expression in CRC cells and human tumor tissues. Although some studies report reduced proliferation, increased apoptosis, or impaired migration and invasion following drug exposure, GLP-1R dependence has not been consistently established. Interpretation is further complicated by methodological differences, questionable model characterization, and the use of concentrations that may exceed clinically relevant exposure. Current evidence does not establish a causal protective or harmful effect of GLP-1-based therapies on CRC or support their use as direct CRC treatments. Further research should use validated models, receptor-specific approaches, clinically relevant exposure conditions, and clinical endpoints that distinguish incidence from outcomes in established CRC.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173939/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43172569",
+    "title": "GLP-1 Receptor Agonist Use Associates with Fewer Heart Failure Events in Cancer Survivors with Type 2 Diabetes: A Propensity-Matched Cohort Study.",
+    "authors": [
+      "Mancini Benjamin",
+      "Wolf Gideon",
+      "Bennett Samuel",
+      "Lashgari Ryan",
+      "Harish Abhinav",
+      "Mysore Manu"
+    ],
+    "journal": "The American journal of cardiology",
+    "year": "2026",
+    "doi": "10.1016/j.amjcard.2026.12.016",
+    "abstract": "Cancer survivors with type 2 diabetes mellitus (T2DM) face an elevated risk of cardiovascular disease secondary to treatment effects, metabolic risk, and chronic inflammation. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) reduce major adverse cardiac events in the general diabetes population; however, cancer patients are systematically excluded from landmark cardiovascular outcomes trials, creating a critical evidence gap for cardio-oncology practice. We performed a new-user, active-comparator, propensity score-matched retrospective cohort study of adults with cancer and T2DM who initiated a GLP-1RA or dipeptidyl peptidase-4 inhibitor (DPP-4i) ≥1 year after cancer diagnosis. Patients receiving hospice or palliative care were excluded. Patients were propensity matched 1:1 on demographics, comorbidities, cancer therapies, medications, laboratory values, and healthcare utilization. Median follow up time was 1,095 days. Primary outcomes were incident myocardial infarction (MI) and acute-on-chronic heart failure (HF) exacerbation. All-cause mortality was a secondary outcome. Sensitivity analyses included as-treated and landmark analyses, independently matched cancer subtype analyses, two falsification analyses, and an excluding-decedents analysis. After propensity matching, 12,530 well-balanced pairs were identified (all categorical standardized mean differences <0.1). Among primary outcomes, GLP-1RA initiation was associated with a lower risk of incident HF exacerbation (HR 0.83; 95% CI 0.74-0.94; P=0.003) versus DPP-4i, and incident MI was directionally consistent but did not reach statistical significance (HR 0.88; 95% CI 0.76-1.01; P=0.071). Among secondary and exploratory endpoints, new-onset HF (HR 0.90; 95% CI 0.82-0.99; P=0.032) and all-cause mortality (HR 0.67; 95% CI 0.61-0.74; P<0.001) were also lower among GLP-1RA users. Findings were consistent across cancer subtypes with no detectable heterogeneity. In cancer survivors with T2DM, GLP-1RA initiation may be associated with a reduction in heart failure exacerbations, new-onset heart failure, and all-cause mortality. Prospective studies are needed to confirm these findings and clarify their clinical implications.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172569/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43171838",
+    "title": "The effect of glucagon-like peptide 1 receptor agonists and thyroid cancer.",
+    "authors": [
+      "Baughn Caroline",
+      "Den Jennifer",
+      "Klimberg V Suzanne",
+      "Tyler Douglas",
+      "Khanipov Kamil",
+      "Vaghjiani Raj"
+    ],
+    "journal": "American journal of surgery",
+    "year": "2026",
+    "doi": "10.1016/j.amjsurg.2026.117409",
+    "abstract": "Preclinical studies have suggested that glucagon-like peptide-1 receptor agonists (GLP-1RAs) may increase the risk of thyroid cancer. We hypothesized that GLP-1RA use does not increase the risk of thyroid cancer in the clinical setting. A retrospective cohort study conducted with the TriNetX database to compare outcomes among patients ≥18 years old with a BMI ≥ 30 kg/m2. Cohorts were those who took GLP-1RAs and those with no GLP-1RA exposure. Primary outcome was the 5-year risk of thyroid malignancy. Cohorts included 1,054,167 patients each following propensity matching. There was a significantly lower risk of thyroid malignancy in those who took GLP-1RAs; Odds Ratio of 0.791, 95% CI (0.667, 0.775), p-value < 0.0001. No association with GLP-1RA use and an increased likelihood of developing thyroid cancer or need for thyroidectomy due to subsequent malignancy was found. These findings support the safety and continued use of GLP-1RAs in this population.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171838/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43168653",
+    "title": "GLP-1 receptor agonists and cancer prevention: a case for prospective evaluation.",
+    "authors": [
+      "Salad Ahmed Nasro",
+      "Mohamud Fardowso Hassan",
+      "Ibrahim Fatima Abdijabbar",
+      "Elmi Anisa Hassan"
+    ],
+    "journal": "Frontiers in oncology",
+    "year": "2026",
+    "doi": "10.3389/fonc.2026.1956021",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168653/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43167141",
+    "title": "Ten-year weight and longitudinal safety outcomes of sleeve gastrectomy and Roux-en-Y gastric bypass in inflammatory bowel disease.",
+    "authors": [
+      "Martin Thomas J",
+      "Nimeri Abdelrahman",
+      "Tavakkoli Ali",
+      "Sheu Eric G"
+    ],
+    "journal": "Surgery for obesity and related diseases : official journal of the American Society for Bariatric Surgery",
+    "year": "2026",
+    "doi": "10.1016/j.soard.2026.11.011",
+    "abstract": "Obesity is increasingly prevalent among patients with inflammatory bowel disease (IBD); however, long-term comparative outcomes and safety data for sleeve gastrectomy (SG) versus Roux-en-Y gastric bypass (RYGB) remain incompletely characterized. To evaluate longitudinal weight trajectories, IBD medication stability, and rates of major revisional bariatric surgery following SG or RYGB, stratified by IBD subtype. Integrated academic health system in Boston, MA, United States. Multicenter retrospective cohort study of patients with Crohn's disease (CD; n = 29) or ulcerative colitis (UC; n = 21) undergoing SG or RYGB (2002-2017). Outcomes included longitudinal total weight loss (TWL%),change in body mass index, IBD-directed medication stability, and incidence of revisional surgery. Longitudinal weight data were censored following GLP-1 therapy, revisional surgery, malignancy, or death. Baseline characteristics were comparable between procedures within disease cohorts, however, RYGB preceded SG by 6 to 7 years on average. Ten-year weight outcomes included data from 15 CD-SG, 4 CD-RYGB, 5 UC-SG, and 6 UC-RYGB patients. In this selected subset, mean TWL% was greater after RYGB than SG in CD (-33.0 vs -16.2%, P < .001). IBD medication class was stable or de-escalated for most retained patients; a single escalation event was observed in CD-RYGB. Major revisions occurred in 1/22 CD-SG, 1/10 UC-RYGB, and 3/7 CD-RYGB patients. Metabolic bariatric surgery provided meaningful long-term weight loss for well-selected patients with IBD and obesity and was associated with predominantly stable or de-escalated IBD pharmacotherapy 10years postoperatively. Overall, these findings continue to support individualized procedure selection following multidisciplinary evaluation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167141/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43163855",
+    "title": "Concurrent GLP-1 agonist and total neoadjuvant therapy in pMMR rectal cancer with severe obesity: initial prospective cohort results.",
+    "authors": [
+      "Schmitt L",
+      "Läßle C",
+      "Pohlen U",
+      "Struck C",
+      "Herrmann S",
+      "Hilbert J",
+      "Andrieux G",
+      "Pahl A",
+      "Assenbaum L",
+      "Koukou M",
+      "Jung M",
+      "Weiß J",
+      "Greil C",
+      "Marjanovic G",
+      "Becker H",
+      "Quante M",
+      "Panzeri I",
+      "Fagnocchi L",
+      "Pospisilik J A",
+      "Parmar C",
+      "Neeff H",
+      "Fichtner-Feigl S",
+      "Seifert G"
+    ],
+    "journal": "ESMO gastrointestinal oncology",
+    "year": "2026",
+    "doi": "10.1016/j.esmogo.2026.100453",
+    "abstract": "Severe obesity increases perioperative morbidity and mortality in rectal cancer and may render curative resection unsafe or unfeasible. Selected patients with locally advanced proficient mismatch repair (pMMR) rectal cancer may benefit from supervised obesity management delivered concurrently with neoadjuvant therapy. In this prospective observational cohort study, we report the initial six patients (five male; aged 50-74 years) with locally advanced pMMR low rectal cancer and severe obesity (body mass index 33-65 kg/m2) treated at two affiliated German centers between 2022 and 2025. All were poor candidates for curative intent surgery owing to excess visceral adiposity and metabolic comorbidity. Guideline-based total neoadjuvant therapy was delivered alongside structured metabolic prehabilitation comprising glucagon-like peptide-1 receptor agonist-based obesity-management medications, individualized nutritional counseling, and resistance exercise, coordinated by an interdisciplinary Oncologic Metabolic Board. All completed neoadjuvant therapy without progression or treatment interruption. Total body weight loss ranged from 13% to 38% over 4.8-8.2 months. Cardiometabolic parameters improved across the cohort, including partial remission of type 2 diabetes and hypertension. Five patients underwent margin-negative resection, including sphincter-preserving procedures initially deemed technically unfeasible; one achieved a sustained clinical complete response and is managed nonoperatively. Complete tumor regression occurred in four of six patients (three pathologic and one clinical), requiring cautious interpretation given the small, uncontrolled design. Concurrent metabolic prehabilitation and neoadjuvant rectal cancer therapy appeared feasible and safe and was associated with meaningful weight loss, improved cardiometabolic control, and restoration of curative treatment options. Larger prospective studies are needed to define selection criteria, optimal dosing, and long-term oncologic outcomes.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163855/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43151106",
+    "title": "Mapping the GLP-1 receptor agonist-female reproductive endocrinology research landscape: a bibliometric analysis of emerging trends and translational frontiers.",
+    "authors": [
+      "Akşar Mustafa",
+      "Karslı Sezin Eda",
+      "Civelek Merve",
+      "Kızıldemir Yusuf Ziya",
+      "Işık Okuyan Işıl"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1912036",
+    "abstract": "GLP-1 receptor agonists (GLP-1RAs) have rapidly expanded from diabetes and obesity care into female reproductive endocrinology, including polycystic ovary syndrome (PCOS), infertility, assisted reproduction, pregnancy safety, and endometrial protection. However, the global research structure, conceptual evolution, and translational maturity of this field remain unmapped. We performed a bibliometric and science mapping analysis of GLP-1RA-related publications in female reproductive endocrinology, indexed in the Web of Science Core Collection and Scopus, from 2006 to May 2026. After deduplication and relevance refinement, we constructed a two-tier dataset comprising a broad contextual dataset of 1,383 records and a core analytical dataset of 585 records. Using R-bibliometrix and VOSviewer, we analyzed publication growth, bibliometric performance, country and institutional productivity, journal distribution, author productivity, co-authorship networks, keyword co-occurrence, thematic mapping, and thematic evolution. Translational frontiers were interpreted across four prespecified domains: PCOS and metabolic-reproductive outcomes; infertility and assisted reproduction; pregnancy and periconceptional safety; and endometrial protection. Publication output increased by 27.1% per year from 2010 to 2025, with most core publications appearing during 2021-2026. The literature was concentrated in 28 Bradford-core journals, with the United States and China leading by volume. Thematic evolution showed a marked pharmacological transition: semaglutide rose from no author-keyword mentions before 2021 to 37 mentions during 2021-2026, while tirzepatide emerged after 2023. PCOS, obesity, insulin resistance, and metformin formed the mature conceptual core, whereas semaglutide, tirzepatide, in vitro fertilization, pregnancy outcomes, congenital malformations, and endometrial cancer emerged as new research fronts. Domain-level interpretation indicated that PCOS-related metabolic outcomes were the most mature evidence area. In contrast, IVF outcomes, live birth, periconceptional safety, offspring follow-up, and endometrial protection remained comparatively underdeveloped. GLP-1RA research in female reproductive endocrinology has entered a high-growth phase in which bibliometric activity is advancing faster than clinical reproductive evidence. Future research should prioritize adequately powered trials of ovulation, fertility, IVF, and live-birth outcomes; prospective pregnancy and offspring safety registries; and mechanistic studies that clarify the ovarian, endometrial, and placental effects of GLP-1RA exposure.",
+    "publication_types": [
+      "Journal Article",
+      "Review",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151106/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43143218",
     "title": "Challenges in Emulating a Target Trial of GLP-1 Receptor Agonists and Cancer Risk.",
     "authors": [
@@ -480,14 +706,14 @@
   },
   {
     "pmid": "43064262",
-    "title": "Laundered Survival: When Target Trial Emulation Doesn't Emulate-Implications for GLP-1 Receptor Agonists and Cancer Outcomes.",
+    "title": "Laundered survival: when target trial emulation does not emulate-implications for glucagon-like peptide-1 receptor agonists and cancer outcomes.",
     "authors": [
       "Brophy James M"
     ],
     "journal": "Journal of clinical epidemiology",
     "year": "2026",
     "doi": "10.1016/j.jclinepi.2026.112595",
-    "abstract": "Target trial emulation (TTE) is increasingly invoked in observational studies to address time-related biases. Recent observational studies reporting large protective associations between glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and cancer outcomes have cited TTE as a methodological strength. TTE validity, however, depends on explicit alignment of eligibility, treatment assignment, and time zero when outcome start to be counted (EAT0). We conducted a conceptual and quantitative evaluation of two recent observational studies that defined GLP-1 RA exposure using post-baseline information (≥2 prescriptions) while initiating follow-up at the first prescription. We reproduced these designs using Monte Carlo simulation (500 replications; n = 5,000 per replication) under a null treatment effect (hazard ratio [HR] = 1.0), varying the interval between first and second prescriptions. Analyses enforcing EAT0 alignment were used as comparators. By deferring treatment assignment while accruing person-time from an earlier index date, these designs violate a core requirement of TTE. This structure induces immortal time bias through both exposure misclassification and survivor selection. Simulated analyses reproducing these features generated HRs ranging from 0.72 to 0.39 in longer follow-up settings and from 0.85 to 0.60 in shorter follow-up settings, closely approximating published estimates. In contrast, analyses aligning time zero with treatment initiation eliminated the bias and recovered the true (simulated) HRs centered on 1.0. Invocation of TTE does not, in itself, prevent bias; its defining requirement is proper EAT0 alignment. Exposure definitions based on post-baseline events violate this principle and can generate substantial spurious protective associations. In the current GLP-1 RA / cancer research, these simulation findings suggest that the reported associations are more consistent with bias than with large causal effects.",
+    "abstract": "Target trial emulation (TTE) is increasingly invoked in observational studies to address time-related biases. Recent observational studies reporting large protective associations between glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and cancer outcomes have cited TTE as a methodological strength. TTE validity, however, depends on explicit alignment of eligibility, treatment assignment, and time zero when outcome start to be counted (EAT0). We conducted a conceptual and quantitative evaluation of two recent observational studies that defined GLP-1 RA exposure using postbaseline information (≥2 prescriptions) while initiating follow up at the first prescription. We reproduced these designs using Monte Carlo simulation (500 replications; n = 5000 per replication) under a null treatment effect (hazard ratio [HR] = 1.0), varying the interval between first and second prescriptions. Analyses enforcing EAT0 alignment were used as comparators. By deferring treatment assignment while accruing person-time from an earlier index date, these designs violate a core requirement of TTE. This structure induces immortal time bias through both exposure misclassification and survivor selection. Simulated analyses reproducing these features generated HRs ranging from 0.72 to 0.39 in longer follow up settings and from 0.85 to 0.60 in shorter follow-up settings, closely approximating published estimates. In contrast, analyses aligning time zero with treatment initiation eliminated the bias and recovered the true (simulated) HRs centered on 1.0. Invocation of TTE does not, in itself, prevent bias; its defining requirement is proper EAT0 alignment. Exposure definitions based on postbaseline events violate this principle and can generate substantial spurious protective associations. In the current GLP-1 RA/cancer research, these simulation findings suggest that the reported associations are more consistent with bias than with large causal effects. Two recent studies reported that glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) - drugs such as semaglutide and tirzepatide used for diabetes and weight loss - reduced cancer deaths or new cancers by 40%-90%. Both studies counted patients as drug users only once they had filled a second prescription but started counting their follow up earlier: from the first prescription or even from the date of cancer diagnosis. Anyone who died or developed cancer before that second prescription was therefore counted in the nonuser group, making users look healthier than they really were. This error is called immortal time bias. Using computer simulations in which the drug had no effect at all, we showed that this error alone produced apparent benefits as large as those published. When patients became eligible, were assigned to treatment and began follow up at the same moment, as in a randomized trial, the false benefit disappeared. A claim that a study \"emulated a target trial\" does not guarantee it avoided this error; readers should check that these three moments coincide.",
     "publication_types": [
       "Journal Article"
     ],
@@ -558,7 +784,8 @@
     "doi": "10.1016/j.ygyno.2026.11.009",
     "abstract": "To evaluate the association between glucagon-like peptide-1 receptor agonist (GLP-1RA) use and overall survival in women with endometrial cancer. Using the TriNetX network, we identified women aged 18-75 years with endometrial cancer diagnosed between 2018 and 2024 and propensity score matched those with a GLP-1RA record within 12 months before diagnosis to women without prior use, with follow-up anchored to the date of diagnosis. A 2-year landmark analysis compared new GLP-1RA use within 2 years of diagnosis with no use among women alive at 2 years without evidence of advanced disease, and sensitivity analyses included an active comparator, race-stratified analyses and a negative-control outcome. The outcome was 5-year all-cause mortality. In the primary analysis (2646 matched pairs), 5-year survival was 91.6% among GLP-1RA users and 90.2% among non-users (hazard ratio [HR] 0.81; 95% confidence interval [CI], 0.65-1.02), and in the 2-year landmark analysis (2275 pairs) it was 96.4% and 96.3% (HR 0.92; 95% CI, 0.63-1.34). Results were similar against dipeptidyl peptidase-4 inhibitors (HR 0.91; 95% CI, 0.45-1.84) and by race (interaction P = 0.46), whereas a comparison with women who never received a GLP-1RA, as in previous studies, yielded an HR of 0.58 (95% CI, 0.48-0.70). Once follow-up was anchored to the date of diagnosis, GLP-1RA use was not associated with significantly lower all-cause mortality in women with endometrial cancer, and these hypothesis-generating findings should temper the extrapolation of survival associations reported in other cancers until prospective trials are completed.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Multicenter Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43044264/",
     "screening_status": "não avaliado"
@@ -1113,6 +1340,7 @@
     "abstract": "Rodent data prompted a boxed warning for medullary thyroid carcinoma (MTC) with glucagon-like peptide-1 receptor agonists (GLP-1RAs), yet human findings remain inconsistent and may reflect how intensively patients are screened. We mapped reported thyroid screening practices and detection bias reporting. Following JBI methodology and PRISMA-ScR reporting guidance, we searched PubMed, Scopus, Embase, CENTRAL, and ClinicalTrials.gov from 2010 to July 2026. Empirical studies and trial registry records reporting thyroid screening in adult GLP-1RA users were eligible. Records were charted and synthesised descriptively. Thirty-nine records were included (29 published studies, 10 registry records). Screening was predominantly biochemical. Calcitonin was reported in 16/29 studies (55.2%) and all registry records, whereas ultrasonography was reported in 13/29 (44.8%) and no trials. 19/29 studies (65.5%) described a screening protocol. Screening intensity was reported in 18/29 (62.1%) but detection bias in 11/29 (37.9%). All registry records excluded personal or family history of MTC or multiple endocrine neoplasia type 2 before screening. Thyroid screening in GLP-1RA users is heterogeneous, calcitonin-centred, and inconsistently reported, while patients at highest C-cell risk are excluded from trials. Detection bias is seldom addressed despite documented increases in imaging. Standardised reporting of screening intensity is needed to interpret thyroid cancer rates. OSF Protocol Registration Code: 10.17605/OSF.IO/PEBHS.",
     "publication_types": [
       "Journal Article",
+      "Scoping Review",
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42946058/",
@@ -2281,6 +2509,31 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42611363",
+    "title": "Beyond weight: a stigma-free, integrated approach to obesity in patients affected by cancer.",
+    "authors": [
+      "Watanabe Mikiko",
+      "Mocini Edoardo",
+      "Di Dato Carla",
+      "Cipriani Fiammetta",
+      "Tarsitano Maria Grazia",
+      "Migliaccio Silvia",
+      "Lania Andrea G",
+      "Aimaretti Gianluca",
+      "Baldelli Roberto"
+    ],
+    "journal": "Reviews in endocrine & metabolic disorders",
+    "year": "2026",
+    "doi": "10.1007/s11154-026-10074-1",
+    "abstract": "Obesity affects a substantial proportion of patients receiving cancer treatment and shapes prognosis, treatment tolerance, and survivorship outcomes. The longstanding reliance on body mass index has shaped a weight-centric paradigm that misses the metabolic and functional phenotypes behind clinical risk, and too often delivers care driven by weight stigma rather than by physiology. This framework paper reconsiders the management of obesity in patients affected by cancer along three interconnected lines: assessment beyond BMI, stigma-free communication, and integrated, phase-sensitive care along the cancer continuum. Key content. Body composition phenotyping, including the recognition of sarcopenic obesity, ectopic fat deposition, and myosteatosis, is now within reach through opportunistic radiomics on staging computed tomography, and yields prognostic information that BMI alone cannot deliver. International consensus statements increasingly frame obesity as a chronic, complex, and relapsing disease rather than a matter of individual responsibility, and emphasize that person-first language and the active reduction of weight bias should be embedded as core components of cancer care. The therapeutic armamentarium spans nutritional strategies grounded in ESPEN principles, structured exercise with resistance training at its core, behavioural and psychological support, GLP-1 receptor agonists, and metabolic-bariatric surgery, the latter linked to substantial reductions in cancer incidence and mortality. Goals shift along the continuum: lean mass optimisation in prehabilitation, lean mass preservation during active treatment, fat mass reduction in follow-up, and cachexia prevention in palliative phases. A phase-sensitive, multidisciplinary, stigma-free framework moves obesity care away from a weight-centric paradigm and toward optimisation of body composition and metabolic health throughout the cancer trajectory.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42611363/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42607727",
     "title": "Association of GLP-1 receptor agonists, SGLT 2 inhibitors, DPP-4 inhibitors, and sulfonylureas with incident cancer in type 2 diabetes.",
     "authors": [
@@ -2428,6 +2681,25 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42545419/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42532269",
+    "title": "GLP-1 receptor agonist initiation and risk of colorectal cancer and colonic polyps.",
+    "authors": [
+      "Moh'd Mari Anwar Alshaakh",
+      "Le Minh Anh",
+      "Rizvi Ali",
+      "Mansi Ishak"
+    ],
+    "journal": "The American journal of the medical sciences",
+    "year": "2026",
+    "doi": "10.1016/j.amjms.2026.07.010",
+    "abstract": "",
+    "publication_types": [
+      "Letter"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42532269/",
     "screening_status": "não avaliado"
   },
   {

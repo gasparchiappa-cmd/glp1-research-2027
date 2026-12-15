@@ -18,6 +18,25 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42935438",
+    "title": "The use of glucagon-like peptide-1 agonists as a treatment for obesity in older people: risks and benefits.",
+    "authors": [
+      "Kaşkal Mert",
+      "Alam Uazman",
+      "Lip Gregory Y H"
+    ],
+    "journal": "Current opinion in clinical nutrition and metabolic care",
+    "year": "2027",
+    "doi": "10.1097/MCO.0000000000001262",
+    "abstract": "Obesity is an increasingly important health problem in older adults (≥65 years) and is associated with osteoarthritis, impaired mobility, reduced quality of life, cardiovascular disease, and other age-related comorbidities. This narrative review summarizes the current evidence regarding the benefits and risks of glucagon-like peptide-1 receptor agonist (GLP-1 RA) therapy in older adults. GLP-1 RAs, initially developed for the treatment of type 2 diabetes mellitus (T2DM), have emerged as effective pharmacological options for weight reduction and cardiovascular risk reduction. Studies suggest that GLP-1 RAs have clinically meaningful weight loss in older adults, with efficacy comparable to that observed in younger populations. In addition, selected GLP-1 RAs have demonstrated cardiovascular benefits, including reductions in major adverse cardiovascular events (MACE), which may be particularly relevant in older individuals with a high burden of cardiovascular disease. Nevertheless, several concerns should be considered before treatment initiation, including gastrointestinal intolerance, sarcopenia-related muscle loss, ophthalmologic complications, and hypoglycaemia when combined with insulin or sulfonylureas. Furthermore, polypharmacy and age-related physiological changes may increase the likelihood of clinically relevant drug interactions. Current evidence indicates that GLP-1 RAs may represent a valuable therapeutic option for carefully selected older adults, particularly those with severe obesity and cardiometabolic comorbidities.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42935438/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42839755",
     "title": "Weight Loss or Muscle Loss? Cellular Mechanisms and Clinical Strategies for Preserving Lean Mass During GLP-1-Based Therapy.",
     "authors": [
@@ -34,6 +53,249 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42839755/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43178537",
+    "title": "Association Between Comorbid Hypertension and Sarcopenia in Older Outpatients With Diabetes Mellitus: A Single-Center Cross-Sectional Study.",
+    "authors": [
+      "Kamihara Takahiro",
+      "Omura Takuya"
+    ],
+    "journal": "Journal of aging research",
+    "year": "2026",
+    "doi": "10.1155/jare/7226679",
+    "abstract": "Older outpatients with diabetes mellitus (DM) exhibit substantial interindividual variability in skeletal muscle health. Although hypertension (HT) is a major cardiovascular risk factor that frequently coexists with DM, whether comorbid HT is independently associated with the prevalence of sarcopenia or impaired physical function in real-world outpatient settings remains unclear. This single-center cross-sectional study aimed to evaluate the associations between comorbid HT and the prevalence of sarcopenia, the distribution of frailty, and physical performance measures in older outpatients with diabetes. We stratified 183 older outpatients into four groups: those without diabetes or HT (Group Control), those with diabetes alone (Group DM), those with both diabetes and HT (Group DM + HT), and those with HT alone (Group HT). Sarcopenia was diagnosed using the AWGS 2025 criteria and frailty via the revised J-CHS criteria. Multivariate logistic regression identified independent predictors of sarcopenia, while diagnostic accuracy was evaluated using the area under the curve (AUC). The prevalence of sarcopenia was 11.8% in the Control group, 27.9% in the DM-alone group, 29.2% in the DM + HT group, and 6.2% in the HT-alone group (p = 0.13 across the four groups). Static balance ability, assessed by one-leg standing time, was significantly lower in all disease groups than in the Control group (p = 0.0043), whereas handgrip strength and gait speed were comparable among the groups. In multivariable logistic regression analysis adjusted for age, sex, BMI, static balance, HbA1c, eGFR, and antidiabetic therapies (insulin, GLP-1 receptor agonists, and GLP-1/GIP dual agonists), neither the DM-alone group (OR, 0.703; 95% CI, 0.111-6.080) nor the DM + HT group (OR, 1.153; 95% CI, 0.202-9.507) showed a statistically significant independent association with sarcopenia relative to the Control group. Among the clinical covariates, age was the only factor showing a statistically significant independent association with sarcopenia (OR, 1.152; 95% CI, 1.060-1.264; p = 0.0016). In this single-center cross-sectional study of older outpatients, no statistically clear association was observed between comorbid HT and sarcopenia prevalence or physical performance. However, the limited number of sarcopenia cases and wide confidence intervals preclude excluding clinically relevant associations. Although one-leg standing time differed across disease groups, its potential role in identifying or predicting future sarcopenia requires further investigation in larger prospective studies.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178537/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43176004",
+    "title": "Incretin-Based Therapies and Skeletal Muscle Health in Chronic Liver Disease: From Body Composition to Sarcopenia.",
+    "authors": [
+      "Gallo Paolo",
+      "Di Cola Simone",
+      "Terracciani Francesca",
+      "Flagiello Valentina",
+      "Vignone Anthony",
+      "Ardigò Beatrice",
+      "Falcomatà Andrea",
+      "Valsecchi Alessandro",
+      "Maddaloni Ernesto",
+      "Picardi Antonio",
+      "Vespasiani-Gentilucci Umberto"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272310563",
+    "abstract": "Incretin-based therapies have transformed the management of obesity and type 2 diabetes and are increasingly used in metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Their marked weight-reducing effects, however, are accompanied by variable reductions in lean mass, raising concerns about skeletal muscle preservation, particularly in patients with chronic liver disease, in whom sarcopenia, myosteatosis and nutritional vulnerability are highly prevalent. Importantly, loss of lean mass should not be equated with loss of skeletal muscle or with sarcopenia. Available evidence indicates that fat mass generally decreases to a greater extent than lean mass, that muscle fat infiltration may improve, and that muscle strength and physical performance may remain preserved in selected populations. These apparently divergent responses likely reflect the combined effects of reduced adiposity, improved insulin sensitivity and substrate partitioning, altered muscle perfusion and proteostasis, and treatment-related reductions in energy and protein intake. Their clinical relevance may differ substantially according to baseline anabolic reserve and liver disease severity. In cirrhosis, accelerated starvation, anabolic resistance, frailty and malnutrition may increase susceptibility to clinically meaningful muscle loss. Direct muscle-specific evidence in cirrhosis remains scarce, and the proposed clinical framework should therefore be considered hypothesis-generating. This narrative review examines the clinical and mechanistic evidence linking incretin-based therapies, skeletal muscle and chronic liver disease, and proposes a framework for patient selection, nutritional management, exercise and multidimensional muscle monitoring.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176004/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43175018",
+    "title": "Far Beyond Weight Loss: GLP-1 and Dual GIP/GLP-1 Receptor Agonists, Eating Behavior, and Eating Disorder Risk-A Narrative Review.",
+    "authors": [
+      "de Mello Neto Salim Abib Attuch",
+      "Nogueira Roberto José Negrão",
+      "Hortencio Tais Daiene Russo"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18234051",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs), such as semaglutide and liraglutide and the dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonist (GIP/GLP-1RA) tirzepatide, have emerged as highly effective agents for obesity and type 2 diabetes, producing substantial weight loss and metabolic improvements. Beyond these outcomes, accumulating evidence shows that these agents influence body composition, including a reduction in lean mass and eating behavior, reducing appetite, food cravings, and maladaptive eating patterns through integrated peripheral and central mechanisms involving the gut-brain axis and mesolimbic reward pathways. However, this therapeutic potential is accompanied by a clinically relevant paradox: while these agents may ameliorate disordered eating, pharmacovigilance analyses have identified disproportionate reporting signals for restrictive and pathological eating patterns in susceptible individuals, although such signals do not establish incidence or causality. We integrate these effects within a dual-trajectory conceptual framework encompassing eating behavior, nutritional intake, and body composition, and we discuss the clinical relevance of lean mass loss and practical nutritional management, including the estimation of protein requirements in individuals with obesity. The current evidence base is constrained by short follow-up periods, absence of standardized behavioral outcome measures, underrepresentation of vulnerable populations, and the scarcity of prospective studies designed to assess eating disorders and psychiatric endpoints. Growing concerns regarding misuse, including use for aesthetic purposes and unsupervised access, extend the public health implications of these treatments. These issues reinforce the need for structured clinical approaches incorporating screening for eating disorders, nutritional monitoring, and mental health assessment, which are summarized in a stepwise, expert-based clinical algorithm. In conclusion, the benefits of GLP-1RAs and GIP/GLP-1RAs in weight management and metabolic control must be carefully balanced against potential behavioral, nutritional, and psychiatric risks through a comprehensive and individualized clinical approach, with multiprofessional support for patients at higher risk.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175018/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43174988",
+    "title": "A Proposed Supplementation Framework for People Using GLP-1 Receptor Agonists: Lessons from Diabetes, Obesity and Bariatric Surgery.",
+    "authors": [
+      "Baş Murat"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18234022",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and dual GIP/GLP-1 agonists reduce energy intake by a quarter or more, yet most users come from populations with a high burden of nutrient deficiency: people with diabetes, obesity or prior bariatric surgery. This single-author narrative review synthesises evidence on nutrient status in these populations, emerging data in GLP-1RA users and 25 guidance and consensus documents and proposes a risk-stratified supplementation framework. About 45% of people with type 2 diabetes have at least one micronutrient deficiency, metformin roughly doubles the risk of vitamin B12 deficiency, and renal thiamine losses are increased. During GLP-1RA therapy, new deficiency diagnoses are common, protein and micronutrient intake is often inadequate, Wernicke encephalopathy is a pharmacovigilance signal, and lean mass accounts for about 25-35% of weight lost. Existing guidance supports targeted supplementation but sets no testing schedule for metformin-related B12 risk and does not address renal thiamine loss or define care for users who start a GLP-1RA after bariatric surgery. The framework combines food-first counselling, protein and resistance training for all users; a multivitamin-mineral, B12 testing on metformin and targeted vitamin D assessment for at-risk users; continuation of bariatric regimens; and early thiamine during persistent vomiting. These expert-opinion proposals rest largely on indirect evidence and need validation, for example, by a Delphi process and prospective testing.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174988/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43174854",
+    "title": "Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH-A Mechanistic and Clinical Commentary from the Editor.",
+    "authors": [
+      "Guéant Jean-Louis"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18233887",
+    "abstract": "Obesity and type 2 diabetes are major drivers of metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Recent articles published in Nutrients highlight the complex interactions between dietary patterns, gut microbiota-derived short-chain fatty acids (SCFAs), ketone bodies, skeletal muscle metabolism, and neuroendocrine signaling. This editorial commentary integrates these findings with emerging clinical evidence on incretin-based therapies and critically examines ketogenic and fiber-rich dietary strategies in patients with obesity, diabetes, and MASLD/MASH. Although ketogenic diets may improve short-term weight loss, glycemic control, and noninvasive measures of hepatic steatosis, their long-term sustainability and safety remain uncertain, particularly in patients receiving insulin, insulin secretagogues, or sodium-glucose cotransporter-2 inhibitors. Moreover, evidence supporting additional histological benefits of ketogenic diets when combined with GLP-1 receptor agonists remains insufficient. Conversely, fiber-rich dietary patterns may favorably influence gut microbial metabolism, intestinal barrier function, insulin sensitivity, and inflammatory pathways, although direct evidence for histological MASH resolution remains limited. The histological benefits demonstrated with semaglutide and tirzepatide reinforce the importance of identifying nutritional strategies that optimize treatment outcomes without compromising muscle mass or nutritional adequacy. In the absence of robust randomized trials supporting ketogenic-incretin combinations, routine promotion of nutritional ketosis in obese patients with diabetes and MASH appears premature. A sustainable dietary approach emphasizing fermentable fiber, individualized protein adequacy, and resistance exercise provides a pragmatic foundation for metabolic health and muscle-function preservation during incretin-based treatment, not a proven strategy for histological MASH reversal. Prospective comparative trials incorporating liver histology, body composition, metabolic biomarkers, and long-term safety outcomes are needed to establish the optimal dietary strategy.",
+    "publication_types": [
+      "Comment",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43172092",
+    "title": "GLP-1 and dual GLP-1/GIP receptor agonists in older adults: a systematic review of metabolic, cardiovascular, and bone outcomes.",
+    "authors": [
+      "Miotto Daniela Elisa",
+      "Agostinetto Laís",
+      "Goergen Caroline",
+      "Ferreira Maria Eduarda Vieira",
+      "Alessi Janine"
+    ],
+    "journal": "Archives of gerontology and geriatrics",
+    "year": "2026",
+    "doi": "10.1016/j.archger.2026.106504",
+    "abstract": "Obesity and type 2 diabetes are highly prevalent among older adults, who are underrepresented in pivotal trials of GLP-1 and dual GLP-1/GIP receptor agonists (RAs). To synthesise evidence on glycaemic, cardiovascular, body-composition, and fracture outcomes of these agents in older adults. MEDLINE, Embase, and CENTRAL were searched from inception to 1 July 2026 for phase III/IV or pilot/exploratory randomised controlled trials, including post hoc, secondary, or pooled analyses, reporting outcomes separately for older subgroups (age thresholds from ≥60 to ≥75 years). Eligible participants had type 2 diabetes or obesity and received a GLP-1 or dual GLP-1/GIP RA versus placebo, usual care, or another glucose-lowering agent. Two reviewers independently assessed risk of bias using RoB 2. Of 7788 records, 30 studies were included. In older adults, glycaemic and weight-loss efficacy was similar to, or slightly below, that in younger adults, with numerically more gastrointestinal adverse events and discontinuations. Reductions in major adverse cardiovascular events with semaglutide and dulaglutide did not differ significantly by age (age-by-treatment interaction p = 0.33 and p = 0.797, respectively), with wide confidence intervals in the oldest strata consistent with limited statistical power rather than true loss of effect). Tirzepatide reduced fat mass without disproportionate lean-mass loss in a small post hoc DXA subgroup (n = 20). Fracture data were heterogeneous; semaglutide showed a numerical excess of hip and pelvic fractures at ≥75 years. Most findings derived from post hoc subgroup analyses. In trial-eligible with relatively robust older adults, GLP-1 and dual GLP-1/GIP RAs appear to retain clinically meaningful efficacy without a disproportionate increase in serious harm. This reassurance does not extend to frail, malnourished, or very old (≥80 years) individuals, who were systematically excluded or underrepresented across the included studies. Adequately powered trials with age-specific outcomes, such as frailty, falls, fractures, and function, are needed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172092/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169382",
+    "title": "Menopausal Hormone Therapy During Incretin-Based Pharmacotherapy in Women With Obesity or Type 2 Diabetes: Metabolic Evidence, Safety, and Clinical Management.",
+    "authors": [
+      "Kamrul-Hasan A B M",
+      "Aalpona Fatema Tuz Zahura",
+      "Mahajan Kunal",
+      "Banerjee Mainak",
+      "Alanazi Mansuor A",
+      "Dutta Deep"
+    ],
+    "journal": "International journal of endocrinology",
+    "year": "2026",
+    "doi": "10.1155/ije/5321054",
+    "abstract": "Systemic menopausal hormone therapy (MHT) may be prescribed alongside incretin-based pharmacotherapy for women with obesity or Type 2 diabetes. Whether concurrent treatment alters metabolic outcomes or raises specific safety concerns remains uncertain. This focused narrative review evaluated direct clinical studies and clinically relevant indirect evidence on concurrent systemic MHT and incretin treatment. The synthesis distinguished among clinical findings, experimental mechanisms, pharmacokinetic extrapolations, and precautionary professional guidance. Two published retrospective cohorts associated MHT use with greater weight loss during semaglutide or tirzepatide treatment. However, treatment-persistence selection, missing scheduled observations, small subgroups, and residual confounding limit interpretation. These findings do not establish causality, therapeutic synergy, or superior glycemic outcomes. Evidence mainly concerns postmenopausal women with overweight or obesity. DECLARED-CT is a registered randomized trial with no outcome results in the reviewed registry record. Oral-contraceptive studies demonstrate agent-specific pharmacokinetic findings but do not establish altered menopausal progestogen exposure or impaired endometrial protection. Recommendations regarding nonoral hormone delivery and temporary oral progestogen adjustments are precautionary. Effects on physical function, skeletal health, and long-term combination safety remain uncertain. Each treatment should have an independent clinical indication; MHT should not be initiated to enhance incretin-associated weight loss. Coprescribing requires an individualized assessment of vascular risk, hormone delivery, endometrial protection, bleeding, gastrointestinal tolerance, nutrition, and physical function. Priorities include dedicated progestogen pharmacokinetic studies, ethically designed randomized comparisons, and prospective safety evaluation. Bone density, bone turnover, strength, and physical performance should complement metabolic outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169382/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43169175",
+    "title": "Myths and facts about diet in metabolic dysfunction-associated steatotic liver disease-part II: Nutrition during incretin-based therapy.",
+    "authors": [
+      "Fernandes Sabrina Alves",
+      "Araujo-Neto João Marcello"
+    ],
+    "journal": "World journal of gastrointestinal pharmacology and therapeutics",
+    "year": "2026",
+    "doi": "10.4292/wjgpt.128040",
+    "abstract": "Incretin-based therapies, including glucagon-like peptide-1 (GLP-1) receptor agonists and GLP-1-based co-agonists, have shown histological benefit in metabolic dysfunction-associated steatotic liver disease (MASLD); semaglutide has received regulatory approval for non-cirrhotic steatohepatitis with F2-F3 fibrosis, and current guidance recommends nutritional and sarcopenia assessment during treatment. However, marked appetite suppression may compromise diet quality and increase the risk of inadequate protein and micronutrient intake and of lean mass loss, particularly when weight loss is rapid or unsupervised. In this review, part II of our myths-and-facts series, we address a single myth: That incretin therapy makes nutritional care unnecessary. Withdrawal trials show that weight and cardiometabolic benefits are not maintained after discontinuation and that lifestyle intervention alone does not replace the drug's effect; whether structured nutritional care limits weight regain remains unknown. We propose 11 literature-informed, risk-stratified practical recommendations covering baseline nutritional and body-composition assessment; alcohol screening; a Mediterranean-style pattern adapted to local foods; individualized protein targets (usually 1.2-1.5 g/kg/day) with progressive resistance training; micronutrient and bone monitoring; hydration and fiber strategies; and dietary management of gastrointestinal events. These are not consensus-based guidelines and are mostly extrapolated from obesity and general incretin-treated populations. Patient experience and lean MASLD remain underexplored in incretin research.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169175/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43162110",
+    "title": "The continuing debate about protein requirements for skeletal muscle health in older adults.",
+    "authors": [
+      "Ladouceur Rebecca",
+      "Tinline-Goodfellow Cassidy T",
+      "Lim Changhyun",
+      "McKendry James"
+    ],
+    "journal": "Current opinion in clinical nutrition and metabolic care",
+    "year": "2026",
+    "doi": "10.1097/MCO.0000000000001287",
+    "abstract": "Sarcopenia widens the gap between lifespan and healthspan, and dietary protein is a key modifiable countermeasure. Whether older adults require more protein than current recommendations remains debated. We examine recent evidence on protein quantity, source, timing, and requirements in older adults. Amino acid oxidation and whole-body protein balance studies suggest older adults, especially those with sarcopenia, need more protein than the current recommended dietary allowance (RDA): 0.8 g/kg per day. Anabolism depends on the specific protein source (e.g. pea or corn vs. collagen) rather than whether it is animal-based or plant-based; however, plant-based diets often reduce both protein quantity and quality. Total daily intake, rather than distribution, is the primary determinant of protein balance, although an even distribution may help older adults with reduced appetites consume adequate protein at each meal. Current evidence is weakest where requirements likely matter most: the oldest old, highly active older adults, those with illness or frailty, and users of incretin-based therapies. Older adults should aim to exceed the current RDA (~1.2 to 1.6 g/kg per day), prioritizing high-quality sources. Age-stratified, activity-stratified, and frailty-status-stratified trials, with functional endpoints, are needed to define requirements in clinical populations and during pharmacological weight loss.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162110/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43155985",
+    "title": "Sarcopenia and Type 2 Diabetes Mellitus: Global Burden, Bidirectional Pathophysiological Links, and Pharmacological Approaches to Preserve Skeletal Muscle.",
+    "authors": [
+      "Lisco Giuseppe",
+      "Zupo Roberta",
+      "Triggiani Domenico",
+      "Serripierri Giuseppe",
+      "De Tullio Anna",
+      "Vozza Alfredo",
+      "Volpe Sara",
+      "Solfrizzi Vincenzo",
+      "Triggiani Vincenzo",
+      "Piazzolla Giuseppina"
+    ],
+    "journal": "Journal of diabetes",
+    "year": "2026",
+    "doi": "10.1111/1753-0407.70293",
+    "abstract": "The review examines the interplay between sarcopenia and type 2 diabetes (T2D), highlighting global burdens and underlying pathophysiological mechanisms and pharmacological strategies to preserve skeletal muscle mass. T2D accelerates muscle wasting through insulin resistance, chronic inflammation, mitochondrial dysfunction, dysfunctional autophagy, and endocrine dysregulation, with gut-muscle axis disturbances-including dysbiosis, increased intestinal permeability, and reduced branched-chain amino acid availability-further exacerbating muscle catabolism. Antihyperglycemic agents exert heterogeneous effects on skeletal muscle: dipeptidyl peptidase type 4 inhibitors are largely neutral, while metformin demonstrates variable outcomes, as also observed with sodium-glucose (co)transporter type 2 inhibitors, and thiazolidinediones. Glucagon-like peptide 1 receptor agonists and dual/incretin or triple receptor agonists induce substantial weight loss with relatively preserved fat-free and skeletal muscle mass; however, loss of skeletal muscle remains inevitable during marked slimming, potentially accounting for up to 10%-30% of total weight reduction, and contributing to sarcopenia risk especially among individuals with baseline skeletal muscle mass complaints and/or those undergoing remarkable weight loss. Emerging agents, including activin/myostatin antagonists, show potentially positive results in preventing loss or enhancing muscle anabolism. Effective management of T2D-induced sarcopenia requires the integration of resistance training, targeted nutrition, utilization of \"muscle-friendly\" antihyperglycemic agents, and novel anabolic or microbiota-modulating therapies. Future clinical trials should adopt longitudinal, mechanistic, and multi-omics approaches with robust muscle-related endpoints, including imaging, functional assessments, and gut-muscle biomarkers (e.g., butyrate, irisin, myostatin, or fibroblast growth factor-21) to optimize interventions and preserve skeletal muscle and metabolic resilience in patients with T2D.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155985/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43155306",
+    "title": "GLP-1 Receptor Agonist Therapy Offers Preoperative Weight Los​s Without Affecting Weight Results or Body Composition After Metabolic Bariatric Surgery.",
+    "authors": [
+      "Abboretti Francesco",
+      "Besson Sacha",
+      "Sani Valentina",
+      "Santini Sara",
+      "Glauser Dimitri",
+      "Teixeira Farinha Hugo",
+      "Favre Lucie",
+      "Mantziari Styliani"
+    ],
+    "journal": "Obesity surgery",
+    "year": "2026",
+    "doi": "10.1007/s11695-026-09079-1",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RA) are increasingly used before metabolic bariatric surgery, yet their impact on postoperative weight trajectories and body composition remains poorly understood. We evaluated whether administration of GLP-1RA before Roux-en-Y gastric bypass (RYGB) yields superior 2-year weight loss, metabolic, and body composition outcomes compared to upfront surgery. All primary laparoscopic RYGB at our tertiary center between January 2017 and April 2023 were retrospectively analyzed, comparing patients treated with preoperative GLP-1RA followed by surgery (MS group, n=68) versus upfront surgery (S group, n=202). Outcomes included 2-year total weight loss (TWL), DXA-derived body composition, and comorbidity evolution. Multivariable regression identified predictors of 24-month suboptimal weight loss, defined as TWL<20%. Baseline BMI was comparable, while diabetes (61.8% vs 18.3%) and dyslipidemia were more prevalent in MS patients (both p<0.001). Preoperative weight loss was greater in MS patients (median 5.0 kg [IQR 0.2-10.0] vs 2.0 [0.0-5.0] kg, p<0.001). Postoperative TWL was similar at 12 months but higher in S patients at 24 months (31.9±8.7% vs 28.9±8.8%, p=0.019). Preoperative BMI was the only independent predictor of suboptimal weight loss (OR 0.861, 95% CI 0.786-0.944, p=0.001). Baseline visceral adipose tissue was higher in MS patients (p=0.013), but no body composition parameter differed between groups at 12 or 24 months after correction for multiple testing. Preoperative GLP-1RA improves pre-surgical weight loss without conferring additional weight loss, metabolic or body composition advantages over upfront RYGB 2 years after surgery. Postoperative weight loss appears primarily driven by surgery, irrespective of preoperative GLP-1RA use.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155306/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43148797",
+    "title": "Beyond Lean Mass: The Underappreciated Role of Skeletal Muscle in Physiological Resilience and Healthspan.",
+    "authors": [
+      "Lees Matthew J",
+      "Phillips Stuart M"
+    ],
+    "journal": "The Journal of nutrition",
+    "year": "2026",
+    "doi": "10.1016/j.tjnut.2026.101978",
+    "abstract": "Twenty years ago, Dr. Robert R. Wolfe proposed that skeletal muscle represented an underappreciated target tissue for promoting health and preventing disease. Since then, the importance of muscle to mobility, metabolic regulation, and responses to physiological stress has become increasingly apparent. Subsequent advances in measurement and experimental research have refined our understanding of skeletal muscle health, particularly the distinction between dual-energy X-ray absorptiometry (DXA)-derived lean soft tissue mass and skeletal muscle quantity, the relationship between acute anabolic responses and longer-term clinical outcomes, and the extent to which changes in muscle quantity parallel changes in function or metabolic phenotype. In this Perspective, we distinguish four related properties of skeletal muscle - quantity, contractile function, metabolic phenotype, and adaptive capacity - and consider how each may contribute differently, and sometimes divergently, to specific dimensions of healthspan. Aging, hospitalization/disuse, and incretin-induced weight loss illustrate how these properties can become decoupled under physiological and therapeutic challenge. We further consider how dietary protein intake, energy balance, and mechanical loading influence these properties, and propose that nutritional and exercise interventions can serve as experimental probes to generate differential changes across the skeletal muscle phenotype, while recognizing their substantial non-muscle effects. Ultimately, establishing a causal contribution of skeletal muscle to healthspan will require direct measurement of the property of interest, prespecified clinically meaningful outcomes, challenge-recovery designs, and analyses interrogating mediation and physiological context. The question is no longer simply whether muscle matters, but which properties of muscle matter, for which outcomes, in whom, and under what conditions.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148797/",
     "screening_status": "não avaliado"
   },
   {
@@ -654,7 +916,8 @@
     "doi": "10.1111/jgs.70769",
     "abstract": "Obesity medications that act through gut-derived hormonal pathways include glucagon-like peptide-1 receptor agonists (GLP-1), dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GLP-1/GIP), and emerging triple glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide/glucagon receptor agonists. These therapies are increasingly prescribed for weight management and glycemic control, as well as for their cardiometabolic and renal benefits. While these medications offer substantial benefits to patients across multiple health conditions, their use in older adults warrants heightened scrutiny. Older adults face increased risks of sarcopenia and frailty, and evidence from major clinical trials suggests that a substantial proportion of medication-associated weight loss agents may result in loss of lean mass, potentially posing risks for this population. Other adverse effects that may be more consequential in older adults include dehydration, malnutrition, perioperative aspiration, and fat-predominant weight regain after discontinuation. This paper provides a clinically oriented framework to guide prescribing decisions for older adults. Drawing on patient scenarios from common geriatric contexts, including frailty, cognitive impairment, glucocorticoid use, and surgical planning, we propose prescribing approaches that optimize therapeutic benefits while mitigating potential harms. We integrate these recommendations within the Geriatrics 5Ms Framework (Mind, Mobility, Medications, Multicomplexity, and Matters Most) to contextualize treatment within geriatrics practice. Lifestyle co-interventions, particularly resistance training, adequate protein intake, and ongoing functional monitoring, emerge as essential components for older adults receiving these therapies. We also discuss identifying priority areas for future research, including age-stratified clinical trials and the routine inclusion of body composition and physical function outcomes.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952307/",
     "screening_status": "não avaliado"
@@ -696,24 +959,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42936958/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42935438",
-    "title": "The use of glucagon-like peptide-1 agonists as a treatment for obesity in older people: risks and benefits.",
-    "authors": [
-      "Kaşkal Mert",
-      "Alam Uazman",
-      "Lip Gregory Y H"
-    ],
-    "journal": "Current opinion in clinical nutrition and metabolic care",
-    "year": "2026",
-    "doi": "10.1097/MCO.0000000000001262",
-    "abstract": "Obesity is an increasingly important health problem in older adults (≥65 years) and is associated with osteoarthritis, impaired mobility, reduced quality of life, cardiovascular disease, and other age-related comorbidities. This narrative review summarizes the current evidence regarding the benefits and risks of glucagon-like peptide-1 receptor agonist (GLP-1 RA) therapy in older adults. GLP-1 RAs, initially developed for the treatment of type 2 diabetes mellitus (T2DM), have emerged as effective pharmacological options for weight reduction and cardiovascular risk reduction. Studies suggest that GLP-1 RAs have clinically meaningful weight loss in older adults, with efficacy comparable to that observed in younger populations. In addition, selected GLP-1 RAs have demonstrated cardiovascular benefits, including reductions in major adverse cardiovascular events (MACE), which may be particularly relevant in older individuals with a high burden of cardiovascular disease. Nevertheless, several concerns should be considered before treatment initiation, including gastrointestinal intolerance, sarcopenia-related muscle loss, ophthalmologic complications, and hypoglycaemia when combined with insulin or sulfonylureas. Furthermore, polypharmacy and age-related physiological changes may increase the likelihood of clinically relevant drug interactions. Current evidence indicates that GLP-1 RAs may represent a valuable therapeutic option for carefully selected older adults, particularly those with severe obesity and cardiometabolic comorbidities.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42935438/",
     "screening_status": "não avaliado"
   },
   {
@@ -925,6 +1170,25 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42871273/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42858788",
+    "title": "Ozempic face and facial aging.",
+    "authors": [
+      "Fathizadeh Sam",
+      "Hwang Angelina S",
+      "Hoss Elika"
+    ],
+    "journal": "Clinics in dermatology",
+    "year": "2026",
+    "doi": "10.1016/j.clindermatol.2026.10.004",
+    "abstract": "The widespread adoption of glucagon-like peptide-1 receptor agonists has introduced a growing clinical challenge for dermatologists and cosmetic practitioners: managing the facial changes associated with rapid weight loss. The term \"Ozempic face\" has entered popular vocabulary to describe the appearance of accelerated facial aging in patients on these medications, characterized by volume deflation, skin laxity, and loss of structural support. This review examines the anatomic and histologic basis of these changes, with attention to the roles of dermal white adipose tissue, skeletal remodeling, and sarcopenia. We discuss the clinical presentation of weight-loss-associated facial change and outline a practical framework for patient assessment and counseling. The timing and sequencing of interventions across the weight-loss journey are addressed, emphasizing a health-first approach that prioritizes tissue preservation. As glucagon-like peptide-1 receptor agonists expand with new therapeutic indications, including those for inflammatory skin diseases, dermatologists are uniquely positioned to counsel and manage patients experiencing these changes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42858788/",
     "screening_status": "não avaliado"
   },
   {

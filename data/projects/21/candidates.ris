@@ -1,4 +1,66 @@
 TY  - JOUR
+ID  - 43167908
+TI  - Lipoxins differentially modulate sex-specific adipose tissue transcriptional programs in diet-induced obesity.
+AU  - Clark Madison
+AU  - Soták Matúš
+AU  - Becerril-Campos Adriana A
+AU  - Suur Bianca E
+AU  - Fujita Kyohei
+AU  - Johnson Robert T
+AU  - Schäfer Lea
+AU  - Larsen Rasmus
+AU  - Harazin Andras
+AU  - Lin Lin
+AU  - Quiding Järbrink Marianne
+AU  - Karaman Sinem
+AU  - Lange Stephan
+AU  - Börgeson Emma
+JO  - Biology of sex differences
+PY  - 2026
+DO  - 10.1186/s13293-026-00986-7
+AB  - Biological sex is an important determinant of adipose tissue distribution, inflammation, and metabolic disease risk. Although females generally show greater protection from obesity-related metabolic dysfunction than males, the molecular mechanisms underlying these differences remain incompletely understood. The specialized pro-resolving lipid mediators lipoxin A4 (LXA4) and lipoxin B4 (LXB4) counter obesity-associated inflammation and promote metabolic homeostasis. However, their effects have been studied predominantly in male animals, leaving potential sex differences largely unexplored. Here, we investigated how biological sex shapes adipose tissue remodeling in response to high-fat diet (HFD) feeding and treatment with LXA4 or LXB4. We used a mouse model of diet-induced obesity to assess sex-dependent responses to HFD feeding and transcriptional/RNA-Seq and histological analyses of perigonadal white adipose tissue from female and male mice were performed to characterize changes in gene expression, adipocyte size, and collagen deposition. HFD induced pronounced transcriptional remodeling of adipose tissue, with substantial differences between males and females. Male mice exhibited stronger inflammatory transcriptional signatures, whereas females displayed gene expression patterns related to acyl-CoA and fatty acid metabolic processes. Lipoxins did not alter weight gain, but LXB4 reduced HFD-induced adipocyte hypertrophy in female mice. Lipoxin signaling further modified adipose tissue gene expression in obesity, with LXB4 eliciting greater transcriptome changes compared to LXA4. Intriguingly, pathway enrichment analysis suggests that LXB4 administration in obesity resulted in increased expression of ribosomal subunits and cytoplasmic translation processes regardless of sex. These findings demonstrate that adipose tissue transcriptomic responses to HFD are strongly influenced by biological sex, and that LXB4 signaling modulates specific aspects of these responses in both a sex- dependent and sex-independent manner. Understanding how pro-resolving lipid mediator pathways interact with sex-dependent and sex-independent genetic adipose tissue programs may provide insight into mechanisms that may inform future therapeutic development for obesity-related metabolic disease.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43167908/
+ER  - 
+
+TY  - JOUR
+ID  - 43156175
+TI  - VATIS: A Circulating Biomarker Score of Visceral Adipose Tissue Macrophage Accumulation in Obesity.
+AU  - Porsche Julia Kristin
+AU  - Schmidt Anna-Sophie
+AU  - Matz-Soja Madlen
+AU  - Körner Christiane
+AU  - Berg Thomas
+AU  - Wagner Ulf
+AU  - Stumvoll Michael
+AU  - Blüher Matthias
+AU  - Hoffmann Anne
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71642
+AB  - We aimed to derive a circulating biomarker signature associated with visceral adipose tissue (VAT) macrophage abundance and assess its relevance to metabolic dysfunction in obesity. VAT macrophages were quantified histologically in a discovery cohort of 77 individuals with morbid obesity (mean BMI 46.5 kg/m2). Circulating biomarkers were evaluated for their associations with VAT macrophage abundance and entered into stepwise regression with repeated cross-validation to derive the visceral adipose tissue inflammation score (VATIS). VATIS performance was evaluated against conventional anthropometric and biochemical parameters, as well as its ability to identify individuals with an unfavourable metabolic profile in two independent application cohorts lacking VAT macrophage measurements. A parsimonious three-biomarker score comprising progranulin, retinol-binding protein 4 (RBP4) and chemerin showed the strongest association with macrophage abundance (ρ = 0.77, p < 0.001). The resulting score was defined as VATIS = 1.61 × chemerin + 2.00 × RBP4 + 2.27 × progranulin (z-standardised concentrations). VATIS explained 70% of the variance in VAT macrophage abundance, with greater explanatory performance than BMI, CRP and HbA1c. VATIS discriminated between individuals with favourable and unfavourable metabolic profiles in two independent application cohorts (AUC = 0.83 and AUC = 0.70). VATIS, a circulating biomarker-based score, was associated with VAT macrophage abundance in the discovery cohort and with metabolic dysfunction across independent application cohorts. These findings support its potential as a minimally invasive surrogate of VAT macrophage-associated inflammation, which otherwise requires tissue biopsies for direct assessment.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43156175/
+ER  - 
+
+TY  - JOUR
+ID  - 43153496
+TI  - Stellera chamaejasme L. attenuates high-fat diet-induced obesity and improves glucose homeostasis in mice.
+AU  - Kim Eunbin
+AU  - Park Kyeoungtae
+AU  - Yeon Jaegoo
+AU  - Bazarragchaa Badamtsetseg
+AU  - Kim Soo-Yong
+AU  - Suh Sung-Suk
+AU  - Kim Jung Jin
+AU  - Lee Yun Sok
+AU  - Seo Jong Bae
+JO  - PloS one
+PY  - 2026
+DO  - 10.1371/journal.pone.0363569
+AB  - Stellera chamaejasme L. (SCL) is a medicinal plant traditionally used in East Asian medicine to treat chronic skin disorders and severe edema. Our previous work showed that SCL extract inhibits adipocyte differentiation in vitro through its regulation of adipogenic and lipogenic pathways. However, its effects on diet-induced obesity in vivo remain undetermined. Here, we investigated whether SCL extract attenuates high-fat diet (HFD)-induced obesity and metabolic dysfunction in C57BL/6 mice. Treatment with SCL extract reduced body weight gain and white adipose tissue (WAT) mass in a dose-dependent manner; estimated energy intake did not differ significantly among the HFD-fed groups. Moreover, treatment improved glucose tolerance and attenuated histological evidence of hepatic lipid accumulation in HFD-fed mice. Histological analysis showed reduced adipocyte hypertrophy in WAT and less lipid accumulation in brown adipose tissue (BAT). In WAT, treatment decreased the expression of adipogenic and lipogenic genes. It also reduced inflammatory gene expression while increasing adiponectin protein expression in this tissue. Together, these results suggest that SCL extract may attenuate HFD-induced obesity, improve glucose tolerance, and reduce hepatic lipid accumulation. These effects were associated with reduced WAT expansion, lower inflammatory gene expression, and increased adiponectin expression in adipose tissue.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43153496/
+ER  - 
+
+TY  - JOUR
 ID  - 43126443
 TI  - ERRα associated mitochondrial reprogramming by CRISPR-MAP-Edited MSC-Derived Mito-EVs in MASLD.
 AU  - Liu Si-Yen

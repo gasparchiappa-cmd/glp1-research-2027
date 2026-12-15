@@ -18,6 +18,26 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42989942",
+    "title": "Sarcopenic obesity: definition, pathophysiology, and intervention strategies.",
+    "authors": [
+      "Guillet Christelle",
+      "Embry Audrey",
+      "Pinel Alexandre",
+      "Boirie Yves"
+    ],
+    "journal": "Current opinion in clinical nutrition and metabolic care",
+    "year": "2027",
+    "doi": "10.1097/MCO.0000000000001264",
+    "abstract": "Sarcopenic obesity (SO) is increasingly recognized as a clinically relevant condition associated with functional impairment, cardiometabolic complications, disability and mortality. However, its diagnosis remains challenging because of heterogeneous definitions, uncertain thresholds, and limited accessibility of body composition assessment in routine clinical practice. This review summarizes recent advances and remaining challenges in the characterization and management of SO. Recent studies have contributed to a better understanding of the epidemiology, clinical consequences and multifactorial pathophysiology of SO, highlighting the importance of muscle quality and the interplay between adipose tissue, skeletal muscle, immune, endocrine and metabolic pathways. Emerging approaches, including pragmatic functional screening tools, innovative phenotype index and artificial intelligence, may improve disease characterization and risk stratification, although further validation is needed. Multicomponent lifestyle interventions combining exercise and nutritional optimization remain the mainstay of management, while incretin-based therapies raise new questions regarding muscle preservation and weight cycling. SO remains a heterogeneous and incompletely characterized condition. Progress toward clinical implementation will require greater harmonization of diagnostic approaches, validation of emerging tools, and intervention trials assessing muscle-related and patient-centred outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42989942/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42897091",
     "title": "Weight Regain After Incretin Treatment: The Lean Mass Deficit Hypothesis and a Role for Testosterone Combination Therapy in Men.",
     "authors": [
@@ -71,6 +91,135 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42834213/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43176004",
+    "title": "Incretin-Based Therapies and Skeletal Muscle Health in Chronic Liver Disease: From Body Composition to Sarcopenia.",
+    "authors": [
+      "Gallo Paolo",
+      "Di Cola Simone",
+      "Terracciani Francesca",
+      "Flagiello Valentina",
+      "Vignone Anthony",
+      "Ardigò Beatrice",
+      "Falcomatà Andrea",
+      "Valsecchi Alessandro",
+      "Maddaloni Ernesto",
+      "Picardi Antonio",
+      "Vespasiani-Gentilucci Umberto"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272310563",
+    "abstract": "Incretin-based therapies have transformed the management of obesity and type 2 diabetes and are increasingly used in metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Their marked weight-reducing effects, however, are accompanied by variable reductions in lean mass, raising concerns about skeletal muscle preservation, particularly in patients with chronic liver disease, in whom sarcopenia, myosteatosis and nutritional vulnerability are highly prevalent. Importantly, loss of lean mass should not be equated with loss of skeletal muscle or with sarcopenia. Available evidence indicates that fat mass generally decreases to a greater extent than lean mass, that muscle fat infiltration may improve, and that muscle strength and physical performance may remain preserved in selected populations. These apparently divergent responses likely reflect the combined effects of reduced adiposity, improved insulin sensitivity and substrate partitioning, altered muscle perfusion and proteostasis, and treatment-related reductions in energy and protein intake. Their clinical relevance may differ substantially according to baseline anabolic reserve and liver disease severity. In cirrhosis, accelerated starvation, anabolic resistance, frailty and malnutrition may increase susceptibility to clinically meaningful muscle loss. Direct muscle-specific evidence in cirrhosis remains scarce, and the proposed clinical framework should therefore be considered hypothesis-generating. This narrative review examines the clinical and mechanistic evidence linking incretin-based therapies, skeletal muscle and chronic liver disease, and proposes a framework for patient selection, nutritional management, exercise and multidimensional muscle monitoring.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176004/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43174854",
+    "title": "Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH-A Mechanistic and Clinical Commentary from the Editor.",
+    "authors": [
+      "Guéant Jean-Louis"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18233887",
+    "abstract": "Obesity and type 2 diabetes are major drivers of metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Recent articles published in Nutrients highlight the complex interactions between dietary patterns, gut microbiota-derived short-chain fatty acids (SCFAs), ketone bodies, skeletal muscle metabolism, and neuroendocrine signaling. This editorial commentary integrates these findings with emerging clinical evidence on incretin-based therapies and critically examines ketogenic and fiber-rich dietary strategies in patients with obesity, diabetes, and MASLD/MASH. Although ketogenic diets may improve short-term weight loss, glycemic control, and noninvasive measures of hepatic steatosis, their long-term sustainability and safety remain uncertain, particularly in patients receiving insulin, insulin secretagogues, or sodium-glucose cotransporter-2 inhibitors. Moreover, evidence supporting additional histological benefits of ketogenic diets when combined with GLP-1 receptor agonists remains insufficient. Conversely, fiber-rich dietary patterns may favorably influence gut microbial metabolism, intestinal barrier function, insulin sensitivity, and inflammatory pathways, although direct evidence for histological MASH resolution remains limited. The histological benefits demonstrated with semaglutide and tirzepatide reinforce the importance of identifying nutritional strategies that optimize treatment outcomes without compromising muscle mass or nutritional adequacy. In the absence of robust randomized trials supporting ketogenic-incretin combinations, routine promotion of nutritional ketosis in obese patients with diabetes and MASH appears premature. A sustainable dietary approach emphasizing fermentable fiber, individualized protein adequacy, and resistance exercise provides a pragmatic foundation for metabolic health and muscle-function preservation during incretin-based treatment, not a proven strategy for histological MASH reversal. Prospective comparative trials incorporating liver histology, body composition, metabolic biomarkers, and long-term safety outcomes are needed to establish the optimal dietary strategy.",
+    "publication_types": [
+      "Comment",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43157808",
+    "title": "Obesity in heart failure with preserved and reduced ejection fraction: distinct roles and differing therapeutic evidence.",
+    "authors": [
+      "Tokcan Mert",
+      "Girerd Nicolas",
+      "Kessler Thorsten",
+      "Böhm Michael"
+    ],
+    "journal": "European heart journal supplements : journal of the European Society of Cardiology",
+    "year": "2026",
+    "doi": "10.1093/eurheartjsupp/suag126",
+    "abstract": "Obesity is more than a comorbidity of heart failure (HF). In heart failure with preserved ejection fraction (HFpEF), it acts as a major pathophysiological driver of a distinct, potentially treatable cardiometabolic phenotype. Visceral adiposity, dysfunctional adipose tissue, inflammation, renal sodium retention, haemodynamic overload, and skeletal-muscle dysfunction interact to promote congestion and impair exercise tolerance, often despite low natriuretic peptide concentrations. Assessment should extend beyond body mass index to include fat distribution, volume status, functional reserve, and cardiometabolic and renal dysfunction. Treatment integrates guideline-directed HF therapy, non-steroidal mineralocorticoid receptor antagonists (MRA), incretin-based weight-loss therapy, decongestion, structured exercise, and nutritional support. Randomized trials now show that semaglutide improves symptoms, physical function, and body weight in obesity-related HFpEF. Tirzepatide promotes weight loss and reduces worsening HF events. Direct randomized evidence therefore supports incretin-based treatment in obesity-related HFpEF, whereas its efficacy as disease-modifying HFrEF therapy remains unestablished and its safety in advanced HFrEF requires further study. Bariatric surgery remains an option for selected patients, although evidence in established HF is limited. Maintaining muscle mass and monitoring kidney function, blood pressure, and nutritional status are essential. Ultimately, treatment success should be measured by function, congestion, and quality of life-not weight alone.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157808/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43155985",
+    "title": "Sarcopenia and Type 2 Diabetes Mellitus: Global Burden, Bidirectional Pathophysiological Links, and Pharmacological Approaches to Preserve Skeletal Muscle.",
+    "authors": [
+      "Lisco Giuseppe",
+      "Zupo Roberta",
+      "Triggiani Domenico",
+      "Serripierri Giuseppe",
+      "De Tullio Anna",
+      "Vozza Alfredo",
+      "Volpe Sara",
+      "Solfrizzi Vincenzo",
+      "Triggiani Vincenzo",
+      "Piazzolla Giuseppina"
+    ],
+    "journal": "Journal of diabetes",
+    "year": "2026",
+    "doi": "10.1111/1753-0407.70293",
+    "abstract": "The review examines the interplay between sarcopenia and type 2 diabetes (T2D), highlighting global burdens and underlying pathophysiological mechanisms and pharmacological strategies to preserve skeletal muscle mass. T2D accelerates muscle wasting through insulin resistance, chronic inflammation, mitochondrial dysfunction, dysfunctional autophagy, and endocrine dysregulation, with gut-muscle axis disturbances-including dysbiosis, increased intestinal permeability, and reduced branched-chain amino acid availability-further exacerbating muscle catabolism. Antihyperglycemic agents exert heterogeneous effects on skeletal muscle: dipeptidyl peptidase type 4 inhibitors are largely neutral, while metformin demonstrates variable outcomes, as also observed with sodium-glucose (co)transporter type 2 inhibitors, and thiazolidinediones. Glucagon-like peptide 1 receptor agonists and dual/incretin or triple receptor agonists induce substantial weight loss with relatively preserved fat-free and skeletal muscle mass; however, loss of skeletal muscle remains inevitable during marked slimming, potentially accounting for up to 10%-30% of total weight reduction, and contributing to sarcopenia risk especially among individuals with baseline skeletal muscle mass complaints and/or those undergoing remarkable weight loss. Emerging agents, including activin/myostatin antagonists, show potentially positive results in preventing loss or enhancing muscle anabolism. Effective management of T2D-induced sarcopenia requires the integration of resistance training, targeted nutrition, utilization of \"muscle-friendly\" antihyperglycemic agents, and novel anabolic or microbiota-modulating therapies. Future clinical trials should adopt longitudinal, mechanistic, and multi-omics approaches with robust muscle-related endpoints, including imaging, functional assessments, and gut-muscle biomarkers (e.g., butyrate, irisin, myostatin, or fibroblast growth factor-21) to optimize interventions and preserve skeletal muscle and metabolic resilience in patients with T2D.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155985/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43148797",
+    "title": "Beyond Lean Mass: The Underappreciated Role of Skeletal Muscle in Physiological Resilience and Healthspan.",
+    "authors": [
+      "Lees Matthew J",
+      "Phillips Stuart M"
+    ],
+    "journal": "The Journal of nutrition",
+    "year": "2026",
+    "doi": "10.1016/j.tjnut.2026.101978",
+    "abstract": "Twenty years ago, Dr. Robert R. Wolfe proposed that skeletal muscle represented an underappreciated target tissue for promoting health and preventing disease. Since then, the importance of muscle to mobility, metabolic regulation, and responses to physiological stress has become increasingly apparent. Subsequent advances in measurement and experimental research have refined our understanding of skeletal muscle health, particularly the distinction between dual-energy X-ray absorptiometry (DXA)-derived lean soft tissue mass and skeletal muscle quantity, the relationship between acute anabolic responses and longer-term clinical outcomes, and the extent to which changes in muscle quantity parallel changes in function or metabolic phenotype. In this Perspective, we distinguish four related properties of skeletal muscle - quantity, contractile function, metabolic phenotype, and adaptive capacity - and consider how each may contribute differently, and sometimes divergently, to specific dimensions of healthspan. Aging, hospitalization/disuse, and incretin-induced weight loss illustrate how these properties can become decoupled under physiological and therapeutic challenge. We further consider how dietary protein intake, energy balance, and mechanical loading influence these properties, and propose that nutritional and exercise interventions can serve as experimental probes to generate differential changes across the skeletal muscle phenotype, while recognizing their substantial non-muscle effects. Ultimately, establishing a causal contribution of skeletal muscle to healthspan will require direct measurement of the property of interest, prespecified clinically meaningful outcomes, challenge-recovery designs, and analyses interrogating mediation and physiological context. The question is no longer simply whether muscle matters, but which properties of muscle matter, for which outcomes, in whom, and under what conditions.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148797/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43148306",
+    "title": "Exercise-induced gut microbiota remodeling and incretin signaling: An epigenetic framework linking physical activity to metabolic health.",
+    "authors": [
+      "Mbydeen Mohammad",
+      "Saleh Mohammed Yakdhan",
+      "Saleh Ahmed Yakdhan",
+      "Khasanov Oybek",
+      "Oqboyev Zairullo",
+      "Al Hiali Taha",
+      "Mohamed Ali Falah"
+    ],
+    "journal": "Biochemical and biophysical research communications",
+    "year": "2026",
+    "doi": "10.1016/j.bbrc.2026.155005",
+    "abstract": "Physical exercise, the gut microbiota, and incretin hormone signaling are each established regulators of metabolic homeostasis, yet their integration into a single mechanistic framework remains largely unexplored. Evidence from mainly animal and cell-based studies indicates that exercise can reshape the composition of the gut microbiota, and that microbial metabolites, including short-chain fatty acids (SCFAs) and bile acids, can stimulate secretion of glucagon-like peptide-1 (GLP-1), an incretin hormone that regulates postprandial glucose, satiety, and energy balance, from enteroendocrine L-cells through GPR41/GPR43 and the bile acid receptor TGR5. In one exercise-intervention mouse study, the exercise-induced rise in circulating GLP-1 depended on the gut microbiota; which receptors mediate that response has not been tested. In parallel, exercise-induced myokines, including interleukin-6 (IL-6) and irisin, may influence GLP-1 and β-cell function, although the findings are model dependent and partly contradictory. Separately, butyrate acts as a histone deacetylase (HDAC) inhibitor in muscle cell and rodent models, typically at exposures well above those expected in peripheral blood, and both GLP-1 receptor signaling and acute exercise are associated with DNA methylation changes in different tissues. This review organizes these observations into a hypothesis-generating Exercise-Microbiota-Incretin-Epigenome framework and grades the evidence for each link as directly demonstrated, indirectly supported, or hypothetical. Convergence of the epigenetic routes on shared muscle loci, particularly PGC-1α, is presented as a prediction of the framework rather than an established mechanism, because the supporting data come from different tissues and loci. We discuss implications for exercise prescription and for response variability to GLP-1/GIP receptor agonists, and outline priority directions for human mechanistic and multi-omics research.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148306/",
     "screening_status": "não avaliado"
   },
   {
@@ -293,9 +442,9 @@
     "pmid": "43068724",
     "title": "Clinical considerations with GLP-1 therapies for obesity and knee osteoarthritis: A focus on musculoskeletal health and nutritional concerns.",
     "authors": [
-      "Godziuk K",
-      "Miller G D",
-      "Schafer A L"
+      "Godziuk Kristine",
+      "Miller Gary D",
+      "Schafer Anne L"
     ],
     "journal": "Osteoarthritis and cartilage",
     "year": "2026",
@@ -491,25 +640,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "42989942",
-    "title": "Sarcopenic obesity: definition, pathophysiology, and intervention strategies.",
-    "authors": [
-      "Guillet Christelle",
-      "Embry Audrey",
-      "Pinel Alexandre",
-      "Boirie Yves"
-    ],
-    "journal": "Current opinion in clinical nutrition and metabolic care",
-    "year": "2026",
-    "doi": "10.1097/MCO.0000000000001264",
-    "abstract": "Sarcopenic obesity (SO) is increasingly recognized as a clinically relevant condition associated with functional impairment, cardiometabolic complications, disability and mortality. However, its diagnosis remains challenging because of heterogeneous definitions, uncertain thresholds, and limited accessibility of body composition assessment in routine clinical practice. This review summarizes recent advances and remaining challenges in the characterization and management of SO. Recent studies have contributed to a better understanding of the epidemiology, clinical consequences and multifactorial pathophysiology of SO, highlighting the importance of muscle quality and the interplay between adipose tissue, skeletal muscle, immune, endocrine and metabolic pathways. Emerging approaches, including pragmatic functional screening tools, innovative phenotype index and artificial intelligence, may improve disease characterization and risk stratification, although further validation is needed. Multicomponent lifestyle interventions combining exercise and nutritional optimization remain the mainstay of management, while incretin-based therapies raise new questions regarding muscle preservation and weight cycling. SO remains a heterogeneous and incompletely characterized condition. Progress toward clinical implementation will require greater harmonization of diagnostic approaches, validation of emerging tools, and intervention trials assessing muscle-related and patient-centred outcomes.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42989942/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "42969039",
     "title": "Evolutionary perspectives on GLP-1 receptor agonists and the modern obesity, sedentary behaviour, and loneliness epidemics.",
     "authors": [
@@ -656,7 +786,8 @@
     "doi": "10.1111/jgs.70769",
     "abstract": "Obesity medications that act through gut-derived hormonal pathways include glucagon-like peptide-1 receptor agonists (GLP-1), dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GLP-1/GIP), and emerging triple glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide/glucagon receptor agonists. These therapies are increasingly prescribed for weight management and glycemic control, as well as for their cardiometabolic and renal benefits. While these medications offer substantial benefits to patients across multiple health conditions, their use in older adults warrants heightened scrutiny. Older adults face increased risks of sarcopenia and frailty, and evidence from major clinical trials suggests that a substantial proportion of medication-associated weight loss agents may result in loss of lean mass, potentially posing risks for this population. Other adverse effects that may be more consequential in older adults include dehydration, malnutrition, perioperative aspiration, and fat-predominant weight regain after discontinuation. This paper provides a clinically oriented framework to guide prescribing decisions for older adults. Drawing on patient scenarios from common geriatric contexts, including frailty, cognitive impairment, glucocorticoid use, and surgical planning, we propose prescribing approaches that optimize therapeutic benefits while mitigating potential harms. We integrate these recommendations within the Geriatrics 5Ms Framework (Mind, Mobility, Medications, Multicomplexity, and Matters Most) to contextualize treatment within geriatrics practice. Lifestyle co-interventions, particularly resistance training, adequate protein intake, and ongoing functional monitoring, emerge as essential components for older adults receiving these therapies. We also discuss identifying priority areas for future research, including age-stratified clinical trials and the routine inclusion of body composition and physical function outcomes.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952307/",
     "screening_status": "não avaliado"

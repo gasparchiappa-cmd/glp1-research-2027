@@ -28,6 +28,7 @@
     "doi": "10.1016/j.jpsychires.2026.10.039",
     "abstract": "Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.",
     "publication_types": [
+      "Evidence Synthesis",
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42962407/",
@@ -110,6 +111,27 @@
       "Consensus Statement"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42825923/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42805610",
+    "title": "The dual incretin agonist tirzepatide blunts nicotine-induced behaviours and neurochemistry in male mice.",
+    "authors": [
+      "Edvardsson Christian E",
+      "Emous Thaynnam A",
+      "Witley Sarah",
+      "Ericson Mia",
+      "Adermark Louise",
+      "Jerlhag Elisabet"
+    ],
+    "journal": "British journal of pharmacology",
+    "year": "2027",
+    "doi": "10.1111/bph.70678",
+    "abstract": "Nicotine dependence remains one of the leading causes of morbidity and mortality worldwide, with high relapse rates and post-cessation weight gain representing persistent barriers to sustained abstinence. The incretin hormones glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) have emerged as novel treatment targets, as they appear to influence both reward-related behaviours associated with addictive substances and body weight regulation. Whether recently developed multi-receptor incretin agonists such as tirzepatide, a long-acting dual GIP/GLP-1 receptor agonist, affect nicotine-induced behaviours remains unstudied. We investigated whether tirzepatide affects nicotine-induced behaviours (locomotor stimulation and expression of locomotor sensitisation, expression and reinstatement of conditioned place preference) and related neurochemistry (in vivo microdialysis and ex vivo tissue neurochemical analysis) in male mice. Tirzepatide attenuated nicotine-induced locomotor stimulation in a dose-related manner, and reduced nicotine-induced place preference, and in vivo accumbal dopamine release. Furthermore, tirzepatide suppressed reinstatement of nicotine place preference and prevented the expression of locomotor sensitisation, indicating effects beyond acute reward processing. Ex vivo neurochemical analysis of addiction-related brain regions in nicotine-sensitised mice revealed that tirzepatide blocked nicotine-induced dopamine elevations in the nucleus accumbens, ventral tegmental area and lateral septum. Furthermore, tirzepatide restored levels of multiple neurotransmitter systems, such as GABA, in a brain region-specific manner, suggesting possible effects beyond dopaminergic signalling alone. Collectively, these findings indicate that tirzepatide attenuates nicotine-induced locomotor stimulation and dopamine release, as well as the expression and reinstatement of place preference, and the expression of locomotor sensitisation, in mice.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42805610/",
     "screening_status": "não avaliado"
   },
   {
@@ -661,27 +683,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42825450/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42805610",
-    "title": "The dual incretin agonist tirzepatide blunts nicotine-induced behaviours and neurochemistry in male mice.",
-    "authors": [
-      "Edvardsson Christian E",
-      "Emous Thaynnam A",
-      "Witley Sarah",
-      "Ericson Mia",
-      "Adermark Louise",
-      "Jerlhag Elisabet"
-    ],
-    "journal": "British journal of pharmacology",
-    "year": "2026",
-    "doi": "10.1111/bph.70678",
-    "abstract": "Nicotine dependence remains one of the leading causes of morbidity and mortality worldwide, with high relapse rates and post-cessation weight gain representing persistent barriers to sustained abstinence. The incretin hormones glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) have emerged as novel treatment targets, as they appear to influence both reward-related behaviours associated with addictive substances and body weight regulation. Whether recently developed multi-receptor incretin agonists such as tirzepatide, a long-acting dual GIP/GLP-1 receptor agonist, affect nicotine-induced behaviours remains unstudied. We investigated whether tirzepatide affects nicotine-induced behaviours (locomotor stimulation and expression of locomotor sensitisation, expression and reinstatement of conditioned place preference) and related neurochemistry (in vivo microdialysis and ex vivo tissue neurochemical analysis) in male mice. Tirzepatide attenuated nicotine-induced locomotor stimulation in a dose-related manner, and reduced nicotine-induced place preference, and in vivo accumbal dopamine release. Furthermore, tirzepatide suppressed reinstatement of nicotine place preference and prevented the expression of locomotor sensitisation, indicating effects beyond acute reward processing. Ex vivo neurochemical analysis of addiction-related brain regions in nicotine-sensitised mice revealed that tirzepatide blocked nicotine-induced dopamine elevations in the nucleus accumbens, ventral tegmental area and lateral septum. Furthermore, tirzepatide restored levels of multiple neurotransmitter systems, such as GABA, in a brain region-specific manner, suggesting possible effects beyond dopaminergic signalling alone. Collectively, these findings indicate that tirzepatide attenuates nicotine-induced locomotor stimulation and dopamine release, as well as the expression and reinstatement of place preference, and the expression of locomotor sensitisation, in mice.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42805610/",
     "screening_status": "não avaliado"
   },
   {

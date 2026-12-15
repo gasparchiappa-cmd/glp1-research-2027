@@ -32,9 +32,96 @@
     "doi": "10.1111/dom.71441",
     "abstract": "Perirenal adipose tissue (PRAT) surrounds the kidney and may contribute to chronic kidney disease (CKD) progression. SGLT2 inhibitors have been associated with reductions in this depot, but PRAT has not been quantified under GLP-1RA-based therapy in CKD. We assessed ultrasound-measured PRAT thickness under both treatments and whether changes tracked weight loss. Adults with CKD Stages 1-4 in the prospective ADIPO-CKD inception cohort underwent ultrasound at baseline and at the 8-month visit. PRAT thickness was the mean of right and left measurements; epicardial adipose tissue and body composition were also assessed. Patients received neither drug class (reference), SGLT2i or GLP-1RA-based therapy. Follow-up PRAT was analysed by covariance analysis adjusted for baseline. Of 277 patients, 80 had paired studies (32 reference, 24 SGLT2i, 24 GLP-1RA-based; body weight 46-122 kg). PRAT was unchanged in the reference group (+0.035 cm, p = 0.376) and decreased with SGLT2i (-0.273 cm, -20.4%, p = 0.0006) and GLP-1RA-based therapy (-0.463 cm, -36.2%, p < 0.0001). Adjusted differences versus reference were -0.227 cm (95% CI -0.417 to -0.036) and -0.433 cm (-0.622 to -0.244); under multiple imputations, -0.218 cm (-0.482 to +0.046) and -0.421 cm (-0.693 to -0.149). GLP-1RA-based therapy reduced body weight, fat mass and visceral fat area; SGLT2i only body weight, modestly. PRAT change correlated with none. In CKD, both drug classes were associated with lower follow-up PRAT, not explained by measured body-composition change. Under multiple imputations, both estimates were essentially unchanged, though the SGLT2i interval included no difference. PRAT may represent a candidate depot-specific target. ClinicalTrials.gov identifier: NCT07309094 (ADIPO-CKD).",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Observational Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42865317/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43181530",
+    "title": "Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis.",
+    "authors": [
+      "Moradell Ana",
+      "Ara-Gimeno Susana",
+      "Gogna Anna",
+      "Lopes Mariana",
+      "Pinheiro Mariana",
+      "Mitola Stefania",
+      "Fonseca Carla",
+      "Esteves Dulce",
+      "Casajús Jose Antonio",
+      "Vicente-Rodríguez Germán",
+      "Gómez-Bruton Alejandro"
+    ],
+    "journal": "International journal of obesity (2005)",
+    "year": "2026",
+    "doi": "10.1038/s41366-026-02306-w",
+    "abstract": "GLP-1 receptor agonists (GLP-1 RAs) produce substantial weight loss, but their effects on resting metabolic rate (RMR) and the extent to which these changes are explained by body composition alterations remain unclear. We aimed to evaluate the effect of GLP-1 RAs on RMR and to determine whether RMR changes are explained by concurrent changes in body composition in adults with overweight, obesity, or related metabolic disorders. Systematic review and meta-analysis following PRISMA 2020 guidelines (PROSPERO: CRD420261308178). PubMed, Web of Science and Scopus were searched from inception to June 2026. Studies were eligible if they measured RMR by indirect calorimetry and had a minimum follow-up of one week. Risk of bias was assessed using RoB 2 and ROBINS-I. A difference-in-differences (DiD) analysis of studies with control-arm data was conducted as the primary analysis and sequential meta-regression analyses were performed. Fifteen studies were included in the systematic review and nine in the meta-analysis. The DiD analysis showed a significant, comparator-adjusted reduction in RMR (-82.8 kcal/day; 95% CI -138.5, -27.0; p = 0.004; I² = 0.0%). A secondary pre-post pooled analysis (k = 8) showed a comparable reduction (-79.3 kcal/day; 95% CI -126.4, -32.2; p = 0.001). In meta-regression (k = 7), changes in body weight, fat mass and fat-free mass each moderated RMR change (R² = 43-64%), but none remained significant after excluding the most influential trial. Certainty of evidence was very low (GRADE). GLP-1-based therapies are associated with a modest reduction in RMR, largely related to concurrent weight and body-composition loss rather than a drug-specific effect. Whether preserving lean mass attenuates this decline or improves long-term weight outcomes requires dedicated trials.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181530/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43178861",
+    "title": "Incretin-based therapy in partial lipodystrophy: emerging evidence and unresolved clinical questions.",
+    "authors": [
+      "Chaturvedi Richa",
+      "Pradhan Aprajita",
+      "Mathew Anu",
+      "Sharma Monika",
+      "Goyal Monika",
+      "Kachroo Varsha"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.2038575",
+    "abstract": "Partial lipodystrophy (PL) is a rare disorder in which deficient subcutaneous adipose storage drives ectopic lipid deposition, severe insulin resistance, diabetes, hypertriglyceridaemia with a risk of pancreatitis, and steatotic liver disease. Treatment options are limited: metreleptin is less effective in PL than in generalised lipodystrophy and is not approved for PL in the United States. Incretin-based therapies, which reduce energy intake, glycaemia, triglycerides and hepatic fat in type 2 diabetes and obesity, are increasingly used off-label. Since 2024, four retrospective cohorts (144 patients) have reported that glucagon-like peptide-1 receptor agonists and the dual GIP/GLP-1 receptor agonist tirzepatide lower HbA1c, triglycerides and body weight, with tirzepatide also reducing insulin requirements. Gastrointestinal effects were common and led to discontinuation in about 7-13% of patients. Pancreatitis was reported in five patients; most cases had possible alternative explanations, but a treatment-related contribution cannot be excluded. However, the evidence is uncontrolled: the tirzepatide cohorts consist mainly of clinically defined FPLD1, whereas the largest GLP-1RA cohort consists mainly of genetically confirmed FPLD. Comparisons are confounded by differences in baseline BMI, prior therapy and follow-up, so the relative efficacy of single and dual agonists, and their efficacy in genetically confirmed subtypes, remain uncertain. This mini review summarises the mechanistic rationale, evidence, and safety of incretin therapy in PL, and discusses unresolved questions: patient selection beyond BMI, loss of residual fat and lean mass, the contribution of GIP agonism, subtype-specific responses, combination with metreleptin, and long-term outcomes. We propose a pragmatic approach and priorities for controlled trials.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178861/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43175018",
+    "title": "Far Beyond Weight Loss: GLP-1 and Dual GIP/GLP-1 Receptor Agonists, Eating Behavior, and Eating Disorder Risk-A Narrative Review.",
+    "authors": [
+      "de Mello Neto Salim Abib Attuch",
+      "Nogueira Roberto José Negrão",
+      "Hortencio Tais Daiene Russo"
+    ],
+    "journal": "Nutrients",
+    "year": "2026",
+    "doi": "10.3390/nu18234051",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs), such as semaglutide and liraglutide and the dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonist (GIP/GLP-1RA) tirzepatide, have emerged as highly effective agents for obesity and type 2 diabetes, producing substantial weight loss and metabolic improvements. Beyond these outcomes, accumulating evidence shows that these agents influence body composition, including a reduction in lean mass and eating behavior, reducing appetite, food cravings, and maladaptive eating patterns through integrated peripheral and central mechanisms involving the gut-brain axis and mesolimbic reward pathways. However, this therapeutic potential is accompanied by a clinically relevant paradox: while these agents may ameliorate disordered eating, pharmacovigilance analyses have identified disproportionate reporting signals for restrictive and pathological eating patterns in susceptible individuals, although such signals do not establish incidence or causality. We integrate these effects within a dual-trajectory conceptual framework encompassing eating behavior, nutritional intake, and body composition, and we discuss the clinical relevance of lean mass loss and practical nutritional management, including the estimation of protein requirements in individuals with obesity. The current evidence base is constrained by short follow-up periods, absence of standardized behavioral outcome measures, underrepresentation of vulnerable populations, and the scarcity of prospective studies designed to assess eating disorders and psychiatric endpoints. Growing concerns regarding misuse, including use for aesthetic purposes and unsupervised access, extend the public health implications of these treatments. These issues reinforce the need for structured clinical approaches incorporating screening for eating disorders, nutritional monitoring, and mental health assessment, which are summarized in a stepwise, expert-based clinical algorithm. In conclusion, the benefits of GLP-1RAs and GIP/GLP-1RAs in weight management and metabolic control must be carefully balanced against potential behavioral, nutritional, and psychiatric risks through a comprehensive and individualized clinical approach, with multiprofessional support for patients at higher risk.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175018/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43172596",
+    "title": "Pharmacological targeting of the INHBE/Activin E-ALK7 axis in obesity: human genetic evidence, therapeutic strategies and context-dependent adipose-liver divergence.",
+    "authors": [
+      "Hou Guizhang",
+      "Gao Tianshu"
+    ],
+    "journal": "Pharmacological research",
+    "year": "2026",
+    "doi": "10.1016/j.phrs.2026.109825",
+    "abstract": "The therapeutic value of targeting adipose tissue in obesity depends on fat distribution and the fate of mobilized lipid, rather than weight loss alone. INHBE encodes inhibin βE, which forms the liver-derived ligand Activin E. Activin E signals through activin receptor-like kinase 7 (ALK7), encoded by ACVR1C, to restrain adipocyte lipolysis. Human variants nominate INHBE and ACVR1C as potential therapeutic targets, but do not establish the consequences of pharmacological inhibition in adults. In this narrative review, we examine ligand-receptor pharmacology, insulin-regulated adipose-liver lipid flux, human genetic evidence, experimental perturbations and emerging INHBE- or ALK7-directed treatments. We distinguish established effects on adipocyte lipolysis from proposed downstream consequences for hepatic glucose production, lipid oxidation and systemic lipoprotein handling. In mouse models, pathway disruption can produce context-dependent adipose-liver divergence, with reduced adiposity accompanied by hepatic steatosis and impaired insulin action. Early human RNA interference disclosures provide evidence of target engagement and preliminary body-composition changes, while hepatic outcomes remain supported by limited exploratory findings. Incretin-based therapies influence insulin secretion, food intake and peripheral substrate handling, potentially altering the metabolic context of pathway inhibition, but direct signaling interactions and additional clinical benefit remain unproven. We examine intervention characteristics and biological context as candidate explanations for divergent outcomes, with mouse-to-human translation considered throughout. Establishing therapeutic value will require matched treatment comparisons and longitudinal assessment of fat distribution, hepatic lipid burden, insulin sensitivity and systemic lipid handling.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172596/",
     "screening_status": "não avaliado"
   },
   {
@@ -245,7 +332,8 @@
     "doi": "10.1097/DSS.0000000000005459",
     "abstract": "Glucagon-like peptide-1-based therapies have transformed obesity management. Their growing use among perimenopausal and menopausal women introduces new dermatologic considerations, particularly when weight loss occurs alongside menopause-associated changes in skin, adipose tissue, muscle, bone, and hair. To provide a practical framework for dermatologic management of perimenopausal and menopausal women receiving glucagon-like peptide-1-based therapies. PubMed was searched from inception through September 2026 for literature on Glucagon-like peptide-1-based therapies, menopause, skin aging, lean mass, alopecia, and aesthetic procedures. Reference lists of relevant reviews and consensus statements were also hand-searched. The senior author, a dermatologist and obesity medicine specialist, provides a practice-based perspective. Key considerations include weight-loss trajectory, lean mass and bone preservation, nutrition, hair changes, procedural timing, and multidisciplinary comanagement. A staged aesthetic approach prioritizes skin quality during active weight loss, with structural correction as weight stabilizes. Dermatologic care should anticipate the overlapping effects of menopause and substantial weight loss. A longitudinal, tissue-preservation approach may shift care from reactive correction toward proactive management.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43002621/",
     "screening_status": "não avaliado"

@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43085701",
+    "title": "Quercetin promotes adipose thermogenesis and improves metabolic homeostasis in association with adipocyte COX2-PGE2-EP4 signaling.",
+    "authors": [
+      "Xu Zengqiang",
+      "Jin Shangzhen",
+      "Sun Jian",
+      "Jiang Mengxin",
+      "Zhu Jiahao",
+      "Geng Yang",
+      "Gao Xiujuan",
+      "Wang Yang",
+      "Xu Yingjiang"
+    ],
+    "journal": "Biochemical pharmacology",
+    "year": "2027",
+    "doi": "10.1016/j.bcp.2026.118690",
+    "abstract": "The activation of adipose tissue thermogenesis enhances energy expenditure and plays a role in maintaining systemic glucose and lipid homeostasis. Quercetin, a naturally occurring flavonoid, is known for its metabolic regulatory properties. This study explores the impact of quercetin on adipose tissue thermogenesis and metabolic homeostasis, with a particular focus on the role of cyclooxygenase-2 (COX2)-dependent prostaglandin signaling in mediating these effects. Intraperitoneal administration of quercetin enhanced cold tolerance and elevated oxygen consumption, carbon dioxide production, and thermogenesis in mice subjected to cold exposure. These physiological adaptations were associated with an upregulation of uncoupling protein 1 (UCP1) and other genes related to thermogenesis in both brown adipose tissue and inguinal white adipose tissue. In mice maintained on a high-fat diet, quercetin treatment mitigated body weight gain and adiposity, reduced circulating and hepatic lipid concentrations, and improved glucose tolerance and insulin sensitivity. Proteomic analysis identified COX2 as a significantly altered protein in brown adipocytes treated with quercetin. Molecular docking and molecular dynamics simulations suggested a favorable interaction between quercetin and COX2. Pharmacological protein degradation assays indicated that the quercetin-induced increase in COX2 protein abundance was associated with proteasomal turnover rather than lysosomal degradation. In both differentiated brown adipocytes and 3 T3-L1 adipocytes, quercetin treatment resulted in increased expression of COX2 and E-prostanoid receptor 4 (EP4), elevated production of prostaglandin E2 (PGE2), enhanced intracellular cyclic adenosine monophosphate (cAMP) levels, protein kinase A (PKA) substrate phosphorylation, upregulation of UCP1 and other thermogenic markers. The knockdown of Cox2 or pharmacological inhibition of EP4 attenuated the quercetin-induced increases in UCP1 expression and PKA substrate phosphorylation. Consistently, adipocyte-specific deletion of Cox2 significantly diminished quercetin-induced enhancements in oxygen consumption, adipose thermogenic gene expression, and tissue remodeling in cold-exposed mice. These findings support a model in which adipocyte COX2-dependent PGE2-EP4-cAMP-PKA signaling contributes to quercetin-induced activation of a UCP1-associated thermogenic program. This pathway offers a mechanistic framework that links the thermogenic effects of quercetin to its beneficial effects on glucose and lipid metabolism, although the requirement for adipocyte COX2 under high-fat-diet feeding and the specific roles of EP4 and PKA remain to be established.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43085701/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43065563",
     "title": "Next-generation anti-obesity drugs: emerging molecular targets and translational opportunities.",
     "authors": [
@@ -20,6 +44,60 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43065563/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43014468",
+    "title": "MicroRNA-mediated regulation of brown adipose tissue whitening: molecular mechanisms, pathophysiological implications, and therapeutic opportunities.",
+    "authors": [
+      "Li Lang",
+      "Zhang Xuejun"
+    ],
+    "journal": "Cellular signalling",
+    "year": "2027",
+    "doi": "10.1016/j.cellsig.2026.113002",
+    "abstract": "Brown adipose tissue (BAT) is a specialized form of adipose tissue characterized by high mitochondrial density and elevated expression of uncoupling protein 1 (UCP1), which regulates energy homeostasis through non-shivering thermogenesis. Recent studies demonstrate that under pathological conditions such as obesity, aging, chronic inflammation, and metabolic syndrome, BAT gradually loses its thermogenic capacity and exhibits features including enlarged lipid droplets, reduced mitochondrial content, and downregulated thermogenic gene expression-a process termed BAT \"whitening.\" This process is considered a critical pathological basis for obesity-related metabolic disorders. MicroRNAs (miRNAs)-non-coding RNAs approximately 18-24 nucleotides in length-regulate target gene expression at the post-transcriptional level and play pivotal roles in adipocyte differentiation, mitochondrial function, inflammatory responses, and energy metabolism. Accumulating evidence indicates that various miRNAs participate in BAT whitening, influencing brown adipocyte fate and thermogenic capacity by modulating signaling pathways involving PRDM16, PGC-1α, UCP1, AMPK, SIRT1, and TGF-β. This article systematically reviews recent research progress on miRNA-mediated regulation of BAT whitening, focusing on underlying mechanisms related to brown adipogenesis, mitochondrial homeostasis, the inflammatory microenvironment, and exosomal miRNA mediates intercellular communication. Furthermore, it explores the potential of miRNAs as diagnostic biomarkers and therapeutic targets, aiming to provide a theoretical basis for precision interventions in obesity and related metabolic disorders.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43014468/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42971425",
+    "title": "Multi-target phosphodiesterase inhibition overcomes adipose catecholamine resistance and ameliorates systemic lipotoxicity.",
+    "authors": [
+      "Fujiki Tamami",
+      "Takami Jun",
+      "Ihara Kensuke",
+      "Kawajiri Kohei",
+      "Ishida Ryosuke",
+      "Nagaoka Kanako",
+      "Mori Yutaro",
+      "Waseda Yuma",
+      "Yoshida Soichiro",
+      "Mandai Shintaro",
+      "Mori Takayasu",
+      "Susa Koichiro",
+      "Sato Shingo",
+      "Kajimura Shingo",
+      "Kagechika Hiroyuki",
+      "Sasano Tetsuo",
+      "Fujii Yasuhisa",
+      "Sohara Eisei",
+      "Uchida Shinichi",
+      "Arita Makoto",
+      "Ando Fumiaki"
+    ],
+    "journal": "Metabolism: clinical and experimental",
+    "year": "2027",
+    "doi": "10.1016/j.metabol.2026.156819",
+    "abstract": "Obesity-related adipose tissue dysfunction is characterized by reduced β3-adrenergic receptor (β3AR) expression, resulting in impaired catecholamine-dependent lipolysis and limiting the efficacy of β3AR agonists. The discovery of impaired β3AR/cyclic adenosine monophosphate (cAMP) signaling caused by concurrent β3AR downregulation (limiting cAMP production) and phosphodiesterase 4 (PDE4) upregulation (enhancing cAMP degradation) necessitated the development of TMDU-3 as a multi-isoform PDE inhibitor targeting PDE4, PDE1, PDE3, and PDE10. TMDU-3 robustly restored downstream cAMP-mediated phosphorylation events, including lipolytic activation, and concomitantly increased upstream β3AR expression in white adipose tissue (WAT) from obese mice. Despite a 5-fold increase in WAT mass, TMDU-3 normalized the WAT lipid composition. Moreover, TMDU-3 enhanced thermogenesis in brown adipose tissue, corrected serum accumulation of various lipids, and more effectively reduced circulating monounsaturated fatty acids than the β3AR agonist mirabegron. These findings demonstrate that multi-target PDE inhibition represents a β3AR-independent strategy superior to β3AR agonism in ameliorating obesity-associated metabolic dysfunction.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42971425/",
     "screening_status": "não avaliado"
   },
   {
@@ -68,6 +146,203 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42628587/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43185657",
+    "title": "Molecularly defined subpopulations of leptin receptor neurons dissociate the control of food intake from blood pressure.",
+    "authors": [
+      "Duensing Allison M",
+      "Belmont-Rausch Dylan",
+      "Tomlinson Abigail J",
+      "Sass Frederike",
+      "Crowley Aiden S",
+      "Heaton Elizabeth C",
+      "Coester Bernd",
+      "Brown Jenny M",
+      "Hassan Shad",
+      "Wu Zhe",
+      "Qi Nathan R",
+      "Olson David P",
+      "Sabatini Paul V",
+      "Myers Martin G",
+      "Pers Tune H"
+    ],
+    "journal": "The Journal of clinical investigation",
+    "year": "2026",
+    "doi": "10.1172/JCI207427",
+    "abstract": "While previous studies have suggested that leptin regulates cardiovascular function independently of body weight, the specific leptin receptor (Lepr)-expressing neurons that mediate these distinct effects remain unknown. We found that genes located in blood pressure (BP)-associated genome-wide association study loci were regulated by leptin in Lepr and glucagon-like peptide-1 receptor (Glp1r)-expressing (LeprGlp1r) neurons. Ablating Lepr from these cells decreased BP despite causing hyperphagic obesity. Single-cell and spatial transcriptomics revealed that LeprGlp1r neurons segregate into two distinct subpopulations of cells located in the arcuate nucleus (ARC) and dorsomedial hypothalamic nucleus (DMH). Activating ARC LeprGlp1r neurons suppressed food intake without impacting brown adipose tissue (BAT) thermogenesis, energy expenditure, or cardiovascular function. Conversely, DMH LeprGlp1r neurons increased BAT thermogenesis, energy expenditure, and BP without altering food intake. Our results identify distinct LeprGlp1r neuron subpopulations that dissociate the control of food intake from outputs related to sympathetic tone, including BP, suggesting the potential therapeutic utility of targeting these subpopulations independently.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185657/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43184539",
+    "title": "Probiotic Lactiplantibacillus plantarum OTK1003 attenuates HFD-induced obesity with changes in AMPK signaling, adipogenic and lipogenic proteins, thermogenic markers, and gut microbiota composition.",
+    "authors": [
+      "Kim Min-Su",
+      "Lim Hee-Jung",
+      "Kim Kang Uk",
+      "Kim Ye-Rin",
+      "Kim Gi-Hui",
+      "Choi Ji-Hye",
+      "Lee Joo Hyun",
+      "Kang Choon Gil",
+      "Lee Kyung-Tae"
+    ],
+    "journal": "Food & function",
+    "year": "2026",
+    "doi": "10.1039/d6fo04109d",
+    "abstract": "Obesity is a chronic metabolic disorder for which pharmacological therapies remain constrained by safety concerns and economic barriers, highlighting the need for food-derived alternatives. In high-fat diet (HFD)-induced obese mice, OTK1003 attenuated body weight gain, dyslipidemia, metabolic hormone dysregulation, and adipose tissue accumulation. In white adipose tissue and liver, OTK1003 increased AMPK phosphorylation, accompanied by reduced expression of adipogenesis-related (SREBP-1, PPARγ, and C/EBPα) and lipogenesis-related (ACC and FAS) proteins. Concurrently, OTK1003 enhanced the thermogenic markers in brown adipose tissue, as evidenced by the upregulation of SIRT1, PGC-1α, and UCP1. Gut microbiota profiling revealed increased abundance of Akkermansia, Bifidobacterium, and Lactobacillus, alongside decreased abundance of Bilophila and Enterococcus, genera previously associated with dysbiosis. Complementary in vitro studies using OTK1003 cell-free extract (CFE) in 3T3-L1 adipocytes supported the involvement of AMPK signaling in the regulation of adipogenic and lipogenic proteins, while also revealing G1-phase cell cycle arrest during mitotic clonal expansion (MCE), accompanied by changes in cyclin, CDK, and CDKI expression. This study provides a comprehensive characterization of L. plantarum OTK1003, highlighting changes in AMPK signaling, G1-phase cell cycle arrest during MCE, reduced expression of adipogenesis- and lipogenesis-related proteins, and gut microbiota remodelling associated with the attenuation of HFD-induced obesity, based on complementary in vivo and in vitro findings. Collectively, OTK1003 represents a promising food-derived probiotic candidate for dietary intervention in obesity management.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184539/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43180014",
+    "title": "Deletion of IL-23R in adipocytes partly protects from HFD-induced body weight gain in mice.",
+    "authors": [
+      "Scaffidi Chiara",
+      "Vicente Carlos Villarroel",
+      "Borsigova Marcela",
+      "Zoellin Jay",
+      "Milanesi Samantha",
+      "Schmid Jana Pachlopnik",
+      "Schneider Gasser Edith M",
+      "Wueest Stephan",
+      "Konrad Daniel"
+    ],
+    "journal": "Molecular metabolism",
+    "year": "2026",
+    "doi": "10.1016/j.molmet.2026.102491",
+    "abstract": "Reduced thermogenesis and chronic low-grade inflammation are key signatures of obesity-induced white adipose tissue (WAT) dysfunction. The pro-inflammatory cytokine interleukin (IL)-23 and its receptor are expressed in adipocytes, and IL-23 expression is increased in metabolically inflamed WAT. Herein, we aimed to study the role of adipocyte IL-23 signalling in the development of obesity-induced WAT dysfunction and associated impairments in glucose and energy metabolism. Uncoupled mitochondrial respiration as well as expression of inflammatory and thermogenic genes was determined in 3T3-L1 adipocytes or murine WAT explants treated with or without recombinant IL-23. Body weight, adiposity as well as glucose and energy metabolism were assessed in male and female adipocyte-specific IL-23R knockout (IL-23RΔadipo) and control littermate (IL-23RF/F) mice fed a regular chow or high fat diet (HFD) for 20 weeks. Moreover, expression of inflammatory and thermogenic genes as well as uncoupled mitochondrial respiration was evaluated in WAT of HFD-fed mice. In WAT explants of chow-fed C57BL6/J mice, IL-23 stimulation significantly reduced Ucp1 expression but not transcription of inflammatory genes. In addition, IL-23 increased absolute mitochondrial respiration and reduced non-significantly relative uncoupled respiration in WAT explants. In vivo, male HFD-fed IL-23RΔadipo mice exhibited reduced body weight and adiposity. Consistent with metabolic improvements, WAT of HFD-fed IL-23RΔadipo mice revealed increased UCP1 and PGC1α protein concentrations and elevated uncoupled mitochondrial respiration. Obesity-enhanced adipocyte IL-23 signalling reduces uncoupled mitochondrial respiration and contributes to weight gain.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180014/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43179911",
+    "title": "Early-Life Programming of White Adipose Tissue by Maternal Obesity and Obesogenic Diets: A Sex-Specific Perspective.",
+    "authors": [
+      "Silva Ludmila de Tânia Nunes",
+      "Minari Tatiana Palotta",
+      "Pisani Luciana Pellegrini"
+    ],
+    "journal": "Nutrition reviews",
+    "year": "2026",
+    "doi": "10.1093/nutrit/nuag185",
+    "abstract": "Maternal obesity is a major risk factor for the developmental programming of obesity and metabolic disorders in offspring. White adipose tissue (WAT), a key regulator of energy homeostasis and inflammation, is particularly sensitive to early-life environmental exposures. Increasing evidence suggests the effects of maternal obesity on offspring WAT development are sex specific; however, this literature remains fragmented. In this review, current evidence is synthesized on how maternal obesity, including that induced by obesogenic or high-fat diets, programs offspring WAT development, with a specific focus on sexual dimorphism. A narrative review with a structured search strategy was conducted using the PubMed/MEDLINE, Scopus, Web of Science, and SciELO databases, covering studies published between 2000 and 2025. Eligible studies investigated maternal obesity, including diet-induced models, and reported outcomes related to offspring WAT development and function. A total of 40 studies were included in the final synthesis. Across animal and human studies, maternal obesity, including diet-induced models, was associated with altered offspring WAT development, including increased adiposity, inflammation, and impaired insulin signaling. These effects were consistently more pronounced in male offspring, whereas female offspring often exhibited relative metabolic protection, characterized by preferential subcutaneous fat expansion, reduced inflammatory responses, and greater adipose tissue plasticity. Maternal obesity, including that induced by obesogenic or high-fat diets, was sufficient to induce adverse WAT programming in offspring. Maternal metabolic status programs offspring WAT development in a sex-specific manner, with male offspring displaying greater vulnerability to adverse outcomes. These findings highlight the importance of sex-aware research designs and maternal nutritional interventions to mitigate intergenerational metabolic risk.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179911/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43178204",
+    "title": "Effects of chronic exercise training on circulating meteorin-like protein in humans: a systematic review and meta-analysis.",
+    "authors": [
+      "Zhang Zehui",
+      "Zhang Tianhao",
+      "Yi Hong"
+    ],
+    "journal": "Frontiers in physiology",
+    "year": "2026",
+    "doi": "10.3389/fphys.2026.2007759",
+    "abstract": "Meteorin-like protein (Metrnl; also termed subfatin) is a muscle- and adipose-derived secreted factor implicated in experimental studies of thermogenesis, glucose regulation, and inflammation. We synthesised human evidence on the effects of chronic exercise training on circulating Metrnl, the sole primary outcome of this review. Preliminary test searches were conducted on 19 September 2026. The review was registered in PROSPERO on 22 September; formal database searches, screening, and data extraction took place after registration and before submission on 23 September. Interface-reported hits totalled 492, while retained exports contained 485 records; after 285 duplicates were removed, 200 records remained. The primary controlled analysis included 13 exercise-versus-control comparisons across nine cohorts and used a restricted maximum likelihood (REML) multilevel model with CR2 cluster-robust inference and Satterthwaite degrees of freedom. Within-arm changes were complementary; subgroup and meta-regression analyses were exploratory. Eleven independent cohorts (12 reports) included 622 participants across all arms. The controlled CR2 analysis yielded Hedges' g = 1.84 (95% CI: 0.12 to 3.57; p = 0.039; 13 comparisons across nine cohorts; Satterthwaite df = 7.95). In a cohort-level REML/Hartung-Knapp sensitivity analysis, g = 1.87 (95% CI: 0.04 to 3.70; p = 0.046; I 2 = 97.2%; approximate 95% prediction interval - 3.49 to 7.23). Estimates varied with assumed pre-post and shared-control correlations. The large effect in one included cohort was influential; excluding that cohort reduced the controlled estimate to g = 1.23 (95% CI: 0.05 to 2.40; p = 0.043). The Grading of Recommendations Assessment, Development and Evaluation (GRADE) certainty rating for the controlled comparison was low. The controlled analysis suggests a positive average association between chronic exercise training and circulating Metrnl, but the estimate is imprecise and highly heterogeneous. The cohort-level sensitivity prediction interval spans negative and positive values, and the estimated magnitude changes under plausible pre-post correlation assumptions. The evidence remains hypothesis-generating and does not establish a universal causal response, a reliable programme-duration gradient, mediation of cardiometabolic benefit by Metrnl, or clinical benefit itself. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261513376, identifier CRD420261513376.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178204/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43176232",
+    "title": "Modulation of the Thermogenic Gene Cascade in Adipose Tissue via Targeted Drug Delivery in Male Rats on a High-Fat, High-Fructose Diet.",
+    "authors": [
+      "Zasypkin German",
+      "Vasyutina Marina",
+      "Khromova Natalia",
+      "Baybakova Mariya",
+      "Toropova Yana",
+      "Babenko Alina"
+    ],
+    "journal": "International journal of molecular sciences",
+    "year": "2026",
+    "doi": "10.3390/ijms272310796",
+    "abstract": "Obesity is characterized by the expansion of white adipose tissue (WAT) and dysfunction of brown adipose tissue (BAT), contributing to the cardiometabolic continuum. The activation of BAT thermogenesis and WAT browning are promising strategies for treating obesity and related metabolic disorders. However, the systemic delivery of thermogenic drugs is limited by poor bioavailability and adverse effects. Here, we compared targeted transdermal delivery (TD) of metformin, sibutramine, tesofensine, and a metformin + sibutramine combination into interscapular BAT using patches with biodegradable microneedles versus intragastric (IG) administration. Male Wistar rats with diet-induced metabolic dysfunction (12 weeks of high-fat, high-fructose diet) received the drugs for 5 weeks via either route. Expression of Ucp1, Ppargc1a, and Ppargc1b was assessed by qRT-PCR in BAT, subcutaneous WAT (SAT), and visceral WAT (VAT). In BAT, transdermal delivery of metformin, sibutramine, tesofensine, and a metformin + sibutramine combination eliminated the differences in Ucp1 expression compared with the intact control group; at the same time, intragastric administration produced no significant effect in any group except the combination of sibutramine and metformin. Transdermal delivery of sibutramine with metformin also led to an increase in Ppargc1a levels compared with the untreated HFHFrD group. When comparing groups that received the drugs by different routes, targeted delivery of sibutramine provided a significantly greater increase in Ppargc1a expression compared with intragastric administration of sibutramine, while targeted delivery of tesofensine produced a significantly greater increase in Ppargc1b expression; this indicates a differential effect of these drugs on PGC-1 coactivators. Metformin via TD showed no significant effect. In SAT and VAT, changes were less pronounced and mostly observed after IG administration. These findings indicate that, to a significant extent, targeted microneedle delivery of monoamine reuptake inhibitors (sibutramine and tesofensine) to BAT enhances local thermogenic gene expression and may represent a promising preclinical approach for the pharmacological correction of obesity-related metabolic disorders. The differential effects on PGC-1 coactivators suggest molecular mechanisms that could be exploited for precision medicine targeting adipose tissue energy remodeling within the cardiometabolic continuum.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176232/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43166829",
+    "title": "aCGRP activates human thermogenic adipocytes through CALCRL/RAMP1 signaling.",
+    "authors": [
+      "Ran Danli",
+      "de Coninck Dennis",
+      "Pütz Laura",
+      "Pfeifer Alexander"
+    ],
+    "journal": "Molecular metabolism",
+    "year": "2026",
+    "doi": "10.1016/j.molmet.2026.102490",
+    "abstract": "Activation of thermogenic adipose tissue is primarily mediated by β-adrenergic receptors, but their therapeutic use in humans is limited by cardiovascular side effects. Identifying alternative pathways to activate human brown adipose tissue (BAT) is therefore of high clinical relevance. Here, we identify the calcitonin receptor-like receptor (CALCRL) as a non-adrenergic G protein-coupled receptor regulating human thermogenic adipocyte function. CALCRL was highly expressed in human brown adipocytes and stimulation with the CALCRL ligands alpha-calcitonin gene-related peptide (aCGRP) and adrenomedullin (ADM) induced cAMP accumulation and increased oxygen consumption, with aCGRP additionally stimulating lipolysis. Mechanistically, aCGRP-induced cAMP signaling was dependent on receptor activity-modifying protein 1 (RAMP1) as the co-receptor. Moreover, we identified phosphodiesterase 3 (PDE3) as a negative regulator of CALCRL/RAMP1-mediated cAMP signaling, as pharmacological inhibition of PDE3 significantly enhanced aCGRP-induced effects in human brown adipocytes. In murine brown adipocytes, aCGRP-induced cAMP signaling was also strongly constrained by PDE activity. Finally, we generated human iPSC-derived thermogenic adipose organoids and found that CALCRL ligand stimulation also increased oxygen consumption in a physiologically more relevant environment. Together, our findings identify the aCGRP-CALCRL/RAMP1-PDE3 signaling axis as a regulator of human thermogenic adipocyte function and a potential alternative for activating human BAT to improve metabolic health.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166829/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43159004",
+    "title": "The Nutrient-mTORC1-Lipid Metabolism Axis in Obesity.",
+    "authors": [
+      "Cho Sungyun",
+      "He Long"
+    ],
+    "journal": "Current obesity reports",
+    "year": "2026",
+    "doi": "10.1007/s13679-026-00789-2",
+    "abstract": "This review examines how amino acids, glucose-derived metabolites, and lipids regulate mechanistic target of rapamycin complex 1 (mTORC1), and how this signaling network controls lipid metabolism in liver and adipose tissue in the context of obesity. Recent studies reveal graded amino acid sensing, spatially distinct mTORC1 pools, cholesterol and fatty-acid sensing, and inhibitory feedback by malonyl-CoA. mTORC1 regulates lipid synthesis through transcription, RNA processing, translation, and protein stability, while also controlling lipophagy, adipose lipid storage and mobilization, thermogenesis, and hepatic lipid export. Experimental outcomes vary by tissue, stimulus, substrate, and disease model. Excessive mTORC1 signaling can promote lipogenesis and insulin resistance, whereas insufficient activity can impair adipose lipid buffering, thermogenic responses, and hepatic export. Selective modulation of nutrient inputs or downstream effectors may offer metabolic benefit, but human causal evidence remains limited.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159004/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43153496",
+    "title": "Stellera chamaejasme L. attenuates high-fat diet-induced obesity and improves glucose homeostasis in mice.",
+    "authors": [
+      "Kim Eunbin",
+      "Park Kyeoungtae",
+      "Yeon Jaegoo",
+      "Bazarragchaa Badamtsetseg",
+      "Kim Soo-Yong",
+      "Suh Sung-Suk",
+      "Kim Jung Jin",
+      "Lee Yun Sok",
+      "Seo Jong Bae"
+    ],
+    "journal": "PloS one",
+    "year": "2026",
+    "doi": "10.1371/journal.pone.0363569",
+    "abstract": "Stellera chamaejasme L. (SCL) is a medicinal plant traditionally used in East Asian medicine to treat chronic skin disorders and severe edema. Our previous work showed that SCL extract inhibits adipocyte differentiation in vitro through its regulation of adipogenic and lipogenic pathways. However, its effects on diet-induced obesity in vivo remain undetermined. Here, we investigated whether SCL extract attenuates high-fat diet (HFD)-induced obesity and metabolic dysfunction in C57BL/6 mice. Treatment with SCL extract reduced body weight gain and white adipose tissue (WAT) mass in a dose-dependent manner; estimated energy intake did not differ significantly among the HFD-fed groups. Moreover, treatment improved glucose tolerance and attenuated histological evidence of hepatic lipid accumulation in HFD-fed mice. Histological analysis showed reduced adipocyte hypertrophy in WAT and less lipid accumulation in brown adipose tissue (BAT). In WAT, treatment decreased the expression of adipogenic and lipogenic genes. It also reduced inflammatory gene expression while increasing adiponectin protein expression in this tissue. Together, these results suggest that SCL extract may attenuate HFD-induced obesity, improve glucose tolerance, and reduce hepatic lipid accumulation. These effects were associated with reduced WAT expansion, lower inflammatory gene expression, and increased adiponectin expression in adipose tissue.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153496/",
     "screening_status": "não avaliado"
   },
   {
@@ -331,30 +606,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "43085701",
-    "title": "Quercetin promotes adipose thermogenesis and improves metabolic homeostasis in association with adipocyte COX2-PGE2-EP4 signaling.",
-    "authors": [
-      "Xu Zengqiang",
-      "Jin Shangzhen",
-      "Sun Jian",
-      "Jiang Mengxin",
-      "Zhu Jiahao",
-      "Geng Yang",
-      "Gao Xiujuan",
-      "Wang Yang",
-      "Xu Yingjiang"
-    ],
-    "journal": "Biochemical pharmacology",
-    "year": "2026",
-    "doi": "10.1016/j.bcp.2026.118690",
-    "abstract": "The activation of adipose tissue thermogenesis enhances energy expenditure and plays a role in maintaining systemic glucose and lipid homeostasis. Quercetin, a naturally occurring flavonoid, is known for its metabolic regulatory properties. This study explores the impact of quercetin on adipose tissue thermogenesis and metabolic homeostasis, with a particular focus on the role of cyclooxygenase-2 (COX2)-dependent prostaglandin signaling in mediating these effects. Intraperitoneal administration of quercetin enhanced cold tolerance and elevated oxygen consumption, carbon dioxide production, and thermogenesis in mice subjected to cold exposure. These physiological adaptations were associated with an upregulation of uncoupling protein 1 (UCP1) and other genes related to thermogenesis in both brown adipose tissue and inguinal white adipose tissue. In mice maintained on a high-fat diet, quercetin treatment mitigated body weight gain and adiposity, reduced circulating and hepatic lipid concentrations, and improved glucose tolerance and insulin sensitivity. Proteomic analysis identified COX2 as a significantly altered protein in brown adipocytes treated with quercetin. Molecular docking and molecular dynamics simulations suggested a favorable interaction between quercetin and COX2. Pharmacological protein degradation assays indicated that the quercetin-induced increase in COX2 protein abundance was associated with proteasomal turnover rather than lysosomal degradation. In both differentiated brown adipocytes and 3 T3-L1 adipocytes, quercetin treatment resulted in increased expression of COX2 and E-prostanoid receptor 4 (EP4), elevated production of prostaglandin E2 (PGE2), enhanced intracellular cyclic adenosine monophosphate (cAMP) levels, protein kinase A (PKA) substrate phosphorylation, upregulation of UCP1 and other thermogenic markers. The knockdown of Cox2 or pharmacological inhibition of EP4 attenuated the quercetin-induced increases in UCP1 expression and PKA substrate phosphorylation. Consistently, adipocyte-specific deletion of Cox2 significantly diminished quercetin-induced enhancements in oxygen consumption, adipose thermogenic gene expression, and tissue remodeling in cold-exposed mice. These findings support a model in which adipocyte COX2-dependent PGE2-EP4-cAMP-PKA signaling contributes to quercetin-induced activation of a UCP1-associated thermogenic program. This pathway offers a mechanistic framework that links the thermogenic effects of quercetin to its beneficial effects on glucose and lipid metabolism, although the requirement for adipocyte COX2 under high-fat-diet feeding and the specific roles of EP4 and PKA remain to be established.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43085701/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "43080394",
     "title": "Ginseng-Douchi ameliorates high-fat diet-induced obesity and metabolic disorders via gut microbiota regulation.",
     "authors": [
@@ -465,7 +716,7 @@
     "journal": "Molecular metabolism",
     "year": "2026",
     "doi": "10.1016/j.molmet.2026.102475",
-    "abstract": "Non-shivering thermogenesis (NST), traditionally attributed to brown adipose tissue (BAT), accounts for a substantial fraction of energy expenditure (EE) below thermoneutrality. Comparing obesity-prone C57BL/6 J (B6) mice, which rely on BAT, with obesity-resistant A/J mice, which preferentially recruit alternative mechanisms, probably including muscle NST, we sought to determine whether the understudied muscle-based NST contributes to strain-specific obesity resistance. Mice underwent 2-week cold acclimation (CA) and rewarming, or were maintained at thermoneutrality on a standard or high-fat diet. Continuous indirect calorimetry assessed EE and core body temperature (Tb). At the end of CA, the gastrocnemius muscle was analysed by integrated multi-omics approaches, and muscle performance was evaluated using in vivo force-frequency measurements and treadmill exercise calorimetry. We found that (i) circadian Tb rhythmicity was transiently attenuated in A/J mice during the first week of CA, (ii) CA increased EE more in A/J than in B6 mice, (iii) rewarming rapidly abolished most CA-induced elevation of EE in both strains, although a small yet significant elevation persisted in A/J mice, and (iv) CA increased the energetic cost of physical activity in A/J but not B6 mice. CA also induced extensive transcriptomic and metabolomic remodeling in muscle, particularly in A/J mice on a standard diet, consistent with activation of energy-dissipating pathways, including sarcolipin-mediated SERCA uncoupling and futile lipid cycling. These findings suggest that CA recruits a persistent muscle NST program in A/J mice that increases whole-body EE, in part by reducing skeletal muscle work efficiency, providing a mechanistic explanation for sustained thermogenesis and resistance to obesity.",
+    "abstract": "Non-shivering thermogenesis (NST), traditionally attributed to brown adipose tissue (BAT), accounts for a substantial fraction of energy expenditure (EE) below thermoneutrality. Comparing obesity-prone C57BL/6J (B6) mice, which rely on BAT, with obesity-resistant A/J mice, which preferentially recruit alternative mechanisms, probably including muscle NST, we sought to determine whether the understudied muscle-based NST contributes to strain-specific obesity resistance. Mice underwent 2-week cold acclimation (CA) and rewarming, or were maintained at thermoneutrality on a standard or high-fat diet. Continuous indirect calorimetry assessed EE and core body temperature (Tb). At the end of CA, the gastrocnemius muscle was analysed by integrated multi-omics approaches, and muscle performance was evaluated using in vivo force-frequency measurements and treadmill exercise calorimetry. We found that (i) circadian Tb rhythmicity was transiently attenuated in A/J mice during the first week of CA, (ii) CA increased EE more in A/J than in B6 mice, (iii) rewarming rapidly abolished most CA-induced elevation of EE in both strains, although a small yet significant elevation persisted in A/J mice, and (iv) CA increased the energetic cost of physical activity in A/J but not B6 mice. CA also induced extensive transcriptomic and metabolomic remodeling in muscle, particularly in A/J mice on a standard diet, consistent with activation of energy-dissipating pathways, including sarcolipin-mediated SERCA uncoupling and futile lipid cycling. These findings suggest that CA recruits a persistent muscle NST program in A/J mice that increases whole-body EE, in part by reducing skeletal muscle work efficiency, providing a mechanistic explanation for sustained thermogenesis and resistance to obesity.",
     "publication_types": [
       "Journal Article"
     ],
@@ -731,23 +982,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "43014468",
-    "title": "MicroRNA-mediated regulation of brown adipose tissue whitening: molecular mechanisms, pathophysiological implications, and therapeutic opportunities.",
-    "authors": [
-      "Li Lang",
-      "Zhang Xuejun"
-    ],
-    "journal": "Cellular signalling",
-    "year": "2026",
-    "doi": "10.1016/j.cellsig.2026.113002",
-    "abstract": "Brown adipose tissue (BAT) is a specialized form of adipose tissue characterized by high mitochondrial density and elevated expression of uncoupling protein 1 (UCP1), which regulates energy homeostasis through non-shivering thermogenesis. Recent studies demonstrate that under pathological conditions such as obesity, aging, chronic inflammation, and metabolic syndrome, BAT gradually loses its thermogenic capacity and exhibits features including enlarged lipid droplets, reduced mitochondrial content, and downregulated thermogenic gene expression-a process termed BAT \"whitening.\" This process is considered a critical pathological basis for obesity-related metabolic disorders. MicroRNAs (miRNAs)-non-coding RNAs approximately 18-24 nucleotides in length-regulate target gene expression at the post-transcriptional level and play pivotal roles in adipocyte differentiation, mitochondrial function, inflammatory responses, and energy metabolism. Accumulating evidence indicates that various miRNAs participate in BAT whitening, influencing brown adipocyte fate and thermogenic capacity by modulating signaling pathways involving PRDM16, PGC-1α, UCP1, AMPK, SIRT1, and TGF-β. This article systematically reviews recent research progress on miRNA-mediated regulation of BAT whitening, focusing on underlying mechanisms related to brown adipogenesis, mitochondrial homeostasis, the inflammatory microenvironment, and exosomal miRNA mediates intercellular communication. Furthermore, it explores the potential of miRNAs as diagnostic biomarkers and therapeutic targets, aiming to provide a theoretical basis for precision interventions in obesity and related metabolic disorders.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43014468/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "43007835",
     "title": "Rhodotorula mucilaginosa DM2025 ameliorates obesity through cholesterol binding and the gut mycobiome-BAT PPARγ/UCP1 axis.",
     "authors": [
@@ -998,42 +1232,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42982892/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42971425",
-    "title": "Multi-target phosphodiesterase inhibition overcomes adipose catecholamine resistance and ameliorates systemic lipotoxicity.",
-    "authors": [
-      "Fujiki Tamami",
-      "Takami Jun",
-      "Ihara Kensuke",
-      "Kawajiri Kohei",
-      "Ishida Ryosuke",
-      "Nagaoka Kanako",
-      "Mori Yutaro",
-      "Waseda Yuma",
-      "Yoshida Soichiro",
-      "Mandai Shintaro",
-      "Mori Takayasu",
-      "Susa Koichiro",
-      "Sato Shingo",
-      "Kajimura Shingo",
-      "Kagechika Hiroyuki",
-      "Sasano Tetsuo",
-      "Fujii Yasuhisa",
-      "Sohara Eisei",
-      "Uchida Shinichi",
-      "Arita Makoto",
-      "Ando Fumiaki"
-    ],
-    "journal": "Metabolism: clinical and experimental",
-    "year": "2026",
-    "doi": "10.1016/j.metabol.2026.156819",
-    "abstract": "Obesity-related adipose tissue dysfunction is characterized by reduced β3-adrenergic receptor (β3AR) expression, resulting in impaired catecholamine-dependent lipolysis and limiting the efficacy of β3AR agonists. The discovery of impaired β3AR/cyclic adenosine monophosphate (cAMP) signaling caused by concurrent β3AR downregulation (limiting cAMP production) and phosphodiesterase 4 (PDE4) upregulation (enhancing cAMP degradation) necessitated the development of TMDU-3 as a multi-isoform PDE inhibitor targeting PDE4, PDE1, PDE3, and PDE10. TMDU-3 robustly restored downstream cAMP-mediated phosphorylation events, including lipolytic activation, and concomitantly increased upstream β3AR expression in white adipose tissue (WAT) from obese mice. Despite a 5-fold increase in WAT mass, TMDU-3 normalized the WAT lipid composition. Moreover, TMDU-3 enhanced thermogenesis in brown adipose tissue, corrected serum accumulation of various lipids, and more effectively reduced circulating monounsaturated fatty acids than the β3AR agonist mirabegron. These findings demonstrate that multi-target PDE inhibition represents a β3AR-independent strategy superior to β3AR agonism in ameliorating obesity-associated metabolic dysfunction.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42971425/",
     "screening_status": "não avaliado"
   },
   {
@@ -2955,6 +3153,27 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42556610/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42547731",
+    "title": "Weight regain after obesity treatment: mechanisms, predictors, and real-world evidence from the IGOBE program.",
+    "authors": [
+      "Tejera Cristina",
+      "Torrente Lorena",
+      "Porca Cristina",
+      "Bellido Diego",
+      "Crujeiras Ana B"
+    ],
+    "journal": "Reviews in endocrine & metabolic disorders",
+    "year": "2026",
+    "doi": "10.1007/s11154-026-10070-5",
+    "abstract": "Weight regain is the defining challenge of obesity treatment and remains insufficiently addressed in current clinical paradigms. Despite substantial initial weight loss achieved through lifestyle, pharmacological, or surgical interventions, most individuals experience partial or complete regain over time, reflecting powerful and persistent biological adaptations that defend body weight. These include reductions in energy expenditure, sustained hormonal changes that promote appetite, and neurobehavioral mechanisms that favor increased energy intake, all of which are further modulated by genetic and epigenetic susceptibility. In this context, we integrate current mechanistic evidence with real-world data from the IGOBE program, a structured multidisciplinary lifestyle intervention, to provide novel insights into the dynamics of weight regain. While participants achieved comparable initial weight loss, long-term trajectories diverged markedly, revealing two distinct phenotypes: maintainers and regainers. Strikingly, baseline clinical and behavioral characteristics failed to predict outcomes. Individuals who ultimately regained weight displayed more favorable baseline lifestyle profiles, whereas sustained weight loss was associated with greater longitudinal behavioral change, particularly in physical activity, dietary patterns, and self-regulation. These findings challenge the prevailing assumption that weight regain is primarily a consequence of poor adherence and instead support a model in which long-term outcomes emerge from the interaction between biological pressures and the capacity for sustained behavioral adaptation. We argue that obesity management must be fundamentally reframed: long-term weight maintenance should replace initial weight loss as the primary therapeutic goal, and treatment should adopt a chronic care model integrating continuous support, personalized strategies, and, when appropriate, sustained pharmacotherapy.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42547731/",
     "screening_status": "não avaliado"
   },
   {

@@ -11,9 +11,31 @@
     "doi": "10.1016/j.jpsychires.2026.10.039",
     "abstract": "Incretin-based therapies, including conventional glucagon-like peptide-1 receptor agonists (GLP-1RAs) and GLP-1-containing co-agonists, are being repurposed for psychiatric disorders. The breadth and maturity of the randomized pipeline are easily misread. We searched ClinicalTrials.gov on 1 September 2026 for ongoing randomized trials in which a psychiatric disorder or addictive behaviour was central to recruitment and a psychiatric or behavioural outcome was registered as primary or co-primary. The search queried the intervention field for 56 named agents and development codes and all record fields for five mechanism phrases, with an automated audit for agents absent from the term list. Trials with metabolic endpoints in psychiatric populations, neurocognitive trials, and non-randomized studies were catalogued separately. Thirty-four ongoing randomized trials met the core criteria, with a planned enrolment of 8519 participants; 25 (74%) were recruiting, 21 were phase 2 and six phase 3. Three compounds accounted for the entire pipeline, and 17 trials (50%) tested a GLP-1-containing co-agonist. Targets were alcohol use disorder (14 trials; n = 3686), major depressive disorder (3; n = 2116), opioid use disorder (4; n = 1021), tobacco or nicotine use (5; n = 708), bipolar disorder (1; n = 400), cannabis (3; n = 206), methamphetamine (1; n = 162), cocaine (2; n = 115), and binge-eating disorder (1; n = 105). Twenty-nine trials concerned addiction or tobacco use, and seven trials of a single co-agonist from one sponsor accounted for 62% of planned enrolment. Six further trials in schizophrenia-spectrum disorders registered metabolic rather than psychiatric primary endpoints. The ClinicalTrials.gov-registered psychiatric pipeline is larger than previously described but remains concentrated in addiction, and almost all development outside addiction belongs to one manufacturer's programme, which is proceeding without a positive randomized result in any psychiatric indication. Half of all trials use co-agonists, so a positive result would not identify the responsible mechanism.",
     "publication_types": [
+      "Evidence Synthesis",
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42962407/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42705550",
+    "title": "Impact of GLP-1 dose intensity on perioperative and long-term fusion outcomes following ACDF.",
+    "authors": [
+      "Stirpe Collin",
+      "Lee Brandon",
+      "Lavu Monish",
+      "Ding Idy",
+      "Furey Christopher",
+      "Cheng Christina W"
+    ],
+    "journal": "The spine journal : official journal of the North American Spine Society",
+    "year": "2027",
+    "doi": "10.1016/j.spinee.2026.08.009",
+    "abstract": "High-dose glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are increasingly used for obesity management, but their perioperative safety and potential effects on fusion-related outcomes after anterior cervical discectomy and fusion (ACDF) remain unclear. To compare short-term postoperative outcomes and longer-term fusion-related outcomes after ACDF among patients receiving high-dose versus standard-dose GLP-1 RA therapy. Retrospective cohort study using the TriNetX Research Network. Adult patients undergoing ACDF were identified within TriNetX and stratified into 3 pairwise comparison groups: standard-dose GLP-1 RA versus no GLP-1 exposure, high-dose GLP-1 RA versus no GLP-1 exposure, and high-dose versus standard-dose GLP-1 RA use. A total of 112,065 patients met inclusion criteria across all 3 comparisons. In the primary dose-intensity comparison, 921 patients remained in each cohort after 1:1 propensity score matching. Outcomes included 90-day healthcare utilization (readmission, emergency department visits, outpatient visits, physical therapy utilization), 90-day medical and acute postoperative complications, 90-day opioid exposure, and long-term fusion-related outcomes from 180 to 720 days, including pseudarthrosis and posterior cervical fusion. Data were queried on March 9, 2026. Adults undergoing ACDF were identified and stratified by preoperative GLP-1 RA dose intensity. Exposure was defined by recorded GLP-1 RA prescription strength from 1 year to 1 week before the index ACDF procedure. Separate 1:1 propensity score matching was performed for each pairwise comparison. Outcomes were evaluated at 1-90 days for healthcare utilization, short-term complications, and opioid exposure, and at 180-720 days for long-term fusion-related outcomes. In the primary high-dose versus standard-dose comparison, 90-day healthcare utilization was similar, including readmission (11.4% vs 10.0%; p=.327), emergency department visits (11.4% vs 12.3%; p=.564), outpatient visits (49.8% vs 52.1%; p=.328), and physical therapy utilization (42.0% vs 44.0%; p=.397). Short-term complications were also similar, including composite medical complications (9.6% vs 8.9%; p=.629), dysphagia (10.6% vs 11.2%; p=.709), hematoma (6.8% vs 6.3%; p=.638), dysphonia (1.8% vs 1.6%; p=.721), and acute respiratory failure (2.3% vs 1.7%; p=.406). Opioid exposure did not differ between cohorts (85.2% vs 83.1%; p=.202). Long-term outcomes were likewise similar, including pseudarthrosis (4.0% vs 3.8%; p=.822) and posterior cervical fusion (3.0% vs 3.7%; p=.398). Compared with matched nonusers, both standard-dose and high-dose GLP-1 RA users had lower pseudarthrosis rates, although no additional long-term benefit was observed with higher-dose therapy. High-dose GLP-1 RA therapy was not associated with increased short-term healthcare utilization, postoperative complications, opioid exposure, or long-term fusion-related risk after ACDF compared with standard-dose therapy. These findings provide reassurance that higher-dose GLP-1 regimens do not appear to confer excess perioperative or fusion-related risk in this population.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42705550/",
     "screening_status": "não avaliado"
   },
   {
@@ -574,27 +596,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42750843/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "42705550",
-    "title": "Impact of GLP-1 dose intensity on perioperative and long-term fusion outcomes following ACDF.",
-    "authors": [
-      "Stirpe Collin",
-      "Lee Brandon",
-      "Lavu Monish",
-      "Ding Idy",
-      "Furey Christopher",
-      "Cheng Christina W"
-    ],
-    "journal": "The spine journal : official journal of the North American Spine Society",
-    "year": "2026",
-    "doi": "10.1016/j.spinee.2026.08.009",
-    "abstract": "High-dose glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are increasingly used for obesity management, but their perioperative safety and potential effects on fusion-related outcomes after anterior cervical discectomy and fusion (ACDF) remain unclear. To compare short-term postoperative outcomes and longer-term fusion-related outcomes after ACDF among patients receiving high-dose versus standard-dose GLP-1 RA therapy. Retrospective cohort study using the TriNetX Research Network. Adult patients undergoing ACDF were identified within TriNetX and stratified into 3 pairwise comparison groups: standard-dose GLP-1 RA versus no GLP-1 exposure, high-dose GLP-1 RA versus no GLP-1 exposure, and high-dose versus standard-dose GLP-1 RA use. A total of 112,065 patients met inclusion criteria across all 3 comparisons. In the primary dose-intensity comparison, 921 patients remained in each cohort after 1:1 propensity score matching. Outcomes included 90-day healthcare utilization (readmission, emergency department visits, outpatient visits, physical therapy utilization), 90-day medical and acute postoperative complications, 90-day opioid exposure, and long-term fusion-related outcomes from 180 to 720 days, including pseudarthrosis and posterior cervical fusion. Data were queried on March 9, 2026. Adults undergoing ACDF were identified and stratified by preoperative GLP-1 RA dose intensity. Exposure was defined by recorded GLP-1 RA prescription strength from 1 year to 1 week before the index ACDF procedure. Separate 1:1 propensity score matching was performed for each pairwise comparison. Outcomes were evaluated at 1-90 days for healthcare utilization, short-term complications, and opioid exposure, and at 180-720 days for long-term fusion-related outcomes. In the primary high-dose versus standard-dose comparison, 90-day healthcare utilization was similar, including readmission (11.4% vs. 10.0%; p=.327), emergency department visits (11.4% vs. 12.3%; p=.564), outpatient visits (49.8% vs. 52.1%; p=.328), and physical therapy utilization (42.0% vs. 44.0%; p=.397). Short-term complications were also similar, including composite medical complications (9.6% vs. 8.9%; p=.629), dysphagia (10.6% vs. 11.2%; p=.709), hematoma (6.8% vs. 6.3%; p=.638), dysphonia (1.8% vs. 1.6%; p=.721), and acute respiratory failure (2.3% vs. 1.7%; p=.406). Opioid exposure did not differ between cohorts (85.2% vs. 83.1%; p=.202). Long-term outcomes were likewise similar, including pseudarthrosis (4.0% vs. 3.8%; p=.822) and posterior cervical fusion (3.0% vs. 3.7%; p=.398). Compared with matched nonusers, both standard-dose and high-dose GLP-1 RA users had lower pseudarthrosis rates, although no additional long-term benefit was observed with higher-dose therapy. High-dose GLP-1 RA therapy was not associated with increased short-term healthcare utilization, postoperative complications, opioid exposure, or long-term fusion-related risk after ACDF compared with standard-dose therapy. These findings provide reassurance that higher-dose GLP-1 regimens do not appear to confer excess perioperative or fusion-related risk in this population.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42705550/",
     "screening_status": "não avaliado"
   },
   {

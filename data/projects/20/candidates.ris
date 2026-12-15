@@ -1,4 +1,38 @@
 TY  - JOUR
+ID  - 43169332
+TI  - Beyond oral, injectable, or weekly: Patient-controlled timing as a reported driver of adoption intent for a short-acting GLP-1 profile: A cross-sectional stated-preference survey.
+AU  - Fitch Angela
+AU  - Sullivan Lynn
+AU  - Scherkoske Melissa R
+AU  - Kennelly Molly
+AU  - Moran James B
+AU  - Kenny Enda
+JO  - Obesity pillars
+PY  - 2027
+DO  - 10.1016/j.obpill.2026.100359
+AB  - Long-acting glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are effective obesity treatments, but use and persistence remain constrained by tolerability, access, cost, and patient preference. This study examined whether preference for flexible, patient-controlled timing was associated with adoption intent, beyond traditional treatment attributes. Test whether preference for flexible, patient-controlled timing was the principal reported driver of adoption intent for a blinded short-acting GLP-1 profile and whether this association differed by prior GLP-1 experience. This was an IRB-approved, cross-sectional, stated-preference study of U.S. adults recommended obesity medications for weight reduction. Respondents reviewed a blinded profile of a rapidly acting, short-duration GLP-1 that clears within hours, allowing people to choose when medication is active. Adjusted ordinal models evaluated 6 adoption-intent outcomes. Among 1353 respondents, 852 (63%) had prior GLP-1 experience and 501 (37%) were GLP-1-naïve. Overall, 81% were interested or very interested, 77% were likely or very likely to try the profile, and 56% preferred a short-acting profile. Intent was higher among GLP-1-naïve than GLP-1-experienced respondents (interest: 84% vs 79%; likelihood to try: 82% vs 74%); short-acting preference was near-identical (55.7% vs 56.2%). Flexibility/Control preference showed the strongest adjusted association with adoption intent across all 6 outcomes (adjusted odds ratio range, 3.92-6.75; all p < 0.001). Perceived weight-regain risk and treatment burden were not consistent predictors. Patient-controlled timing was the clearest adoption signal. Existing preference frameworks emphasize route and dosing frequency; this study suggests that perceived autonomy over when a medication acts is a distinct, clinically relevant preference dimension that is not routinely assessed.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43169332/
+ER  - 
+
+TY  - JOUR
+ID  - 43150836
+TI  - The Existence of Treatment Response Heterogeneity Should Neither Be Dismissed Nor Presumed: Illustration in Multi-Period Crossover Design Trials of Metabolic, Nutritional, Glycemic, and Pharmacologic Interventions.
+AU  - Mokalla Thirupathi Reddy
+AU  - Kandukuri Mounika
+AU  - Bergmann Natasha Chidekel
+AU  - Cruz-Cano Raul
+AU  - Greyling Arno
+AU  - Knop Filip K
+AU  - Robertson Henry Thomas
+AU  - Allison David B
+JO  - Pharmaceutical statistics
+PY  - 2027
+DO  - 10.1002/pst.70150
+AB  - Treatment response heterogeneity (TRH) refers to the variation in response to a given treatment across individuals. Designing studies to accommodate TRH estimation, and appropriately analyzing TRH, could improve the precision and personalization of medical treatments. To illustrate TRH estimation, we used linear mixed-effects models to examine biomarkers in post-treatment individuals' data from four published multi-period crossover design studies evaluating metabolic, nutritional, glycemic, and pharmaceutical treatments. Using data from a study on glucagon-like peptide-1 (GLP-1) in patients with obesity, we found a significant subject × treatment interaction on glucagon (p = 0.022), suggesting interindividual variability in this biomarker. In a second study on D-allulose and erythritol and satiety, we found a significant random effect for subject × treatment for cholecystokinin only (p = 0.03), reflecting evidence of heterogeneous individual responses. In a third study of celecoxib or tramadol pharmacokinetic testing, we observed no subject × treatment effects, with no evidence of TRH detected in these data. In the fourth dose-response study with mulberry fruit, we found significant subject × treatment effects on plasma glucose and serum insulin, providing evidence of TRH. Our analyses show that specific study designs and analysis may provide valid TRH estimations when direct variance estimation is unattainable. Our results illustrate that whereas statistically significant TRH can be found in certain situations, clinically meaningful TRH should not be presumed in others.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43150836/
+ER  - 
+
+TY  - JOUR
 ID  - 43136621
 TI  - Incretin Therapies and Cardio-Hepatic-Metabolic Outcomes in Alcohol Use Disorder: A Systematic Review and Meta-Analysis.
 AU  - Tesoro Nicole Ann
@@ -67,6 +101,24 @@ PY  - 2027
 DO  - 10.1111/dom.71496
 AB  - To evaluate whether cardiovascular effects of glucagon-like peptide-1 receptor agonists (GLP-1RAs) differ by age. PubMed and Embase were searched to 1 July 2026 for randomized placebo-controlled GLP-1RA trials in adults with type 2 diabetes or overweight/obesity reporting age-stratified major adverse cardiovascular events (MACE; a composite of cardiovascular death, non-fatal myocardial infarction, and non-fatal stroke). Hazard ratios (HRs) for participants aged < 65 and ≥ 65 years were pooled using random-effects models with restricted maximum likelihood estimation and Hartung-Knapp adjustment. Effect modification was assessed by pooling trial-specific ratios of HRs (RHRs) for ≥ 65 versus < 65 years. Where reported, effects were assessed across < 65, 65 to < 75 and ≥ 75 years. Eight trials (SUSTAIN-6, EXSCEL, Harmony Outcomes, PIONEER 6, REWIND, AMPLITUDE-O, SELECT and SOUL) comprising 71 926 participants were included. GLP-1RAs reduced MACE at < 65 years and ≥ 65 years, with pooled HRs of 0.81 (95% CI 0.69-0.94; I 2  = 64.1%) and 0.84 (95% CI 0.79-0.90; I 2  = 0.0%), respectively. The pooled RHR showed no clear evidence of effect modification (1.03, 95% CI 0.85-1.25), although between-trial heterogeneity was high (I 2  = 59.3%). Among trials reporting three age strata, RHRs showed no clear evidence of effect modification for 65 to < 75 or ≥ 75 years versus < 65 years, but data were available from only four trials, and the ≥ 75-year group was relatively small. Across the included trial populations, GLP-1RAs lowered MACE in the age groups examined, with no clear evidence that relative cardiovascular effects differed by age.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42946897/
+ER  - 
+
+TY  - JOUR
+ID  - 42925811
+TI  - Efficacy and safety of GLP-1 receptor agonists in patients with schizophrenia spectrum disorders treated with antipsychotics: a systematic review and meta-analysis.
+AU  - Gędek Adam
+AU  - Modrzejewski Szymon
+AU  - Polański Krzysztof
+AU  - Waśniewska Laura
+AU  - Molero Patricio
+AU  - Wichniak Adam
+AU  - Dominiak Monika
+AU  - McIntyre Roger S
+JO  - European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology
+PY  - 2027
+DO  - 10.1016/j.euroneuro.2026.113886
+AB  - Weight gain and impaired glucose metabolism are common complications of antipsychotic treatment in schizophrenia spectrum disorders (SSD). While beneficial in other populations, the efficacy and safety of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) in SSD remain unclear. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) evaluating GLP-1 RAs versus placebo in SSD patients treated with antipsychotics. PubMed, Scopus, and Web of Science were searched until January 2026. Random-effects models were used to pool mean differences (MDs), standardized mean differences (SMDs), and risk ratios (RRs), as appropriate. Seven RCTs including 481 participants were included. Compared with placebo, GLP-1 RAs significantly reduced body weight (MD -6.98 kg; 95% CI -10.53 to -3.43), BMI (MD -2.51 kg/m²; 95% CI -3.51 to -1.51), waist circumference (MD -5.05 cm; 95% CI -6.66 to -3.44), HbA1c (MD -0.32 percentage points; 95% CI -0.38 to -0.26), and fasting blood glucose (MD -0.54 mmol/L; 95% CI -0.83 to -0.25). Heterogeneity was substantial for body weight (I²=93%) and BMI (I²=80%). No significant effects emerged for blood pressure or lipid parameters. Psychiatric symptom severity did not differ between GLP-1 RAs and placebo (SMD -0.05; 95% CI -0.36 to 0.25). Gastrointestinal adverse events were more frequent with GLP-1 RAs than with placebo, while overall study drop-out did not differ between groups. GLP-1 RAs improve short-term anthropometric and glycemic outcomes in SSD patients treated with antipsychotics. However, the limited number of trials, substantial heterogeneity in weight-related outcomes, and relatively short follow-up warrant cautious interpretation and further large-scale RCTs.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42925811/
 ER  - 
 
 TY  - JOUR
@@ -158,6 +210,302 @@ PY  - 2027
 DO  - 10.1007/s00125-026-06859-3
 AB  - The glucagon-like peptide-1 receptor (GLP1R) is a key regulator of glucose homeostasis and body weight, and a major therapeutic target for type 2 diabetes and obesity. Individual disease risk and response to treatments may vary widely depending on the presence of missense variants (MVs) in the GLP1R gene, but accurate prediction of the impact of MVs in the G protein-coupled receptor (GPCR) remains challenging. Here we aimed to generate a reliable and GPCR-tailored predictor of the impact of MVs that is applicable for precision medicine. We developed a GPCR variant impact predictor (GPCRVP score) by combining molecular dynamics (MD) simulations with available machine-learning/AI-based models (AlphaMissense and REVEL) to substantially improve the predictive performance of existing models. MD simulations of wild-type and mutant GLP1R complexes were used to extract GPCR-specific structural and dynamic features that capture membrane context, allosteric communication, and mutation-induced contact rearrangements. These descriptors were integrated with existing variant-effect predictors (AlphaMissense and REVEL) and trained on 58 experimentally characterised GLP1R variants to develop GPCRVP, a GPCR-specific variant predictor. The GPCRVP predictor showed strong agreement with experimental data and robust performance on independent validation datasets. Notably, it demonstrated a substantial reduction in false-positive predictions (approximately 78%) in the validation sets compared with AlphaMissense, indicating improved specificity and reliability. Generation of structural models for all known human GLP1R MVs (174 outside the training and validation sets) produced a comprehensive resource showing the predictive impact of all GLP1R MVs. These findings establish the GPCRVP score as a GPCR-specific and reliable predictor for GLP1R MVs that is likely to be of great relevance for clinical decision-making without the time- and cost-consuming generation of experimental data.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42752967/
+ER  - 
+
+TY  - JOUR
+ID  - 43181434
+TI  - Changes in Anatomic Measures Following Tirzepatide Treatment in SURMOUNT-OSA.
+AU  - Schwab Richard
+AU  - Malhotra Atul
+AU  - Grunstein Ronald
+AU  - Busetto Luca
+AU  - Aronne Louis J
+AU  - Wiemken Andrew
+AU  - Chakladar Sujatro
+AU  - Balmain Amelia J
+AU  - Bednarik Josef
+AU  - Falcon Beverly
+JO  - Diabetes, obesity & metabolism
+PY  - 2026
+DO  - 10.1111/dom.71674
+AB  - To investigate the association of tirzepatide with changes in pharyngeal soft tissues and abdominal tissue in SURMOUNT-OSA using anthropometric measures and magnetic resonance imaging (MRI), including whether anthropometric changes correlated with apnoea-hypopnoea index (AHI) improvements. SURMOUNT-OSA comprised two 52-week randomised, placebo-controlled Phase 3 studies of once-weekly tirzepatide (maximum tolerated dose, 10 or 15 mg) in adults with moderate-to-severe obstructive sleep apnoea (OSA) and obesity. Anthropometric measures were collected across both studies. In a prespecified MRI substudy in Study 1, participants not on PAP (tirzepatide n = 14, placebo n = 16 completed), upper airway, pharyngeal soft tissue and abdominal measures were assessed at Week 52. Post hoc analyses were performed using mixed models for repeated measures and analysis of covariance; associations with AHI were assessed using Pearson correlations. Across both studies, the estimated treatment difference (ETD; Study 1, Study 2) between tirzepatide and placebo was associated with reduced neck circumference (-3.9, -3.4 cm), waist circumference (-13.1, -14.6 cm) and BMI (-6.6, -6.8 kg/m2) at Week 52, with reductions in waist-to-height and neck-to-height ratios (all p < 0.001). In tirzepatide-treated participants, BMI, neck circumference and waist-to-height and neck-to-height ratio reductions correlated with AHI reduction (r = 0.15-0.29). MRI generally showed reduced soft-tissue volume in the tongue and upper airway structures versus placebo, although reductions in fat volume and fat content were less remarkable. The airway was wider with tirzepatide treatment and abdominal adipose tissue volumes were reduced. In these post hoc analyses of SURMOUNT-OSA, tirzepatide was associated with reduced anthropometric and upper airway measures relevant to OSA. These simple, accessible measures may help monitor treatment response. ClinicalTrials.gov: NCT05412004.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43181434/
+ER  - 
+
+TY  - JOUR
+ID  - 43178537
+TI  - Association Between Comorbid Hypertension and Sarcopenia in Older Outpatients With Diabetes Mellitus: A Single-Center Cross-Sectional Study.
+AU  - Kamihara Takahiro
+AU  - Omura Takuya
+JO  - Journal of aging research
+PY  - 2026
+DO  - 10.1155/jare/7226679
+AB  - Older outpatients with diabetes mellitus (DM) exhibit substantial interindividual variability in skeletal muscle health. Although hypertension (HT) is a major cardiovascular risk factor that frequently coexists with DM, whether comorbid HT is independently associated with the prevalence of sarcopenia or impaired physical function in real-world outpatient settings remains unclear. This single-center cross-sectional study aimed to evaluate the associations between comorbid HT and the prevalence of sarcopenia, the distribution of frailty, and physical performance measures in older outpatients with diabetes. We stratified 183 older outpatients into four groups: those without diabetes or HT (Group Control), those with diabetes alone (Group DM), those with both diabetes and HT (Group DM + HT), and those with HT alone (Group HT). Sarcopenia was diagnosed using the AWGS 2025 criteria and frailty via the revised J-CHS criteria. Multivariate logistic regression identified independent predictors of sarcopenia, while diagnostic accuracy was evaluated using the area under the curve (AUC). The prevalence of sarcopenia was 11.8% in the Control group, 27.9% in the DM-alone group, 29.2% in the DM + HT group, and 6.2% in the HT-alone group (p = 0.13 across the four groups). Static balance ability, assessed by one-leg standing time, was significantly lower in all disease groups than in the Control group (p = 0.0043), whereas handgrip strength and gait speed were comparable among the groups. In multivariable logistic regression analysis adjusted for age, sex, BMI, static balance, HbA1c, eGFR, and antidiabetic therapies (insulin, GLP-1 receptor agonists, and GLP-1/GIP dual agonists), neither the DM-alone group (OR, 0.703; 95% CI, 0.111-6.080) nor the DM + HT group (OR, 1.153; 95% CI, 0.202-9.507) showed a statistically significant independent association with sarcopenia relative to the Control group. Among the clinical covariates, age was the only factor showing a statistically significant independent association with sarcopenia (OR, 1.152; 95% CI, 1.060-1.264; p = 0.0016). In this single-center cross-sectional study of older outpatients, no statistically clear association was observed between comorbid HT and sarcopenia prevalence or physical performance. However, the limited number of sarcopenia cases and wide confidence intervals preclude excluding clinically relevant associations. Although one-leg standing time differed across disease groups, its potential role in identifying or predicting future sarcopenia requires further investigation in larger prospective studies.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43178537/
+ER  - 
+
+TY  - JOUR
+ID  - 43174896
+TI  - Precision Nutrition and Cardiovascular Disease: A Narrative Review on Current Evidence and Clinical Implications.
+AU  - Beretta Giulia S
+AU  - Simioni Lisa
+AU  - Tagliafierro Marco
+AU  - Ktenopoulos Nikolaos
+AU  - Vlachakis Panayotis K
+AU  - Bozika Maria
+AU  - Sagris Marios
+AU  - Schreier Roswitha
+AU  - Perren Selina
+AU  - Puricel Serban
+AU  - Wenaweser Peter
+AU  - Meier Pascal
+AU  - Togni Mario
+AU  - Cook Stephane
+AU  - Moutzouri Elisavet
+AU  - Skalidis Ioannis
+JO  - Nutrients
+PY  - 2026
+DO  - 10.3390/nu18233930
+AB  - Diet is among the strongest modifiable determinants of cardiovascular risk, yet dietary guidance remains largely uniform. Randomised trials such as PREDIMED and DASH established the benefit of conventional dietary patterns, but average effects conceal substantial and reproducible interindividual variation in postprandial glucose, triglyceride and inflammatory responses to identical meals. Precision nutrition proposes to measure and act on that variation. This narrative review evaluates whether it can improve cardiovascular prevention. We find a consistent asymmetry: variability is well demonstrated, but the capacity to predict and exploit it is not. Microbiome profiling, metabolomics and machine learning models improve prediction of postprandial responses, but most models lack external validation and rely on short-term surrogate outcomes. No randomised trial has tested a precision nutrition strategy against cardiovascular events, genotype-guided advice conferred no benefit beyond phenotype in Food4Me, and DIETFITS found that prespecified genotype and insulin-secretion predictors failed prospectively. Better prediction has therefore not yet translated into demonstrated cardiovascular benefit. By contrast, the individualised recommendations that have reached guidelines, including conditional potassium-enriched salt substitution and protein, fibre and fluid targets during GLP-1 receptor agonist therapy, stratify on inexpensive variables cardiologists already measure. Precision nutrition should therefore complement, not replace, established dietary patterns; we set out the trial designs, validation standards and equity considerations required before omics-based approaches enter practice.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43174896/
+ER  - 
+
+TY  - JOUR
+ID  - 43174869
+TI  - Interplay Between Anti-Obesity Pharmacotherapy, Diet, and the Gut Microbiota in Weight Management.
+AU  - Iatcu Oana C
+AU  - Anchidin-Norocel Liliana
+AU  - Stegawski Michelle
+AU  - Covasa Mihai
+JO  - Nutrients
+PY  - 2026
+DO  - 10.3390/nu18233902
+AB  - Anti-obesity pharmacotherapy induces weight loss, yet weight regain after treatment discontinuation remains common. This review evaluates how orlistat, liraglutide, semaglutide and tirzepatide affect gut microbiota composition and function, compares treatment-associated changes with obesity-related dysbiosis, and considers their relevance to weight maintenance and regain. Particular attention is given to dietary factors associated with weight maintenance and to the potential role of microbiota-directed strategies. Clinical, experimental and review evidence was examined. Microbiota changes were assessed in relation to medication, weight loss, diet and obesity-associated dysbiosis. Evidence on microbiota features associated with weight maintenance and dietary strategies supporting satiety after treatment discontinuation was considered. Microbiota responses varied across medications, populations and experimental models, without a consistent treatment-specific signature. Increased Akkermansia, including Akkermansia muciniphila, was often reported, but similar changes were observed with weight loss and dietary interventions. Changes in Bacteroides, Bifidobacterium, Faecalibacterium, Blautia, Roseburia and Alistipes were also reported. Profiles associated with sustained weight loss included taxa linked to fiber-rich and Mediterranean-style diets. Higher protein and fiber intake, lower energy density and food texture may promote satiety and support general weight management. Microbiota changes during anti-obesity pharmacotherapy likely reflect the combined effects of medication, weight loss and diet. Current evidence does not establish a causal role of these changes in treatment response or weight regain. General dietary recommendations remain relevant to obesity management, whereas the effectiveness of specific dietary and microbiota-directed strategies in preventing weight regain after treatment discontinuation has not been established.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43174869/
+ER  - 
+
+TY  - JOUR
+ID  - 43172569
+TI  - GLP-1 Receptor Agonist Use Associates with Fewer Heart Failure Events in Cancer Survivors with Type 2 Diabetes: A Propensity-Matched Cohort Study.
+AU  - Mancini Benjamin
+AU  - Wolf Gideon
+AU  - Bennett Samuel
+AU  - Lashgari Ryan
+AU  - Harish Abhinav
+AU  - Mysore Manu
+JO  - The American journal of cardiology
+PY  - 2026
+DO  - 10.1016/j.amjcard.2026.12.016
+AB  - Cancer survivors with type 2 diabetes mellitus (T2DM) face an elevated risk of cardiovascular disease secondary to treatment effects, metabolic risk, and chronic inflammation. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) reduce major adverse cardiac events in the general diabetes population; however, cancer patients are systematically excluded from landmark cardiovascular outcomes trials, creating a critical evidence gap for cardio-oncology practice. We performed a new-user, active-comparator, propensity score-matched retrospective cohort study of adults with cancer and T2DM who initiated a GLP-1RA or dipeptidyl peptidase-4 inhibitor (DPP-4i) ≥1 year after cancer diagnosis. Patients receiving hospice or palliative care were excluded. Patients were propensity matched 1:1 on demographics, comorbidities, cancer therapies, medications, laboratory values, and healthcare utilization. Median follow up time was 1,095 days. Primary outcomes were incident myocardial infarction (MI) and acute-on-chronic heart failure (HF) exacerbation. All-cause mortality was a secondary outcome. Sensitivity analyses included as-treated and landmark analyses, independently matched cancer subtype analyses, two falsification analyses, and an excluding-decedents analysis. After propensity matching, 12,530 well-balanced pairs were identified (all categorical standardized mean differences <0.1). Among primary outcomes, GLP-1RA initiation was associated with a lower risk of incident HF exacerbation (HR 0.83; 95% CI 0.74-0.94; P=0.003) versus DPP-4i, and incident MI was directionally consistent but did not reach statistical significance (HR 0.88; 95% CI 0.76-1.01; P=0.071). Among secondary and exploratory endpoints, new-onset HF (HR 0.90; 95% CI 0.82-0.99; P=0.032) and all-cause mortality (HR 0.67; 95% CI 0.61-0.74; P<0.001) were also lower among GLP-1RA users. Findings were consistent across cancer subtypes with no detectable heterogeneity. In cancer survivors with T2DM, GLP-1RA initiation may be associated with a reduction in heart failure exacerbations, new-onset heart failure, and all-cause mortality. Prospective studies are needed to confirm these findings and clarify their clinical implications.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43172569/
+ER  - 
+
+TY  - JOUR
+ID  - 43171134
+TI  - Awareness, Use, and Willingness to Consider Glucagon-Like Peptide-1 Receptor Agonists for Donation Among Potential Living Donors with Obesity.
+AU  - Levan Macey L
+AU  - Kaplow Katya
+AU  - Terlizzi Kelly
+AU  - Akhtar Jasmine M
+AU  - Vanterpool Karen B
+AU  - Maier Josie
+AU  - Johnstone Davis
+AU  - Shuman Daniela
+AU  - Sidoti Carolyn N
+AU  - Segev Dorry L
+AU  - Massie Allan B
+AU  - Abbasi Ali B
+AU  - Orandi Babak J
+JO  - Clinical journal of the American Society of Nephrology : CJASN
+PY  - 2026
+DO  - 10.2215/CJN.0000001276
+AB  - Obesity disqualifies many prospective living donors. Glucagon-like peptide-1 receptor agonists(GLP-1s) are increasingly considered as a means to facilitate eligibility, but donor attitudes toward these medications and willingness to consider GLP-1s in support of donation under various hypothetical cost-coverage scenarios are unknown. We conducted a cross-sectional survey of potential living donors with obesity enrolled in Project Donor, a national structured lifestyle intervention program. The survey assessed demographics, weight loss history, GLP-1 awareness and use, and willingness to consider GLP-1s in support of donation under scenarios varying by relationship to intended recipient and cost coverage. Ordinal logistic regression identified predictors of willingness among potential donors. Among 282 respondents, median age and body mass index (BMI) were 42 years and 36.1 kg/m2. Most were female (70%) and White (53%). Nearly all (97%) were aware of GLP-1s; 34% reported prior use. Among prior users, 53% had discontinued, primarily due to cost (75%). Only 31% identified ongoing treatment as the option most consistent with reducing weight regain risk. When the transplant center covered medication costs for life, 83% were "very willing" to consider GLP-1 use in support of donation versus only 7% when self-paying (43% "not at all willing"). Prior GLP-1 use was the most consistent predictor of willingness across all scenarios. Potential donors with obesity demonstrate strong willingness to consider GLP-1s to support donation, though knowledge of long-term use and weight regain risk is limited. Willingness to use GLP-1s varied markedly by hypothetical cost-coverage scenario. These findings raise ethical and clinical questions and highlight the need for policies addressing financial responsibility, informed consent about cessation risks, and equitable access to pharmacotherapy for potential donors.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43171134/
+ER  - 
+
+TY  - JOUR
+ID  - 43171018
+TI  - Clinical outcomes of SGLT2 inhibitors and GLP-1 receptor agonists in asian kidney transplant recipients: a systematic review of contemporary evidence.
+AU  - Alsoweed Shahad A
+AU  - Alfayez Osamah M
+JO  - International urology and nephrology
+PY  - 2026
+DO  - 10.1007/s11255-026-05509-2
+AB  - Evidence regarding sodium-glucose cotransporter 2 inhibitors (SGLT2i) and glucagon-like peptide 1 receptor agonists (GLP-1 RAs) in kidney transplant recipients (KTRs), particularly Asian populations, remains limited. This systematic review was conducted according to PRISMA guidelines. Four electronic databases (PubMed, Embase, Web of Science Core Collection, and Cochrane CENTRAL) were searched from inception to July 2026. Studies evaluating SGLT2i or GLP-1 RAs in adult Asian KTRs were included. Glycemic, renal, cardiovascular and safety outcomes were assessed. Risk of bias was evaluated using the ROBINS-I and RoB 2 tools.. A meta-analysis was not performed because of the clinical and methodological heterogeneity of the included studies. Fifteen studies published between 2019 and 2026 were included. Most were retrospective observational cohort studies. SGLT2i and GLP-1 RAs were associated with stable or modest improvements in glycemic control. Weight loss was more consistently observed with GLP-1 RAs. Kidney function remained broadly stable across studies, and some cohorts showed possible renal and cardiovascular benefit with SGLT2i. The currently available evidence indicates an acceptable safety profile, with no consistent increase in infections, graft dysfunction, rejection, or clinically important drug interactions. The currently available evidence suggests that SGLT2i and GLP-1 RAs represent safe and metabolically favorable options for selected stable Asian KTRs with diabetes. However, the available evidence remains limited by the predominance of observational studies and heterogeneity of the included studies, and larger prospective studies and randomized controlled trials are required to confirm their long-term cardiovascular, renal, and graft outcomes.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43171018/
+ER  - 
+
+TY  - JOUR
+ID  - 43166560
+TI  - Inverting the Translational Lens: Informing Preclinical Neuroscience with Frontiers in Clinical Alcohol Use Disorder Research.
+AU  - Haass-Koffler Carolina L
+AU  - Agabio Roberta
+AU  - Bach Patrick
+AU  - Capone Christy
+AU  - Eaton Erica
+AU  - Fernandez Anne C
+AU  - Heilig Markus
+AU  - Mitchell Mack C
+AU  - Witkiewitz Katie
+JO  - Alcohol (Fayetteville, N.Y.)
+PY  - 2026
+DO  - 10.1016/j.alcohol.2026.107514
+AB  - Alcohol use disorder (AUD) presents a monumental public health challenge, characterized by high morbidity, staggering under-treatment, and pervasive institutional and self-stigma. While preclinical neuroscience continues to examine intricate molecular cascades and neural circuitry pathways, traditional forward translation, moving from bench to bedside, has frequently stalled in the "valley of death". To address this stagnation, the 2026 Clinical Roundtable at the Alcoholism and Stress meeting in Volterra brought together world-leading clinical investigators and trial experts to invert the classic translational paradigm: leveraging human clinical trial targets, stratified phenotypes, and real-world data to directly inform back-translational preclinical neuroscience. Rather than treating human trials solely as endpoints, this paper presents a blueprint for building structurally harmonized animal models based on clinical realities. We illustrate this back-translational framework with concrete examples: using human fMRI striatal cue reactivity responder patterns to design rodent circuit-imaging paradigms (e.g., in vivo fiber photometry) during operant reinstatement, and back-translating population-level incretin signals into "multi-hit" animal models that evaluate GLP-1 receptor target engagement across the gut-liver-brain axis in the presence of hepatic pathology. Synthesizing clinical data across six core domains, gut-brain metabolic signaling, functional neuroimaging, precision genetics, psychedelic-assisted psychotherapies, adaptive trial designs, and artificial intelligence, this overview establishes an actionable roadmap for the next generation of mechanistically sound addiction science focused on alcohol and stress.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43166560/
+ER  - 
+
+TY  - JOUR
+ID  - 43166159
+TI  - GLP-1 receptor-acting and other selected glucose-lowering therapies and risk of alcohol-related clinical events: A systematic review, network meta-analysis, and triangulated evidence synthesis.
+AU  - Chang Cheng-Ho
+AU  - Wang Wen-Lung
+AU  - Tseng Ping-Tao
+AU  - Hung Chao-Ming
+AU  - Hsu Chih-Wei
+AU  - Liang Chih-Sung
+AU  - Suen Mein-Woei
+AU  - Chen Jiann-Jy
+AU  - Takahashi Shun
+AU  - Satogami Kazumi
+AU  - Yang Wei-Chieh
+AU  - Carvalho Andre F
+AU  - Stubbs Brendon
+AU  - Sun Cheuk-Kwan
+AU  - Chen Yen-Wen
+AU  - Chen Tien-Yu
+AU  - Hsu Shih-Pin
+AU  - Kuo Hung-Chang
+AU  - Cheng Yu-Shian
+AU  - Hung Kuo-Chuan
+AU  - Li Dian-Jeng
+AU  - Li Cheng-Ta
+AU  - Wang Hung-Yu
+AU  - Lei Wei-Te
+AU  - Shiue Yow-Ling
+AU  - Pan Cheng-Tang
+AU  - Zeng Bing-Yan
+AU  - Zeng Bing-Syuan
+AU  - Tu Yu-Kang
+AU  - Su Kuan-Pin
+JO  - European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology
+PY  - 2026
+DO  - 10.1016/j.euroneuro.2026.113914
+AB  - Alcohol-related clinical events (ARCEs) contribute substantially to neuropsychiatric and medical morbidity. Glucagon-like peptide-1 (GLP-1) receptor-acting therapies, originally developed for metabolic disorders, have demonstrated neuroendocrine and reward-circuit effects that may influence alcohol-related vulnerability. We conducted a systematic review, pairwise meta-analysis of observational studies, network meta-analysis of randomized clinical trials, and triangulated evidence synthesis to investigate associations between GLP-1 receptor-acting and other selected glucose-lowering therapies and the risk of ARCEs. PubMed, Embase, ClinicalKey, Cochrane CENTRAL, ProQuest, ScienceDirect, Web of Science, and ClinicalTrials.gov were searched from inception to April 7, 2026. Sixty studies were included: 6 observational studies, 29 randomized clinical trials, and 25 mechanistic, translational, or human bridge studies. Observational and randomized evidence included 541,953 participants. In observational analyses, GLP-1 receptor agonists were associated with lower risk of ARCEs than dipeptidyl peptidase-4 inhibitors (risk ratio [RR], 0.753; 95% confidence interval [CI], 0.608-0.933) and standard care (RR, 0.520; 95% CI, 0.427-0.633). In randomized evidence, GLP-1 receptor agonists (RR, 0.44; 95% CI, 0.21-0.93) and sodium-glucose cotransporter 2 inhibitors (RR, 0.38; 95% CI, 0.16-0.92) showed lower estimated risks than controls. Mechanistic and human bridge evidence provided complementary biological and behavioural plausibility, particularly regarding reward processing, alcohol reinforcement, and consumption-related pathways. However, observational heterogeneity, rare events, and non-prespecified ARCE ascertainment in randomized trials limit causal interpretation. Collectively, these findings suggest a potential prevention-related signal, particularly for GLP-1 receptor-acting therapies, warranting dedicated prospective trials with prespecified ARCE outcomes rather than establishing preventive efficacy.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43166159/
+ER  - 
+
+TY  - JOUR
+ID  - 43163599
+TI  - Tirzepatide Versus Semaglutide in Heart Failure With Preserved Ejection Fraction and Type 2 Diabetes: A Target Trial Emulation Study.
+AU  - Ostrominski John W
+AU  - Ortega-Montiel Janinne
+AU  - Alkabbani Wajd
+AU  - Cho Hanseul
+AU  - Everett Brendan M
+AU  - Wexler Deborah J
+AU  - Byrne Caroline F
+AU  - Cromer Sara J
+AU  - Glynn Robert J
+AU  - Paik Julie M
+AU  - Patorno Elisabetta
+JO  - Diabetes, obesity, and cardiometabolic CARE
+PY  - 2026
+DO  - 10.2337/doc26-0074
+AB  - To evaluate the comparative effectiveness of semaglutide and tirzepatide in individuals with heart failure with preserved ejection fraction (HFpEF) and type 2 diabetes (T2D). This target trial emulation study included adults with HFpEF and T2D who were initiating once-weekly tirzepatide or semaglutide (June 2022 to June 2025). The data were from two U.S.-based commercial claims databases. The coprimary outcomes were heart failure (HF) hospitalization and all-cause mortality. Between-group characteristics were balanced through propensity score-based fine stratification. Adjusted incidence rates (IRs) per 1,000 person-years and hazard ratios (HRs) were estimated. After fine stratification weighting, the final cohort consisted of 37,183 patients (age, mean ± SD, 67 ± 10 years; 54% women) with HFpEF and T2D newly initiating either tirzepatide (n = 11,780) or semaglutide (n = 25,387). Over a median follow-up of 5.1 months, tirzepatide initiators experienced a lower rate of HF hospitalization when compared with semaglutide initiators (IR 19.7 vs. 25.5, respectively; HR 0.80 [95% CI 0.66-0.96]). No evidence of heterogeneity was observed across key subgroups defined by age, sex, BMI, and baseline use of medications for HF or other cardiovascular conditions. Rates of all-cause mortality between the exposure groups were similar (IR 20.5 vs. 19.5, respectively; HR 0.99 [95% CI 0.81-1.21]). Sensitivity analyses mimicking on-treatment and intention-to-treat approaches revealed similar findings for both coprimary outcomes. Tirzepatide was associated with a lower rate of HF hospitalization but not all-cause mortality when compared with semaglutide in adults with HFpEF and T2D in routine care. These findings may inform treatment selection for individuals with HFpEF and T2D.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43163599/
+ER  - 
+
+TY  - JOUR
+ID  - 43159525
+TI  - Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.
+AU  - Szczerbinski Lukasz
+AU  - Bebu Ionut
+AU  - Wangden Thinley Y
+AU  - Konopka Paulina
+AU  - Citko-Rojewska Anna
+AU  - Paszko Adam
+AU  - Buse John B
+AU  - Florez Jose C
+AU  - Herman William H
+AU  - Kahn Steven E
+AU  - Krause-Steinrauf Heidi
+AU  - Li Josephine H
+AU  - Pop-Busui Rodica
+AU  - Smith Kirk
+AU  - Kretowski Adam
+AU  - Udler Miriam S
+AU  - Mercader Josep M
+AU  - Utzschneider Kristina M
+JO  - Diabetes care
+PY  - 2026
+DO  - 10.2337/dc26-1634
+AB  - To evaluate whether phenotypic diabetes clusters predict durability of glycemic control and differential responses to therapy and provide prognostic value beyond simple clinical features in individuals with type 2 diabetes. We performed a post hoc analysis of the GRADE trial, which randomly assigned participants with type 2 diabetes treated with metformin to additionally receive glargine, glimepiride, liraglutide, or sitagliptin. Using age at diagnosis, BMI, islet autoantibodies, glycated hemoglobin (HbA1c), and HOMA2 indices, participants were classified into five clusters: severe autoimmune (SAID), severe insulin-deficient (SIDD), severe insulin-resistant (SIRD), mild obesity-related (MOD), and mild age-related diabetes (MARD). Time-to-event analyses examined time to confirmed HbA1c ≥7.0% (53 mmol/mol; primary metabolic outcome) and time to confirmed HbA1c >7.5% (58 mmol/mol; secondary metabolic outcome). Among 4,777 participants, MOD predominated (59.0%), followed by MARD (25.5%), SIRD (8.4%), SAID (4.4%), and SIDD (2.7%). Time to metabolic failure differed across clusters (P < 0.001), with those in the SIDD group experiencing failure earliest (restricted mean survival time 1.57 years) and those in SIRD latest (2.92 years). Only liraglutide versus sitagliptin varied across clusters after correction (q = 0.016), with a significant advantage only in MOD (hazard ratio 0.56; 95% CI 0.50-0.63). Cluster assignment did not significantly improve prediction of metabolic failure beyond baseline HbA1c and other routinely available clinical variables. These findings support cluster-based classification as a description of phenotypic heterogeneity rather than a tool for predicting glycemic failure or selecting among these second-line therapies.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43159525/
+ER  - 
+
+TY  - JOUR
+ID  - 43155306
+TI  - GLP-1 Receptor Agonist Therapy Offers Preoperative Weight Los​s Without Affecting Weight Results or Body Composition After Metabolic Bariatric Surgery.
+AU  - Abboretti Francesco
+AU  - Besson Sacha
+AU  - Sani Valentina
+AU  - Santini Sara
+AU  - Glauser Dimitri
+AU  - Teixeira Farinha Hugo
+AU  - Favre Lucie
+AU  - Mantziari Styliani
+JO  - Obesity surgery
+PY  - 2026
+DO  - 10.1007/s11695-026-09079-1
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1RA) are increasingly used before metabolic bariatric surgery, yet their impact on postoperative weight trajectories and body composition remains poorly understood. We evaluated whether administration of GLP-1RA before Roux-en-Y gastric bypass (RYGB) yields superior 2-year weight loss, metabolic, and body composition outcomes compared to upfront surgery. All primary laparoscopic RYGB at our tertiary center between January 2017 and April 2023 were retrospectively analyzed, comparing patients treated with preoperative GLP-1RA followed by surgery (MS group, n=68) versus upfront surgery (S group, n=202). Outcomes included 2-year total weight loss (TWL), DXA-derived body composition, and comorbidity evolution. Multivariable regression identified predictors of 24-month suboptimal weight loss, defined as TWL<20%. Baseline BMI was comparable, while diabetes (61.8% vs 18.3%) and dyslipidemia were more prevalent in MS patients (both p<0.001). Preoperative weight loss was greater in MS patients (median 5.0 kg [IQR 0.2-10.0] vs 2.0 [0.0-5.0] kg, p<0.001). Postoperative TWL was similar at 12 months but higher in S patients at 24 months (31.9±8.7% vs 28.9±8.8%, p=0.019). Preoperative BMI was the only independent predictor of suboptimal weight loss (OR 0.861, 95% CI 0.786-0.944, p=0.001). Baseline visceral adipose tissue was higher in MS patients (p=0.013), but no body composition parameter differed between groups at 12 or 24 months after correction for multiple testing. Preoperative GLP-1RA improves pre-surgical weight loss without conferring additional weight loss, metabolic or body composition advantages over upfront RYGB 2 years after surgery. Postoperative weight loss appears primarily driven by surgery, irrespective of preoperative GLP-1RA use.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43155306/
+ER  - 
+
+TY  - JOUR
+ID  - 43152822
+TI  - Changes in eating behavior during GLP-1 receptor agonist therapy in initial weight loss phase and maintenance phase in adolescents with obesity: An observational real-world study.
+AU  - Lischka Julia
+AU  - Döttl Laura
+AU  - Oberauer Alina
+AU  - Torbahn Gabriel
+AU  - Mörwald Katharina
+AU  - Gomahr Julian
+AU  - Swittalek Maria
+AU  - Geiersberger Sabine
+AU  - Bergauer Max
+AU  - Forer Lotte
+AU  - Jabbour Jeanne
+AU  - Lauth Wanda
+AU  - Fritsch Maria
+AU  - Ring-Dimitriou Susanne
+AU  - Braet Caroline
+AU  - Weghuber Daniel
+JO  - Obesity facts
+PY  - 2026
+DO  - 10.1159/ofa/adzag018
+AB  - Background Glucagon-like peptide-1 receptor agonists (GLP-1RAs) effectively reduce body weight in adolescents with obesity, but their effects on eating behavior remain poorly understood. We hypothesized that GLP-1RA therapy improves maladaptive eating behavior assessed by a standardized psychometric instrument as-sessing eating behavior and food-related cognitions, the Interdisciplinary Test System for Diagnostics and Evaluation in Obesity and Lifestyle-Related Disorders (AD-EVA). Methods In this observational real-world study, 34 adolescents (14.90±1.97 years) with obesity receiving uninter-rupted liraglutide treatment alongside health behavior and lifestyle treatment (HBLT) were included. The AD-EVA, anthropometry, and fasting blood samples were assessed at baseline and follow-up. Participants were stratified into an initiation phase (2-8 months; n=25) and a maintenance phase (>8 months; n=17). Cohort-level changes were analyzed using paired comparisons, while clinically meaningful individual chang-es were evaluated using predefined AD-EVA critical-difference thresholds. Results During the initiation phase, participants achieved a mean 4.6% reduction in body mass index (BMI), accom-panied by improvements in several maladaptive eating behaviors, particularly craving/urge to overeat, binge-eating-related behavior, emotional eating, dietary disinhibition (all p<0.05), and cognitive control (p=0.07). In the maintenance phase, participants showed a mean 4.2% reduction in BMI, while cognitive control of eating remained the only eating behavior domain demonstrating a significant cohort-level im-provement. Individual-level analyses based on standardized T-scores and critical-difference thresholds re-vealed considerable heterogeneity, with improvements in craving observed in 20% of participants during the initiation phase and 11.8% during the maintenance phase. Conclusions Liraglutide was associated with reduced urge to overeat/craving, big eating, emotional eating and disinhibi-tion during the initiation phase, with attenuation during the maintenance phase, in which cognitive control of eating increased. As rigid restraint may promote counter-regulatory or restrictive eating, this warrants monitoring. These hypothesis-generating findings support individualized HBLT with regular assessment of eating behavior and psychological support where indicated.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43152822/
+ER  - 
+
+TY  - JOUR
+ID  - 43149865
+TI  - Efficacy and safety of retatrutide in adults with overweight, obesity, or type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.
+AU  - Abbas Mohammad
+AU  - Abdelrahim Salah A
+AU  - Yahya Muhammad
+AU  - Fayyaz Malik Muhammad Nasr
+AU  - Khan Muhammad Mustafa
+AU  - Amjad Muhammad Maaz
+AU  - Khan Bilal Wazir
+AU  - Khan Sajjad
+AU  - Shah Syed Asif Bilal
+AU  - Qazi Tayyaba Ikram
+AU  - Rahman Attia Atta Ur
+JO  - Naunyn-Schmiedeberg's archives of pharmacology
+PY  - 2026
+DO  - 10.1007/s00210-026-06170-3
+AB  - Retatrutide is a triple glucose-dependent insulinotropic polypeptide (GIP), glucagon-like peptide - 1 (GLP-1), and glucagon receptor agonist under investigation for obesity and type 2 diabetes mellitus (T2DM). This meta-analysis evaluated its efficacy and safety across randomized controlled trials (RCTs). PubMed, Embase, Scopus, and ClinicalTrials.gov were searched from inception through October 2, 2026. RCTs comparing retatrutide with placebo or active comparators were eligible. Random-effects meta-analyses assessed efficacy and safety outcomes, with subgroup analyses by maintenance dose and clinical population. Risk of bias and certainty of evidence were evaluated using RoB 2 and GRADE, respectively. Six RCTs involving 4,369 participants were included. In primary dose specific analyses (4, 9, and 12 mg), retatrutide reduced body weight by 10.76 pp (95% confidence interval [CI] 6.36 to 15.15), 16.69 pp (9.22 to 24.16), and 18.35 pp (12.63 to 24.08) (exploratory overall mean difference [MD] 15.05 pp reduction), alongside consistent dose specific reductions in glycated hemoglobin (1.08 to 1.35 pp; exploratory overall MD 1.25 pp reduction), fasting serum glucose (28.70 to 36.45 mg/dL; exploratory overall MD 33.15 mg/dL reduction), triglycerides (22.88 to 36.73 pp; exploratory overall MD 30.91 pp reduction), non high density lipoprotein cholesterol (10.18 to 15.19 pp; exploratory overall MD 13.24 pp reduction), systolic blood pressure (3.28 to 7.16 mmHg; exploratory overall MD 5.17 mmHg reduction), and waist circumference (5.98 to 10.35 cm; exploratory overall MD 8.67 cm reduction). Heterogeneity was substantial for several outcomes. Treatment emergent adverse events and gastrointestinal adverse events leading to discontinuation were significantly increased, particularly at 12 mg. Serious adverse events and adverse events leading to discontinuation showed borderline upward signals, while all cause mortality showed no statistically significant difference within wide confidence intervals (risk ratio 0.80, 95% CI 0.29 to 2.18). Across evaluated doses, retatrutide reduced body weight and improved intermediate glycaemic, lipid, blood pressure, and anthropometric markers, alongside dose dependent gastrointestinal discontinuations. These surrogate improvements do not establish reductions in clinical cardiovascular events or mortality, and sparse safety events require longer term outcome trials.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43149865/
 ER  - 
 
 TY  - JOUR
@@ -269,14 +617,14 @@ ER  -
 
 TY  - JOUR
 ID  - 43136002
-TI  - Incretin Therapy in Obesity-Related Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Meta-Analysis.
+TI  - Incretin therapy in obesity-related heart failure with mildly reduced or preserved ejection fraction: a meta-analysis.
 AU  - Jundi Issa
 AU  - Gaines Holly
 AU  - Patsias Iani
 JO  - ESC heart failure
 PY  - 2026
 DO  - 10.1093/eschf/xvag291
-AB  - Incretin-based therapies improve symptoms in obesity-related heart failure with mildly reduced or preserved ejection fraction (HFmrEF/HFpEF). Whether benefit on hard clinical events extends across incretin molecular classes has not been synthesized. PRISMA 2020-compliant systematic review and meta-analysis of randomized placebo-controlled trials of GLP-1 and dual GIP/GLP-1 receptor agonists in obesity-related HFmrEF/HFpEF. The primary composite of cardiovascular death or worsening heart failure events was pooled by inverse-variance fixed-effect synthesis in datasets meeting a prespecified event-density threshold. Functional outcomes were pooled across three dedicated trials. Certainty was rated with GRADE. Two datasets met the hard-endpoint criteria (SUMMIT and the prespecified SELECT heart failure subgroup; K=2, n=3,004), pooled hazard ratio 0.69 (95% CI 0.53-0.91; p=0.008). With Hartung-Knapp random-effects adjustment the interval widened to 0.21-2.29 (p=0.16); heterogeneity cannot be estimated at K=2. The signal reflects worsening heart failure, not mortality. Across three dedicated trials (n=1,876), pooled estimates were +7.4 points (95% CI 5.5-9.3) for KCCQ-CSS, +17.6 m (95% CI 11.9-23.3) for 6-minute walking distance, and 0.64 (95% CI 0.58-0.71) for the hsCRP ratio. Body weight was not pooled (I²=95%) but reported by trial. GRADE certainty was low for the composite, moderate for functional outcomes. In obesity-related HFmrEF/HFpEF, incretin-based therapy is associated with fewer cardiovascular death or worsening heart failure events, driven by morbidity reduction. With a two-dataset pool and low certainty, this evidence is suggestive, not definitive. Published subgroup analyses are insufficient to establish or exclude effect modification by diabetes status or sex. Mortality-powered and head-to-head trials are required.
+AB  - Incretin-based therapies improve symptoms in obesity-related heart failure with mildly reduced or preserved ejection fraction (HFmrEF/HFpEF). Whether the benefits on hard clinical events extend across incretin molecular classes has not been synthesized. A PRISMA 2020-compliant systematic review and meta-analysis of randomized placebo-controlled trials of Glucagon-like peptide-1 (GLP-1) and dual glucose-dependent insulinotropic polypeptide/GLP-1 receptor agonists in obesity-related HFmrEF/HFpEF was conducted. The primary composite of cardiovascular death or worsening heart failure events was pooled by inverse-variance fixed-effect synthesis in datasets meeting a prespecified event-density threshold. Functional outcomes were pooled across three dedicated trials. Certainty was rated with GRADE. Two datasets met the hard-endpoint criteria (SUMMIT and the prespecified SELECT heart failure subgroup; K = 2, n = 3004), with a pooled hazard ratio of 0.69 [95% confidence interval (CI) 0.53-0.91; P = .008]. With Hartung-Knapp random-effects adjustment, the interval widened to 0.21-2.29 (P = .16); heterogeneity cannot be estimated at K = 2. The signal reflects worsening heart failure, not mortality. Across three dedicated trials (n = 1876), pooled estimates were +7.4 points (95% CI 5.5-9.3) for Kansas City Cardiomyopathy Questionnaire Clinical Summary Score, +17.6 m (95% CI 11.9-23.3) for 6-minute walking distance, and 0.64 (95% CI 0.58-0.71) for the high-sensitivity C-reactive protein ratio. Body weight was not pooled (I2 = 95%) but was reported by trial. GRADE certainty was low for the composite outcome and moderate for functional outcomes. In obesity-related HFmrEF/HFpEF, incretin-based therapy is associated with fewer cardiovascular death or worsening heart failure events, driven by morbidity reduction. With a two-dataset pool and low certainty, this evidence is suggestive. Published subgroup analyses are insufficient to establish or exclude effect modification by diabetes status or sex. Mortality-powered and head-to-head trials are required.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43136002/
 ER  - 
 
@@ -756,7 +1104,7 @@ ID  - 43043854
 TI  - Effectiveness of Bariatric Surgery and Incretin-based Therapies on Cardiovascular Outcomes in Patients with Obesity: A Systematic Review and Network Meta-Analysis.
 AU  - Roumeliotis Anastasios
 AU  - Vythoulkas-Biotis Nikolaos
-AU  - Gianakodimos Alexios
+AU  - Giannakodimos Alexios
 AU  - Oikonomou Evangelos
 AU  - Katsarou Ourania
 AU  - Pliouta Loukia
@@ -1488,24 +1836,6 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42930907/
 ER  - 
 
 TY  - JOUR
-ID  - 42925811
-TI  - Efficacy and safety of GLP-1 receptor agonists in patients with schizophrenia spectrum disorders treated with antipsychotics: a systematic review and meta-analysis.
-AU  - Gędek Adam
-AU  - Modrzejewski Szymon
-AU  - Polański Krzysztof
-AU  - Waśniewska Laura
-AU  - Molero Patricio
-AU  - Wichniak Adam
-AU  - Dominiak Monika
-AU  - McIntyre Roger S
-JO  - European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology
-PY  - 2026
-DO  - 10.1016/j.euroneuro.2026.113886
-AB  - Weight gain and impaired glucose metabolism are common complications of antipsychotic treatment in schizophrenia spectrum disorders (SSD). While beneficial in other populations, the efficacy and safety of glucagon-like peptide-1 receptor agonists (GLP-1 RAs) in SSD remain unclear. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) evaluating GLP-1 RAs versus placebo in SSD patients treated with antipsychotics. PubMed, Scopus, and Web of Science were searched until January 2026. Random-effects models were used to pool mean differences (MDs), standardized mean differences (SMDs), and risk ratios (RRs), as appropriate. Seven RCTs including 481 participants were included. Compared with placebo, GLP-1 RAs significantly reduced body weight (MD -6.98 kg; 95% CI -10.53 to -3.43), BMI (MD -2.51 kg/m²; 95% CI -3.51 to -1.51), waist circumference (MD -5.05 cm; 95% CI -6.66 to -3.44), HbA1c (MD -0.32 percentage points; 95% CI -0.38 to -0.26), and fasting blood glucose (MD -0.54 mmol/L; 95% CI -0.83 to -0.25). Heterogeneity was substantial for body weight (I²=93%) and BMI (I²=80%). No significant effects emerged for blood pressure or lipid parameters. Psychiatric symptom severity did not differ between GLP-1 RAs and placebo (SMD -0.05; 95% CI -0.36 to 0.25). Gastrointestinal adverse events were more frequent with GLP-1 RAs than with placebo, while overall study drop-out did not differ between groups. GLP-1 RAs improve short-term anthropometric and glycemic outcomes in SSD patients treated with antipsychotics. However, the limited number of trials, substantial heterogeneity in weight-related outcomes, and relatively short follow-up warrant cautious interpretation and further large-scale RCTs.
-UR  - https://pubmed.ncbi.nlm.nih.gov/42925811/
-ER  - 
-
-TY  - JOUR
 ID  - 42921716
 TI  - Parasympathetic dysfunction assessed by deep-breathing CVR-R is associated with early discontinuation of oral semaglutide in type 2 diabetes: A multicenter retrospective study.
 AU  - Ogiso Kazuma
@@ -1842,12 +2172,12 @@ AU  - Boon Mariëtte R
 AU  - Braunstahl Gert-Jan
 AU  - Koudstaal Thomas
 AU  - van Rossum Elisabeth F C
-AU  - Moor Karen
+AU  - Moor Catharina
 AU  - Wijsenbeek Marlies
 JO  - The European respiratory journal
 PY  - 2026
 DO  - 10.1183/13993003.00643-2026
-AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), initially developed for the treatment of type 2 diabetes and obesity, are increasingly recognised as multi-system agents with cardiovascular, renal and anti-inflammatory benefits. Emerging evidence suggests that their pleiotropic metabolic and immunomodulatory effects may have therapeutic relevance in chronic lung diseases. The lung is a metabolically active organ in which obesity, insulin resistance and systemic inflammation contribute to disease susceptibility, progression and treatment response. Chronic lung diseases such as asthma, COPD, pulmonary hypertension and interstitial lung disease share overlapping inflammatory, vascular and fibrotic pathways that may be modifiable through GLP-1 RA-based therapies. Preclinical studies demonstrate that GLP-1R signalling influences airway inflammation, oxidative stress, endothelial function and fibroblast activation. Observational and early clinical data suggest potential benefits in asthma control, exacerbation reduction in COPD, vascular remodelling in pulmonary hypertension and a reduction in all-cause mortality in interstitial lung disease. In addition to weight loss and glycaemic improvement, GLP-1 RAs exert direct anti-inflammatory and immune-regulatory effects that may act independently of metabolic change. Despite promising mechanistic and translational signals, high-quality randomised controlled trials with GLP-1 RAs in pulmonary populations remain limited. Key questions include patient selection, interaction with established anti-inflammatory and antifibrotic therapies, and the relative contribution of metabolic versus direct pulmonary effects. This review aims to synthesise current mechanistic, experimental and clinical evidence supporting GLP-1 RA use in chronic lung disease and outlines future research priorities within a precision-medicine framework.
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), initially developed for the treatment of type 2 diabetes and obesity, are increasingly recognised as multi-system agents with cardiovascular, renal and anti-inflammatory benefits. Emerging evidence suggests that their pleiotropic metabolic and immunomodulatory effects may have therapeutic relevance in chronic lung diseases. The lung is a metabolically active organ in which obesity, insulin resistance and systemic inflammation contribute to disease susceptibility, progression and treatment response. Chronic lung diseases such as asthma, COPD, pulmonary hypertension and interstitial lung disease share overlapping inflammatory, vascular and fibrotic pathways that may be modifiable through GLP-1 RA-based therapies. Preclinical studies demonstrate that GLP-1R signalling influences airway inflammation, oxidative stress, endothelial function and fibroblast activation. Observational and early clinical data suggest potential benefits in asthma control, exacerbation reduction in COPD, vascular remodelling in pulmonary hypertension and a reduction in all-cause mortality in interstitial lung disease. In addition to weight loss and glycaemic improvement, GLP-1 RAs exert direct anti-inflammatory and immune-regulatory effects that may act independently of metabolic change. Despite promising mechanistic and translational signals, high-quality randomised controlled trials with GLP-1 RAs in pulmonary populations remain limited. Key questions include patient selection, interaction with established anti-inflammatory and antifibrotic therapies, and the relative contribution of metabolic versus direct pulmonary effects. This review aims to synthesise current mechanistic, experimental and clinical evidence supporting GLP-1 RA use in chronic lung disease and outlines future research priorities within a precision-medicine framework.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42860278/
 ER  - 
 
@@ -2515,6 +2845,20 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42543252/
 ER  - 
 
 TY  - JOUR
+ID  - 42541561
+TI  - Glucagon-like peptide-1 receptor agonists and diabetic retinopathy: a systematic review of diabetic retinopathy outcomes.
+AU  - Francisco Catarina
+AU  - Neves João Sérgio
+AU  - Laiginhas Rita
+AU  - Falcão Manuel
+JO  - Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie
+PY  - 2026
+DO  - 10.1007/s00417-026-07430-x
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus, offering glycemic, cardiovascular, and renal benefits; however, their impact on diabetic retinopathy (DR) remains uncertain. We conducted a PRISMA 2020-guided systematic review prospectively registered in PROSPERO (CRD420251237987). We searched bibliographic databases and ClinicalTrials.gov through 31 October 2025 for studies reporting DR outcomes in adults with type 2 diabetes treated with GLP-1 RAs. Thirty-one studies were included: ten randomized evidence reports (five major randomized controlled trials (RCTs) and five RCT-derived secondary or post hoc analyses) and twenty-one observational/real-world studies. Heterogeneity in baseline DR status, outcome definitions, outcome ascertainment methods, and follow-up precluded quantitative pooling. Aside from SUSTAIN-6-where DR complications showed a signal consistent with early worsening in the setting of rapid HbA1c reduction-no randomized trial demonstrated increased DR progression. Major cardiovascular outcome trials (LEADER, REWIND, EXSCEL, HARMONY) reported neutral retinal outcomes but largely relied on adverse-event reporting rather than standardized ophthalmic grading. Real-world cohorts yielded heterogeneous estimates, and residual confounding cannot be excluded, particularly where baseline retinopathy severity was incompletely characterized. Current evidence regarding the effects of GLP-1 RAs on DR outcomes remains inconsistent, with no convincing evidence supporting an intrinsic retinotoxic effect. These findings reinforce the importance of baseline ophthalmic assessment and closer monitoring when advanced pre-existing DR and rapid glycemic improvement is anticipated. Interpretation of the various studies remains limited by heterogeneity in methods, outcome definitions, follow-up duration, and the lack of standardized retinal assessment protocols, including best-corrected visual acuity, fundus photography and limited use of OCT to adequately evaluate both macular and peripheral retinal disease.
+UR  - https://pubmed.ncbi.nlm.nih.gov/42541561/
+ER  - 
+
+TY  - JOUR
 ID  - 42533276
 TI  - Real-World Effectiveness and Safety of Finerenone in People With Type 2 Diabetes and Chronic Kidney Disease: A Spanish Multicentre Retrospective Observational Study (MEDFINE-RWD).
 AU  - Moreno-Pérez Oscar
@@ -2704,6 +3048,25 @@ PY  - 2026
 DO  - 10.1093/ajrccm/aamag366
 AB  - The Early versus Delayed Enteral Nutrition (EDEN) trial found no significant difference in mortality between trophic and full enteral nutrition strategies in acute respiratory distress syndrome (ARDS) patients. Heterogeneity of treatment effect (HTE) has been identified in prior ARDS trials. We previously identified intestine-derived incretin hormones (glucose-dependent insulinotropic peptide [GIP] and glucagon-like peptide [GLP]-1) as potential predictive biomarkers in the response to nutrition. To investigate incretins as biomarkers predictive of HTE in EDEN. Glucose-dependent insulinotropic peptide, GLP-1, and host immune response biomarkers were measured from pre-intervention EDEN plasma samples. We investigated HTE with 60-day mortality as a primary outcome by testing interaction of treatment with circulating incretin levels in analyses adjusted for demographics, severity of illness, diabetes mellitus, and circulating IL-6 and assessed mortality by treatment arm across incretin tertiles. We additionally tested for HTE by de novo ARDS subphenotypes and by risk of mortality. A total of 889 participants were included (452 randomly assigned to trophic and 437 to full enteral nutrition). Glucose-dependent insulinotropic peptide predicted HTE to enteral nutrition strategies (adjusted interaction P = .01) with lower mortality from trophic feeds (14.1% vs 27.2% in full) in patients in the highest GIP tertile but similar mortality in other tertiles. Glucagon-like peptide-1, ARDS subphenotypes, and baseline risk of mortality did not predict HTE. Glucose-dependent insulinotropic peptide was unique among incretins in predicting HTE to enteral nutrition strategies in EDEN. Further studies are needed to validate our findings as GIP might serve as a biomarker to guide level of enteral nutrition for ARDS patients.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42439515/
+ER  - 
+
+TY  - JOUR
+ID  - 42417681
+TI  - Effects of Tirzepatide in Obesity-Related HFpEF by Sex: A Prespecified Secondary Analysis From the SUMMIT Trial.
+AU  - Borlaug Barry A
+AU  - Zile Michael R
+AU  - Kramer Christopher M
+AU  - Litwin Sheldon E
+AU  - Ye Wenyu
+AU  - Ou Yang
+AU  - Hurt Karla
+AU  - Murakami Masahiro
+AU  - Packer Milton
+JO  - JACC. Heart failure
+PY  - 2026
+DO  - 10.1016/j.jchf.2026.103218
+AB  - The SUMMIT trial showed that the long-acting glucose-dependent insulinotropic polypeptide receptor and glucagon-like peptide-1 receptor agonist tirzepatide decreased risk of cardiovascular death or worsening heart failure (HF) in patients with obesity-related heart failure with preserved ejection fraction (HFpEF). Women outnumber men with HFpEF, and there are sexual dimorphisms in the relationships between body fat and pathophysiology that could influence response to tirzepatide. This study aims to compare baseline characteristics and effects of tirzepatide on primary and other endpoints in women and men with obesity-related HFpEF. In the SUMMIT trial, 731 patients with NYHA functional class II-IV HFpEF and body mass index (BMI) ≥30 kg/m2 were randomly assigned to tirzepatide (n = 364) or placebo (n = 367). The primary outcomes were time to cardiovascular death or worsening HF and change in Kansas City Cardiomyopathy Questionnaire-Clinical Summary Score (KCCQ-CSS) at 52 weeks. Key secondary outcomes included changes in 6-minute walk distance (6MWD), C-reactive protein, and body weight at 52 weeks. Baseline characteristics and effects of tirzepatide on primary and secondary endpoints were contrasted by sex. Compared with men (n = 338, 46.2%), women with obesity-related HFpEF (n = 393, 53.8%) had greater BMI, waist to height ratio (WHtR), symptom severity (higher NYHA functional class, lower KCCQ-CSS), and poorer exercise capacity (lower 6MWD), whereas men had greater left ventricular remodeling and paracardiac fat. Greater baseline BMI or WHtR were correlated with lower KCCQ-CSS and 6MWD in women and men, with no interaction, but higher WHtR was associated with poorer kidney function exclusively in women (interaction P = 0.043). The effect of tirzepatide on the risk of worsening HF or cardiovascular death did not differ in women and men (HR: 0.66 and 0.61, respectively, interaction P = 0.81), with no heterogeneity of effect on KCCQ-CSS at 52 weeks (8.1- and 5.5-point placebo-corrected improvement, respectively, interaction P = 0.43) or 6MWD (18 m and 15 m placebo-corrected improvement, respectively, interaction P = 0.76). Among patients randomized to tirzepatide, decreases in body weight on treatment were more strongly associated with improvements in KCCQ-CSS in women than men (interaction P = 0.0058). Compared with men, women with obesity-related HFpEF have greater adiposity, symptom severity, and poorer exercise capacity but lower left ventricular mass and paracardiac fat deposition. Despite these differences, tirzepatide resulted in consistent benefits across multiple domains of HF severity that did not differ by sex. (A Study of Tirzepatide [LY3291876] in Participation With Heart Failure With Preserved Ejection Fraction [HFpEF] and Obesity [SUMMIT]; NCT04847557).
+UR  - https://pubmed.ncbi.nlm.nih.gov/42417681/
 ER  - 
 
 TY  - JOUR
