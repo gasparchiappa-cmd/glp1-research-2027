@@ -1,5 +1,81 @@
 [
   {
+    "pmid": "43110337",
+    "title": "The epigenetic architecture of obesity-related hypertension: Adipose-vascular crosstalk, sympathetic memory, and precision therapeutics.",
+    "authors": [
+      "Ferder León",
+      "García Menéndez Sebastián",
+      "Manucha Walter"
+    ],
+    "journal": "Life sciences",
+    "year": "2027",
+    "doi": "10.1016/j.lfs.2026.124811",
+    "abstract": "Obesity-related hypertension arises from a complex interplay of genetic and epigenetic factors, where developmental programming shapes not only adipose fate and energy homeostasis but also long-term hemodynamic regulation. Frameworks from the Developmental Origins of Health and Disease (DOHaD) reveal that those adverse prenatal exposures-such as maternal malnutrition, adiposity, and stress-imprint dynamic epigenetic marks (DNA methylation, histone modifications, and non-coding RNAs) on key metabolic and neuroendocrine systems. This establishes an 'epigenetic memory' characterized by a graded decay model that sustains sympathetic overactivation and vascular dysfunction even after weight loss, thereby limiting the full reversibility of the hypertensive phenotype. Within this path-dependent continuum, maladaptive adipose tissue remodeling plays a critical role; chronic inflammation, fibrosis, and macrophage-fibroblast interactions within adipose niches trigger a downstream cascade of adipokine dysregulation, oxidative stress, and perivascular adipose tissue (PVAT) dysfunction. Consequently, these alterations directly promote endothelial impairment, arterial stiffness, and elevated peripheral vascular resistance. While lifestyle modifications and dual- or selective incretin-based therapies significantly improve body composition, emerging anti-obesity and metabolic drugs also exert powerful epigenetic remodeling effects that target vascular and adipose niches beyond classical metabolic pathways. Integrating epigenetic biomarkers with critical developmental windows, alongside digital health and precision medicine, is essential to optimize cardiovascular risk stratification and refine therapeutic strategies for obesity-related hypertension as a modifiable yet structurally constrained biological condition.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110337/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43208272",
+    "title": "Hypertensive type 2 diabetes across the cardio-renal-hepatic-metabolic continuum: a precision-medicine framework for therapeutic decision-making.",
+    "authors": [
+      "Argano Christiano",
+      "Scaglione Rosario",
+      "Corrao Salvatore"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1996678",
+    "abstract": "Hypertension and type 2 diabetes (T2D) frequently coexist and amplify cardiovascular, kidney, and hepatic risk through overlapping hemodynamic, metabolic, inflammatory, and fibrotic pathways. This review positions hypertensive T2D within the established cardiovascular-kidney-metabolic (CKM) framework and uses a cardio-renal-hepatic-metabolic (CRHM) extension to make metabolic dysfunction-associated steatotic liver disease (MASLD) explicit. We synthesize evidence across pathophysiology, phenotyping, organ-protective therapy, risk stratification, and decision support. This narrative review is based on a structured but non-systematic literature search and does not include a formal risk-of-bias assessment or grading of evidence certainty. Clinically relevant heterogeneity is organized around dominant phenotypes-albuminuric or nonalbuminuric chronic kidney disease, heart failure or volume overload, atherosclerotic cardiovascular disease, obesity/MASLD, and resistant or nocturnal hypertension-rather than glycemic control alone. Current trial and guideline evidence supports layered use of renin-angiotensin system blockade, sodium-glucose cotransporter 2 inhibitors, glucagon-like peptide-1-based therapies, and finerenone according to kidney, cardiovascular, adiposity, and albuminuria profiles, alongside intensive risk-factor control and lifestyle treatment. Emerging biomarkers, multi-omics, imaging, and machine learning may refine risk and treatment-effect estimation, but most remain insufficiently validated for routine prescriptive use. A precision-medicine framework therefore requires a hierarchy of evidence: guideline-directed organ protection first, phenotype-based intensification second, and investigational molecular or artificial-intelligence tools as adjuncts until externally and prospectively validated.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208272/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43198807",
+    "title": "Cardiovascular-Kidney-Metabolic Syndrome: Definition, Echocardiographic Phenotyping, Risk Stratification and Evidence-Based Pharmacotherapy.",
+    "authors": [
+      "Katogiannis Konstantinos"
+    ],
+    "journal": "Current problems in cardiology",
+    "year": "2026",
+    "doi": "10.1016/j.cpcardiol.2026.103536",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome is a systemic disorder in which excess or dysfunctional adiposity, metabolic risk factors, chronic kidney disease (CKD) and cardiovascular disease interact; its two main cardiac outcomes are atherosclerotic cardiovascular disease (ASCVD) and heart failure (HF). The 2026 American Heart Association/American College of Cardiology/American Diabetes Association/American Society of Nephrology guideline formalised CKM stages 0-4, and the 2026 European Society of Cardiology guidelines on HF and, with the European Renal Association, on cardiovascular disease and CKD address the same continuum. This review integrates these frameworks into one clinical pathway built on two risk axes. After a shared baseline assessment with estimated glomerular filtration rate, urine albumin-to-creatinine ratio and risk equations, the atherosclerotic axis is refined with coronary artery calcium, carotid or lower-limb plaque on ultrasound and lipoprotein(a), and the HF axis with natriuretic peptides, troponin and echocardiography. Transthoracic, strain and stress echocardiography, including coronary flow velocity reserve, identify pre-HF, reclassify patients to CKM stage 3 and set the left ventricular ejection fraction thresholds that determine drug eligibility. Combining the two axes yields four risk phenotypes with distinct priorities: intensive lipid lowering for atherosclerotic risk; sodium-glucose cotransporter 2 inhibitors, finerenone and renin-angiotensin system inhibition for HF risk; and incretin-based therapies and blood pressure control for both. We summarise treatment targets, landmark evidence and recommendation classes for each drug class. Stratifying ASCVD and HF risk separately identifies stage 3 disease earlier and matches organ-protective therapy to the outcome each patient is most likely to develop.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198807/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43197094",
+    "title": "Glucagon-Like Peptide-1 Receptor Agonists, Vascular Inflammation, and Endothelial Dysfunction: A Scoping Review on the Implications for Intracranial Aneurysm Biology.",
+    "authors": [
+      "Bernstein Ross",
+      "Li Olivia K",
+      "Aoki Tomohiro",
+      "Ogilvy Christopher S"
+    ],
+    "journal": "Neuromolecular medicine",
+    "year": "2026",
+    "doi": "10.1007/s12017-026-08955-4",
+    "abstract": "Unruptured intracranial aneurysms (UIAs) arise from an initial non-physiologic hemodynamic stress followed by an inflammatory cascade. Recent studies show that glucagon-like peptide 1 receptor agonists (GLP-1 RAs) are associated with a reduced risk of aneurysm rupture. However, it is currently unknown how they confer these benefits.A scoping review following the PRISMA-ScR guidelines was conducted through PubMed, SCOPUS, and Embase for full-text, English articles describing in vitro, in vivo, ex vivo, clinical trials, observational, and review studies on the cellular targets of GLP-1 RAs in vascular and inflammatory cells.GLP-1 RAs have been associated with suppressed NF-κB, MAPK, and NLRP3 pathways enhanced protective signaling in endothelial cells. Subsequently, they are associated with reduced pro-inflammatory cytokines and chemokines, cell adhesion molecule expression, leukocyte recruitment, oxidative stress, matrix metalloproteinase activity, and vascular smooth muscle cell (VSMC) phenotypic switching. Improved endothelial function has also been observed after GLP-1 RA administration. Overall, GLP-1 RAs may have protective anti-inflammatory effects while preserving the structure of vasculature. Many studies demonstrate that these effects are greater in diabetic patients or experimentally stressed cells, suggesting the possibility that GLP-1 RAs confer benefits to already inflamed tissues. However, more pre-clinical and clinical studies focused specifically on intracranial aneurysm models are needed to better understand the impact of GLP-1 RAs, as the heterogeneity of included studies limits this review's inferential capacity.As more evidence emerges on the mechanisms of GLP-1 RAs, their anti-inflammatory role is becoming clearer. These effects could mitigate the key mediators of intracranial aneurysms.",
+    "publication_types": [
+      "Journal Article",
+      "Scoping Review",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197094/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43184901",
     "title": "Cardiovascular effects of GLP-1 receptor agonists: insights from multimodality imaging.",
     "authors": [
@@ -39,25 +115,6 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43157808/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43110337",
-    "title": "The epigenetic architecture of obesity-related hypertension: Adipose-vascular crosstalk, sympathetic memory, and precision therapeutics.",
-    "authors": [
-      "Ferder León",
-      "García Menéndez Sebastián",
-      "Manucha Walter"
-    ],
-    "journal": "Life sciences",
-    "year": "2026",
-    "doi": "10.1016/j.lfs.2026.124811",
-    "abstract": "Obesity-related hypertension arises from a complex interplay of genetic and epigenetic factors, where developmental programming shapes not only adipose fate and energy homeostasis but also long-term hemodynamic regulation. Frameworks from the Developmental Origins of Health and Disease (DOHaD) reveal that those adverse prenatal exposures-such as maternal malnutrition, adiposity, and stress-imprint dynamic epigenetic marks (DNA methylation, histone modifications, and non-coding RNAs) on key metabolic and neuroendocrine systems. This establishes an 'epigenetic memory' characterized by a graded decay model that sustains sympathetic overactivation and vascular dysfunction even after weight loss, thereby limiting the full reversibility of the hypertensive phenotype. Within this path-dependent continuum, maladaptive adipose tissue remodeling plays a critical role; chronic inflammation, fibrosis, and macrophage-fibroblast interactions within adipose niches trigger a downstream cascade of adipokine dysregulation, oxidative stress, and perivascular adipose tissue (PVAT) dysfunction. Consequently, these alterations directly promote endothelial impairment, arterial stiffness, and elevated peripheral vascular resistance. While lifestyle modifications and dual- or selective incretin-based therapies significantly improve body composition, emerging anti-obesity and metabolic drugs also exert powerful epigenetic remodeling effects that target vascular and adipose niches beyond classical metabolic pathways. Integrating epigenetic biomarkers with critical developmental windows, alongside digital health and precision medicine, is essential to optimize cardiovascular risk stratification and refine therapeutic strategies for obesity-related hypertension as a modifiable yet structurally constrained biological condition.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43110337/",
     "screening_status": "não avaliado"
   },
   {

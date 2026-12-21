@@ -149,6 +149,118 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43205065",
+    "title": "Atractylone prevents high-fat diet-induced obesity by regulating hepatic metabolic reprogramming and thermogenic remodeling via the adenosine monophosphate-activated protein kinase (AMPK)/silent information regulator 1 (SIRT1) pathway.",
+    "authors": [
+      "Liu Yuting",
+      "Wang Xiaoran",
+      "Song Yagang",
+      "Fu Yiping",
+      "Zhang Yu",
+      "Zhao Wenyu",
+      "Qiao Jingyi",
+      "Zhang Xiaolei",
+      "Zhao Quanyou",
+      "Liu Xingyi",
+      "Zhang Yueyang",
+      "Miao Mingsan",
+      "Li Zhanzhan"
+    ],
+    "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+    "year": "2026",
+    "doi": "10.1016/j.phymed.2026.159044",
+    "abstract": "Current anti-obesity drugs face limitations of high cost and adverse effects. In traditional Chinese medicine, obesity is considered to be associated with dampness stagnation. Atractylodes lancea is believed to strengthen the spleen and eliminate dampness. However, it remains unclear whether ATR, the core bioactive constituent of A. lancea, prevents obesity onset. The aim of this study was to evaluate the anti-obesity effects of ATR and clarify its underlying mechanisms. This study utilized a comprehensive strategy combining in vivo and in vitro models with multi-omics analysis, indirect calorimetry, molecular docking, molecular dynamics simulations, and microbiomics to comprehensively assess the prophylactic potential of ATR and uncover the associated molecular mechanisms. Using high-fat diet (HFD)-fed mice, we integrated transcriptomics, microbiome analysis, transmission electron microscopy, molecular assays, dynamics simulations, molecular docking, and in vitro models to systematically investigate ATR's mechanisms in obesity prevention and redox homeostasis restoration. ATR significantly attenuated HFD‑driven body‑weight gain by 15.83% and ameliorated metabolic dysfunction, without altering food intake. Furthermore, indirect calorimetry indicated elevated energy expenditure, consistent with enhanced non-shivering thermogenesis. Hepatic analyses demonstrated promoted β-oxidation and mitigation of mitochondrial ferroptotic injury. Mechanistically, RNA‑seq together with molecular docking, dynamics simulations and surface plasmon resonance hint at a potential ATR‑adenosine monophosphate-activated protein kinase (AMPK) interaction. In vitro inhibition assays and FOXO1 knockdown experiments confirmed the participation of the AMPK/SIRT1‑FOXO1 axis in ATR‑driven bioactivities: (i) upregulates CPT1A via the SIRT1/PGC-1α axis to enhance fatty acid oxidation, and (ii) elevates GPX4 to mitigate ferroptosis-associated injury and restore mitochondrial integrity. In BAT, ATR upregulated UCP1 and PGC-1α, concomitant with increased energy expenditure. Microbiome analysis revealed that ATR administration was associated with increased relative abundance of Romboutsia ilealis and Culturomica massiliensis, whose abundance was potentially negatively correlated with metabolic dysfunction. ATR mitigates the development of HFD-induced obesity, potentially involving hepatic metabolic reprogramming and BAT thermogenic remodeling, accompanied by concurrent beneficial shifts in the gut microbiota. Our findings further raise the possibility that AMPK‑dependent signalling may contribute to ATR‑mediated metabolic protection.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205065/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43201069",
+    "title": "Human lipedema adipocytes show metabolic inflexibility despite preserved adipogenesis.",
+    "authors": [
+      "Poojari Ankita",
+      "Dev Kapil",
+      "Aguilan Jennifer",
+      "Hossain Md Arafat",
+      "Nguyen Courtney",
+      "Al Ghadban Sara",
+      "Sidoli Simone",
+      "Rabiee Atefeh"
+    ],
+    "journal": "Frontiers in cell and developmental biology",
+    "year": "2026",
+    "doi": "10.3389/fcell.2026.1934404",
+    "abstract": "Lipedema is a chronic adipose tissue disorder characterized by disproportionate fat accumulation and poor responsiveness to systemic weight-loss interventions. Although clinically distinct from obesity, whether lipedema adipocytes harbor cell-intrinsic defects in metabolic adaptation remains incompletely understood. We investigated whether primary human lipedema adipose-derived stem cells exhibit altered coupling between adipogenic maturation, substrate-handling markers, mitochondrial-associated adaptation, and lipid mobilization. Thigh-derived adipose-derived stem cells from lean, obese, and lipedema donors (N = 5/cohort) were differentiated into mature adipocytes and assessed at baseline, after overnight nutrient restriction, and following forskolin-induced cAMP/lipolytic stimulation using pooled discovery proteomics, targeted transcript and protein analyses, oxygen-consumption profiling, ATP measurement, and Oil Red O quantification. Pooled discovery proteomics identified cohort-level differences in undifferentiated progenitors and was interpreted as hypothesis-generating. Donor-level validation assays showed that lipedema cells retained adipogenic capacity and lipid accumulation under matched in vitro maturation conditions, but displayed selective restrictions in BCAA-associated catabolic markers, Complex I-associated and mitochondrial calcium-handling markers, and baseline lipid-processing proteins. Under nutrient restriction and forskolin stimulation, lipedema adipocytes showed altered OCR/ATP adaptation, attenuated mitochondrial remodeling-marker and quality-control marker responses, blunted thermogenic-marker induction, and smaller net lipid reduction by Oil Red O compared with lean adipocytes. Because HSL abundance, CD36 abundance, mtDNA copy number, and Oil Red O staining are marker or net-content measurements, these data do not directly establish lipolytic flux, mitochondrial dynamics, thermogenic heat production, or fatty-acid oxidation flux. Overall, the findings support a model in which lipedema adipocytes retain adipogenic competence but show selective, assay-defined metabolic inflexibility during maturation and stress.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201069/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200569",
+    "title": "Circadian regulation of adipose tissue: thermogenesis, adipogenesis, and metabolic implications.",
+    "authors": [
+      "Vázquez-Lizárraga Rosa",
+      "Orozco-Solis Ricardo"
+    ],
+    "journal": "Archives of physiology and biochemistry",
+    "year": "2026",
+    "doi": "10.1080/13813455.2026.2776517",
+    "abstract": "The thermogenic, lipogenic, and endocrine functions of adipose tissue are temporally coordinated by the circadian clock, whose core components (CLOCK, BMAL1, PER, CRY, NR1D1, and RORs) regulate adipogenesis, thermogenesis, lipid utilisation, and adipokine secretion. To review the relationship between adipose tissue and the circadian clock as a determinant of metabolic risk. Narrative review of PubMed and Google Scholar studies published from 2010 to October 2026, supplemented by earlier seminal articles. Most mechanistic evidence derives from rodent and cellular models. In humans, CLOCK, PER2, and NR1D1 polymorphisms are associated with abdominal obesity and metabolic syndrome. In rodents, time-restricted feeding and pharmacological clock modulators enhance clock amplitude and thermogenic programmes; in humans, time-restricted eating improves selected cardiometabolic outcomes, although benefits may partly reflect reduced energy intake. Circadian regulation links adipose tissue function to metabolic risk, but clinical evidence for chronotherapy remains preliminary.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200569/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43199655",
+    "title": "Adaptive thermogenesis requires release of an m6A-dependent translational block by IMP2/IGF2BP2.",
+    "authors": [
+      "Wang Philip",
+      "Woodward Emily",
+      "Wang William",
+      "Regué Laura",
+      "Wang Hua",
+      "Dai Ning"
+    ],
+    "journal": "EMBO reports",
+    "year": "2026",
+    "doi": "10.1038/s44319-026-01000-2",
+    "abstract": "The mobilization of thermogenic capacity in brown adipose tissue (BAT) requires a burst of UCP1 protein synthesis, yet the post-transcriptional mechanisms gating this response remain poorly understood. Here we identify IMP2 as a master translational repressor that constitutively silences UCP1 and oxidative phosphorylation mRNAs through direct binding to m6A motifs within their 3'UTRs. Mutation of these motifs abolishes IMP2 binding and relieves translational repression, establishing m6A as an essential epitranscriptomic mark controlling UCP1 expression. Cold exposure triggers β-adrenergic/CREB-associated transcriptional repression of IMP2 and simultaneously reduces UCP1 mRNA m6A density, two convergent mechanisms that release the translational brake. AAV-mediated maintenance of IMP2 during cold challenge blunts UCP1 induction in vivo, demonstrating that IMP2 repression is required for thermogenic activation. Brown adipocyte-specific Imp2 knockout mice are hypermetabolic, exhibiting elevated energy expenditure, superior cold tolerance, and resistance to diet-induced obesity and insulin resistance, phenotypes fully cell-autonomous to BAT. The same mechanism operates in human brown adipocytes. Our work reveals a \"repress-to-activate\" switch whereby epitranscriptomic disinhibition of mRNA translation drives adaptive thermogenesis.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199655/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43192980",
+    "title": "[Hesperetin ameliorates high-fat diet-induced obesity in mice by promoting adipose browning].",
+    "authors": [
+      "Luo Yangzhou",
+      "Lin Yiyou",
+      "Chen Lin",
+      "Qiu Jiannan",
+      "Zhou Liping",
+      "Dou Xiaobing"
+    ],
+    "journal": "Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences",
+    "year": "2026",
+    "doi": "10.3724/zdxbyxb-2026-0587",
+    "abstract": "To investigate the effects of hesperetin on adipose browning and mitochondrial dynamics in mice with high-fat diet-induced obesity. C57BL/6 mice were randomly divided into a normal control group, a model control group, a low-dose hesperetin group, and a high-dose hesperetin group (n = 6 per group). Except for the normal control group, mice were fed a high-fat diet to establish an obesity model. After 8 weeks of modeling, mice were administered hesperetin at the corresponding doses by gavage for 4 weeks and then euthanized. Body weight and abdominal circumference were measured. Plasma levels of triglycerides, total cholesterol, alanine aminotransferase (ALT), aspartate aminotransferase (AST), low-density lipoprotein cholesterol (LDL-C), leptin, adiponectin, and free fatty acids were measured. Adipose tissues from different depots were weighed. Pathological changes in inguinal white adipose tissue (iWAT) were observed by hematoxylin and eosin staining. The protein expression of uncoupling protein 1 (UCP1) was detected by immunohistochemistry and Western blotting. qRT-PCR was used to determine the mRNA levels of browning-related genes (Ucp1, Prdm16, Pparγ, Pgc-1α, Cidea, Tbx1, Tmem26, and Cd137) and mitochondrial dynamics-related genes (Opa1, Mfn1, Mfn2, and Fis1) in iWAT. Compared with the model control group, the high-dose hesperetin group showed reductions in body weight (P<0.05), abdominal circumference (P<0.05), and Lee's index (P<0.01), alleviated insulin resistance (P<0.05), improved plasma lipid profiles (all P<0.01), and decreased adipose tissue weights (all P<0.05). In addition, the mRNA levels of browning markers and mitochondrial fusion-related genes in iWAT were upregulated in the high-dose hesperetin group (all P<0.01), whereas Fis1 mRNA expression was downregulated (P<0.01), accompanied by increased UCP1 protein expression (P<0.01). Hesperetin may regulate the expression of iWAT browning markers and mitochondrial dynamics-related genes, thereby improving the obese phenotype in high-fat diet-induced obesity model mice, and may be a potential therapeutic agent for obesity.",
+    "publication_types": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192980/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43185657",
     "title": "Molecularly defined subpopulations of leptin receptor neurons dissociate the control of food intake from blood pressure.",
     "authors": [
@@ -207,11 +319,11 @@
     "title": "Deletion of IL-23R in adipocytes partly protects from HFD-induced body weight gain in mice.",
     "authors": [
       "Scaffidi Chiara",
-      "Vicente Carlos Villarroel",
+      "Villarroel-Vicente Carlos",
       "Borsigova Marcela",
       "Zoellin Jay",
       "Milanesi Samantha",
-      "Schmid Jana Pachlopnik",
+      "Pachlopnik Schmid Jana",
       "Schneider Gasser Edith M",
       "Wueest Stephan",
       "Konrad Daniel"
@@ -219,7 +331,7 @@
     "journal": "Molecular metabolism",
     "year": "2026",
     "doi": "10.1016/j.molmet.2026.102491",
-    "abstract": "Reduced thermogenesis and chronic low-grade inflammation are key signatures of obesity-induced white adipose tissue (WAT) dysfunction. The pro-inflammatory cytokine interleukin (IL)-23 and its receptor are expressed in adipocytes, and IL-23 expression is increased in metabolically inflamed WAT. Herein, we aimed to study the role of adipocyte IL-23 signalling in the development of obesity-induced WAT dysfunction and associated impairments in glucose and energy metabolism. Uncoupled mitochondrial respiration as well as expression of inflammatory and thermogenic genes was determined in 3T3-L1 adipocytes or murine WAT explants treated with or without recombinant IL-23. Body weight, adiposity as well as glucose and energy metabolism were assessed in male and female adipocyte-specific IL-23R knockout (IL-23RΔadipo) and control littermate (IL-23RF/F) mice fed a regular chow or high fat diet (HFD) for 20 weeks. Moreover, expression of inflammatory and thermogenic genes as well as uncoupled mitochondrial respiration was evaluated in WAT of HFD-fed mice. In WAT explants of chow-fed C57BL6/J mice, IL-23 stimulation significantly reduced Ucp1 expression but not transcription of inflammatory genes. In addition, IL-23 increased absolute mitochondrial respiration and reduced non-significantly relative uncoupled respiration in WAT explants. In vivo, male HFD-fed IL-23RΔadipo mice exhibited reduced body weight and adiposity. Consistent with metabolic improvements, WAT of HFD-fed IL-23RΔadipo mice revealed increased UCP1 and PGC1α protein concentrations and elevated uncoupled mitochondrial respiration. Obesity-enhanced adipocyte IL-23 signalling reduces uncoupled mitochondrial respiration and contributes to weight gain.",
+    "abstract": "Reduced thermogenesis and chronic low-grade inflammation are key signatures of obesity-induced white adipose tissue (WAT) dysfunction. The pro-inflammatory cytokine interleukin (IL)-23 and its receptor are expressed in adipocytes, and IL-23 expression is increased in metabolically inflamed WAT. Herein, we aimed to study the role of adipocyte IL-23 signalling in the development of obesity-induced WAT dysfunction and associated impairments in glucose and energy metabolism. Uncoupled mitochondrial respiration as well as expression of inflammatory and thermogenic genes was determined in 3T3-L1 adipocytes or murine WAT explants treated with or without recombinant IL-23. Body weight, adiposity as well as glucose and energy metabolism were assessed in male and female adipocyte-specific IL-23R knockout (IL-23RΔadipo) and control littermate (IL-23RF/F) mice fed a regular chow or high fat diet (HFD) for 20 weeks. Moreover, expression of inflammatory and thermogenic genes as well as uncoupled mitochondrial respiration was evaluated in WAT of HFD-fed mice. In WAT explants of chow-fed C57BL6/J mice, IL-23 stimulation significantly reduced Ucp1 expression but did not increase transcription of inflammatory genes. In addition, IL-23 increased absolute mitochondrial respiration and reduced non-significantly relative uncoupled respiration in WAT explants. In vivo, male HFD-fed IL-23RΔadipo mice exhibited reduced body weight and adiposity. Consistent with metabolic improvements, WAT of HFD-fed IL-23RΔadipo mice revealed increased UCP1 and PGC1α protein concentrations and elevated uncoupled mitochondrial respiration. Obesity-enhanced adipocyte IL-23 signalling reduces uncoupled mitochondrial respiration and contributes to weight gain.",
     "publication_types": [
       "Journal Article"
     ],

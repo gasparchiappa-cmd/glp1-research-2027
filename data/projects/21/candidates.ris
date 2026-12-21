@@ -1,4 +1,28 @@
 TY  - JOUR
+ID  - 43193726
+TI  - Treating Smn2B/- spinal muscular atrophy (SMA) mice with commercially approved metabolism-targeting interventions leads to improved disease phenotypes.
+AU  - Çetin Özge
+AU  - McCallion Eve
+AU  - Hoolachan Joseph M
+AU  - Sutton Emma R
+AU  - Cook Jess
+AU  - Al-Mozani Yahya
+AU  - Dhoowooah Ankush
+AU  - Varughese Maria Susan
+AU  - Velandia Dorta Luis Felipe
+AU  - Koomson Juanita
+AU  - Rashid Saman
+AU  - Pacheco-Torres Paloma
+AU  - Dimitriadi Maria
+AU  - Bowerman Melissa
+JO  - Cellular and molecular life sciences : CMLS
+PY  - 2026
+DO  - 10.1007/s00018-026-06461-1
+AB  - Spinal muscular atrophy (SMA) is an autosomal recessive neuromuscular condition that is increasingly recognized as a multi-systemic disorder in which metabolic dysfunction plays a central role. Reframing SMA pathology from a neurocentric to a metabolic perspective reveals abnormalities in metabolic tissues such as skeletal muscle, liver, pancreas and adipose tissue, including insulin resistance, hepatic steatosis, dyslipidemia and circadian disruption. Although currently approved disease-modifying therapies significantly improve survival and motor function, they do not adequately address peripheral and metabolic pathologies, underscoring the need for the development of complementary strategies aimed at modulating metabolic homeostasis. We used our previously published work aimed at combining bioinformatics and drug repositioning strategies to identify three metabolism-targeting compounds with strong translational potential: pioglitazone, melatonin and insulin. We therefore assessed their therapeutic potential and activities in SMA Smn2B/- mouse and C. elegans models. We observed that albeit to different extents, all three drugs improved various behavioural, molecular and/or histological pathological phenotypes in SMA mice and worms such as survival, weight, motor function, muscle size, spinal cord health and hepatic lipid accumulation. Melatonin, which had the most significant effect on survival, showed activity in several tissues, impacting molecular effectors involved in circadian rhythm, glucose metabolism, mitochondria biogenesis and browning of white adipose tissue. Together, these findings position metabolism at the forefront of targets for SMA treatments and provide strong rationale for exploring metabolism-targeted second-generation therapies to complement currently approved disease-modifying treatments.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43193726/
+ER  - 
+
+TY  - JOUR
 ID  - 43167908
 TI  - Lipoxins differentially modulate sex-specific adipose tissue transcriptional programs in diet-induced obesity.
 AU  - Clark Madison
@@ -197,7 +221,7 @@ ER  -
 TY  - JOUR
 ID  - 43060309
 TI  - An Isogenic iPSC Model of LMNA p.R482W Recapitulates Adipocyte Dysfunction in Familial Partial Lipodystrophy Type 2.
-AU  - Borrego Alvarez Aluet
+AU  - Alvarez Aluet Borrego
 AU  - Wasielewski Will O
 AU  - Gobble McKinlee R S
 AU  - Grupe Michael
@@ -213,7 +237,7 @@ AU  - Stone Stephen I
 JO  - bioRxiv : the preprint server for biology
 PY  - 2026
 DO  - 10.64898/2026.10.29.760154
-AB  - Familial partial lipodystrophy type 2 (FPLD2) is a rare autosomal dominant disorder caused by pathogenic variants in LMNA , most commonly p.R482W, and is characterized by selective loss of subcutaneous adipose tissue, severe insulin resistance, and dyslipidemia. The cellular mechanisms underlying adipocyte dysfunction in FPLD2 remain incompletely understood, in part because existing in vitro models rely on patient-derived, non-isogenic cell lines or require non-physiologic transgene overexpression to achieve adipogenic differentiation. Here, we describe a CRISPR/Cas9-edited isogenic iPSC model of FPLD2 in which the heterozygous LMNA c.1444C>T (p.R482W) variant was introduced into a healthy donor-derived iPSC line. Using a transgene-free mesenchymal progenitor differentiation protocol, we generated LMNA p.R482W and isogenic control adipocytes and characterized their transcriptomic and functional phenotypes. Bulk RNA-sequencing demonstrated strong concordance in adipogenesis gene expression between genotypes during differentiation (Pearson ρ = 0.968), yet LMNA p.R482W adipocytes exhibited significant downregulation of key adipogenic, lipid-handling, and extracellular matrix genes compared to isogenic controls. Functionally, LMNA p.R482W adipocytes showed markedly impaired glucose uptake under both basal and insulin-stimulated conditions, consistent with severe insulin resistance. Seahorse extracellular flux analysis revealed a globally quiescent metabolic state with significantly reduced oxygen consumption rate (126.5 vs. 261.5 pmol/min, p < 0.0001) and extracellular acidification rate (27.6 vs. 46.7 mpH/min, p < 0.0001). To validate these findings in human tissue, gene set enrichment analysis results from the iPSC model were compared to single-nucleus RNA-sequencing data from subcutaneous white adipose tissue biopsies of individuals with FPLD2 carrying the LMNA p.R482W variant. Across 37 mutually significant pathways, 59.5% were concordant between the iPSC model and human adipose tissue, including the pathways most central to FPLD2 pathophysiology: adipogenesis, fatty acid metabolism, oxidative phosphorylation, and inflammatory response. These findings establish this isogenic iPSC system as a faithful cellular model of FPLD2 adipocyte biology and a platform for functional characterization of LMNA variants of uncertain significance.
+AB  - Familial partial lipodystrophy type 2 (FPLD2) is a rare autosomal dominant disorder caused by pathogenic variants in LMNA, most commonly p.R482W, and is characterized by selective loss of subcutaneous adipose tissue, severe insulin resistance, and dyslipidemia. The cellular mechanisms underlying adipocyte dysfunction in FPLD2 remain incompletely understood, in part because existing in vitro models rely on patient-derived, non-isogenic cell lines or require non-physiologic transgene overexpression to achieve adipogenic differentiation. Here, we describe a CRISPR/Cas9-edited isogenic iPSC model of FPLD2 in which the heterozygous LMNA c.1444C>T (p.R482W) variant was introduced into a healthy donor-derived iPSC line. Using a transgene-free mesenchymal progenitor differentiation protocol, we generated LMNA p.R482W and isogenic control adipocytes and characterized their transcriptomic and functional phenotypes. Bulk RNA-sequencing demonstrated strong concordance in adipogenesis gene expression between genotypes during differentiation (Pearson ρ = 0.968), yet LMNA p.R482W adipocytes exhibited significant downregulation of key adipogenic, lipid-handling, and extracellular matrix genes compared to isogenic controls. Functionally, LMNA p.R482W adipocytes showed markedly impaired glucose uptake under both basal and insulin-stimulated conditions, consistent with severe insulin resistance. Seahorse extracellular flux analysis revealed a globally quiescent metabolic state with significantly reduced oxygen consumption rate (126.5 vs. 261.5 pmol/min, p < 0.0001) and extracellular acidification rate (27.6 vs. 46.7 mpH/min, p < 0.0001). To validate these findings in human tissue, gene set enrichment analysis results from the iPSC model were compared to single-nucleus RNA-sequencing data from subcutaneous white adipose tissue biopsies of individuals with FPLD2 carrying the LMNA p.R482W variant. Across 37 mutually significant pathways, 59.5% were concordant between the iPSC model and human adipose tissue, including the pathways most central to FPLD2 pathophysiology: adipogenesis, fatty acid metabolism, oxidative phosphorylation, and inflammatory response. These findings establish this isogenic iPSC system as a faithful cellular model of FPLD2 adipocyte biology and a platform for functional characterization of LMNA variants of uncertain significance.
 UR  - https://pubmed.ncbi.nlm.nih.gov/43060309/
 ER  - 
 

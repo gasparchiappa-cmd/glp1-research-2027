@@ -1,5 +1,91 @@
 [
   {
+    "pmid": "43213322",
+    "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Habib Vivyan",
+      "Masaud Muhammad Saad",
+      "Waseem Muhammad Usama",
+      "Ulfat Rida",
+      "Afzal Mah Rukh",
+      "Idrees Mohammad",
+      "Khan Muhammad Suleman",
+      "Raheel Harram",
+      "Khalid Muddassir",
+      "Ibrahim Maheen",
+      "Jan Dawood",
+      "Harris Mohammad",
+      "Fatima Sumia",
+      "Segawa Fred"
+    ],
+    "journal": "Endocrinology, diabetes & metabolism",
+    "year": "2027",
+    "doi": "10.1002/edm2.70404",
+    "abstract": "Liraglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, offers cardiometabolic benefits, but its renal effects in patients with Type 2 diabetes mellitus (T2DM) remain incompletely established. This systematic review and meta-analysis evaluated its effects on renal function, glycaemic control, and cardiovascular risk factors when added to standard therapy. PubMed, Embase, and ClinicalTrials.gov were searched from inception to April 2026 for randomised controlled trials (RCTs) comparing liraglutide with placebo or usual care in adults with T2DM. Primary outcomes were estimated glomerular filtration rate (eGFR) and urinary albumin-to-creatinine ratio (UACR). Secondary outcomes included glycated haemoglobin (HbA1c), body mass index (BMI), body weight, systolic blood pressure (SBP), and safety outcomes. Random-effects models were used to calculate mean differences (MD) or risk ratios (RR), with 95% confidence intervals (CI). Five RCTs involving 430 participants (217 liraglutide, 213 controls) were included. Liraglutide did not significantly affect eGFR (MD -2.66 mL/min/1.73 m2, 95% CI: -7.06-1.73), but reduced UACR (MD -119.30 mg/g, 95% CI: -190.44 to -48.16), based on one trial. Significant reductions occurred in HbA1c (MD -0.66%, 95% CI: -1.19 to -0.14) and body weight (MD -1.61 kg, 95% CI: -2.93 to -0.30). Changes in BMI and SBP were nonsignificant. Liraglutide increased attainment of HbA1c below 7% (RR 2.68, 95% CI: 1.85-3.89) and treatment discontinuation due to adverse events (RR 4.87, 95% CI: 1.81-13.11). Hypoglycaemia risk was comparable between groups. Liraglutide improves glycaemic control and reduces body weight in T2DM, with a preliminary signal of reduced albuminuria but no significant improvement in eGFR or SBP. Larger, longer-term trials are needed to establish its renal benefits and safety.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43207867",
+    "title": "Obesity: Epidemiology, Risk Factors, Molecular Pathogenesis, Therapeutic Interventions, and Future Perspectives.",
+    "authors": [
+      "Zhang Xuanrui",
+      "Zhan Haoqin",
+      "Shu Lun",
+      "Yang Biao",
+      "Zhang Weijin",
+      "Zhou Xuhui",
+      "Li Zhenhua",
+      "Feng Jiaojiao",
+      "Zhang Zheng"
+    ],
+    "journal": "MedComm",
+    "year": "2027",
+    "doi": "10.1002/mco2.71190",
+    "abstract": "Obesity is a chronic, heterogeneous disease whose clinical consequences are incompletely captured by body mass index. While global prevalence has risen markedly, recent trajectories vary by region, age, and sex. Focusing primarily on adults, this narrative review integrates epidemiology and clinical phenotypes with genetic, behavioral and environmental determinants, molecular pathogenesis, multisystem complications, and therapeutics. Human imaging and tissue studies distinguish fat quantity from its distribution and cellular organization, whereas experimental studies implicate adipokine, immune, lipid, and neural pathways in energy balance and insulin action and reveal model-dependent effects and incomplete tissue reversal after weight loss. Clinical evidence supports evaluating treatment across weight reduction, organ-specific outcomes, physical function, safety, and durability. In selected populations, incretin-based therapies improve cardiovascular, heart-failure, sleep-apnea, or hepatic outcomes; however, these endpoints are neither interchangeable nor necessarily weight-independent. Lifestyle, pharmacological, surgical, and endoscopic modalities entail distinct benefits, risks, and longitudinal care needs: withdrawal trials demonstrate substantial regain, whereas maintenance studies support continued, dose-reduced, or switched regimens. Priorities include externally validated risk and response stratification, functional preservation, comparative long-term strategies, and equitable access. Ultimately, translating biological heterogeneity into clinical decisions requires demonstrated incremental patient benefit beyond granular molecular classification.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207867/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43204813",
+    "title": "Repurposing GLP-1-Based Therapies for Idiopathic Intracranial Hypertension.",
+    "authors": [
+      "Stefanou Maria Ioanna",
+      "Lambadiari Vaia",
+      "Mitsia Sofia",
+      "Theodorou Aikaterini",
+      "Papagiannopoulou Georgia",
+      "Palaiodimou Lina",
+      "Chondrogianni Maria",
+      "Melanis Konstantinos",
+      "Tentolouris Anastasios",
+      "Peppa Melpomeni",
+      "Tentolouris Nikolaos",
+      "Sacco Simona",
+      "Chatziralli Irini",
+      "Mitsikostas Dimos D",
+      "Tsivgoulis Georgios"
+    ],
+    "journal": "Neurology",
+    "year": "2027",
+    "doi": "10.1212/WNL.0000000000218856",
+    "abstract": "Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk. This narrative review evaluates the biological rationale, clinical evidence, safety considerations, and research priorities for glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonists in IIH. Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy should thus be considered a long-term intervention. GLP-1-based therapies represent a biologically plausible adjunctive strategy in IIH, particularly when obesity, recent weight gain, diabetes, obstructive sleep apnea, cardiometabolic risk factors, or intolerance of standard therapies are present. Well-designed, adequately powered randomized controlled clinical trials should separate weight-mediated disease modification from direct ICP effects in IIH.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204813/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43169332",
     "title": "Beyond oral, injectable, or weekly: Patient-controlled timing as a reported driver of adoption intent for a short-acting GLP-1 profile: A cross-sectional stated-preference survey.",
     "authors": [
@@ -97,6 +183,39 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063617/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43014326",
+    "title": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+    "authors": [
+      "Mosenzon Ofri",
+      "Rosenstock Julio",
+      "Raya José G",
+      "Grimsby Joseph S",
+      "Calle Roberto A",
+      "Cannon Kevin",
+      "Haggag Amina Z",
+      "Bays Harold",
+      "Sarkar Neena",
+      "Templeton Alison",
+      "Fanous Michelle",
+      "Lighter Jennifer",
+      "Vavere Andrea",
+      "Yancopoulos George D",
+      "Hirshberg Boaz"
+    ],
+    "journal": "Lancet (London, England)",
+    "year": "2027",
+    "doi": "10.1016/S0140-6736(26)01953-7",
+    "abstract": "Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss. COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m2). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trevogrumab 400 mg, or trevogrumab 400 mg and garetosmab 10 mg/kg. Trevogrumab was administered subcutaneously weekly and garetosmab was administered intravenously every 4 weeks. Part A also included a subsequent semaglutide withdrawal period, at which point participants (randomly assigned at baseline 1:1 within each group) received either trevogrumab 400 mg or placebo for an additional 26 weeks. In part B, participants were treated with semaglutide for 52 weeks and randomly assigned (1:2:2) to concomitant treatment with placebo, trevogrumab 25 mg, or trevogrumab 75 mg. Groups were stratified according to sex, BMI (<35 kg/m2vs ≥35 kg/m2), and participation in an exploratory MRI substudy assessing thigh muscle volume. Study participants, the principal investigators, and study site personnel were masked to all randomisation assignments throughout the study. Primary endpoints were percent change in lean mass, fat mass, and bodyweight from baseline to week 26 (part A) or week 52 (part B). Efficacy and safety analyses were done in all randomly assigned participants who received at least one dose of a study drug (efficacy, as randomly assigned; safety, as treated). COURAGE is registered with ClinicalTrials.gov, NCT06299098, and is currently active, not recruiting. 975 participants were enrolled between June 21, 2024, and April 14, 2025. Mean age was 49·0 years (SD 13·2) and mean BMI was 36·7 kg/m2 (SD 5·0); 627 (64%) of 975 participants were female and 348 (36%) were male. In part A (n=605, of whom n=599 received at least one dose of study drug), a substantial decrease in lean mass was observed in the semaglutide plus placebo group at week 26 (-6·6% [95% CI -7·4 to -5·7]); the estimated treatment difference (ETD) versus semaglutide plus placebo was +3·1% (95% CI 1·9 to 4·3) with semaglutide plus trevogrumab 200 mg, +2·7% (1·5 to 4·0) with semaglutide plus trevogrumab 400 mg, and +4·5% (3·1 to 5·9) with semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg. In part B (n=376), lean mass percent change from baseline to week 52 for semaglutide plus placebo was -7·3% (-8·8 to -5·8); the ETD versus semaglutide plus placebo was +1·5% (-0·3 to 3·3) for semaglutide plus trevogrumab 25 mg, and +3·1% (1·3 to 4·9) for semaglutide plus trevogrumab 75 mg. Change from baseline in fat mass in part A was -15·6% (-17·4 to -13·9) in the semaglutide plus placebo group; the ETD was significant in the semaglutide plus trevogrumab 400 mg group (-3·4% [-5·9 to -0·9]) and the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-11·7% [-14·4 to -9·0]) in part A. No other groups in part A nor any in part B had significantly different changes in fat mass compared with semaglutide plus placebo. Percent change in bodyweight in part A was -10·6 (-11·6 to -9·7) in the semaglutide plus placebo group; the ETD was significant for the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-2·7 [-4·1 to -1·2]). No other groups in part A nor any in part B had significantly different changes in bodyweight compared with semaglutide plus placebo. Semaglutide plus trevogrumab (25 mg, 75 mg, 200 mg, or 400 mg) was generally well tolerated with a safety profile similar to semaglutide plus placebo; however, semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg had a high incidence of serious adverse events (14 [9%] of 149) and treatment discontinuations (48 [32%] of 149). Gastrointestinal adverse events were the most commonly reported, and they occurred with similar incidence across treatment groups. Muscle spasms occurred more frequently in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (61 [41%] of 149) compared with the semaglutide plus trevogrumab 200 mg or 400 mg groups (23 [8%] of 299) and semaglutide plus placebo groups (seven [5%] of 151). Most adverse events were mild to moderate in severity. Two deaths occurred during the study, both in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group; a causal association between treatment and these events was not identified. This study establishes proof of concept for GDF8 inhibition by trevogrumab alone as a generally well tolerated strategy to preserve lean mass during GLP-1 receptor agonist-induced weight loss. Although the addition of ActA inhibition by garetosmab further improved body composition and weight loss, the combination did not have favourable safety and tolerability. Further study is required to understand whether improved body composition during weight loss might preserve physical function and overall metabolic health. Regeneron Pharmaceuticals, Inc.",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase II",
+      "Multicenter Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
     "screening_status": "não avaliado"
   },
   {
@@ -322,6 +441,298 @@
       "Multicenter Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42748560/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43216669",
+    "title": "Timing of GLP-1 Receptor Agonist Fills Relative to Conception Among Commercially Insured Women.",
+    "authors": [
+      "Choi Jaehyun",
+      "Simon Kosali",
+      "Wing Coady",
+      "Hanselman Emily",
+      "Ryckman Kelli",
+      "Shanks Anthony",
+      "Campbell Angela"
+    ],
+    "journal": "American journal of obstetrics and gynecology",
+    "year": "2026",
+    "doi": "10.1016/j.ajog.2026.12.009",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216669/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43214889",
+    "title": "Tirzepatide-Induced Gastroparesis with Prolonged Recovery.",
+    "authors": [
+      "Diyora Tanuj",
+      "Rehman Mian Zia Ur",
+      "Ogli Asim Kuli"
+    ],
+    "journal": "European journal of case reports in internal medicine",
+    "year": "2026",
+    "doi": "10.12890/2026_007493",
+    "abstract": "Tirzepatide, a first-in-class dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has emerged as a potent agent for the management of type 2 diabetes mellitus (T2DM) and obesity. Delayed gastric emptying is a recognised pharmacological effect of incretin-based therapies; however, frank drug-induced gastroparesis with an unusually prolonged clinical course has been infrequently reported for tirzepatide. We describe a 52-year-old man with T2DM and obesity who developed debilitating nausea, recurrent non-bilious vomiting, early satiety, and an 8-kg weight loss over 4 weeks following escalation of tirzepatide to 10 mg weekly. Mechanical obstruction was excluded by upper gastrointestinal endoscopy, and gastric emptying scintigraphy confirmed markedly delayed solid gastric emptying with 58% meal retention at 4 hours. Tirzepatide was discontinued, and treatment with oral metoclopramide and dietary modification was initiated. Despite cessation of the offending agent, symptomatic and objective resolution did not occur until approximately 9 weeks after discontinuation, suggesting a prolonged neuromotor recovery trajectory beyond standard pharmacokinetic expectations. This case highlights tirzepatide as a cause of clinically significant, potentially long-lasting gastroparesis. Clinicians should recognise that recovery after drug discontinuation may be protracted. Early identification, patient education, and judicious dose escalation are essential safety measures for this increasingly prescribed medication. Tirzepatide, a dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonist, can precipitate clinically significant gastroparesis-not merely physiological gastric slowing requiring prompt recognition and discontinuation.Recovery from tirzepatide-induced gastroparesis may be substantially prolonged (up to 9 weeks or more) beyond the expected 1-3-week pharmacokinetic washout period, possibly reflecting transient enteric neuroplastic changes.Internists prescribing tirzepatide should counsel patients regarding gastrointestinal symptoms, monitor for gastroparesis, especially with dose escalation, and ensure alternative glycaemic therapy is in place before discontinuation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214889/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43214483",
+    "title": "Factors associated with GLP-1 receptor agonist discontinuation and reinitiation: a cohort study of adults with overweight or obesity.",
+    "authors": [
+      "Sontha Sainikhil",
+      "Rampam Sanjeev",
+      "Raquib Rafeya V",
+      "Finney Nathan D",
+      "Aubrac Gwen",
+      "Stokes Andrew C"
+    ],
+    "journal": "EClinicalMedicine",
+    "year": "2026",
+    "doi": "10.1016/j.eclinm.2026.104388",
+    "abstract": "Glucagon-like peptide 1 receptor agonist (GLP-1RA) utilization has increased among patients without type 2 diabetes mellitus (T2DM) amid a changing paradigm designating obesity as a chronic disease. We characterized time to GLP-1RA discontinuation and reinitiation among patients with obesity or overweight, stratified by T2DM status. We conducted a retrospective cohort study of adults aged 18-64 years with BMI ≥25 kg/m2 who initiated liraglutide or semaglutide (glucagon-like peptide-1 receptor agonists [GLP-1RAs]) or tirzepatide (a dual glucose-dependent insulinotropic polypeptide [GIP]/GLP-1 receptor agonist) between January 2019 and June 2025 in Komodo Health claims data (USA), with 12 months of continuous enrollment before and at least 6 months after the index fill. The main outcomes were time to discontinuation and time to reinitiation. Discontinuation was defined as ≥60 consecutive days without GLP-1RA supply after the days supplied by previous fills were exhausted; reinitiation was defined as the first GLP-1RA fill after discontinuation. Patients were followed for up to two years and censored at death, the end of continuous enrollment, 730 days, or December 31, 2025, whichever came first. Multivariable Cox proportional hazards models, stratified by T2DM status and including time-varying weight change and gastrointestinal adverse events, estimated factors associated with time to discontinuation and time to reinitiation. Among patients with T2DM (n = 62,021), 40.9% discontinued by year one and 57.2% by year two, vs 53.1% and 75.0% in those without T2DM (n = 113,509). Discontinuation was associated with younger age, identification as Black/African American or Hispanic/Latino, adverse gastrointestinal events (T2DM: HR 1.34, 95% CI 1.29-1.40; Non-T2DM: HR 1.22, 95% CI 1.18-1.27), and Medicaid or Medicare insurance; whereas weight loss, tirzepatide or semaglutide use (vs liraglutide), more recent index years, and an initial visit with an endocrinologist (vs a primary care physician) were associated with lower hazards of discontinuation. Of patients with T2DM who discontinued (n = 14,135), 53.3% reinitiated within one year and 65.9% within two years, vs 42.2% and 54.1% without T2DM (n = 31,627). Reinitiation was associated with weight gain (T2DM: HR 1.09, 95% CI 1.07-1.11; Non-T2DM: HR 1.13, 95% CI 1.11-1.15) and identification as Black/African American. Associations varied by T2DM status. GLP-1RA discontinuation was common, particularly among patients without T2DM, and many patients who discontinued subsequently reinitiated therapy. Sociodemographic, clinical, and provider-level factors were associated with both outcomes. These findings highlight a persistent real-world gap in sustained GLP-1RA use; the extent to which drug supply, insurance coverage, and clinical factors account for these patterns warrants further study. Robert Wood Johnson Foundation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214483/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212918",
+    "title": "Incident Dementia By Diabetes Drug Class In Older Adults With Type 2 Diabetes.",
+    "authors": [
+      "Aubrac Gwen",
+      "Raquib Rafeya",
+      "Le Minh",
+      "Stokes Andrew C."
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_005480",
+    "abstract": "There is growing interest in the potential benefit of GLP‐1 agonists for dementia prevention given their effects on dementia risk factors, including diabetes, obesity, and cardiovascular risk. Observational studies suggest protective effects in type 2 diabetes (T2D) patients, though the EVOKE trials found no benefit of oral semaglutide in those with existing cognitive symptoms. The potential effect of GLP‐1 agonists versus other diabetes treatments for primary dementia prevention remains unclear. Using Komodo Health data, we conducted an active comparator, new‐user study among T2D patients over 65 with overweight or obesity who initiated a second‐line diabetes treatment between October 2016 and August 2025. We compared GLP‐1 agonists (semaglutide, tirzepatide, liraglutide, dulaglutide) versus SGLT‐2 inhibitors, DPP‐4 inhibitors, and sulfonylureas for incident all‐cause dementia over 2 years. We used both an intention‐to‐treat (ITT) and per‐protocol (PP) approach, where patients were censored at discontinuation or switch (90 days grace period). For confounding, we used stabilized inverse probability of treatment weights (IPTW) trimmed at the 1st and 99th percentiles, based on socio‐demographic variables, comorbidities, healthcare utilization, medications, and BMI. In the PP analysis, we additionally used inverse probability of censoring weights to adjust for informative censoring. We identified 20,092 GLP‐1 agonists, 19,575 SGLT‐2 inhibitor, 5,948 DPP‐4 inhibitor, and 10,567 sulfonylurea new users. Mean age across groups was 72.4 years. SGLT‐2 inhibitor users had higher baseline cardiovascular burden than GLP‐1 agonist users, but balance was achieved after applying IPTW. In the ITT analysis, the IPTW‐weighted hazard ratio of all‐cause dementia for GLP‐1 agonists was 1.04 (95% CI, 0.87–1.24) compared to SGLT‐2, 0.86 (95% CI, 0.67–1.10) compared to DPP‐4, and 0.89 (95% CI, 0.72–1.10) compared to sulfonylureas. In the PP analysis, the IPTW‐ and IPCW‐weighted hazard ratio for GLP‐1 agonists was 1.06 (95% CI, 0.80–1.42) compared to SGLT‐2, 0.73 (95% CI, 0.46–1.14) compared to DPP‐4, and 0.72 (95% CI, 0.50–1.02) compared to sulfonylureas. We found no strong evidence of a benefit of GLP‐1 agonists for primary prevention of dementia in older T2D patients with overweight or obesity compared to SGLT‐2 inhibitors, DPP‐4 inhibitors, or sulfonylureas. Results were consistent between intention‐to‐treat and per‐protocol approaches.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212918/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43204735",
+    "title": "Addiction as metabolic-immune plasticity: Gut-brain, neuroinflammatory and neuroplastic mechanisms in arousal dysregulation.",
+    "authors": [
+      "Lomas Christopher"
+    ],
+    "journal": "Journal of addictive diseases",
+    "year": "2026",
+    "doi": "10.1080/10550887.2026.2779713",
+    "abstract": "Addiction models emphasize reward dysregulation, stress recruitment and impaired executive control. Metabolic-arousal theory additionally locates addiction within instability of energy mobilization and utilization, expressed through hyperarousal and hypoarousal. How these states become persistent relapse vulnerabilities remains insufficiently specified. To develop a testable metabolic-immune plasticity extension integrating gut-brain signaling, neuroinflammation and neuroplasticity. This structured theory-synthesis integrates addiction neuroscience, gut-brain, psychoneuroimmunological, neuroplasticity and translational intervention evidence, distinguishing direct human findings from mechanistic and theory-generating inferences. Gut-derived metabolic, immune, enteroendocrine and interoceptive signals may shape the conditions under which reward and stress systems become dysregulated. Immune signaling may amplify this instability in a state-dependent manner, while experience-dependent plasticity may consolidate cue salience, withdrawal sensitivity and learned relief-seeking. The relative contribution of these pathways is expected to differ across substances, individuals and addiction phases. The framework proposes that interacting peripheral signals, immune modulation and learned neural responses can stabilize recurrent arousal states. It generates discriminating predictions and hypotheses for state-responsive treatment adaptation; the integrated causal pathway and proposed clinical sequencing require prospective validation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204735/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200089",
+    "title": "Effectiveness and tolerability of switching to once-weekly semaglutide in GLP-1 receptor agonist-experienced adults with type 2 diabetes: a systematic review and meta-analysis.",
+    "authors": [
+      "Zhang Shujun",
+      "Qiao Guanting",
+      "Li Pengpeng"
+    ],
+    "journal": "Diabetology & metabolic syndrome",
+    "year": "2026",
+    "doi": "10.1186/s13098-026-02342-6",
+    "abstract": "To quantify glycemic, weight, and tolerability outcomes after adults with type 2 diabetes switched from another glucagon-like peptide-1 receptor agonist (GLP-1RA) to once-weekly subcutaneous semaglutide, and to distinguish within-person change from comparative incremental effects. Sixteen independent studies of adults with type 2 diabetes were synthesized. Within-person HbA1c and weight changes at approximately 5-8 months were analyzed separately from between-group differences in change. Randomized trials formed the primary comparative analysis; the observational matched comparison was considered separately and in an exploratory mixed-design synthesis. Random-effects models used REML and modified Hartung-Knapp confidence intervals. Gastrointestinal events, all-cause discontinuation, and adverse-event-related discontinuation were analyzed as separate reported proportions. Within-person HbA1c change was - 0.66 (95% CI -0.75 to -0.57) percentage points (13 studies; I²=49.4%), and weight change was - 2.78 (95% CI -3.42 to -2.14) kg (10 studies; I²=82.1%). Three randomized trials showed a between-group HbA1c difference of -0.56 (95% CI -0.98 to -0.14) percentage points (167 analyzed participants; I²=0%). Reported gastrointestinal events were pooled at 11.0% (95% CI 8.5% to 14.2%), all-cause discontinuation at 7.9% (95% CI 5.9% to 10.6%), and adverse-event-related discontinuation at 3.7% (95% CI 2.5% to 5.4%). The three safety estimates involved different study subsets and follow-up periods. Lower HbA1c and weight were observed after switching, but uncontrolled changes cannot establish effects attributable to semaglutide. Small randomized trials suggest an incremental glycemic benefit with low certainty. Evidence for within-person change and reported tolerability is of very low certainty and does not establish comparative weight or safety benefits.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200089/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43199696",
+    "title": "Obesity hypoventilation syndrome in the incretin era: when can positive airway pressure be de-escalated?",
+    "authors": [
+      "Niknam Kianoush",
+      "Niknam Tahmoores"
+    ],
+    "journal": "Sleep & breathing = Schlaf & Atmung",
+    "year": "2026",
+    "doi": "10.1007/s11325-026-03874-x",
+    "abstract": "The expanding use of potent incretin-based therapies is creating a new clinical scenario in obesity hypoventilation syndrome (OHS): patients achieving substantial weight loss while remaining on chronic positive airway pressure (PAP) or noninvasive ventilation. Weight loss alone, however, does not establish resolution of OHS or justify withdrawal of ventilatory support. Obesity-associated respiratory disorders form a continuum from obstructive sleep apnea through sleep-related hypoventilation to awake hypercapnia, with upper-airway obstruction as a major contributor. Building on this pathophysiology, we propose a physiology-based framework in which reassessment focuses on awake hypercapnia, sleep-related hypoventilation, residual obstructive sleep apnea, and durability of respiratory recovery. Depending on the resulting phenotype, management may involve continued support, step-down from noninvasive ventilation to continuous positive airway pressure, or prospective evaluation of supervised PAP withdrawal. Because obstructive events recur within days of PAP interruption, whereas awake carbon-dioxide regulation may take longer to re-equilibrate, we also propose staged intervals for supervised PAP withholding before reassessment. This framework is intended to guide clinical reassessment and future research rather than serve as a validated withdrawal algorithm.",
+    "publication_types": [
+      "Journal Article",
+      "Review",
+      "Editorial"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199696/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43198451",
+    "title": "A mouse model of weight regain after semaglutide discontinuation and its attenuation by mazindol.",
+    "authors": [
+      "Yasuda Satoshi",
+      "Takeda Katsushi",
+      "Aotani Daisuke",
+      "Shikano Kenshiro",
+      "Watanabe Kota",
+      "Hamada Keiko",
+      "Hasegawa Chie",
+      "Shimizu Yuki",
+      "Ito Takahiko",
+      "Yagi Takashi",
+      "Takagi Hiroshi",
+      "Sasaki Shigekazu",
+      "Koyama Hiroyuki",
+      "Hanada Reiko",
+      "Kataoka Hiromi",
+      "Tanaka Tomohiro"
+    ],
+    "journal": "Biochemical and biophysical research communications",
+    "year": "2026",
+    "doi": "10.1016/j.bbrc.2026.155053",
+    "abstract": "Potent new-generation anti-obesity medications have transformed obesity treatment. However, rapid and substantial body weight regain after discontinuation of glucagon-like peptide-1 receptor agonists (GLP-1RAs) remains a major clinical challenge. Animal models reproducing this phenomenon could facilitate the study of weight maintenance strategies. We developed a mouse model of post-semaglutide weight regain, and tested whether mazindol, a clinically used anti-obesity medication, can ameliorate the weight regain. Mice with high-fat diet-induced obesity received semaglutide for 2 weeks, and then either continued on semaglutide, or switched to vehicle, or mazindol for 3 weeks. Switching to vehicle induced increased energy intake, rapid weight regain and increased epididymal adipose tissue weight, elevated blood glucose and lipid parameters. In contrast, switching to mazindol significantly attenuated this body weight regain, and suppressed energy intake but only during the first 7 days. Hypothalamic dopamine D1 receptor mRNA expression was lower in both the continued-semaglutide and switched-to-mazindol groups than in high-fat diet-fed vehicle controls. Nucleus accumbens dopamine content was lower in the mazindol than in the continued-semaglutide group. Collectively, the findings demonstrate the utility of this model for studying post-GLP-1RA weight maintenance strategies, and show the potency of mazindol in the attenuation of the body weight regain.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198451/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195834",
+    "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Baali Fahad H",
+      "Alshehri Abdullah A",
+      "Khawagi Wael Y"
+    ],
+    "journal": "Saudi medical journal",
+    "year": "2026",
+    "doi": "10.15537/1658-3175.8877",
+    "abstract": "To assess the efficacy and safety of tirzepatide in adults with overweight or obesity without diabetes, incorporating evidence from randomized trials and real-world evidence. Tirzepatide has emerged as a promising therapeutic option for weight management. A literature search was conducted in MEDLINE (via PubMed), Scopus, and Web of Science, covering the period from database inception to December 2025. Eligible studies involved adults with overweight or obesity without diabetes who received tirzepatide for weight management. The RCTs and comparative cohort studies were included in quantitative analyses. Random-effects meta-analyses were performed to pool mean differences (MD) and risk ratios, along with their 95% confidence intervals (CI). Risk of bias (RoB) was assessed using RoB 2 and the National Institutes of Health Quality Assessment Tool, and certainty of evidence was evaluated using Grading of Recommendations Assessment, Development and Evaluation. Fifteen studies (7 randomized controlled trials; 8 retrospective cohorts) comprising 38,446 participants were included. Tirzepatide was associated with greater weight reduction than semaglutide (MD -3.38 kilograms [kg]; 95% CI -5.19 to -1.58) and placebo (MD -17.67 kg; 95% CI -21.15 to -14.19). Tirzepatide increased the likelihood of achieving ≥ 10% weight reduction versus semaglutide (relative risk 1.21; 95% CI 1.08 to 1.37) and placebo (RR 4.52; 95% CI 2.09 to 9.76). Compared with placebo, tirzepatide was associated with greater reductions in waist circumference, body mass index, blood pressure, and glycated hemoglobin. Gastrointestinal events were most common (nausea 28%). Discontinuation due to adverse events was 21.2%. In adults with overweight or obesity without diabetes, tirzepatide was associated with clinically meaningful weight reduction versus semaglutide and placebo, with expected gastrointestinal tolerability and notable between-study heterogeneity. Further long-term comparative and cardiovascular outcome studies are warranted.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195834/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43191714",
+    "title": "Glucagon-Like Peptide-1 Receptor Agonists and Anabolic-Androgenic Steroid Use Disorder: A Translational Psychiatric Perspective.",
+    "authors": [
+      "Del Sant Lorena Catarina",
+      "Janovsky Carolina Castro Porto Silva",
+      "Mari Flora Chaves",
+      "Marchetti Lucas Cese",
+      "Pochini Alberto de Castro",
+      "Mari Jair de Jesus"
+    ],
+    "journal": "Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999)",
+    "year": "2026",
+    "doi": "10.47626/1516-4446-2026-5281",
+    "abstract": "Anabolic-androgenic steroid (AAS) use disorder is a clinically consequential but understudied condition without an established pharmacotherapy. Continued use may reflect interacting reinforcement processes, endocrine withdrawal, and appearance-related concerns. Glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs), used for diabetes and obesity, are being investigated for substance use disorders. Randomized trials in alcohol use disorder have yielded encouraging but heterogeneous findings, including positive consumption outcomes and negative primary endpoints. No study has yet administered a GLP-1RA to people with AAS use disorder; the absence of direct AAS-specific evidence is the central limitation of the field. This narrative critical appraisal integrates the psychiatric phenotype of problematic AAS use with the emerging GLP-1 literature and examines the limits of translation. Unlike conventional intoxicants, AAS provide delayed reinforcement through muscularity, strength, and social validation, alongside direct reward-related effects demonstrated experimentally. Preclinical studies implicate dopaminergic and endogenous opioid mechanisms in AAS reinforcement and show that GLP-1 signaling can modify drug-related behavior. However, shared circuitry does not establish therapeutic responsiveness, and clinically relevant exposure of human mesolimbic targets to peripheral GLP-1RAs remains uncertain. We specify which components of the disorder are plausible targets, which observations would weaken the hypothesis, and how muscularity-related reinforcement could offset anticipated benefit. Appetite suppression, body-composition change, muscle dysmorphia, and withdrawal-related depression create population-specific concerns. We propose staged research: AAS-specific experiments with selectivity controls, prospective phenotyping with responsive instruments, and, if justified, feasibility-first proof-of-concept trials. Current evidence supports investigation, not off-label treatment; psychiatric, endocrine, nutritional, and psychological care remain essential.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191714/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43190782",
+    "title": "Efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 receptor agonists in adolescents with overweight or obesity: a systematic review and meta-analysis.",
+    "authors": [
+      "Gehlot Dhruv",
+      "Gehlot Kushal",
+      "Sundaravadivelu Vasunthra",
+      "Singh Advika",
+      "Mehta Akshaj",
+      "Patel Yash Dharmendra",
+      "Bhattacharjee Aditya",
+      "Muthaiah Ram Kumar"
+    ],
+    "journal": "European journal of clinical pharmacology",
+    "year": "2026",
+    "doi": "10.1007/s00228-026-04245-x",
+    "abstract": "To evaluate the efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 (GLP-1) receptor agonists in adolescents with overweight or obesity. PubMed, Embase, CENTRAL, Scopus, Web of Science and ClinicalTrials.gov were searched to 20 September 2026 (PROSPERO CRD420261519755). Comparable trial outcomes were pooled using restricted maximum likelihood random-effects models with Wald 95% confidence intervals (CIs). Other evidence was summarised narratively. Risk of bias and certainty of evidence were assessed using RoB 2, ROBINS-I and GRADE. Six independent studies (10 reports) were included; two trials contributed to meta-analysis. Placebo-adjusted BMI changes were - 4.64% points (95% CI - 7.14 to - 2.14) with liraglutide and - 16.70 (- 20.30 to - 13.20) with semaglutide; the pooled estimate was - 10.60 (- 22.42 to 1.22; I² = 96.6%). Pooled risk ratios were 2.79 (1.99 to 3.91) for ≥ 5% BMI reduction, 2.69 (1.88 to 3.85) for nausea and 1.02 (0.48 to 2.17) for serious adverse events. BMI standard-deviation scores decreased with liraglutide (- 0.22) and semaglutide (- 1.0), with partial BMI regain after treatment withdrawal. Descriptive height, Tanner-stage and bone-age assessments showed no apparent between-group differences. Bone mineral density data were unavailable. Liraglutide and semaglutide reduced BMI, but substantial heterogeneity limits interpretation of pooled efficacy estimates. Nausea was the consistent adverse effect. Current evidence remains insufficient to establish long-term developmental safety or sustained benefits after treatment cessation.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190782/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43190210",
+    "title": "GLP-1 Receptor Agonists and Perioperative Aspiration Risk: Reconciling Residual Gastric Content with Clinical Outcomes - A Narrative Review.",
+    "authors": [
+      "Vardanyan Karapet Gary",
+      "Maatouk Hussein",
+      "Vartanian Kevin Babakhan",
+      "Najafi Niayesh",
+      "Agrawal Devendra K"
+    ],
+    "journal": "Anesthesia and critical care (Houston, Tex.)",
+    "year": "2026",
+    "doi": "10.26502/acc.0114",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are increasingly prescribed for type 2 diabetes and obesity, but their effect of slowing gastric emptying may leave patients with higher residual gastric content (RGC) at the time of elective procedures, raising concern among anesthesiologists for pulmonary aspiration. This narrative review synthesizes evidence on the physiologic mechanisms, perioperative outcomes, and clinical guidance surrounding GLP-1 RA use. Using PubMed and Scopus, we reviewed English-language studies published from 2020 through 2026 and professional society guidance on gastric physiology, aspiration risk, and perioperative outcomes in patients receiving GLP-1 RAs. Findings were synthesized narratively, distinguishing physiologic measures of gastric emptying and RGC from clinically confirmed pulmonary aspiration. The available evidence largely associates GLP-1 RA use with delayed gastric emptying and increased RGC despite standard fasting. However, large observational cohorts have not shown a corresponding rise in pulmonary aspiration. RGC also appeared more prevalent with weight-loss than glycemic-control use, although this comparison is confounded by dose and patient characteristics. Effects on gastric emptying may attenuate with prolonged therapy, but recent dosing remains associated with higher RGC. Considering this uncertainty, guidance has shifted from routine discontinuation toward individualized, risk-stratified management, although international recommendations continue to differ. Overall, aspiration risk in patients receiving GLP-1 RAs appears multifactorial rather than attributable to drug exposure alone, thereby not supporting uniform discontinuation prior to procedures. Instead, individualized risk assessment should consider treatment phase, gastrointestinal symptoms, and comorbidities, with point-of-care gastric ultrasound as an adjunct where available. Such an approach may better guide management until outcome-based evidence emerges.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190210/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43189658",
+    "title": "Weight-gain-related reporting for anti-obesity medications compared to tirzepatide in United States Food and Drug Administration Adverse Event Reporting System (FAERS).",
+    "authors": [
+      "Cho Beomjin",
+      "Lee Suhyun"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "year": "2026",
+    "doi": "10.3389/fphar.2026.1979194",
+    "abstract": "Anti-obesity medications differ substantially in their average weight-lowering effects. It is difficult to interpret weight-gain-related reporting during treatment as a conventional adverse reaction. Instead, it may reflect a poor initial response, loss of effect, treatment interruption, or weight regain. Weight-gain-related reporting across individual anti-obesity medications in the United States Food and Drug Administration Adverse Event Reporting System was compared using tirzepatide as the active comparator. We analyzed reports received in 2023-2025 that listed one of seven study medications as the primary suspect. We restricted incretin products to the obesity setting. We used Medical Dictionary for Regulatory Activities (MedDRA) terms. The two co-primary definitions captured weight-gain-related MedDRA terms in the reaction field. One comprised five terms indicating the direction of change. A broader nine-term composite also included diagnoses such as obesity and overweight. We estimated reporting odds ratios adjusted for age, sex, region, reporter type, and year. Of 65,719 eligible reports, 1,729 met the five-term definition and 1,746 met the nine-term definition. The largest contrasts were observed for the other incretin-based comparators, liraglutide and semaglutide. Their five-term reporting odds ratios relative to tirzepatide were 3.01 (95% CI 2.31-3.92) and 2.81 (2.46-3.20), respectively. Estimates were 2.30 (1.57-3.39) for orlistat, 1.63 (1.31-2.04) for phentermine-topiramate, and 1.58 (1.30-1.93) for naltrexone-bupropion. Phentermine had only seven positive reports (1.28, 0.60-2.73). Results were similar for the broad composite. The liraglutide and semaglutide estimates fell after excluding reports confined to medication-use or dosing issues and were closer to 1, with wider uncertainty, when the first 25 months after each obesity product's US approval were compared. During 2023-2025, liraglutide and semaglutide reports more often contained weight-gain-related terms than tirzepatide reports. The size of these differences depended on which reports and periods were compared. These findings reflect spontaneous-reporting patterns only; they do not establish incidence, comparative effectiveness, or causality of weight gain.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189658/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43189358",
+    "title": "Knowledge gaps and attitudes toward Glucagon-like peptide-1 and dual GIP/GLP-1 receptor agonists in Saudi Arabia: a cross-sectional online survey.",
+    "authors": [
+      "Sayed Anwar A",
+      "Wishi Danah Hussain",
+      "Alrehaili Deema Abdulqader",
+      "Almuzaini Jana Mansour",
+      "Ba Owidhan Sama Essam",
+      "Kaiwa Sarah Mustafa",
+      "Alrehaili Shahad Essa",
+      "Abuayfah Zahra Redha",
+      "AlZaman Naweed"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "year": "2026",
+    "doi": "10.3389/fphar.2026.1868621",
+    "abstract": "Obesity represents a major public health burden in Saudi Arabia. Glucagon-like peptide-1 receptor agonists are increasingly used for weight management, yet population-level knowledge and attitudes toward these medications remain poorly understood. A cross-sectional online survey was conducted among 665 adults in Saudi Arabia between January and June 2024. The questionnaire assessed demographics, knowledge, attitudes, and information sources regarding GLP-1 agonists. Statistical analyses included descriptive measures, group comparisons, and correlation tests. Substantial knowledge gaps were identified. Social media was the leading information source (308/665 responses, 46.3%), compared with only 5.9% from healthcare professionals. Use of GLP-1 and dual agonists was limited (11.3%), with the main motivations being unsuccessful lifestyle modification (29.1%) and desire for faster results (28.4%). Among the exploratory subgroup of active and former medication users, reported side effects and treatment discontinuation were frequently observed. Knowledge and attitudes varied significantly by age, marital status, education, occupation, and region, with higher scores among healthcare and education workers and those with postgraduate education. Specialist consultation was positively associated with favorable perceptions. Reliance on social media over medical guidance was characteristic public knowledge of GLP-1 agonists among the sampled cohort in Saudi Arabia, while demographic disparities highlight uneven awareness across society. However, multivariable modeling demonstrated modest explanatory power (Adjusted R2 = 0.038), indicating that unmeasured socio-behavioral factors also drive public perceptions.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189358/",
     "screening_status": "não avaliado"
   },
   {
@@ -1464,36 +1875,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "43014326",
-    "title": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
-    "authors": [
-      "Mosenzon Ofri",
-      "Rosenstock Julio",
-      "Raya José G",
-      "Grimsby Joseph S",
-      "Calle Roberto A",
-      "Cannon Kevin",
-      "Haggag Amina Z",
-      "Bays Harold",
-      "Sarkar Neena",
-      "Templeton Alison",
-      "Fanous Michelle",
-      "Lighter Jennifer",
-      "Vavere Andrea",
-      "Yancopoulos George D",
-      "Hirshberg Boaz"
-    ],
-    "journal": "Lancet (London, England)",
-    "year": "2026",
-    "doi": "10.1016/S0140-6736(26)01953-7",
-    "abstract": "Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss. COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m2). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trevogrumab 400 mg, or trevogrumab 400 mg and garetosmab 10 mg/kg. Trevogrumab was administered subcutaneously weekly and garetosmab was administered intravenously every 4 weeks. Part A also included a subsequent semaglutide withdrawal period, at which point participants (randomly assigned at baseline 1:1 within each group) received either trevogrumab 400 mg or placebo for an additional 26 weeks. In part B, participants were treated with semaglutide for 52 weeks and randomly assigned (1:2:2) to concomitant treatment with placebo, trevogrumab 25 mg, or trevogrumab 75 mg. Groups were stratified according to sex, BMI (<35 kg/m2vs ≥35 kg/m2), and participation in an exploratory MRI substudy assessing thigh muscle volume. Study participants, the principal investigators, and study site personnel were masked to all randomisation assignments throughout the study. Primary endpoints were percent change in lean mass, fat mass, and bodyweight from baseline to week 26 (part A) or week 52 (part B). Efficacy and safety analyses were done in all randomly assigned participants who received at least one dose of a study drug (efficacy, as randomly assigned; safety, as treated). COURAGE is registered with ClinicalTrials.gov, NCT06299098, and is currently active, not recruiting. 975 participants were enrolled between June 21, 2024, and April 14, 2025. Mean age was 49·0 years (SD 13·2) and mean BMI was 36·7 kg/m2 (SD 5·0); 627 (64%) of 975 participants were female and 348 (36%) were male. In part A (n=605, of whom n=599 received at least one dose of study drug), a substantial decrease in lean mass was observed in the semaglutide plus placebo group at week 26 (-6·6% [95% CI -7·4 to -5·7]); the estimated treatment difference (ETD) versus semaglutide plus placebo was +3·1% (95% CI 1·9 to 4·3) with semaglutide plus trevogrumab 200 mg, +2·7% (1·5 to 4·0) with semaglutide plus trevogrumab 400 mg, and +4·5% (3·1 to 5·9) with semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg. In part B (n=376), lean mass percent change from baseline to week 52 for semaglutide plus placebo was -7·3% (-8·8 to -5·8); the ETD versus semaglutide plus placebo was +1·5% (-0·3 to 3·3) for semaglutide plus trevogrumab 25 mg, and +3·1% (1·3 to 4·9) for semaglutide plus trevogrumab 75 mg. Change from baseline in fat mass in part A was -15·6% (-17·4 to -13·9) in the semaglutide plus placebo group; the ETD was significant in the semaglutide plus trevogrumab 400 mg group (-3·4% [-5·9 to -0·9]) and the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-11·7% [-14·4 to -9·0]) in part A. No other groups in part A nor any in part B had significantly different changes in fat mass compared with semaglutide plus placebo. Percent change in bodyweight in part A was -10·6 (-11·6 to -9·7) in the semaglutide plus placebo group; the ETD was significant for the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (-2·7 [-4·1 to -1·2]). No other groups in part A nor any in part B had significantly different changes in bodyweight compared with semaglutide plus placebo. Semaglutide plus trevogrumab (25 mg, 75 mg, 200 mg, or 400 mg) was generally well tolerated with a safety profile similar to semaglutide plus placebo; however, semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg had a high incidence of serious adverse events (14 [9%] of 149) and treatment discontinuations (48 [32%] of 149). Gastrointestinal adverse events were the most commonly reported, and they occurred with similar incidence across treatment groups. Muscle spasms occurred more frequently in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group (61 [41%] of 149) compared with the semaglutide plus trevogrumab 200 mg or 400 mg groups (23 [8%] of 299) and semaglutide plus placebo groups (seven [5%] of 151). Most adverse events were mild to moderate in severity. Two deaths occurred during the study, both in the semaglutide plus trevogrumab 400 mg plus garetosmab 10 mg/kg group; a causal association between treatment and these events was not identified. This study establishes proof of concept for GDF8 inhibition by trevogrumab alone as a generally well tolerated strategy to preserve lean mass during GLP-1 receptor agonist-induced weight loss. Although the addition of ActA inhibition by garetosmab further improved body composition and weight loss, the combination did not have favourable safety and tolerability. Further study is required to understand whether improved body composition during weight loss might preserve physical function and overall metabolic health. Regeneron Pharmaceuticals, Inc.",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "43013292",
     "title": "First and Subsequent Major Cardiovascular Events With Oral Semaglutide in High-Risk Type 2 Diabetes: A Secondary Analysis of the SOUL Randomized Clinical Trial.",
     "authors": [
@@ -2033,8 +2414,7 @@
     "doi": "10.1111/jgs.70769",
     "abstract": "Obesity medications that act through gut-derived hormonal pathways include glucagon-like peptide-1 receptor agonists (GLP-1), dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GLP-1/GIP), and emerging triple glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide/glucagon receptor agonists. These therapies are increasingly prescribed for weight management and glycemic control, as well as for their cardiometabolic and renal benefits. While these medications offer substantial benefits to patients across multiple health conditions, their use in older adults warrants heightened scrutiny. Older adults face increased risks of sarcopenia and frailty, and evidence from major clinical trials suggests that a substantial proportion of medication-associated weight loss agents may result in loss of lean mass, potentially posing risks for this population. Other adverse effects that may be more consequential in older adults include dehydration, malnutrition, perioperative aspiration, and fat-predominant weight regain after discontinuation. This paper provides a clinically oriented framework to guide prescribing decisions for older adults. Drawing on patient scenarios from common geriatric contexts, including frailty, cognitive impairment, glucocorticoid use, and surgical planning, we propose prescribing approaches that optimize therapeutic benefits while mitigating potential harms. We integrate these recommendations within the Geriatrics 5Ms Framework (Mind, Mobility, Medications, Multicomplexity, and Matters Most) to contextualize treatment within geriatrics practice. Lifestyle co-interventions, particularly resistance training, adequate protein intake, and ongoing functional monitoring, emerge as essential components for older adults receiving these therapies. We also discuss identifying priority areas for future research, including age-stratified clinical trials and the routine inclusion of body composition and physical function outcomes.",
     "publication_types": [
-      "Journal Article",
-      "Review"
+      "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952307/",
     "screening_status": "não avaliado"
@@ -3420,6 +3800,22 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42772369",
+    "title": "Watching for LEAN-PREP and adding a discontinuation step to the GLP-1 nutrition algorithm.",
+    "authors": [
+      "Villa Joy"
+    ],
+    "journal": "Clinical nutrition ESPEN",
+    "year": "2026",
+    "doi": "10.1016/j.clnesp.2026.105132",
+    "abstract": "",
+    "publication_types": [
+      "Letter"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42772369/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42768825",
     "title": "Oral Semaglutide in Routine Clinical Practice: 24-Month Real-World Effectiveness, Persistence and Safety in Adults With Type 2 Diabetes.",
     "authors": [
@@ -3461,6 +3857,22 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42768237/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42767492",
+    "title": "Reply - Letter to the editor: Dosing the loading stimulus and planning for discontinuation: Two additions to medical nutrition in the GLP-1 era.",
+    "authors": [
+      "Arslan Sedat"
+    ],
+    "journal": "Clinical nutrition ESPEN",
+    "year": "2026",
+    "doi": "10.1016/j.clnesp.2026.105135",
+    "abstract": "",
+    "publication_types": [
+      "Letter"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42767492/",
     "screening_status": "não avaliado"
   },
   {
@@ -3860,6 +4272,32 @@
       "Letter"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42502140/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42496159",
+    "title": "Circulating levels of peptide YY are increased in individuals with bile acid diarrhea.",
+    "authors": [
+      "Lange Andreas H",
+      "Kårhus Martin L",
+      "Bannon Christopher",
+      "Forman Julie",
+      "Reimann Frank",
+      "Gribble Fiona M",
+      "Hartmann Bolette",
+      "Holst Jens J",
+      "Lund Asger B",
+      "Knop Filip K",
+      "Ellegaard Anne-Marie"
+    ],
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": "2026",
+    "doi": "10.1210/clinem/dgag295",
+    "abstract": "Bile acid diarrhea (BAD) is a chronic disease caused by a disturbance of the enterohepatic circulation resulting in an abundance of bile acids in the colon, which in turn causes diarrhea. Because bile acids stimulate the secretion of the hormone peptide YY (PYY), we investigated PYY levels in plasma samples from earlier studies enrolling patients with BAD and healthy volunteers. We analyzed total PYY in (1) a case-control study comparing individuals with BAD with matched healthy controls during acute administration of the bile acid sequestrant colesevelam and placebo; (2) a randomized controlled trial comparing the treatment effects of colesevelam and the glucagon-like peptide 1 (GLP-1) analog liraglutide on bowel movements in individuals with BAD; and (3) a sequestrant study investigating the effect of treatment cessation in patients with BAD. We also investigated the PYY/GLP-1 ratios along the intestines of healthy individuals based on mRNA expression and immunohistochemistry. Individuals with BAD had higher fasting plasma PYY levels compared with controls but similar postprandial increments in the 2 groups. Symptom-alleviating treatment of BAD with sequestrants or liraglutide resulted in a decline of fasting PYY levels. Fasting PYY levels correlated positively with 7α-hydroxy-4-cholesten-3-one and plasma total bile acids. Finally, the PYY/GLP-1 ratio increased along the intestine with the highest ratios observed in the colon. Collectively, these results suggest a role for PYY as a marker for BAD pathophysiology and warrant further studies into the role of PYY in BAD and other diarrheal diseases.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42496159/",
     "screening_status": "não avaliado"
   },
   {

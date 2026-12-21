@@ -174,6 +174,70 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43215037",
+    "title": "Cardiovascular Longevity Medicine: From Established Prevention to Investigational Gerotherapeutics.",
+    "authors": [
+      "Muoghalu Chioma G",
+      "Tralagba Uchechukwu",
+      "Ohiri John",
+      "Ibukun Veronica S",
+      "Abraham Godwin",
+      "Ebirim Danvictor A"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.119902",
+    "abstract": "Cardiovascular disease prevention is central to healthy longevity, but interventions discussed within longevity medicine differ substantially in the strength and relevance of their evidence. This critical narrative review examines selected established preventive strategies, contemporary cardiometabolic therapies, investigational gerotherapeutics, and biomarkers of biological and vascular ageing. The evidence is interpreted according to study design, population, clinical outcomes, and safety. Physical activity, healthy dietary patterns, smoking cessation, blood-pressure control, and lipid lowering have substantial human evidence supporting cardiovascular prevention, survival associations, or preservation of function. Sodium-glucose cotransporter-2 inhibitors and selected incretin-based therapies extend these benefits to defined populations with heart failure, chronic kidney disease, diabetes, or obesity. Their clinical benefits do not establish that they directly slow biological ageing. Metformin, mechanistic target of rapamycin inhibition, nicotinamide adenine dinucleotide augmentation, and senolytics have mechanistic or preclinical support, but human findings remain heterogeneous and frequently rely on small studies, intermediate outcomes, or exploratory analyses. While epigenetic clocks, arterial stiffness, and coronary artery calcium can provide prognostic information, treatment-induced changes cannot be assumed to predict improved survival or disability-free life. The clinical priority is to apply proven prevention and disease-specific treatments while evaluating investigational interventions against meaningful functional and clinical outcomes. Longer randomised trials, representative populations, and validation of treatment-responsive biomarkers are needed to determine whether candidate gerotherapeutics offer benefits beyond established cardiovascular care.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215037/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43197643",
+    "title": "Optimising outcomes in obese patients undergoing total hip arthroplasty and total knee arthroplasty: a narrative review.",
+    "authors": [
+      "Merchant Amaan A",
+      "Imran Maryam",
+      "Onochie Elliot",
+      "Al-Jabri Talal",
+      "Miles Jonathan",
+      "Skinner John A",
+      "Kayani Babar"
+    ],
+    "journal": "EFORT open reviews",
+    "year": "2026",
+    "doi": "10.1530/EOR-2026-0068",
+    "abstract": "Obesity is increasingly prevalent among patients undergoing total joint arthroplasty and is associated with higher rates of perioperative complications, including prosthetic joint infection (PJI), wound complications, venous thromboembolism, and revision surgery. Comprehensive preoperative optimisation is critical in obese patients, including management of comorbidities such as diabetes, anaemia, malnutrition, osteoporosis, smoking, alcohol misuse, and psychological disorders, all of which independently increase perioperative risk and influence surgical outcomes. Weight-loss interventions, including bariatric surgery, may improve perioperative risk profiles. Pharmacological therapies, such as GLP-1 receptor agonists, demonstrate promise, with significant preoperative weight loss and reduced postoperative complications, including lower rates of PJI and readmission at 90 days. Intraoperative challenges in obese patients include limited surgical exposure, longer operative times, and increased technical complexity, requiring longer surgical incisions, specialised instrumentation, careful implant selection, and consideration of technologies such as robotic-assisted surgery. Enhanced perioperative management is essential, including weight-adjusted antibiotic prophylaxis, appropriate thromboprophylaxis, meticulous wound management, and multidisciplinary postoperative care to reduce complications and facilitate early mobilisation. Despite increased complication risks, obese patients generally achieve substantial improvements in pain, function, and patient-reported outcomes after total hip or knee arthroplasty, supporting equitable access when appropriate risk stratification and multidisciplinary optimisation strategies are implemented.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197643/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43196671",
+    "title": "GLP-1RA medications and alopecia: evaluating risk across populations with and without diabetes.",
+    "authors": [
+      "He Adam Q",
+      "Zhu Harrison",
+      "Catinis Anna",
+      "Camacho-Hubbard Isabella",
+      "Housewright Chad D"
+    ],
+    "journal": "Proceedings (Baylor University. Medical Center)",
+    "year": "2026",
+    "doi": "10.1080/08998280.2026.2776920",
+    "abstract": "The recent surge in glucagon-like peptide-1 receptor agonist (GLP-1RA) use has sparked interest in its off-label therapeutic potential in hair health. GLP-1RA-mediated improvement of insulin sensitivity may prevent hormonal dysfunction in early onset androgenetic alopecia and improve scalp blood flow and follicle vascularization. In contrast, other theories suggest that rapid weight loss from GLP-1RAs may disrupt the hair growth cycle. Despite these theories, the clinical evidence connecting GLP-1RAs and alopecia remains inconclusive. We conducted a cross-sectional, case-control study comparing the association between GLP-1RA use and alopecia incidence while controlling for type 2 diabetes mellitus (T2DM), body mass index, smoking status, race, age, ethnicity, gender, income, and insurance status. Among 413,457 participants in the All of Us Research Program database, 10,367 reported GLP-1RA use and 11,349 had alopecia. Multivariable analysis revealed that GLP-1RA use (adjusted odds ratio [aOR] = 1.56, 95% confidence interval [CI] = 1.40-1.73, P < 0.001) and T2DM (aOR = 2.05, 95% CI = 1.92-2.19, P < 0.001) were significantly associated with increased odds of alopecia. Stratified analysis showed that GLP-1RA use remained associated with alopecia in both patients with T2DM (n = 53,150; aOR = 1.47, 95% CI = 1.30-1.66, P < 0.001) and without T2DM (n = 360,307; aOR = 2.12, 95% CI = 1.71-2.63, P < 0.001). Our findings in patients without diabetes suggest a possible disease process directly related to the GLP-1RA mechanism. Further studies are needed to better understand the biological underpinnings and the role of GLP-1RAs in hair follicle regulation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196671/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43142774",
     "title": "Exploring the behavioural implications of GLP-1 medications: A cross-sectional survey of adults using GLP-1 and dual GLP-1/GIP receptor agonists in the United States.",
     "authors": [
@@ -507,7 +571,8 @@
     "doi": "10.1080/17512433.2026.2758041",
     "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), established treatments for type 2 diabetes and obesity, are being investigated for substance use disorders (SUDs). Randomized evidence is emerging in alcohol use disorder (AUD), while evidence for opioid, nicotine, cocaine, cannabis, and stimulant use disorders remains mixed, observational, or investigational. This targeted narrative review integrates PubMed/MEDLINE literature, US Food and Drug Administration guidance and labeling, and ClinicalTrials.gov records available through 15 July 2026, with targeted literature and registry updates through 20 October 2026. It evaluates mechanistic plausibility, randomized and real-world human evidence, agent- and dose-specific pharmacology, co-treatment with established SUD medications, safety, adherence, benefit-risk assessment, harm reduction, equity, and trial design. The evidence is sufficient to justify indication-specific clinical development, especially for AUD, but currently insufficient for routine off-label treatment of SUDs for patients without an approved metabolic indication. Near-term research should test GLP-1 RAs as adjuncts rather than replacements for established SUD care, distinguish direct reward effects from weight loss and adverse-effect pathways, and embed risk minimization, patient-important outcomes, and equitable access into development from the outset.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42960702/",
     "screening_status": "não avaliado"

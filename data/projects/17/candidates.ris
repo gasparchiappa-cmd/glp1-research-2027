@@ -1,4 +1,60 @@
 TY  - JOUR
+ID  - 43210066
+TI  - The New Treatment Landscape for Obstructive Sleep Apnea: A Review of Incretin-Based Therapy Integration Into Sleep Medicine.
+AU  - Greene Rebecca A
+AU  - Feret Dawn D
+AU  - Radu Olimpia
+JO  - Rhode Island medical journal (2013)
+PY  - 2027
+AB  - Obstructive sleep apnea (OSA) and obesity share a complex, bidirectional relationship with significant implications for morbidity and mortality. Although weight loss is a recommended therapeutic target for patients with OSA and obesity, achieving and sustaining meaningful weight reduction remains challenging. The approval of tirzepatide, a dual glucagon-like peptide 1 (GLP-1)/glucose- dependent insulinotropic polypeptide (GIP) receptor agonist, for adults with obesity and moderate to severe OSA represents a significant pharmacological advancement in the treatment of OSA and introduces new considerations for prescribing clinicians. In this review, we evaluate the evidence for incretin-based therapies in OSA, including tirzepatide and emerging agents, and provide a practical guide for clinical implementation, including candidate selection using endotyping data, contraindications, initiation and dose titration, outcome monitoring, adverse effect management, the role of multidisciplinary lifestyle intervention, and strategies to navigate treatment access barriers.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43210066/
+ER  - 
+
+TY  - JOUR
+ID  - 43207867
+TI  - Obesity: Epidemiology, Risk Factors, Molecular Pathogenesis, Therapeutic Interventions, and Future Perspectives.
+AU  - Zhang Xuanrui
+AU  - Zhan Haoqin
+AU  - Shu Lun
+AU  - Yang Biao
+AU  - Zhang Weijin
+AU  - Zhou Xuhui
+AU  - Li Zhenhua
+AU  - Feng Jiaojiao
+AU  - Zhang Zheng
+JO  - MedComm
+PY  - 2027
+DO  - 10.1002/mco2.71190
+AB  - Obesity is a chronic, heterogeneous disease whose clinical consequences are incompletely captured by body mass index. While global prevalence has risen markedly, recent trajectories vary by region, age, and sex. Focusing primarily on adults, this narrative review integrates epidemiology and clinical phenotypes with genetic, behavioral and environmental determinants, molecular pathogenesis, multisystem complications, and therapeutics. Human imaging and tissue studies distinguish fat quantity from its distribution and cellular organization, whereas experimental studies implicate adipokine, immune, lipid, and neural pathways in energy balance and insulin action and reveal model-dependent effects and incomplete tissue reversal after weight loss. Clinical evidence supports evaluating treatment across weight reduction, organ-specific outcomes, physical function, safety, and durability. In selected populations, incretin-based therapies improve cardiovascular, heart-failure, sleep-apnea, or hepatic outcomes; however, these endpoints are neither interchangeable nor necessarily weight-independent. Lifestyle, pharmacological, surgical, and endoscopic modalities entail distinct benefits, risks, and longitudinal care needs: withdrawal trials demonstrate substantial regain, whereas maintenance studies support continued, dose-reduced, or switched regimens. Priorities include externally validated risk and response stratification, functional preservation, comparative long-term strategies, and equitable access. Ultimately, translating biological heterogeneity into clinical decisions requires demonstrated incremental patient benefit beyond granular molecular classification.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43207867/
+ER  - 
+
+TY  - JOUR
+ID  - 43204813
+TI  - Repurposing GLP-1-Based Therapies for Idiopathic Intracranial Hypertension.
+AU  - Stefanou Maria Ioanna
+AU  - Lambadiari Vaia
+AU  - Mitsia Sofia
+AU  - Theodorou Aikaterini
+AU  - Papagiannopoulou Georgia
+AU  - Palaiodimou Lina
+AU  - Chondrogianni Maria
+AU  - Melanis Konstantinos
+AU  - Tentolouris Anastasios
+AU  - Peppa Melpomeni
+AU  - Tentolouris Nikolaos
+AU  - Sacco Simona
+AU  - Chatziralli Irini
+AU  - Mitsikostas Dimos D
+AU  - Tsivgoulis Georgios
+JO  - Neurology
+PY  - 2027
+DO  - 10.1212/WNL.0000000000218856
+AB  - Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk. This narrative review evaluates the biological rationale, clinical evidence, safety considerations, and research priorities for glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonists in IIH. Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy should thus be considered a long-term intervention. GLP-1-based therapies represent a biologically plausible adjunctive strategy in IIH, particularly when obesity, recent weight gain, diabetes, obstructive sleep apnea, cardiometabolic risk factors, or intolerance of standard therapies are present. Well-designed, adequately powered randomized controlled clinical trials should separate weight-mediated disease modification from direct ICP effects in IIH.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43204813/
+ER  - 
+
+TY  - JOUR
 ID  - 43045435
 TI  - Innovative Treatments for Obstructive Sleep Apnea.
 AU  - Khosla Seema
@@ -34,6 +90,78 @@ PY  - 2027
 DO  - 10.1016/j.otc.2026.07.002
 AB  - Obesity alters upper aerodigestive physiology through changes in respiratory mechanics, upper airway stability, reflux burden, esophageal clearance, gastric emptying, and systemic inflammation. These changes may contribute to a myriad of voice, swallowing, and airway pathologies. This article examines the relationship between obesity and upper aerodigestive tract disorders, focusing on voice, swallowing, reflux, airway mechanics, perioperative/postoperative risks, and management relevant to laryngologists and comprehensive otolaryngologists alike.
 UR  - https://pubmed.ncbi.nlm.nih.gov/42629209/
+ER  - 
+
+TY  - JOUR
+ID  - 43208762
+TI  - Underutilization of GLP-1 RA in Type 2 Diabetes Mellitus: A Deviation From Evolving Standard of Care?
+AU  - Alrosan Sallam
+AU  - Bandarupalli Vineela
+AU  - Higareda Romero
+AU  - Tadisina Shourya
+JO  - Missouri medicine
+PY  - 2026
+DO  - 10.37349/eemd.2025.101428
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and dual glucose-dependent insulinotropic polypeptide/ glucagon-like peptide-1 receptor agonists (GIP/GLP-1 RAs) have evolved from glucose-lowering agents into a therapeutic class with broad cardiometabolic benefit. This review synthesizes current guideline recommendations and landmark trial evidence across six domains: cardiovascular risk reduction, renal protection, weight management, metabolic dysfunction-associated steatohepatitis, heart failure with preserved ejection fraction, and obstructive sleep apnea. Evidence from these trials collectively demonstrate meaningful clinical benefit across patients with type 2 diabetes mellitus and obesity-related comorbidities, driving a decisive shift away from metformin-first, glycemiacentric prescribing toward a comorbidity-driven model prioritizing cardiorenal protection independent of glycemic targets. Despite a compelling evidence base, high medication costs, inconsistent insurance coverage, and prior authorization burden continue to limit access in populations most likely to benefit. Emerging agents like triple GIP/GLP-1/glucagon and a dual GLP-1/glucagon receptor agonists, promise to further extend the therapeutic reach of the incretin-based agents.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43208762/
+ER  - 
+
+TY  - JOUR
+ID  - 43208257
+TI  - GLP-1 Receptor Agonists in Civil Aircrew: Evidence, Regulatory Divergence, and a Proposal for Harmonized Certification.
+AU  - Minoretti Piercarlo
+JO  - Cureus
+PY  - 2026
+DO  - 10.7759/cureus.119808
+AB  - Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), including the dual agonist tirzepatide and the oral agents semaglutide and orforglipron, are increasingly prescribed for obesity, a condition common among airline pilots. Civil aviation authorities now accept these drugs in aircrew, but their guidance differs and has not been compared with the pharmacology of each agent. The evidence on the pharmacology, benefits, and adverse effects of GLP-1 RAs relevant to flight and on their interactions with the flight environment was reviewed. The guidance of civil aviation authorities in the United States, the United Kingdom, the European Union, New Zealand, Australia, and Canada was also compared. The half-life of the regulated agents ranges from two to three days for orforglipron to about one week for semaglutide, so that exposure approaches steady state between one and five weeks after each change in dose. Gastrointestinal adverse events are frequent and cluster during dose escalation, whereas acute kidney injury, pancreatitis, and gallbladder disease may also occur later in treatment. Signals for nonarteritic anterior ischemic optic neuropathy, increased heart rate, and vestibular symptoms carry low absolute risks but are relevant to flight duty. Benefits include fewer major adverse cardiovascular events (MACE) and less severe obstructive sleep apnea (OSA). Cabin altitude, low humidity, and circadian disruption may add to the gastrointestinal effects of these drugs, although no study has tested them in flight. Observation periods ranged from one to four weeks after initiation and from 48 hours to five days after a dose increase, and none of the guidance documents stated a pharmacokinetic basis for them. The Federal Aviation Administration halved its observation period after initiation within one year; no authority addressed reinitiation after missed doses, and only one explicitly covered cabin crew. A phase-based protocol is proposed in which stand-down periods follow the half-life of each agent, with four weeks after initiation and seven days after each dose increase for the weekly agents, and two weeks and three days, respectively, for orforglipron. A multi-pilot limitation would apply until the maintenance dose reaches steady state, followed by periodic review of weight, heart rate, blood pressure, and symptoms. Specific rules address missed doses, switches between agents or formulations, and cabin crew. A harmonized approach grounded in pharmacology may protect flight safety while allowing aircrew to benefit from treatment and to disclose it.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43208257/
+ER  - 
+
+TY  - JOUR
+ID  - 43199696
+TI  - Obesity hypoventilation syndrome in the incretin era: when can positive airway pressure be de-escalated?
+AU  - Niknam Kianoush
+AU  - Niknam Tahmoores
+JO  - Sleep & breathing = Schlaf & Atmung
+PY  - 2026
+DO  - 10.1007/s11325-026-03874-x
+AB  - The expanding use of potent incretin-based therapies is creating a new clinical scenario in obesity hypoventilation syndrome (OHS): patients achieving substantial weight loss while remaining on chronic positive airway pressure (PAP) or noninvasive ventilation. Weight loss alone, however, does not establish resolution of OHS or justify withdrawal of ventilatory support. Obesity-associated respiratory disorders form a continuum from obstructive sleep apnea through sleep-related hypoventilation to awake hypercapnia, with upper-airway obstruction as a major contributor. Building on this pathophysiology, we propose a physiology-based framework in which reassessment focuses on awake hypercapnia, sleep-related hypoventilation, residual obstructive sleep apnea, and durability of respiratory recovery. Depending on the resulting phenotype, management may involve continued support, step-down from noninvasive ventilation to continuous positive airway pressure, or prospective evaluation of supervised PAP withdrawal. Because obstructive events recur within days of PAP interruption, whereas awake carbon-dioxide regulation may take longer to re-equilibrate, we also propose staged intervals for supervised PAP withholding before reassessment. This framework is intended to guide clinical reassessment and future research rather than serve as a validated withdrawal algorithm.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43199696/
+ER  - 
+
+TY  - JOUR
+ID  - 43191494
+TI  - Beyond Weight Loss: Initiation of Semaglutide or Tirzepatide and the Risk of Incident Obstructive Sleep Apnea in Older Adults.
+AU  - Zakeri Marjan
+AU  - Wagner Samuel
+AU  - Baser Erdem
+AU  - Baser Onur
+JO  - Obesity (Silver Spring, Md.)
+PY  - 2026
+DO  - 10.1002/oby.70335
+AB  - This study evalulated the association between initiation of GLP-1 receptor agonist semaglutide or dual GLP-1/GIP receptor agonist tirzepatide and the incidence of obstructive sleep apnea (OSA) in older adults with obesity. This retrospective cohort study used linked Medicare claims and electronic medical records (2022-2024). Adults aged ≥ 65 years with obesity who initiated semaglutide or tirzepatide (n = 23,796) were compared to those who initiated no antiobesity medication (AOM) (n = 153,380). Incident OSA was identified using ICD-10-CM code G47.33. Cohorts were 1:1 propensity score-matched, and Cox proportional hazards models estimated adjusted hazard ratios (HRs). Effect modification by BMI class was assessed via interaction terms. AOM initiation was associated with a 33% lower hazard of incident OSA (HR, 0.67; 95% CI, 0.64-0.69) compared to no AOM. No significant difference was observed between semaglutide and tirzepatide (HR, 1.07; 95% CI, 0.96-1.19). BMI class did not modify the association (AOM vs. no AOM: p = 0.82; semaglutide vs. tirzepatide: p = 0.55). Initiation of semaglutide or tirzepatide was linked to a substantially lower OSA risk, with no evidence of differential effects by BMI or between agents. These findings support further evaluation of AOMs in OSA prevention strategies for older adults with obesity.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43191494/
+ER  - 
+
+TY  - JOUR
+ID  - 43187853
+TI  - Mind the gap: sleep clinicians' barriers and needs in integrating obesity management into sleep care.
+AU  - Tu Xinhang
+AU  - Sepulveda Rafael
+AU  - Stager Lindsay
+AU  - Nowalk Nathan C
+AU  - Vieira Nícollas Mozart
+AU  - Wojeck Brian
+AU  - Hawa Raed
+AU  - Bandyopadhyay Anuja
+AU  - Tadros Mira
+AU  - Khan Safia S
+AU  - Morgenthaler Timothy I
+JO  - Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine
+PY  - 2026
+DO  - 10.1007/s44470-026-00244-y
+AB  - Tirzepatide, an obesity management medication (OMM) and the first FDA-approved pharmacotherapy for obstructive sleep apnea (OSA), creates practical uncertainty about how obesity care should be integrated into sleep practice. To identify gaps and support needs, the American Academy of Sleep Medicine (AASM) Obesity Management Task Force (OMTF) surveyed AASM members regarding current practice attitudes, readiness, and barriers for obesity management in sleep care. We analyzed responses from this anonymous online survey (December 2025-January 2026) targeting all AASM members. Outcomes included a Composite Readiness Score (CRS) classifying respondents into high, intermediate, or low readiness to integrate OMMs into sleep practice and an Intrinsic Clinician Readiness Subscale. Proportional-odds ordinal logistic regression identified factors associated with readiness category. A secondary analysis using the Intrinsic Clinician Readiness Subscale evaluated associations of perceived implementation supports and barriers with intrinsic clinician readiness. Among 438 respondents, 433 had a CRS: 33.7% high, 36.0% intermediate, and 30.3% low readiness. In adjusted ordinal regression, physician status and American Board of Obesity Medicine Diplomate status were associated with greater odds of membership in a higher readiness category. Academic and urban practice context showed conditional associations through a significant academic-by-urban interaction. In the Intrinsic Clinician Readiness Subscale analysis, guideline availability showed the strongest positive association with readiness, followed by perceived insurance and cost barriers, physician status, and institutional or multidisciplinary support. Insurance coverage and prior authorization burden was the highest-ranked barrier; best-practice pathways and prescribing protocols were the most frequently identified support needs. Readiness to integrate obesity management into sleep care is heterogeneous; OSA-specific obesity management pathways, practical tools, institutional support, and insurance-barrier strategies may support broader obesity pharmacotherapy integration. Tirzepatide, the first pharmacologic therapy approved for obstructive sleep apnea (OSA), represents a major shift in the management of OSA and obesity. However, little is known about how sleep clinicians are responding to this evolving treatment landscape, how ready they are to incorporate obesity medication management into routine practice, or what barriers and support needs may shape implementation. This national cross-sectional survey of the AASM members found substantial variation in readiness to integrate obesity medication management into sleep care. The findings identify clinician- and practice-level factors associated with readiness and highlight priority needs, including practical clinical guidance, prescribing protocols, and strategies to reduce insurance coverage and prior authorization barriers.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43187853/
 ER  - 
 
 TY  - JOUR

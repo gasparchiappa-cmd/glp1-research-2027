@@ -164,6 +164,199 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43218576",
+    "title": "Metabolic dysfunction-associated steatotic liver disease: epidemiology, risk factors, pathophysiology, clinical features, diagnosis and management.",
+    "authors": [
+      "Khil Jaewon",
+      "Kim Sung Min",
+      "Park Haeun",
+      "Zhou Xiao-Dong",
+      "Zheng Ming-Hua",
+      "Jeong Seogsong"
+    ],
+    "journal": "Signal transduction and targeted therapy",
+    "year": "2026",
+    "doi": "10.1038/s41392-026-03130-4",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) has become the dominant liver phenotype of the global metabolic burden. It links obesity, diabetes, dyslipidemia, cardiovascular disease, and chronic kidney disease with progressive hepatic fibrosis, cirrhosis, hepatocellular carcinoma, and the need for liver transplantation. In this review, we synthesize recent advances in MASLD epidemiology, cardiometabolic and genetic risk factors, pathophysiology, clinical features, diagnosis, and management. We trace intrahepatic progression from excess substrate delivery and hepatocellular lipotoxic stress through inflammatory and immune activation, hepatic stellate-cell activation, extracellular-matrix remodeling, fibrosis, cirrhosis, and hepatocellular carcinoma. Alongside this progression, we consider the systemic cardiovascular, renal, and extrahepatic disease burden that shapes patient outcomes. We highlight how genetic studies, single-cell and spatial omics, and emerging biomarkers are refining our understanding of disease heterogeneity and fibrosis biology. We also review current non-invasive assessment methods and the rapidly evolving therapeutic landscape, including cardiometabolic interventions, resmetirom, semaglutide, and emerging antifibrotic and nucleic-acid-based strategies. Finally, we discuss a hypothesis requiring prospective tissue-anchored validation: cellular and spatial insights may complement conventional fibrosis staging by describing dynamic biological processes that histological stage alone does not capture. Together, these advances are moving MASLD care toward more integrated, biologically informed approaches to risk assessment, disease modification, and prevention of liver-related and systemic complications.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218576/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213724",
+    "title": "Comparative effectiveness of glucagon-like peptide-1 receptor agonists and sodium-glucose transporter 2 inhibitors in the treatment of metabolic dysfunction-associated steatotic liver disease: a systematic review.",
+    "authors": [
+      "Gu Ziming",
+      "Duan Junwei",
+      "Shao Zhijiang",
+      "Dou Lin",
+      "Zeng Baoqi"
+    ],
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1940741",
+    "abstract": "While glucagon-like peptide-1 receptor agonists (GLP-1RA) and sodium-glucose cotransporter-2 inhibitors (SGLT2i) are widely prescribed for type 2 diabetes, their comparative effectiveness in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) remains poorly characterized. We systematically searched PubMed, Embase, Cochrane Library, and Web of Science from inception to February 22, 2026. Randomized controlled trials (RCTs) and cohort studies directly comparing GLP-1RA with SGLT2i in adults with MASLD were eligible. Outcomes included major adverse liver outcomes, hepatic decompensation events, hepatocellular carcinoma, all-cause mortality, cardiovascular events, and chronic kidney disease progression. Study quality was assessed using the Newcastle-Ottawa Scale. Given differences in populations, exposures, outcomes, and follow-up, we used structured narrative synthesis. Nine cohort studies were included, and no eligible RCT was identified. Compared with SGLT2i, GLP-1RA use was associated with a lower risk of major adverse liver outcomes in three studies (hazard ratio [HR] range, 0.66-0.84), but one study evaluated tirzepatide rather than a conventional GLP-1RA. Findings for hepatic decompensation, cirrhosis, hepatocellular carcinoma, and all-cause mortality were mixed. Cardiovascular evidence was limited to two studies, with a favorable finding only for tirzepatide. GLP-1RA use was associated with higher risk of severe chronic kidney disease (CKD) or composite end-stage renal disease (HR range, 1.30-3.13), including both CKD and non-CKD subgroups. In patients with MASLD, GLP-1RA use may be associated with a lower risk of advanced hepatic complications, whereas SGLT2i use is associated with better renal preservation. Mortality and cardiovascular findings were less consistent, and tirzepatide findings should be considered agent-specific. Therapy should be individualized based on patients' organ-specific risk profiles. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261425753, PROSPERO (CRD420261425753).",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213724/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43208762",
+    "title": "Underutilization of GLP-1 RA in Type 2 Diabetes Mellitus: A Deviation From Evolving Standard of Care?",
+    "authors": [
+      "Alrosan Sallam",
+      "Bandarupalli Vineela",
+      "Higareda Romero",
+      "Tadisina Shourya"
+    ],
+    "journal": "Missouri medicine",
+    "year": "2026",
+    "doi": "10.37349/eemd.2025.101428",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and dual glucose-dependent insulinotropic polypeptide/ glucagon-like peptide-1 receptor agonists (GIP/GLP-1 RAs) have evolved from glucose-lowering agents into a therapeutic class with broad cardiometabolic benefit. This review synthesizes current guideline recommendations and landmark trial evidence across six domains: cardiovascular risk reduction, renal protection, weight management, metabolic dysfunction-associated steatohepatitis, heart failure with preserved ejection fraction, and obstructive sleep apnea. Evidence from these trials collectively demonstrate meaningful clinical benefit across patients with type 2 diabetes mellitus and obesity-related comorbidities, driving a decisive shift away from metformin-first, glycemiacentric prescribing toward a comorbidity-driven model prioritizing cardiorenal protection independent of glycemic targets. Despite a compelling evidence base, high medication costs, inconsistent insurance coverage, and prior authorization burden continue to limit access in populations most likely to benefit. Emerging agents like triple GIP/GLP-1/glucagon and a dual GLP-1/glucagon receptor agonists, promise to further extend the therapeutic reach of the incretin-based agents.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208762/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43208272",
+    "title": "Hypertensive type 2 diabetes across the cardio-renal-hepatic-metabolic continuum: a precision-medicine framework for therapeutic decision-making.",
+    "authors": [
+      "Argano Christiano",
+      "Scaglione Rosario",
+      "Corrao Salvatore"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1996678",
+    "abstract": "Hypertension and type 2 diabetes (T2D) frequently coexist and amplify cardiovascular, kidney, and hepatic risk through overlapping hemodynamic, metabolic, inflammatory, and fibrotic pathways. This review positions hypertensive T2D within the established cardiovascular-kidney-metabolic (CKM) framework and uses a cardio-renal-hepatic-metabolic (CRHM) extension to make metabolic dysfunction-associated steatotic liver disease (MASLD) explicit. We synthesize evidence across pathophysiology, phenotyping, organ-protective therapy, risk stratification, and decision support. This narrative review is based on a structured but non-systematic literature search and does not include a formal risk-of-bias assessment or grading of evidence certainty. Clinically relevant heterogeneity is organized around dominant phenotypes-albuminuric or nonalbuminuric chronic kidney disease, heart failure or volume overload, atherosclerotic cardiovascular disease, obesity/MASLD, and resistant or nocturnal hypertension-rather than glycemic control alone. Current trial and guideline evidence supports layered use of renin-angiotensin system blockade, sodium-glucose cotransporter 2 inhibitors, glucagon-like peptide-1-based therapies, and finerenone according to kidney, cardiovascular, adiposity, and albuminuria profiles, alongside intensive risk-factor control and lifestyle treatment. Emerging biomarkers, multi-omics, imaging, and machine learning may refine risk and treatment-effect estimation, but most remain insufficiently validated for routine prescriptive use. A precision-medicine framework therefore requires a hierarchy of evidence: guideline-directed organ protection first, phenotype-based intensification second, and investigational molecular or artificial-intelligence tools as adjuncts until externally and prospectively validated.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208272/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43208213",
+    "title": "A Bayesian decision framework for F1-F2 MASLD follow-up under adherence uncertainty.",
+    "authors": [
+      "Boltyenkov Artem T",
+      "Eiswerth Michael",
+      "Sanelli Pina C",
+      "Lazarus Jeffrey V",
+      "Wang Jason J",
+      "Chen Wanyi",
+      "Kao Szu-Yu",
+      "Chalfin Donald B",
+      "Sangha Kinpritma",
+      "Sanyal Arun J"
+    ],
+    "journal": "Frontiers in public health",
+    "year": "2026",
+    "doi": "10.3389/fpubh.2026.1930169",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) affects over one-third of the global population, yet follow-up frequency for patients with mild-to-moderate fibrosis (F1-F2) remains undefined. Variable adherence to lifestyle modification and to pharmacotherapies such as resmetirom and semaglutide further complicates management, risking both resource overuse and undetected disease progression. We developed a Bayesian-informed expected net monetary benefit (NMB) decision framework comparing three strategies: aggressive follow-up (AF, visits every 6 months), conservative follow-up (CF, annual visits), and CF with mandatory between-visit Enhanced Liver Fibrosis testing (CF + ELF). Game theory concepts of adverse selection, moral hazard, and signaling motivated the model structure. Payoffs used published fibrosis transition probabilities, US EQ-5D-5L utilities, and Medicare costs at a willingness-to-pay threshold of $100,000/QALY. Adherence probability p was calibrated to therapy-specific proxy estimates. Sensitivity analyses varied the fibrosis improvement probability, the early-detection benefit of AF (0-75%), and the accountability effect of mandatory ELF (δ). AF was preferred over CF when p < 0.559, and CF + ELF was preferred over AF when p > 0.787. For lifestyle modification (p = 0.30), AF was model-preferred. For semaglutide (p = 0.835) and resmetirom (p = 0.855), CF + ELF was model-preferred if mandatory ELF reduced non-adherent progression by at least 68% and 77%, respectively, and CF otherwise. CF was model-preferred in the intermediate zone (0.559 < p < 0.787), which is relevant to future therapies. Thresholds were invariant to the fibrosis improvement probability, and therapy-specific recommendations held when AF reduced non-adherent progression by approximately 31-63%. Patients weakly preferred AF on health outcome grounds, strictly so when non-adherent, suggesting that observed preferences for CF reflect burden. In a worked Bayesian example, two consecutive worsening ELF results lowered a resmetirom patient's adherence probability from 0.855 to 0.506, making escalation to AF model-preferred. Follow-up intensity in F1-F2 MASLD may be better calibrated to treatment context and adherence probability than to uniform schedules. A hybrid approach combining patient signaling with physician oversight, informed by non-invasive testing and social determinants of health, offers an adaptable framework across lifestyle and pharmacological treatment settings. Prospective estimation of the early-detection benefit of AF and the accountability effect of mandatory ELF is needed before clinical implementation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208213/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43206162",
+    "title": "Does Hepatic Glucagon Resistance Modify Retatrutide's Advantage? A Hypothesis Prompted by TRIUMPH-1.",
+    "authors": [
+      "Clark Cameron J",
+      "Barton Maddux S",
+      "Reynolds Asher P",
+      "Bower Gabriel W",
+      "Fletcher R Grant",
+      "Roeth Eliza",
+      "Heggie Jeter R",
+      "Johnston Maxwell M",
+      "Reynolds Paul R",
+      "Bikman Benjamin T"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71698",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206162/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43202560",
+    "title": "Oral Semaglutide and Metabolic Dysfunction-associated Steatotic Liver Disease in Type 2 Diabetes: Exploring Current and Prospective Roles.",
+    "authors": [
+      "Papaetis Georgios S",
+      "Lazarou Eleftheria",
+      "Picolos Michalis K"
+    ],
+    "journal": "Current diabetes reviews",
+    "year": "2026",
+    "doi": "10.2174/0115733998515389261205101145",
+    "abstract": "Approximately 70% of the individuals with type 2 diabetes (T2D) experience metabolic dysfunction-associated steatotic liver disease (MASLD). The reasonable course of action in treating this population is to prioritize antidiabetic medications with evidence of safety and effectiveness for MASH that also confer cardiovascular and kidney benefits. A literature search was performed from several databases (PubMed, Scopus, Embase, and Google) from January 2020 until April 2026 to find relevant evidence (preclinical and clinical) for the possible role of oral semaglutide (SEMA) in patients with T2D and MASLD. The following terms and related keywords were used during the search: MASLD, MASH, GLP-1R agonists, SEMA, oral SEMA, incretin therapies, cirrhosis, liver fibrosis, T2D, and hepatocytes. Oral SEMA improved the glycaemic control, lipid profile, and body weight of patients with T2D and MASLD. It also showed beneficial effects in terms of liver biochemistry and non-invasive markers of liver steatosis/fibrosis. Although oral SEMA has shown interesting effects in patients with T2D and MASLD, current evidence still has several limitations, which can have an impact on the validity and reliability of research outcomes. Clinical studies are underway further to investigate the activities of oral SEMA in this population. Larger, longer, well-organized randomized controlled trials, in which higher doses of oral SEMA are also investigated, are required to verify the encouraging results reported in the current literature. Moreover, future research must include well-designed comparative studies to investigate better the differences in adherence and persistence between oral and injectable formulations of SEMA.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202560/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195467",
+    "title": "Cardiometabolic and Hepatic Outcomes of Incretin-Based Therapies in Patients With Type 2 Diabetes and Coexisting Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "authors": [
+      "Jalali Abdur Rehman",
+      "Abedalaziz Yousef A",
+      "Suleman Saad",
+      "Vakkalagadda Naga Praneeth",
+      "Keita Wuyeh",
+      "Yusuf Aishya A",
+      "Shah Kinchit K"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.119684",
+    "abstract": "Type 2 diabetes (T2D) and metabolic dysfunction-associated steatotic liver disease (MASLD) commonly coexist and amplify cardiorenal and hepatic risk, yet the combined hepatic and glycemic effect of incretin-based therapy has not been quantified. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) published in PubMed, Cochrane CENTRAL, and Embase through September 2026 for GLP-1 receptor agonists, dual GIP/GLP-1 receptor agonists, or multi-agonists in adults with T2D and MASLD, or with biopsy-confirmed steatohepatitis in which T2D was common. Screening and extraction were performed by a single reviewer, and the protocol was not prospectively registered. Risk of bias was assessed with Cochrane RoB 2, and highest-dose arms were pooled with DerSimonian-Laird random-effects models. Six trials (966 participants) were included. Across three histology trials, metabolic dysfunction-associated steatohepatitis (MASH) resolution without worsening of fibrosis occurred in 86 of 152 participants (56.6%) given incretin therapy and 21 of 150 (14.0%) given control, a crude difference of 42.6 percentage points (odds ratio 8.07, 95% CI 4.57-14.26; I² = 0%); lacking T2D-specific histology data, this is a proxy for T2D. In three T2D-only trials, HbA1c was 0.65 percentage points lower (95% CI -1.21 to -0.10; I² = 75%), with heterogeneity driven mainly by SURPASS-3 MRI (tirzepatide versus insulin degludec). With three trials, publication bias could not be reliably assessed. Gastrointestinal events were the main tolerability limit. One trial had low risk of bias; five raised concerns. Incretin-based therapy shows complementary hepatic and glycemic benefits, but T2D-only histology trials with paired biopsies and long-term clinical endpoints are needed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195467/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43192549",
+    "title": "Toward noninvasive assessment and fibrosis-directed therapy in MASLD.",
+    "authors": [
+      "Abreu Eliabe S",
+      "Kalligeros Markos",
+      "AlNaaman Khalid M",
+      "Younossi Zobair M"
+    ],
+    "journal": "Cell metabolism",
+    "year": "2026",
+    "doi": "10.1016/j.cmet.2026.11.016",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) affects approximately 38% of adults worldwide and is projected to exceed 55% by 2040, yet adverse outcomes concentrate in those who develop fibrosis. Fibrosis stage, not steatosis or inflammatory activity, determines prognosis and treatment eligibility. The approval of resmetirom and semaglutide for non-cirrhotic metabolic dysfunction-associated steatohepatitis with moderate-to-advanced fibrosis has made fibrosis an actionable target. Both were approved on histologic surrogates, rather than on clinical outcomes. Whether fibrosis regression prevents decompensation, hepatocellular carcinoma, and death remains unproven; compensated cirrhosis has resisted most mechanisms tested; and trials exclude significant alcohol use. We review MASLD epidemiology, noninvasive assessment, and pharmacotherapy and argue that the coming decade will be defined by matching mechanism to patient and by replacing surrogate endpoints with demonstrated clinical benefit.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192549/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43176004",
     "title": "Incretin-Based Therapies and Skeletal Muscle Health in Chronic Liver Disease: From Body Composition to Sarcopenia.",
     "authors": [
@@ -226,15 +419,15 @@
     "doi": "10.3390/nu18233887",
     "abstract": "Obesity and type 2 diabetes are major drivers of metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Recent articles published in Nutrients highlight the complex interactions between dietary patterns, gut microbiota-derived short-chain fatty acids (SCFAs), ketone bodies, skeletal muscle metabolism, and neuroendocrine signaling. This editorial commentary integrates these findings with emerging clinical evidence on incretin-based therapies and critically examines ketogenic and fiber-rich dietary strategies in patients with obesity, diabetes, and MASLD/MASH. Although ketogenic diets may improve short-term weight loss, glycemic control, and noninvasive measures of hepatic steatosis, their long-term sustainability and safety remain uncertain, particularly in patients receiving insulin, insulin secretagogues, or sodium-glucose cotransporter-2 inhibitors. Moreover, evidence supporting additional histological benefits of ketogenic diets when combined with GLP-1 receptor agonists remains insufficient. Conversely, fiber-rich dietary patterns may favorably influence gut microbial metabolism, intestinal barrier function, insulin sensitivity, and inflammatory pathways, although direct evidence for histological MASH resolution remains limited. The histological benefits demonstrated with semaglutide and tirzepatide reinforce the importance of identifying nutritional strategies that optimize treatment outcomes without compromising muscle mass or nutritional adequacy. In the absence of robust randomized trials supporting ketogenic-incretin combinations, routine promotion of nutritional ketosis in obese patients with diabetes and MASH appears premature. A sustainable dietary approach emphasizing fermentable fiber, individualized protein adequacy, and resistance exercise provides a pragmatic foundation for metabolic health and muscle-function preservation during incretin-based treatment, not a proven strategy for histological MASH reversal. Prospective comparative trials incorporating liver histology, body composition, metabolic biomarkers, and long-term safety outcomes are needed to establish the optimal dietary strategy.",
     "publication_types": [
-      "Comment",
-      "Journal Article"
+      "Editorial",
+      "Comment"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
     "screening_status": "não avaliado"
   },
   {
     "pmid": "43172596",
-    "title": "Pharmacological targeting of the INHBE/Activin E-ALK7 axis in obesity: human genetic evidence, therapeutic strategies and context-dependent adipose-liver divergence.",
+    "title": "Pharmacological targeting of the INHBE/Activin E-ALK7 axis in obesity: Human genetic evidence, therapeutic strategies and context-dependent adipose-liver divergence.",
     "authors": [
       "Hou Guizhang",
       "Gao Tianshu"
@@ -383,7 +576,7 @@
   },
   {
     "pmid": "43154387",
-    "title": "Synergistic efficacy of GLP-1-centered multi-target agonists: expanding the therapeutic horizon for obesity and metabolic-dysfunction associated steatotic liver disease.",
+    "title": "Enhanced efficacy of GLP-1-centered multi-target agonists: expanding the therapeutic horizon for obesity and metabolic-dysfunction associated steatotic liver disease.",
     "authors": [
       "Liu Ziqian",
       "Ye Shengyao",

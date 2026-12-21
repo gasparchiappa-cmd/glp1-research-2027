@@ -1,5 +1,27 @@
 [
   {
+    "pmid": "43025540",
+    "title": "Neuroprotective actions of GLP-1 receptor agonists in Neurodegeneration: From mechanisms to clinical translation.",
+    "authors": [
+      "Lin Yalin",
+      "He Junqi",
+      "Gong Junwen",
+      "Chen Jiaxin",
+      "Ke Zhiqiang",
+      "Cai Fei"
+    ],
+    "journal": "Neuroscience",
+    "year": "2027",
+    "doi": "10.1016/j.neuroscience.2026.11.016",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have been explored as potential therapeutics for neurodegenerative disorders, yet a comprehensive integration of their neuroprotective mechanisms across Alzheimer's disease (AD), Parkinson's disease (PD), and related conditions remains to be consolidated. This review examines the multimodal effects of GLP-1RAs on neuroinflammation, autophagy, mitochondrial function, and protein aggregation, with a focus on translational relevance and alignment between preclinical findings and clinical evidence. A systematic synthesis of preclinical and clinical studies investigating GLP-1RA administration in neurodegenerative disease models and populations was conducted. Studies reporting neuroprotective outcomes and mechanistic pathways were included, and clinical trial data and real-world evidence for AD, PD, Huntington's disease, stroke, diabetic encephalopathy, and peripheral neuropathy were systematically evaluated. Preclinical evidence revealed that GLP-1RAs modulate key pathogenic processes, including amyloid-β and tau pathology, α-synuclein accumulation, neuroinflammatory cascades, oxidative stress, mitochondrial dynamics, endoplasmic reticulum stress, autophagy, and synaptic plasticity. Clinical data provided variable support, with emerging real-world evidence suggesting potential benefits. Novel strategies-such as dual GIP/GLP-1 receptor agonists, enhanced blood-brain barrier penetration, and sustained-release formulations-were identified as promising approaches to improve efficacy, although significant gaps remain between preclinical promise and clinical outcomes. This review consolidates evidence that GLP-1RAs exert broad neuroprotective effects through multiple mechanisms, but clinical translation is still evolving. The potential of GLP-1-based therapies as disease-modifying interventions for neurodegeneration warrants further investigation, with particular attention to bridging preclinical and clinical findings and optimizing drug delivery strategies.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43025540/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42962966",
     "title": "The metabolic-brain axis: GLP-1 signaling, insulin resistance, and obesity pharmacotherapy in neurodegeneration.",
     "authors": [
@@ -77,6 +99,188 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42545731/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43215771",
+    "title": "Real‐world Evidence on GLP‐1 Receptor Agonist Use and Mortality in Patients with Dementia.",
+    "authors": [
+      "Gomes Ana Carolina",
+      "Almeida Sephora",
+      "Zimmer Eduardo",
+      "Santos Diogo Haddad",
+      "Borelli Wyllians"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71970_010008",
+    "abstract": "Metabolic dysfunction is increasingly recognized as a relevant modifier of neurodegenerative disease progression and outcomes. Glucagon‐like peptide‐1 receptor agonists (GLP‐1RAs), widely used in metabolic disorders, have been proposed as potential modulators of neuroinflammation, vascular risk, and systemic resilience. However, real‐world data examining their association with survival in patients with established dementia remain limited. Using the TriNetX Global Collaborative Network, we performed a retrospective cohort analysis including patients with a diagnosis of dementia (Alzheimer’s disease, vascular dementia, frontotemporal dementia, or dementia with Lewy bodies). Two cohorts were defined based on exposure to GLP‐1RAs versus no GLP‐1RA use. The index event was the first recorded dementia diagnosis, with outcomes assessed beginning 180 days thereafter. The primary outcome was all‐cause mortality. Cohorts were balanced using 1:1 propensity score matching for demographics, major neurological and systemic comorbidities, metabolic conditions (including diabetes mellitus), and central nervous system medication use. Risk and survival analyses were conducted. After matching, 4,940 patients were included in each cohort with excellent balance across baseline characteristics, including diabetes prevalence. During follow‐up, mortality occurred in 18.2% of patients exposed to GLP‐1RAs compared with 21.1% in the non‐exposed cohort (risk difference −2.9%, 95% CI, −4.6 to −1.3). Kaplan‐Meier analysis (Figure 1) demonstrated a lower hazard of death among GLP‐1RA users (hazard ratio 0.67, 95% CI, 0.61–0.74; log‐rank p < 0.001), with longer median survival observed in the GLP‐1RA group. These initial real‐world findings suggest that GLP‐1RA exposure among patients with dementia is associated with lower all‐cause mortality, highlighting a potential interaction between metabolic therapies and neurological outcomes. Given the observational design, these results should be interpreted as exploratory. Ongoing and future analyses will aim to refine exposure definitions, assess dementia subtypes, and explore metabolic and vascular modifiers to better characterize the role of GLP‐1RAs at the neurology‐metabolism interface.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215771/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43215440",
+    "title": "Glucagon‐like Peptide‐1 Receptor Agonists and Dementia Risk in a Large Real‐world Health System Network.",
+    "authors": [
+      "Weiss Jordan"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71970_001168",
+    "abstract": "Glucagon‐like peptide‐1 receptor agonists (GLP‐1RAs) are widely prescribed for diabetes and obesity and have been hypothesized to influence neurodegenerative processes through metabolic, vascular, and anti‐inflammatory pathways. However, evidence on their association with dementia outcomes in routine clinical practice remains limited. Large‐scale electronic health record (EHR) data enable evaluation of real‐world associations when analyzed using causal inference frameworks. We emulated a target trial using EHR data from Epic Cosmos from January 2019 through November 2025. The study population included adults aged 65 years or older with type 2 diabetes and no prior diagnosis of dementia at baseline. Treatment strategies compared initiation of a GLP‐1RA with initiation of an active comparator antidiabetic therapy. The primary outcome was incident Alzheimer disease and related dementias (ADRD) over up to 36 months of follow‐up. Secondary outcomes included all‐cause mortality and hospitalization. Inverse probability weighting was used to adjust for baseline and time‐varying confounding, including demographic characteristics, cardiometabolic comorbidities, healthcare utilization intensity, and proxies for glycemic control and disease severity. Effect estimates are reported as hazard ratios (HRs) with 95% confidence intervals (CIs). Among 412,596 eligible individuals (mean [SD] age, 72.4 [6.1] years; 53% female), 96,814 (23.5%) initiated a GLP‐1RA. Compared with active comparators, GLP‐1RA initiators were younger and had higher baseline obesity prevalence and healthcare utilization. Over follow‐up, GLP‐1RA initiation was associated with a lower risk of incident ADRD (HR, 0.82; 95% CI, 0.78–0.86). Associations were consistent across Alzheimer disease and non‐Alzheimer dementia subtypes. GLP‐1RA initiation was also associated with lower all‐cause mortality (HR, 0.86; 95% CI, 0.83–0.89) and modestly lower hospitalization rates. Results were robust across sensitivity analyses addressing immortal time bias, treatment crossover, and differential healthcare contact. In this large, real‐world EHR study, initiation of GLP‐1 receptor agonists was associated with a lower risk of incident dementia and mortality among older adults with type 2 diabetes. These findings support ongoing investigation of GLP‐1RAs as potential disease‐modifying agents for dementia prevention and demonstrate the utility of target trial emulation using EHR data to evaluate neurocognitive outcomes in routine care.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215440/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213111",
+    "title": "Glucagon‐like Peptide‐1 Receptor Agonists (GLP‐1 RAs) Lower The Risk Of Stroke And Vascular Dementia Among Individuals With Obesity.",
+    "authors": [
+      "Chen Wei‐Han",
+      "Lee Yao‐An",
+      "Xian Ying",
+      "Guo Jingchuan"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_001844",
+    "abstract": "Obesity exacerbates neurovascular inflammation, increasing the risk of stroke and vascular dementia (VD). Although GLP‐1 RAs demonstrate robust stroke risk reduction in clinical trials, their real‐world effectiveness in preventing VD remains unknown in obese population. We aim to determine whether GLP1‐RAs lower the risks of these neurological outcomes in obese population. We identified obese patients from OneFlorida+ electronic health records from January 2015 to January 2024. The exposure was the initiation of GLP‐1RAs. Using retrospective cohort study design and target trial emulation, we applied a time‐dependent propensity score to balance baseline covariates between groups. An intention‐to‐treat analysis was conducted to investigate the association between GLP‐1RAs and neurological outcomes. The primary outcomes included stroke and vascular dementia (VD), and secondary outcome was Alzheimer’s disease and dementia (ADRD). We applied Cox models to estimate the adjusted hazard ratios (HR) and 95% confidence interval for the time to the first occurrence of the outcomes. We performed subgroup analyses to assess the heterogeneity in treatment effects by age (≥75/<75 years), sex, race and ethnicity, type 2 diabetes status (yes/no), obesity severity (obese/overweight), and cardiovascular disease (CVD) status (yes/no). We identified 61,880 matched individuals (mean [SD] age, 61.3 [8.2] years; 64.3% female), with 30,940 GLP‐1 RA users and 30,940 non‐users. Compared to non‐use, GLP‐RA use was associated with a lower risk of stroke (HR: 0.84 [0.76–0.93]) and VD (HR: 0.56 [0.32–0.99]). In our subgroup analyses of stroke, we found that GLP‐1 RA were more beneficial in those with age <75 (HR: 0.80 [0.72–0.89]), were female (HR: 0.78 [0.69–0.89]), were non‐Hispanic Black (HR: 0.78 [0.64–0.94]), with obesity (HR: 0.83 [0.74–0.93]), with type 2 diabetes (HR: 0.77 [0.69–0.87]), and without CVD (HR: 0.81 [0.72–0.91]). For VD, patients with age <75 (HR: 0.50 [0.27–0.93]), female (HR: 0.44 [0.20–0.96]), and obese (HR: 0.53 [0.29–0.97]) were more favored. In the overall cohort, GLP‐1RA use was also associated with a lower risk of ADRD (HR: 0.74 [0.63–0.86]). GLP‐1 RA use was associated with reduced risks of both stroke and VD. Future studies are warranted to investigate whether stroke mediates the association between GLP‐1 RA use and VD.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213111/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213025",
+    "title": "Evaluating The Neuroinflammatory Effects Of The Glp‐1 Receptor Agonist Semaglutide In A Model Of Alzheimer’s Disease.",
+    "authors": [
+      "Spicer Mackenzie M.",
+      "Mahler Connor A.",
+      "Lorentz Betty J.",
+      "Mowery Stephanie A.",
+      "Ingraham Cynthia M.",
+      "Rangel‐Barajas Claudia R.",
+      "Knerr Patrick J.",
+      "Richardson Timothy I.",
+      "Oblak Adrian L.",
+      "Kulas Joshua A.",
+      "Douros Jonathan D."
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_010409",
+    "abstract": "Alzheimer’s disease (AD) represents a major public health challenge with no effective disease‐modifying treatments, despite extensive investment. Real‐world, epidemiologic data suggests glucagon‐like peptide‐1 receptor (GLP‐1R) agonists, which have been transformative in cardiometabolic disease treatment, are associated with reduced dementia incidence across numerous studies. However, large clinical trials of semaglutide in early AD have yielded equivocal results, illustrating a need to better define the mechanisms by which GLP‐1R signaling influences neurodegenerative processes. We established an integrative preclinical framework to examine the effects of GLP‐1R agonism on metabolic and neurodegenerative features of AD. We performed a deep metabolic phenotyping of wild‐type (WT) and hAβ‐SAA mice including assessment of glucose control, insulin sensitivity, circulating metabolic markers, and energy expenditure/metabolic rate under both chow‐ and high‐fat diets. After 12 weeks of high‐fat diet feeding, mice were assigned to either vehicle or semaglutide treatment. A metabolically matched (pair‐fed) control group was included to discriminate between weight loss‐mediated and direct GLP‐1R mediated effects. Memory testing was performed at treatment initiation, followed by daily dosing for 3 weeks. Lastly, mice underwent final metabolic phenotyping prior to tissue collection for analysis of AD‐related pathologies. Our data demonstrate a notable improvement in glucose control and protection from diet induced obesity in female, but not male, hAβ‐SAA mice compared to wild‐type controls. The glucose control phenotype in female hAβ‐SAA mice is indicative of improved endogenous GLP‐1R tone and α‐ to β‐cell paracrine communication. Our work establishes and characterizes a preclinical neurometabolic model that supports mechanistic evaluation of GLP‐1R agonism and future incretin‐based strategies for AD.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213025/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212918",
+    "title": "Incident Dementia By Diabetes Drug Class In Older Adults With Type 2 Diabetes.",
+    "authors": [
+      "Aubrac Gwen",
+      "Raquib Rafeya",
+      "Le Minh",
+      "Stokes Andrew C."
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_005480",
+    "abstract": "There is growing interest in the potential benefit of GLP‐1 agonists for dementia prevention given their effects on dementia risk factors, including diabetes, obesity, and cardiovascular risk. Observational studies suggest protective effects in type 2 diabetes (T2D) patients, though the EVOKE trials found no benefit of oral semaglutide in those with existing cognitive symptoms. The potential effect of GLP‐1 agonists versus other diabetes treatments for primary dementia prevention remains unclear. Using Komodo Health data, we conducted an active comparator, new‐user study among T2D patients over 65 with overweight or obesity who initiated a second‐line diabetes treatment between October 2016 and August 2025. We compared GLP‐1 agonists (semaglutide, tirzepatide, liraglutide, dulaglutide) versus SGLT‐2 inhibitors, DPP‐4 inhibitors, and sulfonylureas for incident all‐cause dementia over 2 years. We used both an intention‐to‐treat (ITT) and per‐protocol (PP) approach, where patients were censored at discontinuation or switch (90 days grace period). For confounding, we used stabilized inverse probability of treatment weights (IPTW) trimmed at the 1st and 99th percentiles, based on socio‐demographic variables, comorbidities, healthcare utilization, medications, and BMI. In the PP analysis, we additionally used inverse probability of censoring weights to adjust for informative censoring. We identified 20,092 GLP‐1 agonists, 19,575 SGLT‐2 inhibitor, 5,948 DPP‐4 inhibitor, and 10,567 sulfonylurea new users. Mean age across groups was 72.4 years. SGLT‐2 inhibitor users had higher baseline cardiovascular burden than GLP‐1 agonist users, but balance was achieved after applying IPTW. In the ITT analysis, the IPTW‐weighted hazard ratio of all‐cause dementia for GLP‐1 agonists was 1.04 (95% CI, 0.87–1.24) compared to SGLT‐2, 0.86 (95% CI, 0.67–1.10) compared to DPP‐4, and 0.89 (95% CI, 0.72–1.10) compared to sulfonylureas. In the PP analysis, the IPTW‐ and IPCW‐weighted hazard ratio for GLP‐1 agonists was 1.06 (95% CI, 0.80–1.42) compared to SGLT‐2, 0.73 (95% CI, 0.46–1.14) compared to DPP‐4, and 0.72 (95% CI, 0.50–1.02) compared to sulfonylureas. We found no strong evidence of a benefit of GLP‐1 agonists for primary prevention of dementia in older T2D patients with overweight or obesity compared to SGLT‐2 inhibitors, DPP‐4 inhibitors, or sulfonylureas. Results were consistent between intention‐to‐treat and per‐protocol approaches.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212918/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212911",
+    "title": "Semaglutide As A Multi‐Target Neuroprotective Agent In Neurological Disorders.",
+    "authors": [
+      "Mukim Rijuta Dhanraj",
+      "Xu Yama",
+      "Evola Vito",
+      "Parmar Mayur"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_006528",
+    "abstract": "Glucagon‐like peptide‐1 receptor agonists (GLP‐1 RAs), initially developed for the treatment of type 2 diabetes and obesity, are now being investigated as potential therapies for neurological disorders at the intersection of metabolic and brain health. Semaglutide, a potent and long‐acting GLP‐1 RA, engages intracellular signaling pathways such as PI3K/Akt, cAMP/PKA, and MAPK in experimental systems, thereby modulating oxidative stress, mitochondrial function, autophagy, and neuroinflammation. These actions indicate broad neuroprotective potential, though most mechanistic data remain preclinical. This review synthesizes preclinical and clinical evidence on semaglutide across Alzheimer's disease (AD), Parkinson's disease (PD), stroke, multiple sclerosis, idiopathic intracranial hypertension (IIH), spinal cord injury (SCI), and psychiatric and neurodevelopmental conditions, with the strength of evidence varying by indication. Data from preclinical studies, observational cohorts, and randomized clinical trials were examined. In multiple AD models, semaglutide has been shown to reduce amyloid‐B and tau‐related pathology, attenuate microglial and astrocytic activation, improve mitochondrial and oxidative stress markers, and enhance performance on learning and memory tasks, although some studies in aged amyloid mice report neutral effects. In PD and experimental stroke models, semaglutide and related GLP‐1 RAs mitigate a‐synuclein associated changes, limit infarct size and apoptosis, and promote motor and functional recovery in rodents. Observational and cardiovascular outcome data in individuals with diabetes or obesity associate GLP‐1 RA exposure, including semaglutide, with reduced risks of dementia and ischemic or small‐vessel stroke, while early and exploratory human studies in IIH, SCI, and other CNS conditions suggest additional central nervous system relevant benefits. In early symptomatic AD, the phase 3 EVOKE and EVOKE+ trials of oral semaglutide did not demonstrate cognitive or functional benefit versus placebo, despite improvements in AD related biomarkers, underscoring the current gap between biomarker engagement and clinical efficacy. Collectively, these findings suggest that semaglutide engages shared metabolic, inflammatory, and neurotrophic pathways across neurodegenerative and cerebrovascular disorders, positioning it as a promising candidate for disease modification in dementia and related conditions. However, most human evidence is indirect or derived from secondary and observational analyses, and definitive conclusions will depend on results from dedicated, adequately powered clinical trials targeting neurological outcomes.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212911/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212813",
+    "title": "Adiponectin Receptor Signaling Potentiates GLP‐1‐mediated Neuroprotection Against α‐synuclein Toxicity In Dementia With Lewy Bodies.",
+    "authors": [
+      "Lin Chih‐Li",
+      "Tsou Sing‐Hua",
+      "Chang Ching‐Chi",
+      "Ho Ying‐Jui"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_001619",
+    "abstract": "Dementia with Lewy Bodies (DLB) is characterized by the pathological accumulation of aggregated α‐synuclein and amyloid‐β (Aβ), leading to impaired protein clearance, synaptic degeneration, and neuronal dysfunction. Dysregulation of autophagy is a central contributor to α‐synuclein aggregation and neurotoxicity. Metabolic signaling pathways, including glucagon‐like peptide‐1 (GLP‐1) and adiponectin receptor signaling, have emerged as potential neuroprotective mechanisms. However, whether adiponectin receptor activation can enhance GLP‐1‐mediated neuroprotection through autophagy‐dependent protein clearance remains unclear. A cellular DLB model was established by co‐treatment with α‐synuclein and Aβ. Neuronal cultures were treated with the GLP‐1 receptor agonist liraglutide (0.1 μM), the adiponectin receptor agonist AdipoRon (10 μM), or their combination. Aggregated α‐synuclein was assessed by immunofluorescence staining. Autophagic activity and acidic vesicle formation were evaluated using acridine orange staining. Synaptic morphology was analyzed by high‐content analysis (HCA) to quantify neurite branching and process length at the single‐cell level. α‐Synuclein and Aβ co‐treatment significantly increased aggregated α‐synuclein levels, suppressed autophagic vesicle formation, and impaired synaptic branching and neurite length. Liraglutide treatment partially restored autophagic activity, reduced aggregated α‐synuclein accumulation, and improved synaptic architecture. Notably, combined liraglutide and AdipoRon treatment produced a markedly greater enhancement of autophagy, accompanied by more efficient clearance of aggregated α‐synuclein and a robust recovery of synaptic branching and neurite length. These findings indicate that adiponectin receptor activation potentiates GLP‐1 signaling to promote autophagy‐dependent protein clearance and synaptic protection. This study identifies adiponectin receptor signaling as a potential amplifier of GLP‐1‐mediated neuroprotection in a cellular model of DLB. By enhancing autophagic flux and facilitating the clearance of toxic α‐synuclein aggregates, adiponectin receptor activation preserves synaptic structure and neuronal integrity. Targeting the adiponectin‐GLP‐1 signaling axis represents a promising therapeutic strategy to restore protein homeostasis and mitigate synaptic degeneration in Dementia with Lewy Bodies.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212813/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43201893",
+    "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+    "authors": [
+      "Kamble Prachi M",
+      "Jagdale Durga A",
+      "Shinde Sandeep",
+      "Mane Makarand",
+      "Kale Harshal Y"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.119718",
+    "abstract": "The early stages of Alzheimer's disease (AD) consist of mild cognitive impairment (MCI) from AD and mild AD dementia. The early stages offer a crucial opportunity for intervention to reduce cognitive and functional decline. In the last decade, multiple disease-modifying and non-pharmacological interventions have been examined in randomized controlled trials (RCTs). Yet, the research is fragmented according to treatment mechanism and outcome measurement, and results are not consistent between interventions. This systematic review was conducted to summarize the evidence regarding the efficacy and safety of interventions to reduce cognitive and functional decline in early AD. An electronic search of databases, including PubMed/MEDLINE, Embase, the Cochrane Central Register of Controlled Trials, Scopus, and Web of Science, was performed for RCTs published from January 2015 to September 2026 evaluating therapeutic approaches for decelerating neurocognitive decline in early AD. Adults with MCI caused by AD, prodromal AD, or mild AD dementia were included if studies described cognitive, functional, or global clinical outcomes. Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement was used as a guideline in conducting the systematic review. Cochrane Risk of Bias 2 (RoB 2) tool was employed to assess risk of bias. Of the 2,712 records identified, 1,479 were screened after duplicate and automation-based removals. Following full-text assessment of 104 reports, 88 were excluded, and 16 publications (reporting 21 individual RCTs) were included in the systematic review. Lecanemab and donanemab showed slower decline of clinical endpoints in phase 3 or phase 2 studies with amyloid-related imaging abnormalities-edema (ARIA-E) in 12.6% and 24.0% of participants treated, respectively. Aducanumab achieved positive results on the primary endpoint in one out of two trials, whereas gantenerumab, crenezumab, and solanezumab showed no efficacy in slowing decline, despite amyloid clearance in certain studies. Beta-secretase inhibitors (verubecestat and lanabecestat), an anti-tau antibody (semorinemab), intranasal insulin, and oral semaglutide (two studies, 3,808 participants) demonstrated no clinical efficacy. Blarcamesine and a multinutrient approach showed beneficial outcomes; however, the bias risk was high in both cases. Supervised aerobic exercise showed reduced neuropsychiatric symptoms without consistent improvement of cognition. The bias risk in studies was low in four, some concerns in nine, and high in three studies. Monoclonal antibodies against amyloid-beta demonstrate promising but mild delay in the progression of disease in early AD. Nonetheless, the application of this treatment method is fraught with numerous dangers, including imaging alterations and possible serious complications. Data regarding the efficacy of other pharmacologic and non-pharmacologic approaches is inconclusive due to the small sample size and subject attrition. The future treatment of patients with early AD should be personalized and evidence-based. Biomarkers of amyloid-beta and tau pathology, including amyloid PET and tau PET, may facilitate patient stratification and assessment of treatment response. Large RCTs are necessary to establish the effectiveness and safety of pharmacological and non-pharmacological treatments.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43193915",
+    "title": "Associations of metformin-based antidiabetic combinations and Alzheimer's disease onset: a retrospective EHR cohort study.",
+    "authors": [
+      "Abdi Miski",
+      "Bajaj Suravi",
+      "Li Wei Tse",
+      "John Daniel",
+      "Bangen Katherine J",
+      "Hogarth Michael",
+      "Wang-Rodriguez Jessica",
+      "Ongkeko Weg M"
+    ],
+    "journal": "BMC neurology",
+    "year": "2026",
+    "doi": "10.1186/s12883-026-05392-5",
+    "abstract": "Type 2 Diabetes (T2D) is an established risk factor for dementia and Alzheimer's Disease (AD). Previous literature primarily examines the neuroprotective benefits of antidiabetic medications (metformin, SGLT2 inhibitors, and GLP-1 receptor agonists) in isolation. This study evaluates the association between individual and combined effects of metformin, SGLT2 inhibitors, and GLP-1 receptor agonists on AD incidence within a T2D population. We stratified a cohort of 69,208 drug-exposed T2D individuals (including 444 AD patients) into six mutually exclusive medication groups consisting of five exposure groups and one active-comparator reference group. The five drug exposure groups are metformin Only (n = 182), GLP-1 Only (n = 8), SGLT2 Only (n = 8), metformin+SGLT2 (n = 30), metformin + GLP-1 (n = 42). These groups were matched 1:1 to an Other Medications (n = 236) reference group based on age, sex, race, and ethnicity to control for demographic confounders. For statistical analysis, cox hazards, cumulative incidence, and density and box plots were utilized to analyze the correlation between these medications and Alzheimer's onset. The metformin + GLP-1 receptor agonist group (HR 0.41) was associated with the greatest reduction in AD hazard (HR 0.41), representing a 59% lower hazard compared to alternative therapies. Metformin+SGLT2 (HR 0.56) and metformin Only (HR 0.75) also showed significant associations with lower AD risk, corresponding to 44% and 25% lower hazards, respectively. Monotherapies for GLP-1 and SGLT2 did not reach statistical significance, potentially due to smaller sample sizes. Our findings indicate that the use of metformin alone and in combination with GLP-1 or SGLT2 agents are associated with a significant delay in AD onset. These findings warrant further investigation through prospective clinical trials to evaluate clinical efficacy and mechanistic studies to elucidate the underlying biological pathways, as definitive clinical efficacy cannot be established from observational data alone.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193915/",
     "screening_status": "não avaliado"
   },
   {
@@ -347,28 +551,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43042026/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43025540",
-    "title": "Neuroprotective actions of GLP-1 receptor agonists in Neurodegeneration: From mechanisms to clinical translation.",
-    "authors": [
-      "Lin Yalin",
-      "He Junqi",
-      "Gong Junwen",
-      "Chen Jiaxin",
-      "Ke Zhiqiang",
-      "Cai Fei"
-    ],
-    "journal": "Neuroscience",
-    "year": "2026",
-    "doi": "10.1016/j.neuroscience.2026.11.016",
-    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have been explored as potential therapeutics for neurodegenerative disorders, yet a comprehensive integration of their neuroprotective mechanisms across Alzheimer's disease (AD), Parkinson's disease (PD), and related conditions remains to be consolidated. This review examines the multimodal effects of GLP-1RAs on neuroinflammation, autophagy, mitochondrial function, and protein aggregation, with a focus on translational relevance and alignment between preclinical findings and clinical evidence. A systematic synthesis of preclinical and clinical studies investigating GLP-1RA administration in neurodegenerative disease models and populations was conducted. Studies reporting neuroprotective outcomes and mechanistic pathways were included, and clinical trial data and real-world evidence for AD, PD, Huntington's disease, stroke, diabetic encephalopathy, and peripheral neuropathy were systematically evaluated. Preclinical evidence revealed that GLP-1RAs modulate key pathogenic processes, including amyloid-β and tau pathology, α-synuclein accumulation, neuroinflammatory cascades, oxidative stress, mitochondrial dynamics, endoplasmic reticulum stress, autophagy, and synaptic plasticity. Clinical data provided variable support, with emerging real-world evidence suggesting potential benefits. Novel strategies-such as dual GIP/GLP-1 receptor agonists, enhanced blood-brain barrier penetration, and sustained-release formulations-were identified as promising approaches to improve efficacy, although significant gaps remain between preclinical promise and clinical outcomes. This review consolidates evidence that GLP-1RAs exert broad neuroprotective effects through multiple mechanisms, but clinical translation is still evolving. The potential of GLP-1-based therapies as disease-modifying interventions for neurodegeneration warrants further investigation, with particular attention to bridging preclinical and clinical findings and optimizing drug delivery strategies.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43025540/",
     "screening_status": "não avaliado"
   },
   {

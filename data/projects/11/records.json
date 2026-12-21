@@ -60,6 +60,110 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42551775",
+    "title": "GLP-1 receptor agonists and breast cancer: emerging evidence from prevention to treatment.",
+    "authors": [
+      "de Alencar Erika Bushatsky Andrade",
+      "Libonati Natalia",
+      "Figueiredo Isabella Drumond",
+      "Moraes Fabio Y",
+      "Assad-Suzuki Daniele",
+      "Laperche-Santos Danielle"
+    ],
+    "journal": "The American journal of medicine",
+    "year": "2027",
+    "doi": "10.1016/j.amjmed.2026.07.042",
+    "abstract": "",
+    "publication_types": [
+      "Editorial"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42551775/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42097991",
+    "title": "How Should Thyroid Nodules and Risk of Thyroid Cancer Be Managed in Patients on GLP-1 Receptor Agonists?",
+    "authors": [
+      "Anderson Cassidy",
+      "Smith Richard V",
+      "Debiase Carolyn"
+    ],
+    "journal": "The Laryngoscope",
+    "year": "2027",
+    "doi": "10.1002/lary.70604",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42097991/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43219893",
+    "title": "Initiation of Anti-Obesity Medications Among Cancer Survivors in the All of Us Research Program.",
+    "authors": [
+      "Kensler Kevin H",
+      "Pinheiro Laura C",
+      "Tamimi Rulla M",
+      "Phillips Erica"
+    ],
+    "journal": "Cancer medicine",
+    "year": "2026",
+    "doi": "10.1002/cam4.72592",
+    "abstract": "Anti-obesity medications (AOMs), including GLP-1 receptor agonists and dual GIP/GLP-1 receptor agonists, are a major advance in obesity pharmacotherapy with potential implications for cancer survivors, who have elevated obesity prevalence and cardiometabolic risk. Whether cancer survivors initiate AOMs at rates comparable to the general population is unknown. We identified adults with obesity or overweight (BMI ≥ 30 kg/m2, or ≥ 27 kg/m2 with a weight-related comorbidity) enrolling in the All of Us Research Program between 2017 and 2023. Cancer survivors had any primary malignant neoplasm documented in the electronic health record (EHR) before enrollment. The primary outcome was time to AOM initiation (liraglutide, semaglutide, or tirzepatide). Associations between cancer survivor status and AOM initiation were evaluated using Cox models adjusting for sociodemographic factors, BMI, comorbidities, and healthcare utilization, with heterogeneity assessed by time since diagnosis, stage, and sociodemographic characteristics. Among 130,706 participants, 18,797 (14.4%) had an EHR-documented cancer history. Crude AOM initiation rates were 15.2 versus 19.0 per 1000 person-years among survivors and non-survivors, with divergence from 2021 onward. In multivariable models, AOM initiation was 25% lower among cancer survivors (HR 0.75, 95% CI 0.69-0.80). This deficit was consistent across time since diagnosis (p-trend = 0.72), and was greatest among survivors with higher income (p-heterogeneity = 0.006) and commercial insurance (p < 0.001). Cancer survivors initiated AOMs at substantially lower rates than individuals without a cancer history. Whether this reflects appropriate caution or access barriers, and how AOMs fit with dietary and lifestyle intervention among survivors, requires further study.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219893/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43217386",
+    "title": "Glucagon-like peptide 1 receptor agonist use, weight loss, and hormonal treatment response for endometrial pathology at safety-net hospital.",
+    "authors": [
+      "Khetan Varun U",
+      "Sriprasert Intira",
+      "Luhar Rohan D",
+      "Quintero David",
+      "Masjedi Aaron D",
+      "Anderson Zachary S",
+      "Muderspach Laila I",
+      "Roman Lynda D",
+      "Matsuo Koji"
+    ],
+    "journal": "Gynecologic oncology reports",
+    "year": "2026",
+    "doi": "10.1016/j.gore.2026.102264",
+    "abstract": "To examine patients with endometrial intraepithelial neoplasia (EIN) or grade 1 endometrioid endometrial cancer (EMCA) taking glucagon-like peptide hormone-1 receptor agonist (GLP-1RA) and its effects on weight loss and regression of neoplastic lesions. This is a single-institution retrospective cohort study of patients with EIN or EMCA treated from 2022 to 2025 at a publicly funded safety-net hospital. Descriptive statistics were used to summarize patient characteristics and comparative analyses were performed. A total of 160 patients with EIN or EMCA were included during the study period, of whom 107 (66.9%) had EIN and 53 (33.1%) had EMCA. GLP-1RA use vs no GLP-1RA in the EIN cohort had a significant decrease in total bodyweight (6.1% v 0.6%, p = 0.008) and reduction in body mass index (-2.9 vs -0.4 kg/m2, p = 0.005). Patients who cleared EIN were equally likely to receive GLP-1RA vs no GLP-1RA (65.2% vs 65.5%, p = 1.00). Similarly, the EMCA cohort, reductions in total bodyweight (5.4 vs 0.6 kg, p = 0.02) was significant but body mass index (-2.2 vs -0.4 kg/m2, p = 0.06) was not. Endometrial cancer clearance was more often achieved with GLP-1RA therapy than without (47.1% vs 16.7%, p = 0.04). The results of this cohort study in safety-net hospital suggest that GLP-1RAs may have dual implications for both weight loss and disease control in patients with EIN and EMCA. Whether addition of a GLP1-RAs drug to progestin therapy increases the likelihood of disease regression in patients with endometrial neoplasia warrants further investigation with prospective design.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217386/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43201490",
+    "title": "Obesity, inflammation and immunity: trained innate memory, lasting immune dysfunction in the era of GLP-1 based weight loss.",
+    "authors": [
+      "Ledwith Anna E",
+      "Sheedy Frederick J",
+      "Ranjan Samuel",
+      "McGillicuddy Fiona C",
+      "Wallace Martina",
+      "Roche Helen M"
+    ],
+    "journal": "Frontiers in oncology",
+    "year": "2026",
+    "doi": "10.3389/fonc.2026.1984507",
+    "abstract": "Obesity is a chronic, multisystem disease and one of the most significant modifiable risk factors for cancer. While its role in driving immune dysfunction is increasingly recognised, how this dysfunction manifests within the innate immune compartment remains incompletely understood. Growing evidence suggests that the innate immune compartment is independently and persistently reshaped by obesity, with consequences for anti-tumour immunity. This review examines obesity through the lens of trained immunity, the epigenetically and metabolically encoded memory that innate immune cells and their progenitors retain after an inducing stimulus has resolved. We argue that high-fat diet exposure imprints a maladaptive trained phenotype at the level of the haematopoietic stem and progenitor cell compartment, generating chronically inflammatory, functionally impaired myeloid progeny. We highlight evidence that dietary weight loss restores lymphocytic but not myeloid innate immune function, and propose that persistent dyslipidaemia, insulin resistance and hyperglycaemia, rather than adiposity may sustain this haematopoietic imprint. Finally, we consider incretin-based therapies (GLP-1 and GIP receptor agonists) as a potential metabolic lever and clinical opportunity to resolve maladaptive innate immune function. Emerging epidemiological and mechanistic evidence suggests these drugs may reduce obesity-associated cancer risk, yet whether they act on the haematopoietic niche itself remains unknown. We propose that resolving this question is essential to determining the potential of incretins as immune-targeted rather than purely metabolic interventions in obesity-associated disease.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201490/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43176377",
     "title": "Beyond Proliferation: GLP-1 Receptor Agonists and Biliary Epithelial Regeneration.",
     "authors": [
@@ -279,7 +383,6 @@
     "abstract": "GLP-1 receptor agonists (GLP-1RAs) have rapidly expanded from diabetes and obesity care into female reproductive endocrinology, including polycystic ovary syndrome (PCOS), infertility, assisted reproduction, pregnancy safety, and endometrial protection. However, the global research structure, conceptual evolution, and translational maturity of this field remain unmapped. We performed a bibliometric and science mapping analysis of GLP-1RA-related publications in female reproductive endocrinology, indexed in the Web of Science Core Collection and Scopus, from 2006 to May 2026. After deduplication and relevance refinement, we constructed a two-tier dataset comprising a broad contextual dataset of 1,383 records and a core analytical dataset of 585 records. Using R-bibliometrix and VOSviewer, we analyzed publication growth, bibliometric performance, country and institutional productivity, journal distribution, author productivity, co-authorship networks, keyword co-occurrence, thematic mapping, and thematic evolution. Translational frontiers were interpreted across four prespecified domains: PCOS and metabolic-reproductive outcomes; infertility and assisted reproduction; pregnancy and periconceptional safety; and endometrial protection. Publication output increased by 27.1% per year from 2010 to 2025, with most core publications appearing during 2021-2026. The literature was concentrated in 28 Bradford-core journals, with the United States and China leading by volume. Thematic evolution showed a marked pharmacological transition: semaglutide rose from no author-keyword mentions before 2021 to 37 mentions during 2021-2026, while tirzepatide emerged after 2023. PCOS, obesity, insulin resistance, and metformin formed the mature conceptual core, whereas semaglutide, tirzepatide, in vitro fertilization, pregnancy outcomes, congenital malformations, and endometrial cancer emerged as new research fronts. Domain-level interpretation indicated that PCOS-related metabolic outcomes were the most mature evidence area. In contrast, IVF outcomes, live birth, periconceptional safety, offspring follow-up, and endometrial protection remained comparatively underdeveloped. GLP-1RA research in female reproductive endocrinology has entered a high-growth phase in which bibliometric activity is advancing faster than clinical reproductive evidence. Future research should prioritize adequately powered trials of ovulation, fertility, IVF, and live-birth outcomes; prospective pregnancy and offspring safety registries; and mechanistic studies that clarify the ovarian, endometrial, and placental effects of GLP-1RA exposure.",
     "publication_types": [
       "Journal Article",
-      "Review",
       "Systematic Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43151106/",
@@ -416,7 +519,7 @@
   },
   {
     "pmid": "43119116",
-    "title": "Association of Tirzepatide with Unintended Pregnancy, Reproductive System and Breast Disorders: A Real-World Pharmacovigilance Study Based on the FAERS Database.",
+    "title": "Pregnancy, reproductive, and breast safety signals of tirzepatide: A real-world pharmacovigilance study based on FAERS and supported by EudraVigilance.",
     "authors": [
       "Xingyu Liu",
       "Zhiping Zhang"
@@ -424,7 +527,7 @@
     "journal": "Clinical medicine (London, England)",
     "year": "2026",
     "doi": "10.1016/j.clinme.2026.100684",
-    "abstract": "Tirzepatide, the first-in-class dual glucose-dependent insulinotropic polypeptide (GIP)/glucagon-like peptide-1 (GLP-1) receptor agonist, has seen rapid adoption for type 2 diabetes mellitus and weight management(1). Real-world evidence regarding its potential association with unintended pregnancy and reproductive or breast disorders remains scarce. We conducted a retrospective disproportionality analysis of the U.S. FDA Adverse Event Reporting System (FAERS) database spanning Q2 2022 through Q2 2026. Reports listing tirzepatide as primary suspect drug were extracted. Safety signals were detected using four internationally recognized algorithms: reporting odds ratio (ROR), proportional reporting ratio (PRR), information component (IC) via Bayesian confidence propagation neural network (BCPNN), and empirical Bayes geometric mean (EBGM) via multi-item gamma-Poisson shrinker (MGPS). Case-fatality rates were estimated with 95% Wilson confidence intervals and Bayesian posterior estimates, and signals were further evaluated in sex-specific, age-stratified and contraceptive co-use subgroup analyses. Among 151,654 tirzepatide-related reports, 1,116 involved reproductive system and breast disorders and 270 involved pregnancy, puerperium and perinatal conditions. At the Preferred Term (PT) level, significant signals emerged for unwanted pregnancy (ROR 3.93, 95% CI 1.40-11.00), postmenopausal haemorrhage (ROR 6.87, 95% CI 5.68-8.31), pelvic haemorrhage (ROR 5.57, 95% CI 2.65-11.70), breast atrophy (ROR 6.05, 95% CI 2.56-14.31), and vulval haemorrhage (ROR 6.66, 95% CI 2.30-19.27). The serious-adverse-event proportion in the pregnancy/puerperium/perinatal cohort (16.30%) was nearly threefold that of the overall cohort (6.90%). No significant signals were identified for male reproductive disorders, breast cancer, gynaecological cancers, or prostate cancer. Reporting patterns in the European EudraVigilance database were concordant with these findings. Real-world FAERS data indicate that tirzepatide is associated with safety signals for unintended pregnancy and female reproductive and breast disorders. Women of reproductive age receiving tirzepatide should be advised to implement robust contraceptive measures, and clinicians should remain vigilant regarding reproductive and breast health monitoring.",
+    "abstract": "Tirzepatide, the first-in-class dual glucose-dependent insulinotropic polypeptide (GIP)/glucagon-like peptide-1 (GLP-1) receptor agonist, has seen rapid adoption for type 2 diabetes mellitus and weight management . Real-world evidence regarding its potential association with unintended pregnancy and reproductive or breast disorders remains scarce. We conducted a retrospective disproportionality analysis of the U.S. FDA Adverse Event Reporting System (FAERS) database spanning Q2 2022 through Q2 2026. Reports listing tirzepatide as primary suspect drug were extracted. Safety signals were detected using four internationally recognised algorithms: reporting odds ratio (ROR), proportional reporting ratio (PRR), information component (IC) via Bayesian confidence propagation neural network (BCPNN), and empirical Bayes geometric mean (EBGM) via multi-item gamma-Poisson shrinker (MGPS). Case-fatality rates were estimated with 95% Wilson confidence intervals and Bayesian posterior estimates, and signals were further evaluated in sex-specific, age-stratified and contraceptive co-use subgroup analyses. Among 151,654 tirzepatide-related reports, 1,116 involved reproductive system and breast disorders and 270 involved pregnancy, puerperium and perinatal conditions. At the Preferred Term (PT) level, significant signals emerged for unwanted pregnancy (ROR 3.93, 95% CI 1.40-11.00), postmenopausal haemorrhage (ROR 6.87, 95% CI 5.68-8.31), pelvic haemorrhage (ROR 5.57, 95% CI 2.65-11.70), breast atrophy (ROR 6.05, 95% CI 2.56-14.31), and vulval haemorrhage (ROR 6.66, 95% CI 2.30-19.27). The serious adverse event proportion in the pregnancy/puerperium/perinatal cohort (16.30%) was nearly three-fold that of the overall cohort (6.90%). No significant signals were identified for male reproductive disorders, breast cancer, gynaecological cancers or prostate cancer. Reporting patterns in the European EudraVigilance database were concordant with these findings. Real-world FAERS data indicate that tirzepatide is associated with safety signals for unintended pregnancy and female reproductive and breast disorders. Women of reproductive age receiving tirzepatide should be advised to implement robust contraceptive measures, and clinicians should remain vigilant regarding reproductive and breast health monitoring.",
     "publication_types": [
       "Journal Article"
     ],
@@ -785,7 +888,8 @@
     "abstract": "To evaluate the association between glucagon-like peptide-1 receptor agonist (GLP-1RA) use and overall survival in women with endometrial cancer. Using the TriNetX network, we identified women aged 18-75 years with endometrial cancer diagnosed between 2018 and 2024 and propensity score matched those with a GLP-1RA record within 12 months before diagnosis to women without prior use, with follow-up anchored to the date of diagnosis. A 2-year landmark analysis compared new GLP-1RA use within 2 years of diagnosis with no use among women alive at 2 years without evidence of advanced disease, and sensitivity analyses included an active comparator, race-stratified analyses and a negative-control outcome. The outcome was 5-year all-cause mortality. In the primary analysis (2646 matched pairs), 5-year survival was 91.6% among GLP-1RA users and 90.2% among non-users (hazard ratio [HR] 0.81; 95% confidence interval [CI], 0.65-1.02), and in the 2-year landmark analysis (2275 pairs) it was 96.4% and 96.3% (HR 0.92; 95% CI, 0.63-1.34). Results were similar against dipeptidyl peptidase-4 inhibitors (HR 0.91; 95% CI, 0.45-1.84) and by race (interaction P = 0.46), whereas a comparison with women who never received a GLP-1RA, as in previous studies, yielded an HR of 0.58 (95% CI, 0.48-0.70). Once follow-up was anchored to the date of diagnosis, GLP-1RA use was not associated with significantly lower all-cause mortality in women with endometrial cancer, and these hypothesis-generating findings should temper the extrapolation of survival associations reported in other cancers until prospective trials are completed.",
     "publication_types": [
       "Journal Article",
-      "Multicenter Study"
+      "Multicenter Study",
+      "Observational Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43044264/",
     "screening_status": "não avaliado"
@@ -1340,8 +1444,7 @@
     "abstract": "Rodent data prompted a boxed warning for medullary thyroid carcinoma (MTC) with glucagon-like peptide-1 receptor agonists (GLP-1RAs), yet human findings remain inconsistent and may reflect how intensively patients are screened. We mapped reported thyroid screening practices and detection bias reporting. Following JBI methodology and PRISMA-ScR reporting guidance, we searched PubMed, Scopus, Embase, CENTRAL, and ClinicalTrials.gov from 2010 to July 2026. Empirical studies and trial registry records reporting thyroid screening in adult GLP-1RA users were eligible. Records were charted and synthesised descriptively. Thirty-nine records were included (29 published studies, 10 registry records). Screening was predominantly biochemical. Calcitonin was reported in 16/29 studies (55.2%) and all registry records, whereas ultrasonography was reported in 13/29 (44.8%) and no trials. 19/29 studies (65.5%) described a screening protocol. Screening intensity was reported in 18/29 (62.1%) but detection bias in 11/29 (37.9%). All registry records excluded personal or family history of MTC or multiple endocrine neoplasia type 2 before screening. Thyroid screening in GLP-1RA users is heterogeneous, calcitonin-centred, and inconsistently reported, while patients at highest C-cell risk are excluded from trials. Detection bias is seldom addressed despite documented increases in imaging. Standardised reporting of screening intensity is needed to interpret thyroid cancer rates. OSF Protocol Registration Code: 10.17605/OSF.IO/PEBHS.",
     "publication_types": [
       "Journal Article",
-      "Scoping Review",
-      "Review"
+      "Scoping Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42946058/",
     "screening_status": "não avaliado"

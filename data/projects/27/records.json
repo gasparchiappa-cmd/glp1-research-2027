@@ -1,5 +1,53 @@
 [
   {
+    "pmid": "43217435",
+    "title": "Glucagon-like peptide-1 (GLP-1) based therapy and pharmacoequity in cardiovascular care: Disparities across a measurable treatment cascade.",
+    "authors": [
+      "Parvathaneni Adeesh",
+      "Asafu-Adjaye Don",
+      "Ferdinand Keith C"
+    ],
+    "journal": "American heart journal plus : cardiology research and practice",
+    "year": "2027",
+    "doi": "10.1016/j.ahjo.2026.101054",
+    "abstract": "To measure initiation and persistence of glucagon-like peptide-1 (GLP-1)-based therapy (GLP-1 receptor agonists or tirzepatide) by race, ethnicity, and sex in three trial-supported cardiovascular indications. Retrospective cohort study with propensity-score matching. TriNetX US Collaborative Network; index year 2024. Adults with type 2 diabetes and atherosclerotic cardiovascular disease (ASCVD) or chronic kidney disease (cohort A, primary), ASCVD with body mass index ≥27 kg/m2 without diabetes (cohort B), or heart failure with preserved ejection fraction and body mass index ≥30 kg/m2 (cohort C). None. First GLP-1-based therapy prescription within 12 months among non-users, and a repeat record at 9 to 15 months among initiators. In cohort A (n = 839,949), 22.3% had prior use and 7.4% of the remainder started therapy. After matching, non-Hispanic Black patients started less often than non-Hispanic White patients (6.9% vs 9.0%; risk ratio [RR] 0.76, 97.5% CI 0.74 to 0.79), a larger difference than in lipid testing (RR 0.95). Hispanic patients also started less often (RR 0.89), but lipid testing was equally lower. Matched non-Hispanic Black patients also started less often in cohorts B (RR 0.63) and C (RR 0.85). Women started more often than men in all cohorts. Persistence was not lower among non-Hispanic Black or Hispanic initiators. Few eligible patients started GLP-1-based therapy within a year. After matching on recorded characteristics, non-Hispanic Black patients started less often than non-Hispanic White patients in all three cohorts, and women started more often than men.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217435/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213322",
+    "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Habib Vivyan",
+      "Masaud Muhammad Saad",
+      "Waseem Muhammad Usama",
+      "Ulfat Rida",
+      "Afzal Mah Rukh",
+      "Idrees Mohammad",
+      "Khan Muhammad Suleman",
+      "Raheel Harram",
+      "Khalid Muddassir",
+      "Ibrahim Maheen",
+      "Jan Dawood",
+      "Harris Mohammad",
+      "Fatima Sumia",
+      "Segawa Fred"
+    ],
+    "journal": "Endocrinology, diabetes & metabolism",
+    "year": "2027",
+    "doi": "10.1002/edm2.70404",
+    "abstract": "Liraglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, offers cardiometabolic benefits, but its renal effects in patients with Type 2 diabetes mellitus (T2DM) remain incompletely established. This systematic review and meta-analysis evaluated its effects on renal function, glycaemic control, and cardiovascular risk factors when added to standard therapy. PubMed, Embase, and ClinicalTrials.gov were searched from inception to April 2026 for randomised controlled trials (RCTs) comparing liraglutide with placebo or usual care in adults with T2DM. Primary outcomes were estimated glomerular filtration rate (eGFR) and urinary albumin-to-creatinine ratio (UACR). Secondary outcomes included glycated haemoglobin (HbA1c), body mass index (BMI), body weight, systolic blood pressure (SBP), and safety outcomes. Random-effects models were used to calculate mean differences (MD) or risk ratios (RR), with 95% confidence intervals (CI). Five RCTs involving 430 participants (217 liraglutide, 213 controls) were included. Liraglutide did not significantly affect eGFR (MD -2.66 mL/min/1.73 m2, 95% CI: -7.06-1.73), but reduced UACR (MD -119.30 mg/g, 95% CI: -190.44 to -48.16), based on one trial. Significant reductions occurred in HbA1c (MD -0.66%, 95% CI: -1.19 to -0.14) and body weight (MD -1.61 kg, 95% CI: -2.93 to -0.30). Changes in BMI and SBP were nonsignificant. Liraglutide increased attainment of HbA1c below 7% (RR 2.68, 95% CI: 1.85-3.89) and treatment discontinuation due to adverse events (RR 4.87, 95% CI: 1.81-13.11). Hypoglycaemia risk was comparable between groups. Liraglutide improves glycaemic control and reduces body weight in T2DM, with a preliminary signal of reduced albuminuria but no significant improvement in eGFR or SBP. Larger, longer-term trials are needed to establish its renal benefits and safety.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43169332",
     "title": "Beyond oral, injectable, or weekly: Patient-controlled timing as a reported driver of adoption intent for a short-acting GLP-1 profile: A cross-sectional stated-preference survey.",
     "authors": [
@@ -279,6 +327,349 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42674194/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42567717",
+    "title": "Obesity and Mental Health: A Missing Piece in the Puzzle.",
+    "authors": [
+      "Fonseca Natasha Kim de Oliveira da",
+      "Brietzke Elisa",
+      "Manfro Gisele Gus"
+    ],
+    "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+    "year": "2027",
+    "doi": "10.1111/obr.70205",
+    "abstract": "Psychiatric disorders are highly prevalent among individuals living with obesity and contribute to treatment resistance, poor adherence, and adverse health outcomes. Yet, obesity management often remains fragmented, with limited integration between endocrinology, psychiatry, and behavioral health. This Perspective advocates for a mental health framework for obesity care. We emphasize the need for future investigations to test the clinical relevance of behavioral phenotyping as a complementary approach to pharmacotherapy, including GLP-1 receptor agonists, to enhance treatment personalization. By reframing obesity as a disease deeply intertwined with mental health, we emphasize the need for multidisciplinary care models that incorporate psychological assessment, stigma reduction, and patient-centered nutrition counseling. Advancing this framework will require closer collaboration between medical and mental health disciplines and greater investment in neurobehavioral research to improve long-term outcomes in obesity care.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42567717/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42503568",
+    "title": "Nonadherence to GLP-1 Receptor Agonists Among Individuals With Overweight or Obesity: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "authors": [
+      "Shegena Efrata A",
+      "Kiflu Mekdes",
+      "Ahmed Muktar",
+      "Bhagavathula Akshaya Srikanth",
+      "Abegaz Tadesse M"
+    ],
+    "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+    "year": "2027",
+    "doi": "10.1111/obr.70200",
+    "abstract": "Glucagon-like peptide 1 (GLP-1) agonists are widely used for obesity management in patients with or without diabetes. However, treatment persistence is often limited due to adverse drug reactions (ADRs). Understanding adherence patterns in randomized controlled trials (RCTs) is crucial for predicting real-world treatment acceptance. To estimate the pooled nonadherence rates and reasons for nonadherence to GLP-1 agonists in overweight or patients with obesity participating in RCTs. A systematic review and meta-analysis of RCTs was conducted to evaluate nonadherence to GLP-1 receptor agonists. A literature search was performed in PubMed, Embase, and Web of Science from inception to October 2, 2024. Studies were included if they evaluated GLP-1 receptor agonists for overweight or obesity management and reported adherence outcomes. The pooled RR for nonadherence to GLP-1 receptor agonists was 0.63 (95% CI: 0.48, 0.82, p = 0.01), indicating a 37% lower risk of nonadherence compared with the control group. However, ADR-induced nonadherence was significantly higher in the GLP-1 group (RR: 2.29 [95% CI: 1.47, 3.56, p = 0.04]), particularly due to gastrointestinal side effects. Nonadherence due to loss to follow-up was lower in the GLP-1 group (RR: 0.43 [95% CI: 0.27, 0.71, p = 0.18]). GLP-1 receptor agonists were associated with a lower overall nonadherence rate in RCTs compared with control treatments, suggesting higher persistence. However, ADR-related nonadherence was significantly higher, particularly due to gastrointestinal side effects. These findings highlight the need for strategies to improve treatment tolerability and adherence in real-world settings.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42503568/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43219565",
+    "title": "Association of Tirzepatide Use with Lower Risk of Primary Open-Angle Glaucoma in Type 2 Diabetes: A Propensity Score-Matched Real-World Cohort Study.",
+    "authors": [
+      "Paredes Iii Alfredo A",
+      "Cheng Anny M S",
+      "Banoub Raphael G",
+      "Raolji Shyamal",
+      "Almobayed Amr",
+      "Chalam Kakarla V"
+    ],
+    "journal": "Clinical ophthalmology (Auckland, N.Z.)",
+    "year": "2026",
+    "doi": "10.2147/OPTH.S638004",
+    "abstract": "To evaluate the association between tirzepatide use and the risk of ocular hypertension (OHT) and primary open-angle glaucoma (POAG) in patients with type 2 diabetes mellitus (T2DM) compared with glucagon-like peptide-1 receptor agonists (GLP-1RAs) and metformin. We performed a retrospective cohort study using the TriNetX global collaborative research network. Adults aged ≥40 years with T2DM, documented ophthalmologic evaluation, and no prior diagnosis of glaucoma were identified. Three exposure cohorts were defined based on prescription of tirzepatide (a dual glucose-dependent insulinotropic polypeptide [GIP]/GLP-1RAs), GLP-1RAs, or metformin. To enhance treatment persistence, inclusion required two prescriptions at least six months apart, with the index date defined as the date of the second qualifying prescription. Propensity score matching was performed to balance demographic characteristics, comorbidities, medication use, hemoglobin A1c (HbA1c), and body mass index (BMI). The primary outcomes were incident OHT and POAG during follow up of up to 3 years after the index date. Hazard ratios (HRRs) with 95% confidence intervals (CIs) were calculated. After matching, 22,291 patients with T2DM remained in each cohort for the tirzepatide vs GLP-1RA comparison. In the matched cohorts, POAG occurred in 32 tirzepatide users and 84 GLP-1RA users, whereas OHT occurred in 74 and 122 patients, respectively. Tirzepatide use was associated with significantly lower hazard of POAG (3-year HRR, 0.528; 95% CI, 0.349-0.798; P =0.0021) compared with GLP-1Ras, whereas no significant difference was observed for OHT (HR, 1.057; 95% CI, 0.785-1.424; P = 0.7156). A modest residual imbalance in baseline HbA1c remained after matching (7.1 ± 1.7 vs 7.3 ± 1.8; SMD = 0.1322), which may have contributed to the observed associations. Similarly, tirzepatide was associated with a lower hazard of POAG compared with metformin, with no significant difference in OHT. GLP-1RA use was also associated with reduced hazards of OHT and POAG relative to metformin, although the magnitude of effect was smaller. In this large real-world analysis, tirzepatide use was associated with significantly lower hazard of POAG compared with both GLP-1RAs and metformin among patients with T2DM, whereas no significant differences were observed for OHT. These findings suggest that selection of antidiabetic therapy may influence glaucoma risk and warrant confirmation in prospective studies.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219565/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43219050",
+    "title": "Real-world Initiation, Persistence, and Target Trial Emulation of GLP-1 Receptor Agonist Therapy in Adults with Atherosclerotic Cardiovascular Disease and Overweight or Obesity.",
+    "authors": [
+      "Usman M",
+      "Grewal A",
+      "Moutchia-Suh J",
+      "Patel K",
+      "Keshvani N",
+      "Khan M",
+      "Nasir K",
+      "Gossen N",
+      "Ploumpis A",
+      "Yang R",
+      "Butler J",
+      "Pandey A"
+    ],
+    "journal": "Journal of the American College of Cardiology",
+    "year": "2026",
+    "doi": "10.1016/j.jacc.2026.11.106",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219050/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43216669",
+    "title": "Timing of GLP-1 Receptor Agonist Fills Relative to Conception Among Commercially Insured Women.",
+    "authors": [
+      "Choi Jaehyun",
+      "Simon Kosali",
+      "Wing Coady",
+      "Hanselman Emily",
+      "Ryckman Kelli",
+      "Shanks Anthony",
+      "Campbell Angela"
+    ],
+    "journal": "American journal of obstetrics and gynecology",
+    "year": "2026",
+    "doi": "10.1016/j.ajog.2026.12.009",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216669/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43214483",
+    "title": "Factors associated with GLP-1 receptor agonist discontinuation and reinitiation: a cohort study of adults with overweight or obesity.",
+    "authors": [
+      "Sontha Sainikhil",
+      "Rampam Sanjeev",
+      "Raquib Rafeya V",
+      "Finney Nathan D",
+      "Aubrac Gwen",
+      "Stokes Andrew C"
+    ],
+    "journal": "EClinicalMedicine",
+    "year": "2026",
+    "doi": "10.1016/j.eclinm.2026.104388",
+    "abstract": "Glucagon-like peptide 1 receptor agonist (GLP-1RA) utilization has increased among patients without type 2 diabetes mellitus (T2DM) amid a changing paradigm designating obesity as a chronic disease. We characterized time to GLP-1RA discontinuation and reinitiation among patients with obesity or overweight, stratified by T2DM status. We conducted a retrospective cohort study of adults aged 18-64 years with BMI ≥25 kg/m2 who initiated liraglutide or semaglutide (glucagon-like peptide-1 receptor agonists [GLP-1RAs]) or tirzepatide (a dual glucose-dependent insulinotropic polypeptide [GIP]/GLP-1 receptor agonist) between January 2019 and June 2025 in Komodo Health claims data (USA), with 12 months of continuous enrollment before and at least 6 months after the index fill. The main outcomes were time to discontinuation and time to reinitiation. Discontinuation was defined as ≥60 consecutive days without GLP-1RA supply after the days supplied by previous fills were exhausted; reinitiation was defined as the first GLP-1RA fill after discontinuation. Patients were followed for up to two years and censored at death, the end of continuous enrollment, 730 days, or December 31, 2025, whichever came first. Multivariable Cox proportional hazards models, stratified by T2DM status and including time-varying weight change and gastrointestinal adverse events, estimated factors associated with time to discontinuation and time to reinitiation. Among patients with T2DM (n = 62,021), 40.9% discontinued by year one and 57.2% by year two, vs 53.1% and 75.0% in those without T2DM (n = 113,509). Discontinuation was associated with younger age, identification as Black/African American or Hispanic/Latino, adverse gastrointestinal events (T2DM: HR 1.34, 95% CI 1.29-1.40; Non-T2DM: HR 1.22, 95% CI 1.18-1.27), and Medicaid or Medicare insurance; whereas weight loss, tirzepatide or semaglutide use (vs liraglutide), more recent index years, and an initial visit with an endocrinologist (vs a primary care physician) were associated with lower hazards of discontinuation. Of patients with T2DM who discontinued (n = 14,135), 53.3% reinitiated within one year and 65.9% within two years, vs 42.2% and 54.1% without T2DM (n = 31,627). Reinitiation was associated with weight gain (T2DM: HR 1.09, 95% CI 1.07-1.11; Non-T2DM: HR 1.13, 95% CI 1.11-1.15) and identification as Black/African American. Associations varied by T2DM status. GLP-1RA discontinuation was common, particularly among patients without T2DM, and many patients who discontinued subsequently reinitiated therapy. Sociodemographic, clinical, and provider-level factors were associated with both outcomes. These findings highlight a persistent real-world gap in sustained GLP-1RA use; the extent to which drug supply, insurance coverage, and clinical factors account for these patterns warrants further study. Robert Wood Johnson Foundation.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214483/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43214255",
+    "title": "Pharmacology and cardiometabolic impacts of the oral small-molecule glucagon-like peptide-1 receptor agonist orforglipron.",
+    "authors": [
+      "English Kevan",
+      "Kumar Kritikka Ajit"
+    ],
+    "journal": "World journal of methodology",
+    "year": "2026",
+    "doi": "10.5662/wjm.121475",
+    "abstract": "Type 2 diabetes mellitus and obesity are synonymously related and together impact more than 500 million people globally. In fact, obesity alone affects over 2 billion people worldwide and increases the risk of multiple health complications. These two interrelated entities serve as the primary drivers for atherosclerotic cardiovascular disease, which is the leading cause of death worldwide. Injectable glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) have been shown to preserve vascular health by preventing endothelial dysfunction, which partly explains their reduction in major adverse cardiovascular events. However, despite overwhelming evidence for injectable GLP-1RAs and their effects on weight loss and glycemic control, hesitancy among individuals remains a significant barrier to long-term adherence. Orforglipron is a nonpeptide GLP-1RA that is designated for once-daily administration without restrictions on food or liquid intake. This offers unparalleled convenience and removes the need for injections, needles, and refrigeration. Several large-scale trials have shown clinically meaningful reductions in modifiable cardiovascular risk factors, including weight, blood pressure, cholesterol, and glycated hemoglobin. The drug is associated with consistent reductions in atherosclerotic cardiovascular disease risk factors and serves as a reasonable alternative to injectable GLP-1RAs in patients with obesity and/or type 2 diabetes mellitus. More clinical trials are needed to establish proven cardiovascular outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214255/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212984",
+    "title": "Overcoming Barriers To Oral Peptide Delivery: A Mechanistic Advance With Relevance To AD/ADRD Therapeutics.",
+    "authors": [
+      "Schneebeli Severin T.",
+      "Colston Kyle J.",
+      "Faivre Kyle T.",
+      "Funk James E.",
+      "Soliman Ahmed"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_009449",
+    "abstract": "Peptide therapeutics are promising candidates for Alzheimer’s disease and related dementias (AD/ADRD) due to their high specificity and ability to target amyloid processing, tau pathology, neuroinflammation, and synaptic dysfunction. However, most peptide drugs require chronic injections because long, polar peptides exhibit poor oral bioavailability. For AD/ADRD patients, who often experience cognitive impairment and increased caregiver dependence, injectable therapies impose a substantial practical and psychological burden. Enabling oral peptide delivery is therefore a critical unmet need. We employed scalable all‐atom constant pH molecular dynamics (CpHMD) simulations combined with experimental validation to elucidate the molecular mechanism of permeation‐enhancer‐assisted oral peptide absorption. Our previously published study (Colston et al., Nature Communications, 2025) investigated the clinically approved permeation enhancer salcaprozate sodium (SNAC) using semaglutide as a model peptide. Simulations captured environment‐dependent protonation, aggregation, and membrane interactions involving hundreds of ionizable groups, supported by NMR spectroscopy, dynamic light scattering, and membrane‐mimetic experiments. We identified a previously unrecognized transcellular permeation mechanism in which the permeation enhancer salcaprozate sodium (SNAC) dynamically aggregates and forms fluid, SNAC‐filled membrane defects that preserve bilayer integrity while enabling peptide incorporation. This mechanism is summarized schematically (Figure 1), highlighting a “quicksand‐like” process in which mobile SNAC molecules redistribute around the peptide to facilitate membrane traversal. Experimental measurements demonstrate that SNAC forms concentration‐dependent aggregates in membrane‐mimetic environments (Figure 2), supporting its ability to generate dynamic, non‐disruptive membrane defects. Large‐scale CpHMD simulations further showed spontaneous recruitment of peptide‐SNAC aggregates to the membrane followed by progressive peptide incorporation into the SNAC‐rich phase (Figure 3), validating the proposed permeation mechanism. This work established a mechanistically validated framework for oral delivery of long, polar peptides with direct relevance to AD/ADRD therapeutics. By addressing a key delivery barrier and reducing reliance on injectable dosing, these findings support future development of orally administered peptide treatments that could improve adherence, reduce caregiver burden, and enhance quality of life for individuals living with AD/ADRD. Figure 1. Proposed mechanism of SNAC‐assisted oral peptide permeation. Figure 2. DLS data, showing that SNAC forms concentration‐dependent aggregates in membrane‐mimetic environments. Figure 3. CpHMD trajectory showing peptide incorporation into a SNAC‐rich membrane defect.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212984/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212918",
+    "title": "Incident Dementia By Diabetes Drug Class In Older Adults With Type 2 Diabetes.",
+    "authors": [
+      "Aubrac Gwen",
+      "Raquib Rafeya",
+      "Le Minh",
+      "Stokes Andrew C."
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_005480",
+    "abstract": "There is growing interest in the potential benefit of GLP‐1 agonists for dementia prevention given their effects on dementia risk factors, including diabetes, obesity, and cardiovascular risk. Observational studies suggest protective effects in type 2 diabetes (T2D) patients, though the EVOKE trials found no benefit of oral semaglutide in those with existing cognitive symptoms. The potential effect of GLP‐1 agonists versus other diabetes treatments for primary dementia prevention remains unclear. Using Komodo Health data, we conducted an active comparator, new‐user study among T2D patients over 65 with overweight or obesity who initiated a second‐line diabetes treatment between October 2016 and August 2025. We compared GLP‐1 agonists (semaglutide, tirzepatide, liraglutide, dulaglutide) versus SGLT‐2 inhibitors, DPP‐4 inhibitors, and sulfonylureas for incident all‐cause dementia over 2 years. We used both an intention‐to‐treat (ITT) and per‐protocol (PP) approach, where patients were censored at discontinuation or switch (90 days grace period). For confounding, we used stabilized inverse probability of treatment weights (IPTW) trimmed at the 1st and 99th percentiles, based on socio‐demographic variables, comorbidities, healthcare utilization, medications, and BMI. In the PP analysis, we additionally used inverse probability of censoring weights to adjust for informative censoring. We identified 20,092 GLP‐1 agonists, 19,575 SGLT‐2 inhibitor, 5,948 DPP‐4 inhibitor, and 10,567 sulfonylurea new users. Mean age across groups was 72.4 years. SGLT‐2 inhibitor users had higher baseline cardiovascular burden than GLP‐1 agonist users, but balance was achieved after applying IPTW. In the ITT analysis, the IPTW‐weighted hazard ratio of all‐cause dementia for GLP‐1 agonists was 1.04 (95% CI, 0.87–1.24) compared to SGLT‐2, 0.86 (95% CI, 0.67–1.10) compared to DPP‐4, and 0.89 (95% CI, 0.72–1.10) compared to sulfonylureas. In the PP analysis, the IPTW‐ and IPCW‐weighted hazard ratio for GLP‐1 agonists was 1.06 (95% CI, 0.80–1.42) compared to SGLT‐2, 0.73 (95% CI, 0.46–1.14) compared to DPP‐4, and 0.72 (95% CI, 0.50–1.02) compared to sulfonylureas. We found no strong evidence of a benefit of GLP‐1 agonists for primary prevention of dementia in older T2D patients with overweight or obesity compared to SGLT‐2 inhibitors, DPP‐4 inhibitors, or sulfonylureas. Results were consistent between intention‐to‐treat and per‐protocol approaches.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212918/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43202560",
+    "title": "Oral Semaglutide and Metabolic Dysfunction-associated Steatotic Liver Disease in Type 2 Diabetes: Exploring Current and Prospective Roles.",
+    "authors": [
+      "Papaetis Georgios S",
+      "Lazarou Eleftheria",
+      "Picolos Michalis K"
+    ],
+    "journal": "Current diabetes reviews",
+    "year": "2026",
+    "doi": "10.2174/0115733998515389261205101145",
+    "abstract": "Approximately 70% of the individuals with type 2 diabetes (T2D) experience metabolic dysfunction-associated steatotic liver disease (MASLD). The reasonable course of action in treating this population is to prioritize antidiabetic medications with evidence of safety and effectiveness for MASH that also confer cardiovascular and kidney benefits. A literature search was performed from several databases (PubMed, Scopus, Embase, and Google) from January 2020 until April 2026 to find relevant evidence (preclinical and clinical) for the possible role of oral semaglutide (SEMA) in patients with T2D and MASLD. The following terms and related keywords were used during the search: MASLD, MASH, GLP-1R agonists, SEMA, oral SEMA, incretin therapies, cirrhosis, liver fibrosis, T2D, and hepatocytes. Oral SEMA improved the glycaemic control, lipid profile, and body weight of patients with T2D and MASLD. It also showed beneficial effects in terms of liver biochemistry and non-invasive markers of liver steatosis/fibrosis. Although oral SEMA has shown interesting effects in patients with T2D and MASLD, current evidence still has several limitations, which can have an impact on the validity and reliability of research outcomes. Clinical studies are underway further to investigate the activities of oral SEMA in this population. Larger, longer, well-organized randomized controlled trials, in which higher doses of oral SEMA are also investigated, are required to verify the encouraging results reported in the current literature. Moreover, future research must include well-designed comparative studies to investigate better the differences in adherence and persistence between oral and injectable formulations of SEMA.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202560/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200089",
+    "title": "Effectiveness and tolerability of switching to once-weekly semaglutide in GLP-1 receptor agonist-experienced adults with type 2 diabetes: a systematic review and meta-analysis.",
+    "authors": [
+      "Zhang Shujun",
+      "Qiao Guanting",
+      "Li Pengpeng"
+    ],
+    "journal": "Diabetology & metabolic syndrome",
+    "year": "2026",
+    "doi": "10.1186/s13098-026-02342-6",
+    "abstract": "To quantify glycemic, weight, and tolerability outcomes after adults with type 2 diabetes switched from another glucagon-like peptide-1 receptor agonist (GLP-1RA) to once-weekly subcutaneous semaglutide, and to distinguish within-person change from comparative incremental effects. Sixteen independent studies of adults with type 2 diabetes were synthesized. Within-person HbA1c and weight changes at approximately 5-8 months were analyzed separately from between-group differences in change. Randomized trials formed the primary comparative analysis; the observational matched comparison was considered separately and in an exploratory mixed-design synthesis. Random-effects models used REML and modified Hartung-Knapp confidence intervals. Gastrointestinal events, all-cause discontinuation, and adverse-event-related discontinuation were analyzed as separate reported proportions. Within-person HbA1c change was - 0.66 (95% CI -0.75 to -0.57) percentage points (13 studies; I²=49.4%), and weight change was - 2.78 (95% CI -3.42 to -2.14) kg (10 studies; I²=82.1%). Three randomized trials showed a between-group HbA1c difference of -0.56 (95% CI -0.98 to -0.14) percentage points (167 analyzed participants; I²=0%). Reported gastrointestinal events were pooled at 11.0% (95% CI 8.5% to 14.2%), all-cause discontinuation at 7.9% (95% CI 5.9% to 10.6%), and adverse-event-related discontinuation at 3.7% (95% CI 2.5% to 5.4%). The three safety estimates involved different study subsets and follow-up periods. Lower HbA1c and weight were observed after switching, but uncontrolled changes cannot establish effects attributable to semaglutide. Small randomized trials suggest an incremental glycemic benefit with low certainty. Evidence for within-person change and reported tolerability is of very low certainty and does not establish comparative weight or safety benefits.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200089/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43198451",
+    "title": "A mouse model of weight regain after semaglutide discontinuation and its attenuation by mazindol.",
+    "authors": [
+      "Yasuda Satoshi",
+      "Takeda Katsushi",
+      "Aotani Daisuke",
+      "Shikano Kenshiro",
+      "Watanabe Kota",
+      "Hamada Keiko",
+      "Hasegawa Chie",
+      "Shimizu Yuki",
+      "Ito Takahiko",
+      "Yagi Takashi",
+      "Takagi Hiroshi",
+      "Sasaki Shigekazu",
+      "Koyama Hiroyuki",
+      "Hanada Reiko",
+      "Kataoka Hiromi",
+      "Tanaka Tomohiro"
+    ],
+    "journal": "Biochemical and biophysical research communications",
+    "year": "2026",
+    "doi": "10.1016/j.bbrc.2026.155053",
+    "abstract": "Potent new-generation anti-obesity medications have transformed obesity treatment. However, rapid and substantial body weight regain after discontinuation of glucagon-like peptide-1 receptor agonists (GLP-1RAs) remains a major clinical challenge. Animal models reproducing this phenomenon could facilitate the study of weight maintenance strategies. We developed a mouse model of post-semaglutide weight regain, and tested whether mazindol, a clinically used anti-obesity medication, can ameliorate the weight regain. Mice with high-fat diet-induced obesity received semaglutide for 2 weeks, and then either continued on semaglutide, or switched to vehicle, or mazindol for 3 weeks. Switching to vehicle induced increased energy intake, rapid weight regain and increased epididymal adipose tissue weight, elevated blood glucose and lipid parameters. In contrast, switching to mazindol significantly attenuated this body weight regain, and suppressed energy intake but only during the first 7 days. Hypothalamic dopamine D1 receptor mRNA expression was lower in both the continued-semaglutide and switched-to-mazindol groups than in high-fat diet-fed vehicle controls. Nucleus accumbens dopamine content was lower in the mazindol than in the continued-semaglutide group. Collectively, the findings demonstrate the utility of this model for studying post-GLP-1RA weight maintenance strategies, and show the potency of mazindol in the attenuation of the body weight regain.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198451/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195834",
+    "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Baali Fahad H",
+      "Alshehri Abdullah A",
+      "Khawagi Wael Y"
+    ],
+    "journal": "Saudi medical journal",
+    "year": "2026",
+    "doi": "10.15537/1658-3175.8877",
+    "abstract": "To assess the efficacy and safety of tirzepatide in adults with overweight or obesity without diabetes, incorporating evidence from randomized trials and real-world evidence. Tirzepatide has emerged as a promising therapeutic option for weight management. A literature search was conducted in MEDLINE (via PubMed), Scopus, and Web of Science, covering the period from database inception to December 2025. Eligible studies involved adults with overweight or obesity without diabetes who received tirzepatide for weight management. The RCTs and comparative cohort studies were included in quantitative analyses. Random-effects meta-analyses were performed to pool mean differences (MD) and risk ratios, along with their 95% confidence intervals (CI). Risk of bias (RoB) was assessed using RoB 2 and the National Institutes of Health Quality Assessment Tool, and certainty of evidence was evaluated using Grading of Recommendations Assessment, Development and Evaluation. Fifteen studies (7 randomized controlled trials; 8 retrospective cohorts) comprising 38,446 participants were included. Tirzepatide was associated with greater weight reduction than semaglutide (MD -3.38 kilograms [kg]; 95% CI -5.19 to -1.58) and placebo (MD -17.67 kg; 95% CI -21.15 to -14.19). Tirzepatide increased the likelihood of achieving ≥ 10% weight reduction versus semaglutide (relative risk 1.21; 95% CI 1.08 to 1.37) and placebo (RR 4.52; 95% CI 2.09 to 9.76). Compared with placebo, tirzepatide was associated with greater reductions in waist circumference, body mass index, blood pressure, and glycated hemoglobin. Gastrointestinal events were most common (nausea 28%). Discontinuation due to adverse events was 21.2%. In adults with overweight or obesity without diabetes, tirzepatide was associated with clinically meaningful weight reduction versus semaglutide and placebo, with expected gastrointestinal tolerability and notable between-study heterogeneity. Further long-term comparative and cardiovascular outcome studies are warranted.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195834/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195629",
+    "title": "Incretin Receptor Agonists and Exercise in Obesity, a Systematic Review with Exploratory Meta-analysis of Comparative and Combined Evidence.",
+    "authors": [
+      "Brito Luiz A",
+      "Oliveira Amanda C",
+      "Oliveira Anna C",
+      "Santos Júlio C",
+      "Milhomem Lana P",
+      "Emerick Murilo R",
+      "Aguiar Samuel S",
+      "Franco Octávio L",
+      "Ribeiro Filipe M"
+    ],
+    "journal": "ACS pharmacology & translational science",
+    "year": "2026",
+    "doi": "10.1021/acsptsci.6c00086",
+    "abstract": "Obesity is a global health challenge that is strongly associated with type 2 diabetes and cardiovascular disease. Incretin receptor agonists produce substantial weight loss, whereas structured exercise provides distinct benefits for cardiorespiratory fitness, metabolic health, and body composition preservation. This systematic review synthesized clinical studies of GLP-1 receptor agonists, dual GLP-1/glucose-dependent insulinotropic polypeptide receptor agonists, structured exercise, and combined strategies in adults with obesity, overweight, or type 2 diabetes. Three databases were searched in accordance with PRISMA 2020, and 31 studies comprising approximately 10,044 participants were included. Pharmacotherapy trials consistently favored incretin-based treatment over placebo or usual care for the body weight and glycemic outcomes. However, direct drug-plus-exercise versus drug-alone comparisons were few, exercise prescriptions and background lifestyle programs were heterogeneous, and several studies evaluated counseling rather than supervised training. Only a subset of studies reported means and standard deviations in a form suitable for pooling, so the quantitative synthesis shown in the main figures is restricted to descriptive within-group changes from baseline to postintervention and does not estimate between-group treatment effects. Studies whose randomized contrast was dietary education or general physical activity advice were classified as background lifestyle care rather than structured exercise, and every study is classified individually so that no statement about supervised training rests on them. Direct between-group comparisons were performed on postintervention values for every outcome, and they are reported in the Supporting Information. No outcome differed significantly between groups in the studies that combined pharmacotherapy with an exercise or lifestyle cointervention, whereas body weight and body mass index favored the drug in the pharmacotherapy-only studies, as expected from established efficacy. Direct drug-plus-exercise versus drug-alone evidence was therefore summarized narratively, and heterogeneity was substantial for the glycemic outcomes. Limited evidence suggests a possible complementary benefit of combining pharmacotherapy with structured exercise, particularly for fitness, body composition, and weight maintenance, but the certainty and generalizability of this evidence remain limited. The evidence base consists of short trials conducted almost entirely in high-income settings, with limited geographic, ethnic, and socioeconomic diversity and little reporting of adherence or sex-stratified effects; therefore, it cannot establish how combined therapy would perform across diverse health systems and populations. These findings support individualized multidisciplinary obesity care while highlighting the need for adequately powered, factorial trials.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195629/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43190210",
+    "title": "GLP-1 Receptor Agonists and Perioperative Aspiration Risk: Reconciling Residual Gastric Content with Clinical Outcomes - A Narrative Review.",
+    "authors": [
+      "Vardanyan Karapet Gary",
+      "Maatouk Hussein",
+      "Vartanian Kevin Babakhan",
+      "Najafi Niayesh",
+      "Agrawal Devendra K"
+    ],
+    "journal": "Anesthesia and critical care (Houston, Tex.)",
+    "year": "2026",
+    "doi": "10.26502/acc.0114",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are increasingly prescribed for type 2 diabetes and obesity, but their effect of slowing gastric emptying may leave patients with higher residual gastric content (RGC) at the time of elective procedures, raising concern among anesthesiologists for pulmonary aspiration. This narrative review synthesizes evidence on the physiologic mechanisms, perioperative outcomes, and clinical guidance surrounding GLP-1 RA use. Using PubMed and Scopus, we reviewed English-language studies published from 2020 through 2026 and professional society guidance on gastric physiology, aspiration risk, and perioperative outcomes in patients receiving GLP-1 RAs. Findings were synthesized narratively, distinguishing physiologic measures of gastric emptying and RGC from clinically confirmed pulmonary aspiration. The available evidence largely associates GLP-1 RA use with delayed gastric emptying and increased RGC despite standard fasting. However, large observational cohorts have not shown a corresponding rise in pulmonary aspiration. RGC also appeared more prevalent with weight-loss than glycemic-control use, although this comparison is confounded by dose and patient characteristics. Effects on gastric emptying may attenuate with prolonged therapy, but recent dosing remains associated with higher RGC. Considering this uncertainty, guidance has shifted from routine discontinuation toward individualized, risk-stratified management, although international recommendations continue to differ. Overall, aspiration risk in patients receiving GLP-1 RAs appears multifactorial rather than attributable to drug exposure alone, thereby not supporting uniform discontinuation prior to procedures. Instead, individualized risk assessment should consider treatment phase, gastrointestinal symptoms, and comorbidities, with point-of-care gastric ultrasound as an adjunct where available. Such an approach may better guide management until outcome-based evidence emerges.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190210/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43189358",
+    "title": "Knowledge gaps and attitudes toward Glucagon-like peptide-1 and dual GIP/GLP-1 receptor agonists in Saudi Arabia: a cross-sectional online survey.",
+    "authors": [
+      "Sayed Anwar A",
+      "Wishi Danah Hussain",
+      "Alrehaili Deema Abdulqader",
+      "Almuzaini Jana Mansour",
+      "Ba Owidhan Sama Essam",
+      "Kaiwa Sarah Mustafa",
+      "Alrehaili Shahad Essa",
+      "Abuayfah Zahra Redha",
+      "AlZaman Naweed"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "year": "2026",
+    "doi": "10.3389/fphar.2026.1868621",
+    "abstract": "Obesity represents a major public health burden in Saudi Arabia. Glucagon-like peptide-1 receptor agonists are increasingly used for weight management, yet population-level knowledge and attitudes toward these medications remain poorly understood. A cross-sectional online survey was conducted among 665 adults in Saudi Arabia between January and June 2024. The questionnaire assessed demographics, knowledge, attitudes, and information sources regarding GLP-1 agonists. Statistical analyses included descriptive measures, group comparisons, and correlation tests. Substantial knowledge gaps were identified. Social media was the leading information source (308/665 responses, 46.3%), compared with only 5.9% from healthcare professionals. Use of GLP-1 and dual agonists was limited (11.3%), with the main motivations being unsuccessful lifestyle modification (29.1%) and desire for faster results (28.4%). Among the exploratory subgroup of active and former medication users, reported side effects and treatment discontinuation were frequently observed. Knowledge and attitudes varied significantly by age, marital status, education, occupation, and region, with higher scores among healthcare and education workers and those with postgraduate education. Specialist consultation was positively associated with favorable perceptions. Reliance on social media over medical guidance was characteristic public knowledge of GLP-1 agonists among the sampled cohort in Saudi Arabia, while demographic disparities highlight uneven awareness across society. However, multivariable modeling demonstrated modest explanatory power (Adjusted R2 = 0.038), indicating that unmeasured socio-behavioral factors also drive public perceptions.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189358/",
     "screening_status": "não avaliado"
   },
   {
@@ -2276,7 +2667,8 @@
     "doi": "10.1080/17512433.2026.2758041",
     "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), established treatments for type 2 diabetes and obesity, are being investigated for substance use disorders (SUDs). Randomized evidence is emerging in alcohol use disorder (AUD), while evidence for opioid, nicotine, cocaine, cannabis, and stimulant use disorders remains mixed, observational, or investigational. This targeted narrative review integrates PubMed/MEDLINE literature, US Food and Drug Administration guidance and labeling, and ClinicalTrials.gov records available through 15 July 2026, with targeted literature and registry updates through 20 October 2026. It evaluates mechanistic plausibility, randomized and real-world human evidence, agent- and dose-specific pharmacology, co-treatment with established SUD medications, safety, adherence, benefit-risk assessment, harm reduction, equity, and trial design. The evidence is sufficient to justify indication-specific clinical development, especially for AUD, but currently insufficient for routine off-label treatment of SUDs for patients without an approved metabolic indication. Near-term research should test GLP-1 RAs as adjuncts rather than replacements for established SUD care, distinguish direct reward effects from weight loss and adverse-effect pathways, and embed risk minimization, patient-important outcomes, and equitable access into development from the outset.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42960702/",
     "screening_status": "não avaliado"
@@ -2342,8 +2734,7 @@
     "doi": "10.1111/jgs.70769",
     "abstract": "Obesity medications that act through gut-derived hormonal pathways include glucagon-like peptide-1 receptor agonists (GLP-1), dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GLP-1/GIP), and emerging triple glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide/glucagon receptor agonists. These therapies are increasingly prescribed for weight management and glycemic control, as well as for their cardiometabolic and renal benefits. While these medications offer substantial benefits to patients across multiple health conditions, their use in older adults warrants heightened scrutiny. Older adults face increased risks of sarcopenia and frailty, and evidence from major clinical trials suggests that a substantial proportion of medication-associated weight loss agents may result in loss of lean mass, potentially posing risks for this population. Other adverse effects that may be more consequential in older adults include dehydration, malnutrition, perioperative aspiration, and fat-predominant weight regain after discontinuation. This paper provides a clinically oriented framework to guide prescribing decisions for older adults. Drawing on patient scenarios from common geriatric contexts, including frailty, cognitive impairment, glucocorticoid use, and surgical planning, we propose prescribing approaches that optimize therapeutic benefits while mitigating potential harms. We integrate these recommendations within the Geriatrics 5Ms Framework (Mind, Mobility, Medications, Multicomplexity, and Matters Most) to contextualize treatment within geriatrics practice. Lifestyle co-interventions, particularly resistance training, adequate protein intake, and ongoing functional monitoring, emerge as essential components for older adults receiving these therapies. We also discuss identifying priority areas for future research, including age-stratified clinical trials and the routine inclusion of body composition and physical function outcomes.",
     "publication_types": [
-      "Journal Article",
-      "Review"
+      "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952307/",
     "screening_status": "não avaliado"
@@ -3712,6 +4103,22 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42772369",
+    "title": "Watching for LEAN-PREP and adding a discontinuation step to the GLP-1 nutrition algorithm.",
+    "authors": [
+      "Villa Joy"
+    ],
+    "journal": "Clinical nutrition ESPEN",
+    "year": "2026",
+    "doi": "10.1016/j.clnesp.2026.105132",
+    "abstract": "",
+    "publication_types": [
+      "Letter"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42772369/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42770786",
     "title": "Alternatives to positive airway pressure devices for obstructive sleep apnea: a phenotype-guided review.",
     "authors": [
@@ -3770,6 +4177,22 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42768237/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42767492",
+    "title": "Reply - Letter to the editor: Dosing the loading stimulus and planning for discontinuation: Two additions to medical nutrition in the GLP-1 era.",
+    "authors": [
+      "Arslan Sedat"
+    ],
+    "journal": "Clinical nutrition ESPEN",
+    "year": "2026",
+    "doi": "10.1016/j.clnesp.2026.105135",
+    "abstract": "",
+    "publication_types": [
+      "Letter"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42767492/",
     "screening_status": "não avaliado"
   },
   {
@@ -3954,6 +4377,27 @@
       "Multicenter Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42733229/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42697752",
+    "title": "Use of fixed-ratio combination of basal insulin and glucagon-like peptide-1 receptor agonists (GLP-1 RAs) in Asians with type 2 diabetes.",
+    "authors": [
+      "Kong Alice Pik-Shan",
+      "O Chun-Kwan",
+      "Lai Siran",
+      "Wang Chih-Yuan",
+      "Chan Juliana Chung-Ngor"
+    ],
+    "journal": "Primary care diabetes",
+    "year": "2026",
+    "doi": "10.1016/j.pcd.2026.08.005",
+    "abstract": "People with type 2 diabetes in Asia have heterogeneous phenotypes but share common features of young age-at-diagnosis, low body mass index, low pancreatic beta-cell capacity, rapid decline in insulin secretion as well as visceral and ectopic fat excess. Cardiovascular diseases are the leading causes of mortality in people with diabetes. In clinical trial settings, despite receiving protocol-driven care, Asians had higher risk of chronic kidney disease than non-Asians. Aging and improved survival in people with diabetes continue to drive the epidemic of diabetes. People with old age, long disease duration and complications might benefit from both insulin to optimize glucose control and glucagon-like peptide-1 receptor agonists (GLP-1 RAs) for cardiovascular-renal protection. Complex therapies pose challenges in administration and adherence where fixed-dose combination such as basal insulin plus GLP-1 RA may improve safety, effectiveness and acceptability. In this narrative review, we summarized the efficacy and safety data from randomized controlled trials using iGlarLixi, a fixed-ratio combination of insulin glargine 100 U/mL (iGlar) and lixisenatide (Lixi), a short acting GLP-1 RA, studied widely in Asians. We discussed the guidelines on the use of this fixed-ratio combination illustrated by real-world case studies in older Asian adults with young-onset type 2 diabetes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42697752/",
     "screening_status": "não avaliado"
   },
   {

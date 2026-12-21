@@ -25,6 +25,43 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42897104/
 ER  - 
 
 TY  - JOUR
+ID  - 43197397
+TI  - Cost-Effectiveness Analysis of Novel Add-on Cardiorenal-Protective Therapies in Type 2 Diabetes and Chronic Kidney Disease with Albuminuria: A US Payer Perspective.
+AU  - Alharbi Haifa
+AU  - Popovici Ioana
+AU  - Perez Alexandra
+AU  - Alvarado Yarelis
+AU  - Kim Chong
+AU  - Sullivan Patrick
+JO  - PharmacoEconomics
+PY  - 2026
+DO  - 10.1007/s40273-026-01696-z
+AB  - Type 2 diabetes mellitus (T2DM) with chronic kidney disease (CKD) is associated with substantial clinical and economic burden. While renin-angiotensin system inhibitors have been the standard of care (SoC), newer cardiorenal-protective therapies, including sodium-glucose cotransporter 2 inhibitors (SGLT2is), nonsteroidal mineralocorticoid receptor antagonists (ns-MRAs), and glucagon-like peptide-1 receptor agonists (GLP-1 RAs), have also shown effectiveness. This study evaluated the cost-effectiveness of stepwise treatment intensification with these therapies in adults with T2DM and CKD. A cohort-based Markov model was developed from a US healthcare payer perspective comparing five strategies, with each add-on strategy evaluated against the prior option: SoC alone, SoC + SGLT2i, SoC + SGLT2i + ns-MRA, SoC + SGLT2i + GLP-1 RA, and SoC + SGLT2i + ns-MRA + GLP-1 RA. Costs (2025 US dollars) and quality-adjusted life years (QALYs) were estimated over a lifetime horizon and discounted at an annual rate of 3%. The main outcomes were the incremental cost-effectiveness ratio (ICER) and net monetary benefit (NMB) at a willingness-to-pay (WTP) threshold of $100,000 per QALY. Univariate and multivariate probabilistic sensitivity analyses were performed to assess uncertainty. Lifetime treatment with SoC alone cost $238,192 and generated 8.97 QALYs. SoC + SGLT2i dominated SoC alone. Adding ns-MRA to SoC + SGLT2i resulted in increased cost and QALYs ($298,639; 10.75 QALYs; ICER $113,290/QALY). SoC + SGLT2i + GLP-1 RA dominated the prior strategy (SoC + SGLT2i + ns-MRA) and generated the highest NMB ($808,363). The full combination strategy (SoC + SGLT2i + ns-MRA + GLP-1 RA) generated the highest QALYs (11.25) but at the highest cost ($349,745; ICER $170,440/QALY). Among treatment strategies evaluated in this model, base-case results using current US prices suggest that SGLT2i followed by GLP-1 RA offered the greatest net benefit, while adding ns-MRA did not meet the WTP threshold.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43197397/
+ER  - 
+
+TY  - JOUR
+ID  - 43193774
+TI  - Cost-Effectiveness Analysis of Semaglutide 2.4 mg in Treatment of People Living with Heart Failure with Preserved Ejection Fraction and Obesity in the United Kingdom: An Adaptation of the Core Obesity Model.
+AU  - Lamotte Mark
+AU  - Olivieri Anamaria-Vera
+AU  - Fusco Francesco
+AU  - Ramakrishnan Karthik
+AU  - Ramos Mafalda
+AU  - Baruah Resham
+AU  - Lübker Christopher
+AU  - Sharma Yuvraj
+AU  - Shukla Suramya
+AU  - Vandewalle Björn
+AU  - Wilding John
+JO  - PharmacoEconomics - open
+PY  - 2026
+DO  - 10.1007/s41669-026-00706-2
+AB  - Heart failure (HF) with preserved ejection fraction (HFpEF) represents a considerable burden in people with obesity due to hospitalisation and mortality. The aim of the study is to assess the cost-effectiveness of subcutaneous semaglutide 2.4 mg versus standard of care (SoC) from a UK National Health Service (NHS) perspective in people with HFpEF and obesity, with or without type 2 diabetes (T2D). The Core Obesity Model was adapted to people with HF with ejection fraction ≥ 45% and obesity (body mass index ≥ 30 kg/m2) with or without T2D. HF-related events and mortality were predicted using STEP-HFpEF and STEP-HFpEF DM trials efficacy results and risk equations. Long-term treatment benefits from preventing obesity-related complications were assessed. Cost-effectiveness was analysed over a 30-year time horizon, representing the lifetime of the modelled population, using list prices, NHS reference costs and a 3.5% annual discount rate. Base case results were tested using alternative scenarios and probabilistic sensitivity analyses. In people without T2D, estimated total costs, discounted life-years (LY) and discounted quality-adjusted life-years (QALY) between semaglutide versus SoC were £26,655 versus £11,693, 9.35 versus 8.40 years and 6.60 versus 5.51 years, respectively. The incremental cost-utility ratio (ICUR) was £13,613/QALY. In people with T2D, estimated total costs were £37,385 versus £22,697, discounted LY were 7.82 versus 7.07 years and discounted QALY were 5.36 versus 4.63 years, respectively. The ICUR was £19,938/QALY. Probabilistic sensitivity analysis (£25,000/QALY threshold) projected a 100% likelihood of semaglutide 2.4 mg being cost-effective in both populations under the model assumptions. In this analysis, semaglutide 2.4 mg was projected to be cost-effective compared with standard of care in people with HFpEF and obesity, with and without T2D, from a UK NHS perspective.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43193774/
+ER  - 
+
+TY  - JOUR
 ID  - 43171092
 TI  - Cost-Effectiveness of Semaglutide and Tirzepatide for Weight Loss.
 AU  - Neuman Taylor

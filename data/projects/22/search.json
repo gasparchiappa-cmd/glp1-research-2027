@@ -2,10 +2,10 @@
   "project_id": 22,
   "title": "Tecido adiposo termogênico",
   "query": "(brown adipose tissue[tiab] OR brown fat[tiab] OR thermogenesis[tiab]) AND (metabolic health[tiab] OR cardiometabolic[tiab] OR obesity[tiab]) AND (\"2025/01/01\"[Date - Publication] : \"3000\"[Date - Publication])",
-  "last_run_utc": "2026-12-15T08:43:53.956149+00:00",
-  "pubmed_total_matching": 1026,
+  "last_run_utc": "2026-12-21T20:17:32.195278+00:00",
+  "pubmed_total_matching": 1030,
   "retrieved_in_latest_run": 100,
-  "stored_unique_records": 155,
+  "stored_unique_records": 160,
   "retrieval_limit_per_run": 100,
   "note": "Candidatos automáticos não equivalem a artigos incluídos. Estratégia exploratória, requer validação por revisores."
 }

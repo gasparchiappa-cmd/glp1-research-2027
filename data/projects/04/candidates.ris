@@ -26,6 +26,19 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42865317/
 ER  - 
 
 TY  - JOUR
+ID  - 43208344
+TI  - Metabolic comorbidity burden and body-composition response to four standardized weight-management regimens in Chinese adults with obesity: a retrospective cohort study.
+AU  - Lin Yanmei
+AU  - Du Kang
+AU  - Tian Jianqing
+JO  - Frontiers in nutrition
+PY  - 2026
+DO  - 10.3389/fnut.2026.2016589
+AB  - Obesity is frequently accompanied by multiple coexisting metabolic comorbidities such as type 2 diabetes/insulin resistance (T2DM/IR), non-alcoholic fatty liver disease (NAFLD), hyperuricemia and polycystic ovary syndrome (PCOS). Whether the cumulative number of these conditions, rather than any single diagnosis, is associated with the body-composition response to weight-management regimens is unknown. We examined whether the number of concurrent metabolic comorbidities was associated with longitudinal changes in visceral fat area (VFA) and skeletal muscle mass (SMM) across four standardized regimens, and whether it modified the relative response to pharmacotherapy. In this retrospective longitudinal cohort study, 173 unique patients contributing 634 clinical records were screened from a hospital weight-management database in Xiamen, China. Patients with at least two records were eligible (n = 170); 169 had complete disease and treatment coding and were classified into four mutually exclusive strata according to the number of concurrent metabolic comorbidities (T2DM/IR, PCOS, hyperuricemia and NAFLD), with any non-zero diagnosis code counted as positive. Four regimens were compared: (i) lifestyle intervention alone; (ii) lifestyle intervention plus once-weekly semaglutide (0.25 → 0.5 → 1.0 → 1.7-2.4 mg); (iii) lifestyle intervention plus once-weekly tirzepatide (2.5 → 5 → 7.5 → 10 mg); and (iv) lifestyle intervention plus once-weekly mazdutide (2 → 4 → 6 mg). All four groups received the identical structured, dietitian-led lifestyle intervention, so that the incremental contribution of each agent could be estimated against a common background. Linear mixed-effects models with patient-level random intercepts modeled changes in VFA and SMM as functions of time, regimen, comorbidity count and their interactions, adjusted for age, sex and baseline BMI. Analyses were performed on outcomes observed during actual follow-up; 12-month values were derived only as exploratory linear extrapolations and are not reported. The four strata comprised 45, 68, 46 and 11 patients with one, two, three and four comorbidities, respectively. Median follow-up was 3.17 months (IQR 2.05-4.34); five patients were followed for at least 365 days. The observed monthly reduction in VFA (all regimens combined) was 13.3 cm2/month in the one-comorbidity stratum and 7.9 cm2/month in the four-comorbidity stratum. In the adjusted model the comorbidity count × time interaction was significant (P < 0.0001), as was the treatment × count × time interaction (P = 0.0002); within-stratum treatment × time interactions were significant in all four strata (P = 0.033, 0.031, 0.006 and 0.007). The difference in the monthly VFA slope between any pharmacotherapy and lifestyle alone was largest in the four-comorbidity stratum (-13.3 cm2/month, 95% CI -18.5 to -8.1; n = 11) and smallest in the one- and two-comorbidity strata. In the age- and sex-adjusted model, the count × time interaction for SMM was significant (P = 0.003), but it attenuated after adjustment for baseline BMI and baseline SMM (P = 0.21-0.25); T2DM/IR status remained associated with greater SMM loss (P = 0.001). FPG, TG, LDL-C and SUA were analyzed descriptively because longitudinal records were sparse. In Chinese adults with obesity, a higher number of concurrent metabolic comorbidities was associated with a slower rate of visceral fat reduction and with a different relative trajectory of the four weight-management regimens. The difference between pharmacotherapy and lifestyle intervention appeared larger in patients with the highest comorbidity burden, but this observation rests on a small number of patients and should be regarded as hypothesis-generating. Because inflammatory biomarkers were not measured, the hypothesis that comorbidity count acts as a marker of chronic low-grade inflammation remains unproven and requires direct testing with serial CRP, IL-6 and TNF-α measurements. Given the retrospective design and the short follow-up, these findings are exploratory and cannot support causal inference; confirmation in larger, prospectively followed cohorts is needed.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43208344/
+ER  - 
+
+TY  - JOUR
 ID  - 43181530
 TI  - Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis.
 AU  - Moradell Ana
@@ -77,7 +90,7 @@ ER  -
 
 TY  - JOUR
 ID  - 43172596
-TI  - Pharmacological targeting of the INHBE/Activin E-ALK7 axis in obesity: human genetic evidence, therapeutic strategies and context-dependent adipose-liver divergence.
+TI  - Pharmacological targeting of the INHBE/Activin E-ALK7 axis in obesity: Human genetic evidence, therapeutic strategies and context-dependent adipose-liver divergence.
 AU  - Hou Guizhang
 AU  - Gao Tianshu
 JO  - Pharmacological research

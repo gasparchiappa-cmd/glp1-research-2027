@@ -261,6 +261,131 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43221682",
+    "title": "New approved and emerging pharmacological approaches to alcohol use disorder: an updated review of recent clinical studies.",
+    "authors": [
+      "Hurzeler Tristan",
+      "Haber Paul S",
+      "Badolato Connie",
+      "Rowe Timothy",
+      "Foran Alicia",
+      "Watt Joshua",
+      "Morley Kirsten C"
+    ],
+    "journal": "Expert opinion on pharmacotherapy",
+    "year": "2026",
+    "doi": "10.1080/14656566.2026.2782475",
+    "abstract": "Despite advances in our understanding of the neurobiology of alcohol use disorder (AUD), there remains a paucity of approved pharmacotherapies with robust efficacy. This review examines alternative and off-label pharmacotherapies for AUD, including nalmefene, baclofen, topiramate and gabapentin, and emerging pharmacotherapies evaluated in double-blind randomized controlled trials since 2020. Literature was identified through MEDLINE (via Ovid) searches of English-language publications from January 2020 to December 2026, supplemented by clinical trial registry searches and artificial intelligence-assisted literature identification. Recent trials have investigated diverse targets, including neurotransmitter and stress signaling, neuroimmune and inflammatory pathways, cannabinoid and neurosteroid systems, gut-brain signaling, and psychedelic assisted therapeutic approaches. Despite an expanding therapeutic pipeline, progress toward new approved pharmacotherapies for AUD remains slow. Evidence remains mixed across many candidates, although promising findings have emerged for several repurposed medications and newer approaches, particularly incretin-based therapies and psychedelic assisted treatments. Drug repurposing may provide a pragmatic pathway for treatment development, but adequately powered, rigorously controlled trials are required to establish efficacy and facilitate translation into clinical practice.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221682/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43199139",
+    "title": "Starvation Ketoacidosis Caused by Off-Label Use of Tirzepatide in Non-Obese Patients Without Diabetes: Two Cases and a Literature Review.",
+    "authors": [
+      "Yamaguchi Ryoya",
+      "Kawamura Yumi",
+      "Shikino Kiyoshi",
+      "Fujimoto Takushi",
+      "Oya Akira"
+    ],
+    "journal": "Internal medicine (Tokyo, Japan)",
+    "year": "2026",
+    "doi": "10.2169/internalmedicine.7996-26",
+    "abstract": "Tirzepatide is a dual agonist of glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptors and is indicated for the treatment of type 2 diabetes mellitus and for weight management in individuals with obesity, or with overweight and weight-related comorbidities. We report one definite and one probable case of starvation ketoacidosis in two young Japanese women without diabetes or obesity who used tirzepatide off-label for weight loss. In the probable case, blood ketone bodies were not measured, and a contribution from alcohol-related ketogenesis could not be excluded. Although rare, starvation ketoacidosis is a potentially serious complication of tirzepatide use, and greater awareness of this risk is warranted, particularly when the drug is used off-label in individuals without obesity.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199139/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43197643",
+    "title": "Optimising outcomes in obese patients undergoing total hip arthroplasty and total knee arthroplasty: a narrative review.",
+    "authors": [
+      "Merchant Amaan A",
+      "Imran Maryam",
+      "Onochie Elliot",
+      "Al-Jabri Talal",
+      "Miles Jonathan",
+      "Skinner John A",
+      "Kayani Babar"
+    ],
+    "journal": "EFORT open reviews",
+    "year": "2026",
+    "doi": "10.1530/EOR-2026-0068",
+    "abstract": "Obesity is increasingly prevalent among patients undergoing total joint arthroplasty and is associated with higher rates of perioperative complications, including prosthetic joint infection (PJI), wound complications, venous thromboembolism, and revision surgery. Comprehensive preoperative optimisation is critical in obese patients, including management of comorbidities such as diabetes, anaemia, malnutrition, osteoporosis, smoking, alcohol misuse, and psychological disorders, all of which independently increase perioperative risk and influence surgical outcomes. Weight-loss interventions, including bariatric surgery, may improve perioperative risk profiles. Pharmacological therapies, such as GLP-1 receptor agonists, demonstrate promise, with significant preoperative weight loss and reduced postoperative complications, including lower rates of PJI and readmission at 90 days. Intraoperative challenges in obese patients include limited surgical exposure, longer operative times, and increased technical complexity, requiring longer surgical incisions, specialised instrumentation, careful implant selection, and consideration of technologies such as robotic-assisted surgery. Enhanced perioperative management is essential, including weight-adjusted antibiotic prophylaxis, appropriate thromboprophylaxis, meticulous wound management, and multidisciplinary postoperative care to reduce complications and facilitate early mobilisation. Despite increased complication risks, obese patients generally achieve substantial improvements in pain, function, and patient-reported outcomes after total hip or knee arthroplasty, supporting equitable access when appropriate risk stratification and multidisciplinary optimisation strategies are implemented.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197643/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43192549",
+    "title": "Toward noninvasive assessment and fibrosis-directed therapy in MASLD.",
+    "authors": [
+      "Abreu Eliabe S",
+      "Kalligeros Markos",
+      "AlNaaman Khalid M",
+      "Younossi Zobair M"
+    ],
+    "journal": "Cell metabolism",
+    "year": "2026",
+    "doi": "10.1016/j.cmet.2026.11.016",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) affects approximately 38% of adults worldwide and is projected to exceed 55% by 2040, yet adverse outcomes concentrate in those who develop fibrosis. Fibrosis stage, not steatosis or inflammatory activity, determines prognosis and treatment eligibility. The approval of resmetirom and semaglutide for non-cirrhotic metabolic dysfunction-associated steatohepatitis with moderate-to-advanced fibrosis has made fibrosis an actionable target. Both were approved on histologic surrogates, rather than on clinical outcomes. Whether fibrosis regression prevents decompensation, hepatocellular carcinoma, and death remains unproven; compensated cirrhosis has resisted most mechanisms tested; and trials exclude significant alcohol use. We review MASLD epidemiology, noninvasive assessment, and pharmacotherapy and argue that the coming decade will be defined by matching mechanism to patient and by replacing surrogate endpoints with demonstrated clinical benefit.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192549/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43191714",
+    "title": "Glucagon-Like Peptide-1 Receptor Agonists and Anabolic-Androgenic Steroid Use Disorder: A Translational Psychiatric Perspective.",
+    "authors": [
+      "Del Sant Lorena Catarina",
+      "Janovsky Carolina Castro Porto Silva",
+      "Mari Flora Chaves",
+      "Marchetti Lucas Cese",
+      "Pochini Alberto de Castro",
+      "Mari Jair de Jesus"
+    ],
+    "journal": "Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999)",
+    "year": "2026",
+    "doi": "10.47626/1516-4446-2026-5281",
+    "abstract": "Anabolic-androgenic steroid (AAS) use disorder is a clinically consequential but understudied condition without an established pharmacotherapy. Continued use may reflect interacting reinforcement processes, endocrine withdrawal, and appearance-related concerns. Glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs), used for diabetes and obesity, are being investigated for substance use disorders. Randomized trials in alcohol use disorder have yielded encouraging but heterogeneous findings, including positive consumption outcomes and negative primary endpoints. No study has yet administered a GLP-1RA to people with AAS use disorder; the absence of direct AAS-specific evidence is the central limitation of the field. This narrative critical appraisal integrates the psychiatric phenotype of problematic AAS use with the emerging GLP-1 literature and examines the limits of translation. Unlike conventional intoxicants, AAS provide delayed reinforcement through muscularity, strength, and social validation, alongside direct reward-related effects demonstrated experimentally. Preclinical studies implicate dopaminergic and endogenous opioid mechanisms in AAS reinforcement and show that GLP-1 signaling can modify drug-related behavior. However, shared circuitry does not establish therapeutic responsiveness, and clinically relevant exposure of human mesolimbic targets to peripheral GLP-1RAs remains uncertain. We specify which components of the disorder are plausible targets, which observations would weaken the hypothesis, and how muscularity-related reinforcement could offset anticipated benefit. Appetite suppression, body-composition change, muscle dysmorphia, and withdrawal-related depression create population-specific concerns. We propose staged research: AAS-specific experiments with selectivity controls, prospective phenotyping with responsive instruments, and, if justified, feasibility-first proof-of-concept trials. Current evidence supports investigation, not off-label treatment; psychiatric, endocrine, nutritional, and psychological care remain essential.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191714/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43189043",
+    "title": "[GLP-1 receptor agonists and addiction: hype or promising combination?].",
+    "authors": [
+      "Sliedrecht Wilco",
+      "Schellekens Arnt F A"
+    ],
+    "journal": "Nederlands tijdschrift voor geneeskunde",
+    "year": "2026",
+    "doi": "",
+    "abstract": "GLP (Glucagon Like Peptide) -1 receptor agonists are used in the treatment of obesity and diabetes. Recent research has shown promising results in several addictions; mainly Alcohol Use Disorder. These preliminary findings warrant further research. Furthermore, it is important to implement underutilized evidence-based treatments for substance use disorders currently available.",
+    "publication_types": [
+      "Journal Article",
+      "Review",
+      "English Abstract"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189043/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43182868",
     "title": "Do GLP-1 receptor agonists alter brain responses to reward-related cues? A systematic review.",
     "authors": [
@@ -300,7 +425,7 @@
   },
   {
     "pmid": "43166560",
-    "title": "Inverting the Translational Lens: Informing Preclinical Neuroscience with Frontiers in Clinical Alcohol Use Disorder Research.",
+    "title": "Inverting the translational lens: Informing preclinical neuroscience with frontiers in clinical alcohol use disorder research.",
     "authors": [
       "Haass-Koffler Carolina L",
       "Agabio Roberta",
@@ -1006,7 +1131,8 @@
     "doi": "10.1080/17512433.2026.2758041",
     "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), established treatments for type 2 diabetes and obesity, are being investigated for substance use disorders (SUDs). Randomized evidence is emerging in alcohol use disorder (AUD), while evidence for opioid, nicotine, cocaine, cannabis, and stimulant use disorders remains mixed, observational, or investigational. This targeted narrative review integrates PubMed/MEDLINE literature, US Food and Drug Administration guidance and labeling, and ClinicalTrials.gov records available through 15 July 2026, with targeted literature and registry updates through 20 October 2026. It evaluates mechanistic plausibility, randomized and real-world human evidence, agent- and dose-specific pharmacology, co-treatment with established SUD medications, safety, adherence, benefit-risk assessment, harm reduction, equity, and trial design. The evidence is sufficient to justify indication-specific clinical development, especially for AUD, but currently insufficient for routine off-label treatment of SUDs for patients without an approved metabolic indication. Near-term research should test GLP-1 RAs as adjuncts rather than replacements for established SUD care, distinguish direct reward effects from weight loss and adverse-effect pathways, and embed risk minimization, patient-important outcomes, and equitable access into development from the outset.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42960702/",
     "screening_status": "não avaliado"

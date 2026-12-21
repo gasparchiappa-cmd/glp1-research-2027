@@ -1,5 +1,48 @@
 [
   {
+    "pmid": "43196449",
+    "title": "High-intensity interval training in obesity-related hypertension: targeting the shared mechanisms of blood pressure elevation and cardiac remodeling.",
+    "authors": [
+      "Corteletti Matheus",
+      "Li Duck",
+      "Baek Marleni"
+    ],
+    "journal": "Journal of hypertension",
+    "year": "2026",
+    "doi": "10.1097/HJH.0000000000004518",
+    "abstract": "Obesity is the leading modifiable cause of hypertension, and the two conditions act together on the heart. Expanded blood volume and cardiac output impose volume load, elevated blood pressure (BP) and arterial stiffening impose pressure load, and adiposity-related metabolic, inflammatory and neurohumoral disturbances amplify the myocardial response to both. The result is a continuum of hypertension-mediated cardiac damage - left ventricular hypertrophy, fibrosis and diastolic dysfunction - that culminates in heart failure with preserved ejection fraction. High-intensity interval training (HIIT) is a time-efficient form of exercise that acts on several nodes of this network simultaneously. In this review, we place hypertension at the centre of the relationship between obesity, HIIT and cardiac remodeling. HIIT lowers resting BP by approximately 4/2.5 mmHg on average, with larger reductions in people with hypertension, and improves endothelial function, insulin sensitivity, visceral adiposity and cardiorespiratory fitness; experimental studies additionally support favourable effects on renin-angiotensin signaling and cardiomyocyte calcium handling. Human evidence that HIIT reverses established structural remodeling, however, is limited to small, short-term trials showing improvements in diastolic and myocardial function rather than regression of left ventricular mass or fibrosis. We consider these findings alongside incretin-based therapies, which now reduce BP and left ventricular mass substantially, and argue that pharmacological weight loss and HIIT act on complementary rather than interchangeable targets. Adequately powered trials in patients with obesity-related hypertension, using ambulatory BP and cardiac magnetic resonance endpoints, are now required.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196449/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195629",
+    "title": "Incretin Receptor Agonists and Exercise in Obesity, a Systematic Review with Exploratory Meta-analysis of Comparative and Combined Evidence.",
+    "authors": [
+      "Brito Luiz A",
+      "Oliveira Amanda C",
+      "Oliveira Anna C",
+      "Santos Júlio C",
+      "Milhomem Lana P",
+      "Emerick Murilo R",
+      "Aguiar Samuel S",
+      "Franco Octávio L",
+      "Ribeiro Filipe M"
+    ],
+    "journal": "ACS pharmacology & translational science",
+    "year": "2026",
+    "doi": "10.1021/acsptsci.6c00086",
+    "abstract": "Obesity is a global health challenge that is strongly associated with type 2 diabetes and cardiovascular disease. Incretin receptor agonists produce substantial weight loss, whereas structured exercise provides distinct benefits for cardiorespiratory fitness, metabolic health, and body composition preservation. This systematic review synthesized clinical studies of GLP-1 receptor agonists, dual GLP-1/glucose-dependent insulinotropic polypeptide receptor agonists, structured exercise, and combined strategies in adults with obesity, overweight, or type 2 diabetes. Three databases were searched in accordance with PRISMA 2020, and 31 studies comprising approximately 10,044 participants were included. Pharmacotherapy trials consistently favored incretin-based treatment over placebo or usual care for the body weight and glycemic outcomes. However, direct drug-plus-exercise versus drug-alone comparisons were few, exercise prescriptions and background lifestyle programs were heterogeneous, and several studies evaluated counseling rather than supervised training. Only a subset of studies reported means and standard deviations in a form suitable for pooling, so the quantitative synthesis shown in the main figures is restricted to descriptive within-group changes from baseline to postintervention and does not estimate between-group treatment effects. Studies whose randomized contrast was dietary education or general physical activity advice were classified as background lifestyle care rather than structured exercise, and every study is classified individually so that no statement about supervised training rests on them. Direct between-group comparisons were performed on postintervention values for every outcome, and they are reported in the Supporting Information. No outcome differed significantly between groups in the studies that combined pharmacotherapy with an exercise or lifestyle cointervention, whereas body weight and body mass index favored the drug in the pharmacotherapy-only studies, as expected from established efficacy. Direct drug-plus-exercise versus drug-alone evidence was therefore summarized narratively, and heterogeneity was substantial for the glycemic outcomes. Limited evidence suggests a possible complementary benefit of combining pharmacotherapy with structured exercise, particularly for fitness, body composition, and weight maintenance, but the certainty and generalizability of this evidence remain limited. The evidence base consists of short trials conducted almost entirely in high-income settings, with limited geographic, ethnic, and socioeconomic diversity and little reporting of adherence or sex-stratified effects; therefore, it cannot establish how combined therapy would perform across diverse health systems and populations. These findings support individualized multidisciplinary obesity care while highlighting the need for adequately powered, factorial trials.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195629/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43140309",
     "title": "GLP-1-Based Therapies in Established Heart Failure: A Phenotype-Stratified Systematic Review and Meta-Analysis.",
     "authors": [
@@ -18,8 +61,7 @@
     "publication_types": [
       "Systematic Review",
       "Journal Article",
-      "Meta-Analysis",
-      "Review"
+      "Meta-Analysis"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43140309/",
     "screening_status": "não avaliado"

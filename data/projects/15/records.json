@@ -39,6 +39,86 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43193477",
+    "title": "Activating nucleus tractus solitarius neurons that project to the nucleus accumbens attenuates cocaine seeking via enhanced GLP-1 signaling in the ventral striatum of rats.",
+    "authors": [
+      "Merkel Riley",
+      "Caffrey Antonia",
+      "Hernandez Nicole S",
+      "Weir Vanessa",
+      "Zhou Maggie S",
+      "Schmidt Heath D"
+    ],
+    "journal": "Translational psychiatry",
+    "year": "2026",
+    "doi": "10.1038/s41398-026-04493-6",
+    "abstract": "Recent studies indicate that pharmacological activation of central glucagon-like peptide-1 receptors (GLP-1Rs) attenuates voluntary drug-taking and -seeking behaviors in rodents. These findings suggest that activating endogenous GLP-1-producing neurons in the brain could represent an alternative approach to reducing drug-mediated behaviors. Here, we used a dual-virus chemogenetic strategy to delineate the role of nucleus tractus solitarius (NTS) projections to the nucleus accumbens (NAc) in the reinstatement of cocaine-seeking behavior, an established animal model of relapse. We found that chemogenetic activation of NTS→NAc core or NTS→NAc shell projections significantly reduced drug seeking without affecting food intake or body weight during abstinence in cocaine-experienced rats. Furthermore, our studies revealed that chemogenetic activation of NTS→NAc projections attenuated cocaine seeking through a GLP-1R-dependent mechanism of action. Using in vivo calcium imaging in transgenic rats, we discovered that the suppressive effects of a GLP-1R agonist on cocaine reinstatement were associated with reduced cocaine seeking-associated calcium signals in GABAergic NAc neurons. Consistent with these results, systemic administration of a GLP-1R agonist during abstinence decreased c-Fos expression in dopamine type 1 receptor (D1R)-expressing medium spiny neurons (MSNs). Taken together, these findings highlight endogenous NTS→NAc circuits that can be targeted to reduce cocaine seeking.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193477/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43193451",
+    "title": "Exploring the immunomodulatory effects of GLP-1 receptor agonists in atopic dermatitis: a clinical and mechanistic perspective.",
+    "authors": [
+      "Dresner Julianna",
+      "Wang Jun"
+    ],
+    "journal": "The British journal of dermatology",
+    "year": "2026",
+    "doi": "10.1093/bjd/ljag444.080",
+    "abstract": "Atopic dermatitis (AD) is a chronic inflammatory skin disease driven by type 2 immune dysregulation, epidermal barrier dysfunction, and neuroimmune interactions. The main cytokines involved in the condition are interleukins (IL)-4, IL-13, IL-31, and IL-33 which cause inflammation and pruritus in patients affected by AD. Other immunomodulators that contribute to the pathogenesis of AD include the NLRP3 inflammasome and NF-κB signaling which increase immune activation in the affected skin and worsen symptoms1-3. Current data also shows a link between obesity and increased prevalence and severity of AD. This is thought to be associated with pro-inflammatory mediators that are derived from adipose tissue such as TNF-α, IL-6, IL-1β. These immunomodulators exacerbate inflammation and impair response to treatment in patients with AD4-6. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) were originally developed for treatment of type 2 diabetes and obesity. However, these medications have also demonstrated broader immunomodulatory properties and benefits beyond just metabolic control. GLP1-RAs have been shown to suppress NF-κB, JNK, and NLRP3 inflammasome pathways, reduce pro-inflammatory cytokines (TNF-α, IL-1β, IL-6), and enhance anti-inflammatory IL-10 signaling7-10. These added benefits of GLP-1RAs have led to emerging research on their therapeutic potential in inflammatory skin diseases. We conducted a narrative review of existing literature of preclinical, translational, and clinical research. Based on these studies, we evaluated the mechanistic rationale and emerging evidence for GLP-1RA use in AD. Databases including PubMed, Embase, and Cochrane were searched through 2026 for studies that examine GLP-1RA effects on immune pathways related to the pathogenesis of AD, clinical outcomes in other inflammatory skin conditions, and the obesity-AD axis. GLP-1RAs have anti-inflammatory effects through both direct (receptor-mediated) and indirect (weight loss-dependent) mechanisms.9,11 Direct immunomodulation involves inhibition of NF-κB and NLRP3 inflammasome activation, reduction of macrophage-derived pro-inflammatory cytokines, suppression of Th17 responses, and promotion of regulatory T-cell activity.8,12,13 GLP-1R activation decreases systemic inflammation through the gut-brain neuroimmune axis and signaling in both adrenergic and opioid receptors.13 GLP-1 receptors are also expressed in cutaneous tissues. Data shows these medications have effects on keratinocyte migration, fibroblast function, and wound healing in the skin.14 Existing research on GLP-1RAs in the treatment of inflammatory skin conditions such as psoriasis and hidradenitis suppurativa has shown significant benefits. For example, Psoriasis Area and Severity Index (PASI) have seen reductions of 40-80%, C-reactive protein and IL-6 levels have decreased, and there have been reductions in dermal γδ T-cell density and TNF-α-producing monocytes.10,15 Currently, there is little direct clinical data showing the benefit of GLP-1RAs in the AD population specifically. However, the plausibility of potential benefit is apparent through several shared pathogenic pathways. For instance, the NLRP3 inflammasome plays an important role in the pathogenesis of AD by modulating Th2/Th1 immune deviation and driving IL-1β, IL-18, and IL-33 production in affected skin. This immunomodulator is a target of GLP-1RAs and therefore has potential for decreasing inflammation and reducing the symptom severity of AD.1,2,16 In addition, obesity-associated systemic inflammation worsens AD severity and decreases responsiveness to first line therapies.5 This is another potential mechanistic overlap that could lead to potential benefit of GLP-1RAs in AD, especially in the obese population. GLP-1RAs have immunomodulatory properties that align with key pathogenic pathways in AD, including NLRP3 inflammasome activation, NF-κB-mediated cytokine production, and obesity-driven systemic inflammation. Although clinical evidence supporting the use of GLP-1RA's in treating other inflammatory skin conditions like psoriasis and hidradenitis suppurativa is promising, there are still no direct clinical trials evaluating their use in AD. The cross over between metabolic and type 2 immune dysregulation in AD, especially in obese patients, provides a strong basis for future research. Future research should study endpoints that assess both cutaneous disease activity and systemic inflammatory biomarkers. Randomized control trials are needed to determine whether GLP-1RAs can serve as adjunctive therapy in treatment of AD.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193451/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43191714",
+    "title": "Glucagon-Like Peptide-1 Receptor Agonists and Anabolic-Androgenic Steroid Use Disorder: A Translational Psychiatric Perspective.",
+    "authors": [
+      "Del Sant Lorena Catarina",
+      "Janovsky Carolina Castro Porto Silva",
+      "Mari Flora Chaves",
+      "Marchetti Lucas Cese",
+      "Pochini Alberto de Castro",
+      "Mari Jair de Jesus"
+    ],
+    "journal": "Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999)",
+    "year": "2026",
+    "doi": "10.47626/1516-4446-2026-5281",
+    "abstract": "Anabolic-androgenic steroid (AAS) use disorder is a clinically consequential but understudied condition without an established pharmacotherapy. Continued use may reflect interacting reinforcement processes, endocrine withdrawal, and appearance-related concerns. Glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs), used for diabetes and obesity, are being investigated for substance use disorders. Randomized trials in alcohol use disorder have yielded encouraging but heterogeneous findings, including positive consumption outcomes and negative primary endpoints. No study has yet administered a GLP-1RA to people with AAS use disorder; the absence of direct AAS-specific evidence is the central limitation of the field. This narrative critical appraisal integrates the psychiatric phenotype of problematic AAS use with the emerging GLP-1 literature and examines the limits of translation. Unlike conventional intoxicants, AAS provide delayed reinforcement through muscularity, strength, and social validation, alongside direct reward-related effects demonstrated experimentally. Preclinical studies implicate dopaminergic and endogenous opioid mechanisms in AAS reinforcement and show that GLP-1 signaling can modify drug-related behavior. However, shared circuitry does not establish therapeutic responsiveness, and clinically relevant exposure of human mesolimbic targets to peripheral GLP-1RAs remains uncertain. We specify which components of the disorder are plausible targets, which observations would weaken the hypothesis, and how muscularity-related reinforcement could offset anticipated benefit. Appetite suppression, body-composition change, muscle dysmorphia, and withdrawal-related depression create population-specific concerns. We propose staged research: AAS-specific experiments with selectivity controls, prospective phenotyping with responsive instruments, and, if justified, feasibility-first proof-of-concept trials. Current evidence supports investigation, not off-label treatment; psychiatric, endocrine, nutritional, and psychological care remain essential.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191714/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43189985",
+    "title": "GLP-1 Receptor Agonists in Pain Medicine: Analgesic Potential or Pharmacokinetic Interference?",
+    "authors": [
+      "Raffa Robert B",
+      "Breve Frank",
+      "Pergolizzi Joseph V",
+      "Varrassi Giustino"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.121148",
+    "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists (GLP-1RAs), developed originally for type 2 diabetes (T2D) and later for obesity, are now among the most widely prescribed drugs in the United States. In addition to the pancreas, GLP-1 receptors are expressed in the hypothalamus, brainstem, microglia of the spinal dorsal horn, dorsal root ganglia, and enteric nervous system. GLP-1RAs are therefore candidate analgesics: preclinical and translational studies link GLP-1 receptor activation to reduced neuroinflammation, inhibition of microglial activation, enhanced endogenous opioid (β-endorphin) signaling, and reduced oxidative stress, with potential clinical application in diabetic peripheral neuropathy (DPN), osteoarthritis, headache and idiopathic intracranial hypertension, visceral pain, and opioid use disorder. On the other hand, GLP-1RA-induced delay in gastric emptying alters the absorption rate of co-administered oral medications, including acetaminophen, and increases the risk of retained gastric contents and pulmonary aspiration during anesthesia, prompting formal perioperative guidance from the American Society of Anesthesiologists and multi-society consensus statements. We synthesize the mechanistic, clinical, and pharmacokinetic evidence, summarize the evidence by pain condition, and outline practical considerations for managing patients concurrently treated with GLP-1RAs. We conclude that GLP-1 receptor agonism is both a mechanistically rational candidate analgesic strategy and a potentially clinically relevant, underrecognized source of pharmacokinetic interference, particularly at treatment initiation and dose escalation. This duality warrants attention in pain practice.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189985/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43133103",
     "title": "From Metabolism to Mind: Repurposing GLP-1 Receptor Agonists for Substance Use Disorders.",
     "authors": [
@@ -314,7 +394,8 @@
     "doi": "10.1080/17512433.2026.2758041",
     "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), established treatments for type 2 diabetes and obesity, are being investigated for substance use disorders (SUDs). Randomized evidence is emerging in alcohol use disorder (AUD), while evidence for opioid, nicotine, cocaine, cannabis, and stimulant use disorders remains mixed, observational, or investigational. This targeted narrative review integrates PubMed/MEDLINE literature, US Food and Drug Administration guidance and labeling, and ClinicalTrials.gov records available through 15 July 2026, with targeted literature and registry updates through 20 October 2026. It evaluates mechanistic plausibility, randomized and real-world human evidence, agent- and dose-specific pharmacology, co-treatment with established SUD medications, safety, adherence, benefit-risk assessment, harm reduction, equity, and trial design. The evidence is sufficient to justify indication-specific clinical development, especially for AUD, but currently insufficient for routine off-label treatment of SUDs for patients without an approved metabolic indication. Near-term research should test GLP-1 RAs as adjuncts rather than replacements for established SUD care, distinguish direct reward effects from weight loss and adverse-effect pathways, and embed risk minimization, patient-important outcomes, and equitable access into development from the outset.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42960702/",
     "screening_status": "não avaliado"

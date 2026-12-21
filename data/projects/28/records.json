@@ -94,6 +94,48 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43212984",
+    "title": "Overcoming Barriers To Oral Peptide Delivery: A Mechanistic Advance With Relevance To AD/ADRD Therapeutics.",
+    "authors": [
+      "Schneebeli Severin T.",
+      "Colston Kyle J.",
+      "Faivre Kyle T.",
+      "Funk James E.",
+      "Soliman Ahmed"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_009449",
+    "abstract": "Peptide therapeutics are promising candidates for Alzheimer’s disease and related dementias (AD/ADRD) due to their high specificity and ability to target amyloid processing, tau pathology, neuroinflammation, and synaptic dysfunction. However, most peptide drugs require chronic injections because long, polar peptides exhibit poor oral bioavailability. For AD/ADRD patients, who often experience cognitive impairment and increased caregiver dependence, injectable therapies impose a substantial practical and psychological burden. Enabling oral peptide delivery is therefore a critical unmet need. We employed scalable all‐atom constant pH molecular dynamics (CpHMD) simulations combined with experimental validation to elucidate the molecular mechanism of permeation‐enhancer‐assisted oral peptide absorption. Our previously published study (Colston et al., Nature Communications, 2025) investigated the clinically approved permeation enhancer salcaprozate sodium (SNAC) using semaglutide as a model peptide. Simulations captured environment‐dependent protonation, aggregation, and membrane interactions involving hundreds of ionizable groups, supported by NMR spectroscopy, dynamic light scattering, and membrane‐mimetic experiments. We identified a previously unrecognized transcellular permeation mechanism in which the permeation enhancer salcaprozate sodium (SNAC) dynamically aggregates and forms fluid, SNAC‐filled membrane defects that preserve bilayer integrity while enabling peptide incorporation. This mechanism is summarized schematically (Figure 1), highlighting a “quicksand‐like” process in which mobile SNAC molecules redistribute around the peptide to facilitate membrane traversal. Experimental measurements demonstrate that SNAC forms concentration‐dependent aggregates in membrane‐mimetic environments (Figure 2), supporting its ability to generate dynamic, non‐disruptive membrane defects. Large‐scale CpHMD simulations further showed spontaneous recruitment of peptide‐SNAC aggregates to the membrane followed by progressive peptide incorporation into the SNAC‐rich phase (Figure 3), validating the proposed permeation mechanism. This work established a mechanistically validated framework for oral delivery of long, polar peptides with direct relevance to AD/ADRD therapeutics. By addressing a key delivery barrier and reducing reliance on injectable dosing, these findings support future development of orally administered peptide treatments that could improve adherence, reduce caregiver burden, and enhance quality of life for individuals living with AD/ADRD. Figure 1. Proposed mechanism of SNAC‐assisted oral peptide permeation. Figure 2. DLS data, showing that SNAC forms concentration‐dependent aggregates in membrane‐mimetic environments. Figure 3. CpHMD trajectory showing peptide incorporation into a SNAC‐rich membrane defect.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212984/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43197643",
+    "title": "Optimising outcomes in obese patients undergoing total hip arthroplasty and total knee arthroplasty: a narrative review.",
+    "authors": [
+      "Merchant Amaan A",
+      "Imran Maryam",
+      "Onochie Elliot",
+      "Al-Jabri Talal",
+      "Miles Jonathan",
+      "Skinner John A",
+      "Kayani Babar"
+    ],
+    "journal": "EFORT open reviews",
+    "year": "2026",
+    "doi": "10.1530/EOR-2026-0068",
+    "abstract": "Obesity is increasingly prevalent among patients undergoing total joint arthroplasty and is associated with higher rates of perioperative complications, including prosthetic joint infection (PJI), wound complications, venous thromboembolism, and revision surgery. Comprehensive preoperative optimisation is critical in obese patients, including management of comorbidities such as diabetes, anaemia, malnutrition, osteoporosis, smoking, alcohol misuse, and psychological disorders, all of which independently increase perioperative risk and influence surgical outcomes. Weight-loss interventions, including bariatric surgery, may improve perioperative risk profiles. Pharmacological therapies, such as GLP-1 receptor agonists, demonstrate promise, with significant preoperative weight loss and reduced postoperative complications, including lower rates of PJI and readmission at 90 days. Intraoperative challenges in obese patients include limited surgical exposure, longer operative times, and increased technical complexity, requiring longer surgical incisions, specialised instrumentation, careful implant selection, and consideration of technologies such as robotic-assisted surgery. Enhanced perioperative management is essential, including weight-adjusted antibiotic prophylaxis, appropriate thromboprophylaxis, meticulous wound management, and multidisciplinary postoperative care to reduce complications and facilitate early mobilisation. Despite increased complication risks, obese patients generally achieve substantial improvements in pain, function, and patient-reported outcomes after total hip or knee arthroplasty, supporting equitable access when appropriate risk stratification and multidisciplinary optimisation strategies are implemented.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197643/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43173601",
     "title": "Body Mass Index and Patient-Reported Quality of Life and Well-Being in Adults with Weight-Loss Treatment Histories: A Two-Centre Cross-Sectional Study.",
     "authors": [
@@ -342,7 +384,8 @@
     "doi": "10.1017/S1092852926101357",
     "abstract": "Health-related quality of life (HRQoL) is a key patient-centered outcome and a major unmet need in major depressive disorder (MDD). Glucagon-like peptide-1 receptor agonists (GLP-1RAs) such as semaglutide have been suggested to improve HRQoL in populations with obesity and diabetes, yet their impact on HRQoL in MDD remains unknown. This exploratory secondary analysis of a 16-week, double-blind, placebo-controlled randomized clinical trial evaluated the effects of adjunctive oral semaglutide on HRQoL, measured using the 36-Item Short Form Health Survey (SF-36), in adults with MDD. Models accounted for age, sex, and changes in depressive symptom severity (Hamilton Depression Rating Scale-17). In exploratory analyses, associations between changes in HRQoL and motivational function (Effort Expenditure for Rewards Task), global cognition, and metabolic parameters were also examined. Seventy-two participants were randomized (semaglutide = 35; placebo = 37). A significant treatment-by-time interaction was observed for SF-36 total scores (p = 0.027), with greater improvement in the semaglutide group at week 16 (+11.8 vs. +4.0 points; p = 0.015). Improvements in HRQoL were moderated by changes in motivation (β = -1.80, p = 0.038) and partially mediated by reductions in hemoglobin A1C (indirect effect = 5.20, 95% CI 0.77, 11.53). In this secondary analysis, adjunctive oral semaglutide was associated with greater improvements in HRQoL compared to placebo in adults with MDD, possibly through metabolic and motivational pathways, and after adjusting for mood symptoms. These findings should be interpreted as exploratory and support further investigation of metabolic interventions targeting recovery-oriented outcomes in depression.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Randomized Controlled Trial"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43109210/",
     "screening_status": "não avaliado"
@@ -716,7 +759,8 @@
     "doi": "10.1016/j.brainresbull.2026.112222",
     "abstract": "Epilepsy is a serious neurological condition characterized by spontaneous recurrent seizures affecting approximately 83 million people worldwide. Type 2 diabetes (T2D) and obesity are highly prevalent in persons with epilepsy, significantly influencing long-term outcomes, quality of life, and mortality. Traditionally, glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are used to treat T2D and obesity, and they have recently been highlighted as a therapeutic intervention for neurological disorders, including epilepsy. In epilepsy, adenosine signaling plays a crucial role, as it not only controls seizures but also affects epileptogenesis. As a metabolite and metabolic regulator adenosine is also implicated in the pathophysiology of T2D and obesity. The involvement of adenosine in both conditions raises the possibility of convergent mechanisms implicated in the antiepileptic effects of GLP-1 RAs. This review provides a comprehensive overview of the effects of GLP-1 RAs and adenosine in epilepsy and their convergent mechanisms, which could serve as a basis for synergistic therapeutic applications and insight into their underlying mechanisms. GLP-1 RAs affect several mechanisms shared with adenosine signaling. These include reduction of astrogliosis, neuroinflammation, and mTOR activity, and restoration of the excitation and inhibition balance by suppressing the glutamatergic pathway and upregulating the GABAergic pathway. In peripheral organs, direct convergent mechanisms between adenosine signaling and GLP-1 RAs include interactions between adenosine deaminase and dipeptidylpeptidase-4, lipid metabolism, and pancreatic β-cell homeostasis. These convergent mechanisms highlight the need to further investigate possible bidirectional relationships with the involvement of adenosine in both conditions.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43039199/",
     "screening_status": "não avaliado"
@@ -1617,8 +1661,7 @@
     "doi": "10.1007/s12325-026-03804-z",
     "abstract": "The introduction of highly effective incretin-based therapies has transformed obesity management by achieving weight loss previously attainable mainly with bariatric surgery. However, the accompanying reduction in lean body mass has raised concerns regarding treatment-induced sarcopenia, particularly among older adults and other vulnerable populations. In this perspective, we argue that interpreting lean mass loss in isolation may be misleading. Current evidence indicates that approximately one-quarter to one-third of total weight loss consists of lean mass, a proportion comparable to that observed with other effective weight-loss interventions and consistent with physiological body composition remodeling rather than pathological muscle loss. Importantly, incretin therapies preferentially reduce fat mass, improve the lean-to-fat mass ratio, and are associated with improvements in physical function, mobility, and health-related quality of life. These observations challenge the assumption that reductions in lean body mass necessarily translate into clinically meaningful sarcopenia. Nevertheless, skeletal muscle health deserves particular attention in older adults and individuals with pre-existing sarcopenia, frailty, chronic kidney or cardiovascular disease, chronic inflammatory conditions, or poor nutritional status. In these populations, routine assessment of muscle strength and physical performance, together with adequate protein intake and structured resistance exercise, should complement pharmacological obesity treatment. Future research should prioritize muscle quality and function rather than lean mass alone to better define the clinical significance of body composition changes during incretin therapy.",
     "publication_types": [
-      "Editorial",
-      "Review"
+      "Editorial"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42804080/",
     "screening_status": "não avaliado"

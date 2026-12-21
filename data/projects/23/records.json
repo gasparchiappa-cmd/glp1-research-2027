@@ -1,5 +1,53 @@
 [
   {
+    "pmid": "43217435",
+    "title": "Glucagon-like peptide-1 (GLP-1) based therapy and pharmacoequity in cardiovascular care: Disparities across a measurable treatment cascade.",
+    "authors": [
+      "Parvathaneni Adeesh",
+      "Asafu-Adjaye Don",
+      "Ferdinand Keith C"
+    ],
+    "journal": "American heart journal plus : cardiology research and practice",
+    "year": "2027",
+    "doi": "10.1016/j.ahjo.2026.101054",
+    "abstract": "To measure initiation and persistence of glucagon-like peptide-1 (GLP-1)-based therapy (GLP-1 receptor agonists or tirzepatide) by race, ethnicity, and sex in three trial-supported cardiovascular indications. Retrospective cohort study with propensity-score matching. TriNetX US Collaborative Network; index year 2024. Adults with type 2 diabetes and atherosclerotic cardiovascular disease (ASCVD) or chronic kidney disease (cohort A, primary), ASCVD with body mass index ≥27 kg/m2 without diabetes (cohort B), or heart failure with preserved ejection fraction and body mass index ≥30 kg/m2 (cohort C). None. First GLP-1-based therapy prescription within 12 months among non-users, and a repeat record at 9 to 15 months among initiators. In cohort A (n = 839,949), 22.3% had prior use and 7.4% of the remainder started therapy. After matching, non-Hispanic Black patients started less often than non-Hispanic White patients (6.9% vs 9.0%; risk ratio [RR] 0.76, 97.5% CI 0.74 to 0.79), a larger difference than in lipid testing (RR 0.95). Hispanic patients also started less often (RR 0.89), but lipid testing was equally lower. Matched non-Hispanic Black patients also started less often in cohorts B (RR 0.63) and C (RR 0.85). Women started more often than men in all cohorts. Persistence was not lower among non-Hispanic Black or Hispanic initiators. Few eligible patients started GLP-1-based therapy within a year. After matching on recorded characteristics, non-Hispanic Black patients started less often than non-Hispanic White patients in all three cohorts, and women started more often than men.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217435/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213322",
+    "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Habib Vivyan",
+      "Masaud Muhammad Saad",
+      "Waseem Muhammad Usama",
+      "Ulfat Rida",
+      "Afzal Mah Rukh",
+      "Idrees Mohammad",
+      "Khan Muhammad Suleman",
+      "Raheel Harram",
+      "Khalid Muddassir",
+      "Ibrahim Maheen",
+      "Jan Dawood",
+      "Harris Mohammad",
+      "Fatima Sumia",
+      "Segawa Fred"
+    ],
+    "journal": "Endocrinology, diabetes & metabolism",
+    "year": "2027",
+    "doi": "10.1002/edm2.70404",
+    "abstract": "Liraglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, offers cardiometabolic benefits, but its renal effects in patients with Type 2 diabetes mellitus (T2DM) remain incompletely established. This systematic review and meta-analysis evaluated its effects on renal function, glycaemic control, and cardiovascular risk factors when added to standard therapy. PubMed, Embase, and ClinicalTrials.gov were searched from inception to April 2026 for randomised controlled trials (RCTs) comparing liraglutide with placebo or usual care in adults with T2DM. Primary outcomes were estimated glomerular filtration rate (eGFR) and urinary albumin-to-creatinine ratio (UACR). Secondary outcomes included glycated haemoglobin (HbA1c), body mass index (BMI), body weight, systolic blood pressure (SBP), and safety outcomes. Random-effects models were used to calculate mean differences (MD) or risk ratios (RR), with 95% confidence intervals (CI). Five RCTs involving 430 participants (217 liraglutide, 213 controls) were included. Liraglutide did not significantly affect eGFR (MD -2.66 mL/min/1.73 m2, 95% CI: -7.06-1.73), but reduced UACR (MD -119.30 mg/g, 95% CI: -190.44 to -48.16), based on one trial. Significant reductions occurred in HbA1c (MD -0.66%, 95% CI: -1.19 to -0.14) and body weight (MD -1.61 kg, 95% CI: -2.93 to -0.30). Changes in BMI and SBP were nonsignificant. Liraglutide increased attainment of HbA1c below 7% (RR 2.68, 95% CI: 1.85-3.89) and treatment discontinuation due to adverse events (RR 4.87, 95% CI: 1.81-13.11). Hypoglycaemia risk was comparable between groups. Liraglutide improves glycaemic control and reduces body weight in T2DM, with a preliminary signal of reduced albuminuria but no significant improvement in eGFR or SBP. Larger, longer-term trials are needed to establish its renal benefits and safety.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43134597",
     "title": "The College Divide in Health and Wellbeing, 2025.",
     "authors": [
@@ -14,6 +62,23 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43134597/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43078995",
+    "title": "Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD.",
+    "authors": [
+      "Verma Ashish",
+      "Zhang Jie"
+    ],
+    "journal": "Nature reviews. Nephrology",
+    "year": "2027",
+    "doi": "10.1038/s41581-026-01153-2",
+    "abstract": "",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43078995/",
     "screening_status": "não avaliado"
   },
   {
@@ -341,6 +406,59 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42735883",
+    "title": "Prior GLP-1RA or tirzepatide use and early cardiorenal outcomes after metabolic and bariatric surgery.",
+    "authors": [
+      "Tseng Ting-Chun",
+      "Chang Renin"
+    ],
+    "journal": "The American journal of medicine",
+    "year": "2027",
+    "doi": "10.1016/j.amjmed.2026.09.010",
+    "abstract": "Our intention was to compare early postoperative cardiovascular and kidney outcomes after metabolic and bariatric surgery (MBS) according to prior glucagon-like peptide-1 receptor agonist (GLP-1RA) or tirzepatide use. This retrospective cohort study used the US Medical Records Database. Adults undergoing MBS from 2016 through 2025 were included. Prior use was defined by at least 1 GLP-1RA or tirzepatide prescription from 365 to 7 days before MBS; patients with prescriptions closer to surgery were excluded. Prior users and nonusers were propensity score matched 1:1. The primary outcome was 4-point major adverse cardiovascular events (MACE), and a key secondary outcome was early postoperative kidney events, assessed from postoperative day 1 through day 90. After matching, each group included 11,052 patients, with well-balanced baseline characteristics. Prior use was associated with lower risks of 4-point MACE (36 patients [0.3%] vs 67 patients [0.6%]; hazard ratio [HR], 0.535; 95% CI, 0.357-0.803) and early postoperative kidney events (158 patients [1.4%] vs 256 patients [2.3%]; HR, 0.613; 95% CI, 0.502-0.747). Prior GLP-1RA or tirzepatide use was also associated with lower risks of coronary events and heart failure. Among adults undergoing MBS, prior GLP-1RA or tirzepatide use was associated with lower 90-day risks of 4-point MACE and early postoperative kidney events. These findings support further investigation of preoperative metabolic optimization strategies and their potential role in improving postoperative cardiorenal outcomes.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42735883/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42634097",
+    "title": "Targeting Overweight and Obesity Phenotypes for Secondary Prevention of Cardiovascular Disease: A Call to Action for the Middle East and Beyond.",
+    "authors": [
+      "Almahmeed Wael",
+      "Barajas-Gamboa Juan S",
+      "Zubaid Mohammad",
+      "Al Ozairi Ebaa",
+      "Shehab Abdullah",
+      "Al-Rasadi Khalid",
+      "Abi Khalil Charbel",
+      "Al Busaidi Noor",
+      "Al Sindi Fahad",
+      "Awan Zuhier",
+      "Ali Tomader",
+      "Al-Humood Khaldoon",
+      "Al Awadi Fatheya",
+      "Al Hadad Mohammed",
+      "Al Kindi Manal",
+      "Al Habib Khalid",
+      "Al Waili Khalid",
+      "Alsaeed Maryam",
+      "Tash Adel",
+      "Sabbour Hani"
+    ],
+    "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+    "year": "2027",
+    "doi": "10.1111/obr.70204",
+    "abstract": "Although there are conflicting clinical data on the efficacy of weight reduction in reducing secondary events in patients with comorbid overweight and obesity (OAO) and cardiovascular disease (CVD), there is excellent epidemiological and biological evidence of a cause-effect relationship between OAO, CVD, and other systemic complications. There is also new interventional evidence that pharmacotherapies improve cardiovascular, hepatic, and renal outcomes in individuals with OAO and pre-existing CVD. New trial data confirm that not all weight loss strategies are equal in terms of reducing cardiovascular risk. Using Global Burden of Disease data and a pooled analysis of registry data on ~30,000 patients with CVD, we estimate that about 34 million patients across the Middle East could benefit from secondary prevention of CVD by targeting OAO phenotypes. Implementing secondary prevention in practice will require updating clinical guidelines on both obesity management and CVD secondary prevention, as well as policy changes that allow for reimbursement. Crucially, it will also require a philosophical shift that there exist distinct OAO phenotypes for which treatment success is not solely dictated by weight loss. The cumulative burden of future cardiovascular risk is set to increase, mandating comprehensive strategies to implement secondary prevention in at-risk groups, including children.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42634097/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42585629",
     "title": "Preoperative Glucagon-like Peptide-1 Receptor Agonists and Postoperative Outcomes: An Observational Analysis.",
     "authors": [
@@ -362,6 +480,414 @@
       "Observational Study"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42585629/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42208060",
+    "title": "Safety, tolerability, and efficacy of GLP-1 receptor agonists (GLP-1 RA) in the management of post-liver transplant weight gain: A multicenter, observational study.",
+    "authors": [
+      "Khan Mohammad Qasim",
+      "Becchetti Chiara",
+      "Jouid Mahmoud Riyam",
+      "Mortuza Rokhsana",
+      "Panda Saurav",
+      "Pierluissi Valeria",
+      "Stegagnini Marta",
+      "Punchhi Gopika",
+      "Bajunayd Amani",
+      "Viganò Raffaella",
+      "Ogunsakin Ebenezer",
+      "Elzaanoun Reyad",
+      "Wadhwani Arpana Kumari",
+      "Belli Luca Saverio",
+      "Berzigotti Annalisa",
+      "Watt Kymberly D"
+    ],
+    "journal": "Liver transplantation : official publication of the American Association for the Study of Liver Diseases and the International Liver Transplantation Society",
+    "year": "2027",
+    "doi": "10.1097/LVT.0000000000000917",
+    "abstract": "Post-liver transplant (LT) weight gain and metabolic dysfunction predispose to cardiovascular (CV) morbidity, allograft steatosis, and reduced long-term survival. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) promote weight loss and improve cardiometabolic health, yet evidence in liver transplant recipients (LTRs) is limited. We aimed to evaluate the safety, tolerability, and efficacy of GLP-1 RAs in post-LT weight management. We performed a multicenter retrospective cohort study of adult LTRs treated with GLP-1 RAs across 4 international centers (January 1, 2010-June 30, 2025). Regular GLP-1 RA users were compared with matched non-users by age, sex, obesity, and diabetes status, transplant year, and center. The primary outcome was the change in body weight 1-year post-exposure. Secondary outcomes included glycemic and lipid profiles, kidney and allograft function, immunosuppression effects, major adverse cardiovascular events (MACE), and adverse effects. Longitudinal analyses used linear mixed models with multiple imputation. Among 104 GLP-1 RA users, 68.3% initiated therapy for diabetes; subcutaneous semaglutide was most used at a median dose of 0.82±0.46 mg weekly. Treatment led to significant reductions in body weight (-3.8 kg; -3.9%, p <0.001), body mass index (BMI) (-1.6 kg/m 2 ; -5.0%, p <0.001), and glycated hemoglobin (HbA1c) (-0.48%, p =0.002), with modest lipid improvement. Liver function tests and immunosuppression trough levels remained stable, and no treatment-limiting adverse events occurred. In matched analyses (80 GLP-1 RA users vs. 116 non-users), GLP-1 RAs facilitated greater weight loss (-3.4 kg difference, p =0.009) and HbA1c reduction (-0.43% difference in HbA1c, p =0.042) without increased risk of allograft dysfunction, T-cell-mediated rejection (TCMR), or MACE. This multicenter, international study demonstrates GLP-1 RAs are safe and moderately effective in reducing weight and improving metabolic parameters post-LT, without adverse effects on allograft function or immunosuppression, despite limitations of low dosing. Prospective, randomized trials of GLP-1 RAs in LTRs are thus warranted.",
+    "publication_types": [
+      "Journal Article",
+      "Multicenter Study",
+      "Observational Study"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42208060/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43218576",
+    "title": "Metabolic dysfunction-associated steatotic liver disease: epidemiology, risk factors, pathophysiology, clinical features, diagnosis and management.",
+    "authors": [
+      "Khil Jaewon",
+      "Kim Sung Min",
+      "Park Haeun",
+      "Zhou Xiao-Dong",
+      "Zheng Ming-Hua",
+      "Jeong Seogsong"
+    ],
+    "journal": "Signal transduction and targeted therapy",
+    "year": "2026",
+    "doi": "10.1038/s41392-026-03130-4",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) has become the dominant liver phenotype of the global metabolic burden. It links obesity, diabetes, dyslipidemia, cardiovascular disease, and chronic kidney disease with progressive hepatic fibrosis, cirrhosis, hepatocellular carcinoma, and the need for liver transplantation. In this review, we synthesize recent advances in MASLD epidemiology, cardiometabolic and genetic risk factors, pathophysiology, clinical features, diagnosis, and management. We trace intrahepatic progression from excess substrate delivery and hepatocellular lipotoxic stress through inflammatory and immune activation, hepatic stellate-cell activation, extracellular-matrix remodeling, fibrosis, cirrhosis, and hepatocellular carcinoma. Alongside this progression, we consider the systemic cardiovascular, renal, and extrahepatic disease burden that shapes patient outcomes. We highlight how genetic studies, single-cell and spatial omics, and emerging biomarkers are refining our understanding of disease heterogeneity and fibrosis biology. We also review current non-invasive assessment methods and the rapidly evolving therapeutic landscape, including cardiometabolic interventions, resmetirom, semaglutide, and emerging antifibrotic and nucleic-acid-based strategies. Finally, we discuss a hypothesis requiring prospective tissue-anchored validation: cellular and spatial insights may complement conventional fibrosis staging by describing dynamic biological processes that histological stage alone does not capture. Together, these advances are moving MASLD care toward more integrated, biologically informed approaches to risk assessment, disease modification, and prevention of liver-related and systemic complications.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218576/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213732",
+    "title": "Association of a combined CTI-PNI phenotype with cardiovascular and renal outcomes in patients with cardiovascular-kidney-metabolic syndrome receiving SGLT2 inhibitors and/or semaglutide: a multicenter retrospective cohort study.",
+    "authors": [
+      "Qin Yan",
+      "Wang Zi",
+      "Shen Yun",
+      "Chen Cen",
+      "Cao Chang",
+      "Wei Yichou",
+      "Ye Yanrong",
+      "Lv Qianzhou"
+    ],
+    "journal": "Frontiers in cardiovascular medicine",
+    "year": "2026",
+    "doi": "10.3389/fcvm.2026.1971161",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome is associated with increased risk of major adverse cardiovascular events (MACE) and renal events. Although sodium-glucose cotransporter-2 inhibitors (SGLT2i) and glucagon-like peptide-1 receptor agonists (GLP-1RA) improve cardiorenal outcomes, the prognostic relevance based on metabolic-inflammatory and nutritional status in patients receiving these therapies remains unclear. This study aimed to evaluate the association of a C-reactive protein-triglycerides-fasting glucose index (CTI) and the prognostic nutritional index (PNI) with primary composite outcome in patients with CKM syndrome receiving these therapies. This multicenter retrospective study included patients with CKM syndrome who received SGLT2i and/or semaglutide upon discharge. Patients were categorized to a primary cohort (n = 1,603) and an independent validation cohort (n = 399), with median follow-up duration of 19 months and 15 months, respectively. Patients were classified into four CTI-PNI phenotypes using the primary cohort median CTI value (9.8) and a literature-supported PNI threshold of 50. The primary outcome was a composite of major adverse cardiovascular events (MACE) and renal events, and this composite endpoint was predominantly driven by MACE. Multivariable Cox proportional hazards models and subgroup analyses were performed in the primary cohort to identify independent factors associated with the primary outcome. Associations were examined using multivariable cox models in the primary cohort and unadjusted survival comparisons in the validation cohort. The primary and validation cohorts experienced 157 and 31 primary outcome events, respectively, predominantly MACE. Phenotypes characterized by high CTI/high PNI or high CTI/low PNI were associated with higher risk in model 1, after additional adjustment for NT-proBNP, the association persisted for high CTI/high PNI but was attenuated for phenotype D. Lower eGFR was associated with higher risk. Patients receiving combination therapy with SGLT2i and semaglutide had a lower risk compared with those receiving SGLT2i monotherapy. In the validation cohort, the association between phenotype classification and event-free survival was externally supported. CTI-PNI phenotypes were associated with the composite outcome in patients with CKM syndrome receiving SGLT2i and/or semaglutide, primarily reflecting cardiovascular events. Exploratory treatment comparisons suggested a lower risk with combination therapy than with SGLT2i monotherapy.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213732/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213724",
+    "title": "Comparative effectiveness of glucagon-like peptide-1 receptor agonists and sodium-glucose transporter 2 inhibitors in the treatment of metabolic dysfunction-associated steatotic liver disease: a systematic review.",
+    "authors": [
+      "Gu Ziming",
+      "Duan Junwei",
+      "Shao Zhijiang",
+      "Dou Lin",
+      "Zeng Baoqi"
+    ],
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "doi": "10.3389/fmed.2026.1940741",
+    "abstract": "While glucagon-like peptide-1 receptor agonists (GLP-1RA) and sodium-glucose cotransporter-2 inhibitors (SGLT2i) are widely prescribed for type 2 diabetes, their comparative effectiveness in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) remains poorly characterized. We systematically searched PubMed, Embase, Cochrane Library, and Web of Science from inception to February 22, 2026. Randomized controlled trials (RCTs) and cohort studies directly comparing GLP-1RA with SGLT2i in adults with MASLD were eligible. Outcomes included major adverse liver outcomes, hepatic decompensation events, hepatocellular carcinoma, all-cause mortality, cardiovascular events, and chronic kidney disease progression. Study quality was assessed using the Newcastle-Ottawa Scale. Given differences in populations, exposures, outcomes, and follow-up, we used structured narrative synthesis. Nine cohort studies were included, and no eligible RCT was identified. Compared with SGLT2i, GLP-1RA use was associated with a lower risk of major adverse liver outcomes in three studies (hazard ratio [HR] range, 0.66-0.84), but one study evaluated tirzepatide rather than a conventional GLP-1RA. Findings for hepatic decompensation, cirrhosis, hepatocellular carcinoma, and all-cause mortality were mixed. Cardiovascular evidence was limited to two studies, with a favorable finding only for tirzepatide. GLP-1RA use was associated with higher risk of severe chronic kidney disease (CKD) or composite end-stage renal disease (HR range, 1.30-3.13), including both CKD and non-CKD subgroups. In patients with MASLD, GLP-1RA use may be associated with a lower risk of advanced hepatic complications, whereas SGLT2i use is associated with better renal preservation. Mortality and cardiovascular findings were less consistent, and tirzepatide findings should be considered agent-specific. Therapy should be individualized based on patients' organ-specific risk profiles. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261425753, PROSPERO (CRD420261425753).",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213724/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212796",
+    "title": "Incretin Signaling and Exercise Physiology: Bridging Past Discoveries and Future Directions.",
+    "authors": [
+      "Chambers Toby L",
+      "Serrano Nathan"
+    ],
+    "journal": "Physiological genomics",
+    "year": "2026",
+    "doi": "10.1152/physiolgenomics.90085.2026",
+    "abstract": "Incretin-based pharmacotherapies have transformed the treatment of type 2 diabetes, obesity, cardiovascular, renal, and autoimmune diseases; however, the interaction between incretin signaling and exercise remains poorly understood. Jin et al. leveraged Molecular Transducers of Physical Activity Consortium (MoTrPAC) datasets to characterize temporal and sex-specific changes in incretin receptor signaling across 17 tissues following 1, 2, 4, and 8 weeks of endurance exercise in Fisher 344 rats. Their findings reveal dynamic, tissue- and sex-specific remodeling of incretin-related signaling pathways with endurance exercise training. These results provide a molecular framework for investigating how exercise may influence responses to incretin-based pharmacotherapies and highlight the need for mechanistic and translational studies in humans.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212796/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43211826",
+    "title": "The human ghrelin receptor is largely restricted to central neurons and neuroendocrine cells and is not broadly expressed in peripheral tissues across human single-cell atlases.",
+    "authors": [
+      "Wittekind Dirk A",
+      "Mathew Akash",
+      "Isermann Berend",
+      "Kluge Michael"
+    ],
+    "journal": "Metabolism: clinical and experimental",
+    "year": "2026",
+    "doi": "10.1016/j.metabol.2026.156900",
+    "abstract": "The ghrelin receptor GHSR is widely assumed to be expressed throughout the body, and much of the literature on ghrelin's direct peripheral actions rests on this assumption. However, that evidence comes largely from studies with antibodies of heterogeneous specificity and from whole-tissue assays. We tested GHSR, ghrelin O-acyltransferase (GOAT), the growth differentiation factor 15 (GDF-15) receptor GFRAL and the glucagon-like peptide 1 (GLP-1) receptor GLP1R expression in antibody-independent public human single-cell atlases, spanning 26.9 million central-nervous-system cells, 206,795 islet endocrine cells and 20.3 million cells of healthy donors from 48 peripheral solid tissues. GHSR was barely detectable across peripheral target tissues, including the heart and kidney. GHSR was instead detected predominantly in central neuron populations. Outside the central nervous system and the pituitary, a reproducible GHSR signal was found only in neuroendocrine cells. The main peripheral signal was in pancreatic islet δ-cells (20.4% of cells), followed by adult pulmonary neuroendocrine cells (5.5%) and β-cells (1.8%). In a pituitary dataset, GHSR was detected in somatotrophic and corticotrophic cells. In contrast to earlier reports of ubiquitous expression, detection rates of GOAT were highest in endocrine cells of the stomach and the islet. For GFRAL and GLP1R, the same analysis largely recovered the established brainstem GFRAL/RET population and the islet β-cell GLP1R signal. These data are compatible with the hypothesis that ghrelin acts predominantly through central neurons rather than through broad direct action on peripheral target tissues, and suggest that part of the literature on direct peripheral ghrelin effects might require re-examination.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211826/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43211247",
+    "title": "Impact of early use of glucagon like peptide-1 receptor agonism-based therapies following an acute cardiovascular event on cardio-metabolic outcomes: A systematic review and meta-analysis.",
+    "authors": [
+      "Mahajan Kunal",
+      "Dutta Deep",
+      "Jena Sweekruti",
+      "Kamrul-Hasan A B M",
+      "Misra Anoop"
+    ],
+    "journal": "Diabetes & metabolic syndrome",
+    "year": "2026",
+    "doi": "10.1016/j.dsx.2026.103518",
+    "abstract": "In trials of glucagon like peptide-1 receptor agonism-based therapies (GLP1RA-BT), traditionally patients with acute cardiovascular events (CVE) of less than 60 days duration were excluded. This systematic review and meta-analysis (SRM) analyzed the impact of early initiation of GLP1RA-BTs (within 14 days of CVE) on cardio-metabolic outcomes. Studies evaluating use of GLP1RA-BTs within 14 days of an acute CVE were analyzed. The primary outcome was changes in need for hospitalization (all cause), and AKI. Secondary outcomes of interest include MACE, all-cause mortality, cardiac death, hospitalization for HF, recurrent coronary event, stroke, change in body weight, BMI, HbA1c and lipid parameters. Data from 8 studies (6399 patients on GLP1RA-BT) was analyzed. Early GLP1RA-BT initiation was associated with a significant reduction in all-cause emergency room (ER) visit/hospitalization [OR0.54(95%CI:0.36-0.81); P = 0.003; I2 = 93%], AKI [OR0.64(95%CI:0.51-0.80); P < 0.001; I2 = 42%], MACE [OR0.50(95%CI:0.36-0.69); P < 0.001; I2 = 21%], all-cause mortality [OR0.49(95%CI:0.42-0.57); P < 0.001; I2 = 0%] and cardiac death [OR0.29(95%CI:0.10-0.88); P = 0.03; I2 = 0%]. Hospitalization for HF was reduced [OR0.39(95%CI:0.17-0.89); P = 0.03; I2 = 89%], but significance was lost on prediction interval analysis (0.08-1.79). No impact was noted on recurrent coronary event [OR0.69(95%CI:0.30-1.58); P = 0.38; I2 = 57%] or stroke [OR0.84(95%CI:0.48-1.47); P = 0.55; I2 = 91%]. Single arm data analysis demonstrated favorable impact on weight (-4.71 kg), BMI (-1.71 kg/m2), total cholesterol (-56.4 mg/dl), LDL-C (-49.49 mg/dl), B-type natriuretic peptide (-50.05 pg/ml) and HbA1c (-0.63%). Limitations include high data heterogeneity, and reliance on retrospective observational datasets and small single-arm studies. These preliminary data, with primary outcomes resting on only two retrospective propensity-matched datasets, suggest that early GLP1RA-BT initiation within 14 days of an acute CVE may reduce cardio-renal morbidity and mortality, which requires confirmation in prospective RCTs.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211247/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43210697",
+    "title": "Calcium, phosphate and parathyroid hormone homeostasis during GLP-1-based pharmacotherapy: a narrative review and evidence-gap analysis.",
+    "authors": [
+      "Dimassi Oumaima"
+    ],
+    "journal": "Current medical research and opinion",
+    "year": "2026",
+    "doi": "10.1080/03007995.2026.2779983",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and tirzepatide are used to treat type 2 diabetes and obesity, but their effects on mineral homeostasis remain incompletely characterized. This narrative review synthesizes randomized trials, longitudinal studies, real-world cohorts, human physiological experiments and mineral-related case reports. In a 44-week randomized study, there were no significant adjusted between-group differences in fasting calcium or phosphate. A small uncontrolled cohort reported no significant changes in calcium, phosphate, PTH or 25-hydroxyvitamin D after 12 months of dulaglutide or semaglutide. A propensity-matched TriNetX analysis reported lower coded/threshold-defined hypocalcemia but higher hypercalcemia among GLP-1RA-exposed patients; unusually large associations with mortality and hospitalization raise substantial concerns about residual confounding. Additional active-comparator studies in chronic kidney disease and a target-trial emulation reported divergent associations with mineral outcomes, without establishing drug-specific causality. Human calcitonin studies have generally not shown clinically meaningful elevations with liraglutide or exenatide; recent small prospective tirzepatide cohorts observed modest increases that remained low in absolute terms. Case reports describe hypercalcemia with tirzepatide or semaglutide in the presence of renal impairment, thiazides, calcium/active-vitamin-D exposure or volume depletion, and hypomagnesemia-associated hypocalcemia during or shortly after semaglutide or liraglutide treatment. These reports do not establish causality. Acute GIP studies support biological plausibility for effects on bone turnover but cannot be extrapolated to chronic dual-receptor agonism. Current evidence does not establish a consistent direct disturbance of calcium, phosphate or PTH. Risk-based biochemical assessment is a precautionary author interpretation, not a formal guideline recommendation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210697/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43208272",
+    "title": "Hypertensive type 2 diabetes across the cardio-renal-hepatic-metabolic continuum: a precision-medicine framework for therapeutic decision-making.",
+    "authors": [
+      "Argano Christiano",
+      "Scaglione Rosario",
+      "Corrao Salvatore"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1996678",
+    "abstract": "Hypertension and type 2 diabetes (T2D) frequently coexist and amplify cardiovascular, kidney, and hepatic risk through overlapping hemodynamic, metabolic, inflammatory, and fibrotic pathways. This review positions hypertensive T2D within the established cardiovascular-kidney-metabolic (CKM) framework and uses a cardio-renal-hepatic-metabolic (CRHM) extension to make metabolic dysfunction-associated steatotic liver disease (MASLD) explicit. We synthesize evidence across pathophysiology, phenotyping, organ-protective therapy, risk stratification, and decision support. This narrative review is based on a structured but non-systematic literature search and does not include a formal risk-of-bias assessment or grading of evidence certainty. Clinically relevant heterogeneity is organized around dominant phenotypes-albuminuric or nonalbuminuric chronic kidney disease, heart failure or volume overload, atherosclerotic cardiovascular disease, obesity/MASLD, and resistant or nocturnal hypertension-rather than glycemic control alone. Current trial and guideline evidence supports layered use of renin-angiotensin system blockade, sodium-glucose cotransporter 2 inhibitors, glucagon-like peptide-1-based therapies, and finerenone according to kidney, cardiovascular, adiposity, and albuminuria profiles, alongside intensive risk-factor control and lifestyle treatment. Emerging biomarkers, multi-omics, imaging, and machine learning may refine risk and treatment-effect estimation, but most remain insufficiently validated for routine prescriptive use. A precision-medicine framework therefore requires a hierarchy of evidence: guideline-directed organ protection first, phenotype-based intensification second, and investigational molecular or artificial-intelligence tools as adjuncts until externally and prospectively validated.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208272/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43206297",
+    "title": "Cardiovascular and Mortality Outcomes After Adding an SGLT2 Inhibitor Versus a GLP-1 Receptor Agonist in Metformin-Treated Type 2 Diabetes: A Target Trial Emulation in China.",
+    "authors": [
+      "Tong Suijun",
+      "Zhou Yuchang",
+      "Pan Qi",
+      "Guo Moning",
+      "Sun Wen",
+      "Wang Xiaoxia",
+      "Li Hong",
+      "Liu Yuansheng",
+      "Lu Feng",
+      "Zeng Ping",
+      "Zhou Maigeng"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71692",
+    "abstract": "Sodium-glucose cotransporter 2 inhibitors (SGLT2i) and glucagon-like peptide 1 receptor agonists (GLP-1RA) are recommended for cardiorenal protection in Type 2 diabetes, but no randomized trial has compared them. We compared cardiovascular and mortality outcomes after adding either class in metformin-treated adults. We emulated a 2-arm target trial using linked Beijing electronic medical records and the National Mortality Surveillance System (2016-2024). Adults with Type 2 diabetes on metformin who received a first SGLT2i or GLP-1RA prescription during 2020-2023 were eligible. Measured covariates were balanced by overlap weighting. Because background use of the comparator class differed between arms, the primary unbiased comparison was restricted to patients receiving metformin plus exactly one newer class. Outcomes were an expanded cardiovascular composite, 3-point major adverse cardiovascular events (MACE) and cause-specific and all-cause death. In the restricted cohort (n = 84 480), the 3-year composite risk was 7.78% with an SGLT2i versus 7.83% with a GLP-1RA (hazard ratio [HR], 1.00; 95% CI, 0.92-1.08); 3-point MACE (HR, 0.95; 95% CI, 0.84-1.07), cardiovascular death (HR, 1.01; 95% CI, 0.81-1.27), kidney disease death (HR, 0.71; 95% CI, 0.37-1.37) and all-cause death (HR, 0.91; 95% CI, 0.77-1.07) did not differ. Full-cohort estimates (composite HR, 1.07; 95% CI, 1.02-1.13; mortality HR, 0.85; 95% CI, 0.75-0.96) were confounded by asymmetric background comparator-class use (46.7% vs. 10.1%; interaction p < 0.001). Once background therapy was aligned, no clinically meaningful between-class difference remained; apparent separation in routine practice reflects background treatment composition, not intrinsic class effects.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206297/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43203479",
+    "title": "Kidney-Protective Agents in Patients With Chronic Kidney Disease.",
+    "authors": [
+      "Ku Elaine",
+      "Wang Yifei",
+      "McCulloch Charles E",
+      "Sarnak Mark J"
+    ],
+    "journal": "JAMA network open",
+    "year": "2026",
+    "doi": "10.1001/jamanetworkopen.2026.48395",
+    "abstract": "Guidelines recommend a multimodal approach to slow the progression of chronic kidney disease (CKD), including the use of renin-angiotensin system inhibitors (RASis), sodium-glucose cotransporter 2 inhibitors (SGLT2is), and glucagon-like peptide 1 receptor agonists (GLP-1 RAs). Patterns of use of these agents may be evolving in the contemporary era. To evaluate temporal trends in the incidence and prevalence of RASi, SGLT2i, and GLP-1 RAs use in patients with CKD. This retrospective cohort study evaluated patients registered in the Optum Labs Data Warehouse, which contains deidentified administrative claims, including medical and pharmacy claims and enrollment records for commercial and Medicare Advantage enrollees as well as electronic health record data between January 1, 2010, and December 31, 2025. Data analysis was performed between September 2025 and September 2026. The primary exposure was calendar year treated as a time-varying covariate (treating 2020 as the reference calendar year for all drug classes because this was when major trials supporting the kidney benefits of SGLT2i were published) between 2010 and 2025. The incident and prevalent use of medications that slow CKD progression in adults with CKD stages 3 to 5. Incident use was defined as initiation of a medication after a 365-day or longer period without an active prescription. Cox proportional hazards regression models were used to evaluate temporal trends by calendar year. General estimating equations were used to examine prevalent use of these 3 medication classes. Among 4 653 123 adults with CKD (mean [SD] age, 62 [16] years; 2 501 741 [54%] male), adults with new use of RASis decreased over time, with an adjusted hazard ratio of 0.86 (95% CI, 0.85-0.87) in 2025 vs 2020. In contrast, since 2020, adults with new use of SGLT2is and GLP-1 RAs increased steadily, with adjusted hazard ratios of 4.21 (95% CI, 4.12-4.31) and 2.72 (95% CI 2.65-2.78) in 2025 vs 2020. These findings were similar when we examined trends by the presence or absence of diabetes, albuminuria, obesity, and CKD stage. The adjusted risk ratio for prevalent RASi use was 0.85 (95% CI, 0.84-0.85) in 2025 vs 2020. In contrast, the adjusted risk ratios were 7.87 (95% CI, 7.80-7.94) for the prevalent use of SGLT2is and 2.77 (95% CI, 2.76-2.78) for the prevalent use of GLP-1 RAs when comparing 2025 vs 2020. In this cohort study of 4.65 million adults with CKD, adults with new use of RASis decreased, whereas adults with new use of SGLT2is and GLP-1 RAs increased steadily, especially between 2020 and 2025. These findings are potentially concerning given that guidelines recommend concurrent use of RASis with newer agents to slow the progression of CKD.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203479/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43202560",
+    "title": "Oral Semaglutide and Metabolic Dysfunction-associated Steatotic Liver Disease in Type 2 Diabetes: Exploring Current and Prospective Roles.",
+    "authors": [
+      "Papaetis Georgios S",
+      "Lazarou Eleftheria",
+      "Picolos Michalis K"
+    ],
+    "journal": "Current diabetes reviews",
+    "year": "2026",
+    "doi": "10.2174/0115733998515389261205101145",
+    "abstract": "Approximately 70% of the individuals with type 2 diabetes (T2D) experience metabolic dysfunction-associated steatotic liver disease (MASLD). The reasonable course of action in treating this population is to prioritize antidiabetic medications with evidence of safety and effectiveness for MASH that also confer cardiovascular and kidney benefits. A literature search was performed from several databases (PubMed, Scopus, Embase, and Google) from January 2020 until April 2026 to find relevant evidence (preclinical and clinical) for the possible role of oral semaglutide (SEMA) in patients with T2D and MASLD. The following terms and related keywords were used during the search: MASLD, MASH, GLP-1R agonists, SEMA, oral SEMA, incretin therapies, cirrhosis, liver fibrosis, T2D, and hepatocytes. Oral SEMA improved the glycaemic control, lipid profile, and body weight of patients with T2D and MASLD. It also showed beneficial effects in terms of liver biochemistry and non-invasive markers of liver steatosis/fibrosis. Although oral SEMA has shown interesting effects in patients with T2D and MASLD, current evidence still has several limitations, which can have an impact on the validity and reliability of research outcomes. Clinical studies are underway further to investigate the activities of oral SEMA in this population. Larger, longer, well-organized randomized controlled trials, in which higher doses of oral SEMA are also investigated, are required to verify the encouraging results reported in the current literature. Moreover, future research must include well-designed comparative studies to investigate better the differences in adherence and persistence between oral and injectable formulations of SEMA.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202560/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200744",
+    "title": "[Dynamic trends and associated factors of novel hypoglycemic agent use in patients with type 2 diabetes mellitus and chronic kidney disease].",
+    "authors": [
+      "Yang Y",
+      "Li A",
+      "Teng R",
+      "Kong G",
+      "Zhang J"
+    ],
+    "journal": "Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences",
+    "year": "2026",
+    "doi": "10.19723/j.issn.1671-167X.2026.06.021",
+    "abstract": "To evaluate the impact of successive editions of the Chinese guidelines for the prevention and treatment of type 2 diabetes on the prescribing pattern of two kidney-protective antidiabetic agents: sodium-glucose cotransporter-2 inhibitors (SGLT2i) and glucagon-like peptide-1 receptor agonists (GLP-1RA), in patients with type 2 diabetes mellitus (T2DM) complicated by chronic kidney disease (CKD), to describe temporal trends in their use, and to identify factors associated with prescription. A retrospective analysis was performed on 4 819 T2DM patients followed up in the Diabetes Care Clinic of Peking University First Hospital from October 2016 to November 2021. CKD was defined according to Kidney Disease: Improving Global Outcomes (KDIGO) criteria: At least two abnormal urinary albumin-to-creatinine ratio (UACR) (≥30 mg/g) and/or estimated glomerular filtration rate (eGFR) [ < 60 mL/ (min·1.73m2)] measurements obtained at least 90 days apart; 566 patients had CKD and 4 253 had not. For variables with missing data, cases were deleted when missingness was below 5% and approximately random; median imputation was used when missingness exceeded 5%. Demographic characteristics, metabolic profiles and antidiabetic prescriptions were compared between the two groups. Utilisation trends for SGLT2i and GLP-1RA were analysed across three guideline periods: 2016-2017, 2018-2020 and 2021 onward. First-prescription timing (before vs. after CKD diagnosis) was examined, and factors influencing use were assessed with univariate tests and multivariable Logistic regression. Among the 566 T2DM patients and comorbid CKD, prescription rates of SGLT2i and GLP-1RA showed increasing trends over time. During 2016-2017, 2018-2020, and 2021 onwards, the prescription rates of SGLT2i (prescribed during the study period) were 40.66%, 46.64%, and 53.59%, respectively, while GLP-1RA prescription rates (prescribed during the study period) were 15.38%, 21.43%, and 21.10%, respectively. Across all the time periods, SGLT2i and GLP-1RA prescription rates were significantly higher in T2DM patients with CKD compared with those without CKD (P < 0.05). In 2016-2017, the first prescriptions of both SGLT2i and GLP-1RA for T2DM patients with CKD occurred exclusively after CKD diagnosis (0.00% vs. 40.66%, 0% vs. 15.38%); during 2018-2020, first prescription rates before CKD diagnosis increased to 10.08% and 6.72%, respectively; by 2021 and later, these rates further increased to 42.19% and 13.92%, respectively. Univariate analysis showed that gender, first-visit body mass index (BMI), and first-visit hemoglobin A1c (HbA1c) were significantly associated with target medication use during the study period (all P < 0.05); differences in timing of first prescription relative to diagnosis were primarily associated with the time of diagnosis (P < 0.05). Multivariate analysis indicated that males (OR=1.74, 95%CI: 1.23-2.46), patients with first-visit HbA1c≥7% (OR=1.55, 95%CI: 1.08-2.22), and those with first-visit BMI≥24 kg/m2 (OR=1.93, 95%CI: 1.28-2.91) were more likely to receive prescriptions. Patients diagnosed in 2021 or later were more likely to receive prescriptions before diagnosis (OR=8.37, 95%CI: 5.34-13.12), with all differences being statistically significant (P < 0.05). Additionally, 80% of patients discontinued SGLT2i when their eGFR fell below 30 mL/ (min·1.73m2). The updated guidelines have facilitated the earlier adoption of SGLT2i and GLP-1RA in T2DM patients with CKD. Further efforts are needed to enhance guideline implementation and optimize medication use to improve long-term clinical outcomes.",
+    "publication_types": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200744/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200551",
+    "title": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets.",
+    "authors": [
+      "Zhu Pengfei",
+      "Sun Jing",
+      "Ben Meijie",
+      "Chen Yingzhu",
+      "Yu JiangYi",
+      "Hu Yang",
+      "Zhou Xiqiao"
+    ],
+    "journal": "Journal of diabetes",
+    "year": "2026",
+    "doi": "10.1111/1753-0407.70313",
+    "abstract": "Diabetic panvascular disease (DPD) is used as an operational construct describing objectively documented involvement of two or more vascular territories, including coronary, cerebral, renal, retinal, and peripheral beds, in individuals with diabetes. Because DPD is not a validated diagnosis or staging system, this review evaluates it as a research framework rather than a clinical entity. Mechanistic, translational, and clinical evidence was identified through PubMed and Embase searches through July 31, 2026, supplemented by ClinicalTrials.gov and current guidelines from major diabetes, cardiovascular, and kidney societies. Evidence was classified by provenance, distinguishing outcome-trial evidence from human mechanistic, observational, and preclinical data. Four interconnected pathological axes may contribute to multi-territory vascular injury: polyol/advanced glycation end product-RAGE and epigenetic memory; endothelial nitric oxide synthase uncoupling and NLRP3-mediated inflammation; metabolic inflexibility and mitochondrial dysfunction; and selective insulin resistance with impaired PI3K/Akt signaling. Sodium-glucose cotransporter 2 inhibitors and glucagon-like peptide-1 receptor agonists have robust outcome-trial evidence for cardiovascular and renal benefits. Finerenone has demonstrated benefits in type 2 diabetes with chronic kidney disease and heart failure, whereas evidence for retinal, cerebral, and peripheral protection remains limited. Emerging incretin, mitochondrial, epigenetic, and NLRP3-targeted therapies remain investigational. Evidence for an integrated multi-territory vascular framework is uneven, with stronger support for cardiac and renal outcomes than for retinal, cerebral, or peripheral outcomes. Prospective validation and dedicated multi-territory trials are needed to determine whether DPD adds value beyond established cardiovascular-kidney-metabolic frameworks.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200551/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43198807",
+    "title": "Cardiovascular-Kidney-Metabolic Syndrome: Definition, Echocardiographic Phenotyping, Risk Stratification and Evidence-Based Pharmacotherapy.",
+    "authors": [
+      "Katogiannis Konstantinos"
+    ],
+    "journal": "Current problems in cardiology",
+    "year": "2026",
+    "doi": "10.1016/j.cpcardiol.2026.103536",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome is a systemic disorder in which excess or dysfunctional adiposity, metabolic risk factors, chronic kidney disease (CKD) and cardiovascular disease interact; its two main cardiac outcomes are atherosclerotic cardiovascular disease (ASCVD) and heart failure (HF). The 2026 American Heart Association/American College of Cardiology/American Diabetes Association/American Society of Nephrology guideline formalised CKM stages 0-4, and the 2026 European Society of Cardiology guidelines on HF and, with the European Renal Association, on cardiovascular disease and CKD address the same continuum. This review integrates these frameworks into one clinical pathway built on two risk axes. After a shared baseline assessment with estimated glomerular filtration rate, urine albumin-to-creatinine ratio and risk equations, the atherosclerotic axis is refined with coronary artery calcium, carotid or lower-limb plaque on ultrasound and lipoprotein(a), and the HF axis with natriuretic peptides, troponin and echocardiography. Transthoracic, strain and stress echocardiography, including coronary flow velocity reserve, identify pre-HF, reclassify patients to CKM stage 3 and set the left ventricular ejection fraction thresholds that determine drug eligibility. Combining the two axes yields four risk phenotypes with distinct priorities: intensive lipid lowering for atherosclerotic risk; sodium-glucose cotransporter 2 inhibitors, finerenone and renin-angiotensin system inhibition for HF risk; and incretin-based therapies and blood pressure control for both. We summarise treatment targets, landmark evidence and recommendation classes for each drug class. Stratifying ASCVD and HF risk separately identifies stage 3 disease earlier and matches organ-protective therapy to the outcome each patient is most likely to develop.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198807/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43198306",
+    "title": "Glucagon-like peptide-1 receptor agonists in group 2 pulmonary hypertension.",
+    "authors": [
+      "Singh Shivam",
+      "Cajigas Hector",
+      "Shah Viraj",
+      "Borlaug Barry A",
+      "Reddy Yogesh N V",
+      "Kane Garvan C",
+      "Frantz Robert",
+      "Anand Vidhu"
+    ],
+    "journal": "Heart & lung : the journal of critical care",
+    "year": "2026",
+    "doi": "10.1016/j.hrtlng.2026.103037",
+    "abstract": "Group 2 pulmonary hypertension (PH) due to left heart disease is the most common PH subtype, yet effective treatments remain limited. To evaluate whether glucagon-like peptide-1 receptor agonist (GLP-1 RA) therapy is associated with improved clinical outcomes in patients with Group 2 PH. Using the TriNetX US Collaborative Network, we identified adults with Group 2 PH (ICD-10: I27.22) from 1/2017 to 1/2024, excluding those with Group 1 PH codes. Patients initiating a GLP-1 RA within one year of diagnosis were compared with non-initiators. The index event for each cohort was defined as the earliest date patients met all cohort-specific inclusion criteria. Outcomes were assessed 1-5 years after the index date, with subgroups for obesity, HFrEF, and semaglutide. Cohorts were propensity score-matched (1:1). Outcomes included all-cause mortality, major adverse cardiovascular events (MACE), heart failure (HF) exacerbations, all-cause hospitalization, acute kidney injury (AKI), and new-onset atrial fibrillation (AF), analyzed with Cox regression. After matching, each group included 522 patients. GLP-1 RA use was associated with lower all-cause mortality (17.6%vs. 21.8%; HR: 0.68; 95% CI: 0.52-0.90), but not with MACE (HR: 1.16; 0.91-1.50), HF exacerbations (HR: 1.00; 0.80-1.25), hospitalization (HR: 0.97; 0.81-1.16), AKI (HR: 1.08; 0.86-1.35), or new-onset AF (HR: 0.86; 0.51-1.45). Mortality HRs were 0.62 with HFrEF and 0.71 with obesity. GLP-1 RA use was associated with lower mortality, but not with lower cardiovascular morbidity, in Group 2 PH. These hypothesis-generating findings require confirmation in prospective studies.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198306/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43197397",
+    "title": "Cost-Effectiveness Analysis of Novel Add-on Cardiorenal-Protective Therapies in Type 2 Diabetes and Chronic Kidney Disease with Albuminuria: A US Payer Perspective.",
+    "authors": [
+      "Alharbi Haifa",
+      "Popovici Ioana",
+      "Perez Alexandra",
+      "Alvarado Yarelis",
+      "Kim Chong",
+      "Sullivan Patrick"
+    ],
+    "journal": "PharmacoEconomics",
+    "year": "2026",
+    "doi": "10.1007/s40273-026-01696-z",
+    "abstract": "Type 2 diabetes mellitus (T2DM) with chronic kidney disease (CKD) is associated with substantial clinical and economic burden. While renin-angiotensin system inhibitors have been the standard of care (SoC), newer cardiorenal-protective therapies, including sodium-glucose cotransporter 2 inhibitors (SGLT2is), nonsteroidal mineralocorticoid receptor antagonists (ns-MRAs), and glucagon-like peptide-1 receptor agonists (GLP-1 RAs), have also shown effectiveness. This study evaluated the cost-effectiveness of stepwise treatment intensification with these therapies in adults with T2DM and CKD. A cohort-based Markov model was developed from a US healthcare payer perspective comparing five strategies, with each add-on strategy evaluated against the prior option: SoC alone, SoC + SGLT2i, SoC + SGLT2i + ns-MRA, SoC + SGLT2i + GLP-1 RA, and SoC + SGLT2i + ns-MRA + GLP-1 RA. Costs (2025 US dollars) and quality-adjusted life years (QALYs) were estimated over a lifetime horizon and discounted at an annual rate of 3%. The main outcomes were the incremental cost-effectiveness ratio (ICER) and net monetary benefit (NMB) at a willingness-to-pay (WTP) threshold of $100,000 per QALY. Univariate and multivariate probabilistic sensitivity analyses were performed to assess uncertainty. Lifetime treatment with SoC alone cost $238,192 and generated 8.97 QALYs. SoC + SGLT2i dominated SoC alone. Adding ns-MRA to SoC + SGLT2i resulted in increased cost and QALYs ($298,639; 10.75 QALYs; ICER $113,290/QALY). SoC + SGLT2i + GLP-1 RA dominated the prior strategy (SoC + SGLT2i + ns-MRA) and generated the highest NMB ($808,363). The full combination strategy (SoC + SGLT2i + ns-MRA + GLP-1 RA) generated the highest QALYs (11.25) but at the highest cost ($349,745; ICER $170,440/QALY). Among treatment strategies evaluated in this model, base-case results using current US prices suggest that SGLT2i followed by GLP-1 RA offered the greatest net benefit, while adding ns-MRA did not meet the WTP threshold.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197397/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43196783",
+    "title": "[Therapeutic management of cardiovascular disease in chronic kidney disease - a systematic review].",
+    "authors": [
+      "Abu-Husseine Amer",
+      "Kabaha Noor",
+      "Jarchowsky Dolberg Osnat",
+      "Baharal Berger Tal",
+      "Pereg David",
+      "Assaly Abid",
+      "Cohen Hagai Keren"
+    ],
+    "journal": "Harefuah",
+    "year": "2026",
+    "doi": "",
+    "abstract": "Cardiovascular disease (CVD) is the leading cause of death among patients with chronic kidney disease (CKD). In recent years, several treatment options have been developed and shown to reduce the risk of cardiovascular diseases in patients with CKD. Current therapeutic strategies for delaying CKD progression and reducing cardiovascular disease risk not only focus on controlling traditional risk factors, such as hypertension, dyslipidemia, atherosclerosis, and diabetes, but also include novel treatments with direct renoprotective and cardioprotective effects. These treatments include medications from several classes, such as renin-angiotensin system blockers, sodium-glucose-transporter 2 inhibitors (SGLT-2i), mineralocorticoid receptor antagonists (MRAs), and GLP-1 receptor agonists (GLP-1RA), which have shown significant benefits beyond traditional risk factor management. In this systematic review, we present the available therapeutic strategies to reduce CVD risk in patients with CKD based on large, published clinical trials.",
+    "publication_types": [
+      "Systematic Review",
+      "Journal Article",
+      "English Abstract"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196783/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43193820",
+    "title": "Cardiovascular Outcomes of GLP-1 Receptor Agonists or Dual Agonists in Patients With Chronic Kidney Disease on Dialysis: A TriNetX Cohort Study.",
+    "authors": [
+      "Prado Beatriz Santana",
+      "Drager Luciano F",
+      "Saretta Roberta",
+      "Barbado Karoline Razimavicius",
+      "Damiani Lucas P",
+      "Franci André",
+      "Baracioli Luciano M",
+      "Filho Roberto Kalil",
+      "Lopes Renato D",
+      "Furtado Remo H M"
+    ],
+    "journal": "Diabetes, obesity & metabolism",
+    "year": "2026",
+    "doi": "10.1111/dom.71666",
+    "abstract": "Although incretin-based therapies reduce cardiovascular risk, their efficacy and safety in patients with chronic kidney disease (CKD) on dialysis remain uncertain. To evaluate whether the use of glucagon-like peptide-1 (GLP-1) and GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists is associated with a reduction in cardiovascular events and mortality in patients with CKD on dialysis. We performed a retrospective cohort analysis using the TriNetX Global Health Research Network through anonymized electronic records. We identified adults with diabetes mellitus and/or obesity and CKD on dialysis with and without GLP-1 agonists/tirzepatide use. Patients who underwent bariatric surgery or kidney transplantation were excluded. Patients were matched to the reference cohort using 1:1 propensity score matching. The primary outcome was the composite of death, MI, or stroke. The maximum follow-up time was 4 years. After propensity score matching adjustment, GLP-1/dual agonists were associated with a lower risk of MACE (HR 0.71; 95% CI 0.699-0.734; p < 0.001). Individual reductions were observed for death (HR 0.5 9; 95% CI 0.5 7-0.6 15) and MI (HR 0.82; 95% CI 0.7 97-0.863) (both p < 0.001), and stroke (HR 0.94; 95% CI 0.902-0.993; p = 0.0235). Results were consistent across all subgroups stratified according to diabetes status, BMI and prior history of atherosclerotic cardiovascular disease. In patients on dialysis, the use of GLP-1 agonists and tirzepatide was associated with a reduction in MACE and death.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/",
     "screening_status": "não avaliado"
   },
   {
@@ -666,7 +1192,7 @@
     "title": "Association Between Weight Loss and Cardiovascular and Kidney Outcomes in People With Type 2 Diabetes Treated With Semaglutide: SOUL and FLOW Post Hoc Analyses by Weight Loss Category.",
     "authors": [
       "Navas Angelo",
-      "Bojensen Anders Bo",
+      "Bojesen Anders Bo",
       "Chung Minseon",
       "Munoz Paloma",
       "Muhammad Chalak",
@@ -1394,23 +1920,6 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43079007/",
-    "screening_status": "não avaliado"
-  },
-  {
-    "pmid": "43078995",
-    "title": "Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD.",
-    "authors": [
-      "Verma Ashish",
-      "Zhang Jie"
-    ],
-    "journal": "Nature reviews. Nephrology",
-    "year": "2026",
-    "doi": "10.1038/s41581-026-01153-2",
-    "abstract": "",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43078995/",
     "screening_status": "não avaliado"
   },
   {
@@ -2655,8 +3164,7 @@
     "doi": "10.1111/jgs.70769",
     "abstract": "Obesity medications that act through gut-derived hormonal pathways include glucagon-like peptide-1 receptor agonists (GLP-1), dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GLP-1/GIP), and emerging triple glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide/glucagon receptor agonists. These therapies are increasingly prescribed for weight management and glycemic control, as well as for their cardiometabolic and renal benefits. While these medications offer substantial benefits to patients across multiple health conditions, their use in older adults warrants heightened scrutiny. Older adults face increased risks of sarcopenia and frailty, and evidence from major clinical trials suggests that a substantial proportion of medication-associated weight loss agents may result in loss of lean mass, potentially posing risks for this population. Other adverse effects that may be more consequential in older adults include dehydration, malnutrition, perioperative aspiration, and fat-predominant weight regain after discontinuation. This paper provides a clinically oriented framework to guide prescribing decisions for older adults. Drawing on patient scenarios from common geriatric contexts, including frailty, cognitive impairment, glucocorticoid use, and surgical planning, we propose prescribing approaches that optimize therapeutic benefits while mitigating potential harms. We integrate these recommendations within the Geriatrics 5Ms Framework (Mind, Mobility, Medications, Multicomplexity, and Matters Most) to contextualize treatment within geriatrics practice. Lifestyle co-interventions, particularly resistance training, adequate protein intake, and ongoing functional monitoring, emerge as essential components for older adults receiving these therapies. We also discuss identifying priority areas for future research, including age-stratified clinical trials and the routine inclusion of body composition and physical function outcomes.",
     "publication_types": [
-      "Journal Article",
-      "Review"
+      "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952307/",
     "screening_status": "não avaliado"
@@ -3318,6 +3826,63 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42870102",
+    "title": "Efsubaglutide Alfa: A Comprehensive Pharmacological Review.",
+    "authors": [
+      "Zheng Haolin",
+      "Yan Run",
+      "Jiang Fan",
+      "Li Yi",
+      "Prud'homme Gerald J",
+      "Wang Qinghua"
+    ],
+    "journal": "Clinical pharmacokinetics",
+    "year": "2026",
+    "doi": "10.1007/s40262-026-01713-6",
+    "abstract": "Efsubaglutide alfa (also known as supaglutide) is a long-acting glucagon-like peptide-1 receptor agonist (GLP-1RA) engineered as a GLP-1 analogue fused to a human immunoglobulin G2 (IgG2) fragment crystallisable (Fc) domain. This narrative review summarises published and publicly available evidence on efsubaglutide alfa pharmacology, pharmacokinetics/pharmacodynamics, dose-exposure-response relationships, drug-drug interaction potential, and clinical efficacy and safety in type 2 diabetes (T2D) and overweight/obesity. Efsubaglutide alfa has prolonged exposure (terminal half-life approximately 182-215 h) and low steady-state fluctuation, but dosing-interval selection should not be inferred from half-life alone. Available population pharmacokinetic and exposure-response analyses indicate that steady-state trough concentration is most informative for glycaemic response, whereas average and peak concentrations contribute to interpretation of weight response and gastrointestinal tolerability. Across available studies, predominantly conducted in Chinese populations, efsubaglutide alfa shows class-consistent improvements in glycaemic control and body weight, with gastrointestinal adverse events as the main tolerability limitation. Exploratory every 2-week dosing and post-discontinuation glycaemic durability findings remain hypothesis-generating. No head-to-head comparative trials dedicated cardiovascular or renal outcome trials, or large globally diverse datasets are yet available; therefore, the current evidence should be interpreted as a clinical pharmacology synthesis rather than a comparative positioning claim.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42870102/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42867450",
+    "title": "Effects of tirzepatide (GIP/GLP-1 dual receptor agonist) on cardiorenal biomarkers and functional capacity in heart failure: a systematic review and meta-analysis.",
+    "authors": [
+      "Eisa Naseem",
+      "Khoury Mira"
+    ],
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": "2026",
+    "doi": "10.1210/clinem/dgag284",
+    "abstract": "Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has demonstrated clinical benefits in heart failure with preserved ejection fraction (HFpEF) and obesity. However, its effects on cardiorenal biomarkers and functional capacity have not been comprehensively synthesized. We hypothesized that tirzepatide produces significant reductions in cardiorenal biomarkers and improvements in functional capacity compared to placebo or standard of care. This systematic review and meta-analysis (PROSPERO: CRD42026137255) searched PubMed, Embase, CENTRAL, Web of Science, and Scopus from inception to April 17, 2026, without restrictions. Randomized controlled trials and prospective observational studies reporting NT-proBNP, high-sensitivity C-reactive protein (hsCRP), Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ-CSS), 6-minute walk test (6 MWT), or renal outcomes with tirzepatide vs placebo or standard of care were included. Data were pooled using random-effects models with Hartung-Knapp-Sidik-Jonkman adjustment. Seven studies (5 RCTs, 2 observational; 5406 participants) were included. Tirzepatide significantly reduced hsCRP by 34.3% (95% CI: -38.4% to -30.1%; P < .0001; I2 = 0.0%; 6 studies) and NT-proBNP by 17.6% (95% CI: -26.7% to -8.5%; P = .0001; I2 = 58.1%; 3 studies). In the SUMMIT trial, KCCQ-CSS improved by 5.1 points (P < .001) and 6 MWT by 15.8 m (P = .004). Single-trial data demonstrated estimated glomerular filtration rate (eGFR) preservation (+2.90 mL/min/1.73 m2/year; 95% CI: 0.94 to 4.86) and urine albumin-to-creatinine ratio reduction (-25.0%; 95% CI: -36.0% to -13.0%). Tirzepatide produces consistent anti-inflammatory effects and significant natriuretic peptide reductions, supported by moderate Grading of Recommendations Assessment, Development and Evaluation certainty. Evidence for functional and renal outcomes remains limited to single-trial analyses and should be considered hypothesis-generating pending larger dedicated heart failure trials. CRD42026137255.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42867450/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42863671",
+    "title": "Characterizing the adverse event profile of semaglutide: A comprehensive U.S. food and drug administration adverse event reporting system-based pharmacovigilance study.",
+    "authors": [
+      "Thawkar Sunaina A",
+      "Singare Sakshi R",
+      "Sakle Nikhil S"
+    ],
+    "journal": "Clinical nutrition ESPEN",
+    "year": "2026",
+    "doi": "10.1016/j.clnesp.2026.105169",
+    "abstract": "Semaglutide, a glucagon-like peptide-1 receptor agonist, is increasingly used for the management of type 2 diabetes mellitus and obesity. Given its expanding clinical use, a comprehensive evaluation of its safety profile using real-world data is warranted. This study aimed to characterize adverse event signals associated with semaglutide using the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS). Adverse event reports associated with semaglutide were extracted from the FAERS database from 2004 Q1 to 2025 Q3. After data extraction and screening, cases in which semaglutide was recorded as the primary suspected drug were included. Adverse events were classified according to the Medical Dictionary for Regulatory Activities (MedDRA) at the preferred term (PT) and system organ class (SOC) levels. Signal detection was performed using disproportionality methods, including reporting odds ratio (ROR), proportional reporting ratio (PRR), relative reporting ratio (RRR), and empirical Bayes geometric mean (EBGM). A total of 43,754 reports were identified. Gastrointestinal disorders were the most frequently reported system organ class, with nausea (n = 5637; 12.88%), vomiting (n = 4097; 9.36%), diarrhoea (n = 3276; 7.49%) and constipation (n = 2257; 5.16%) being the most frequently reported adverse events. Impaired gastric emptying (n = 2200; 5.03%) showed a markedly elevated reporting signal. Significant signals were also observed for metabolic and nutritional events, including decreased appetite (n = 2221; 5.08%), dehydration (n = 1231; 2.81%) and diabetic ketoacidosis. Notably, high disproportionality signals were detected for weight loss poor and optic ischaemic neuropathy. Additional signals involved psychiatric, renal and hepatobiliary systems. The consistency of findings across multiple statistical methods, including empirical Bayes geometric mean, supports the robustness of the detected signals. Semaglutide is primarily associated with gastrointestinal and metabolic adverse events consistent with its pharmacological effects; however, several less common but potentially important safety signals were identified. These findings highlight the need for continued pharmacovigilance and careful clinical monitoring in real-world use.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42863671/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42860897",
     "title": "Glucagon-Like Peptide-1 Receptor Agonists in Multiple Sclerosis: A Topical Narrative Review.",
     "authors": [
@@ -3609,6 +4174,34 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "42814157",
+    "title": "Bridging the gap in early cardio-renal risk prevention in type 2 diabetes: evidence, guidelines, and real-world insights from the PRECARE NO LiMITS initiative.",
+    "authors": [
+      "Bucciarelli Loredana",
+      "Lunati Maria Elena",
+      "Berra Cesare",
+      "Cerutti Nadia",
+      "Conti Antonio",
+      "Ghelardi Renata",
+      "Girelli Angela",
+      "Morpurgo Paola",
+      "Rossi Antonio",
+      "Scaranna Cristiana",
+      "Tinari Camilla",
+      "Fiorina Paolo"
+    ],
+    "journal": "Acta diabetologica",
+    "year": "2026",
+    "doi": "10.1007/s00592-026-02798-y",
+    "abstract": "Type 2 diabetes (T2D) is associated with a substantial burden of cardiovascular and renal complications. Although current evidence supports early implementation of organ-protective strategies, therapeutic inertia and uncertainty regarding guideline implementation may delay treatment intensification. The goal of this review is to discuss the rationale for early cardiorenal protection in T2D and to explore real-world perspectives on the use of SGLT2 inhibitors and GLP-1 receptor agonists through insights from the PRECARE NO LiMITS initiative. This narrative review integrates current evidence with exploratory findings from the PRECARE NO LiMITS project, a multicentre educational initiative involving diabetologists from ten diabetes centres in Lombardy, Italy. The initiative included two descriptive clinician survey rounds, conducted at baseline (T0) and after six months (T1), together with moderated expert discussions. At T1, a higher proportion of respondents reported considering SGLT2 inhibitor initiation in a greater proportion of patients with early cardiorenal risk markers, including albuminuria and mildly reduced eGFR, even in the absence of established cardiovascular or renal disease. Survey responses also suggested greater consideration of risk-based treatment strategies extending beyond glycaemic control alone. Persistent perceived barriers included reliance on HbA1c as a primary driver of treatment intensification, uncertainty regarding the timing and implementation of organ-protective therapies, and concerns related to treatment complexity and access. Given the descriptive nature of the survey, differences between T0 and T1 should be interpreted as exploratory. Overall, these exploratory observations, considered alongside current evidence and guideline recommendations, highlight the potential value of a proactive approach to T2D management focused on early identification of cardiorenal risk and appropriate consideration of organ-protective therapies. Educational initiatives, multidisciplinary collaboration, and improved translation of guideline recommendations into routine clinical practice may help address therapeutic inertia and facilitate timely, individualised treatment decisions.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42814157/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "42813318",
     "title": "Semaglutide in type 2 diabetes and chronic kidney disease in Australia: practical clinical considerations from a multidisciplinary panel.",
     "authors": [
@@ -3661,8 +4254,7 @@
     "doi": "10.1007/s12325-026-03804-z",
     "abstract": "The introduction of highly effective incretin-based therapies has transformed obesity management by achieving weight loss previously attainable mainly with bariatric surgery. However, the accompanying reduction in lean body mass has raised concerns regarding treatment-induced sarcopenia, particularly among older adults and other vulnerable populations. In this perspective, we argue that interpreting lean mass loss in isolation may be misleading. Current evidence indicates that approximately one-quarter to one-third of total weight loss consists of lean mass, a proportion comparable to that observed with other effective weight-loss interventions and consistent with physiological body composition remodeling rather than pathological muscle loss. Importantly, incretin therapies preferentially reduce fat mass, improve the lean-to-fat mass ratio, and are associated with improvements in physical function, mobility, and health-related quality of life. These observations challenge the assumption that reductions in lean body mass necessarily translate into clinically meaningful sarcopenia. Nevertheless, skeletal muscle health deserves particular attention in older adults and individuals with pre-existing sarcopenia, frailty, chronic kidney or cardiovascular disease, chronic inflammatory conditions, or poor nutritional status. In these populations, routine assessment of muscle strength and physical performance, together with adequate protein intake and structured resistance exercise, should complement pharmacological obesity treatment. Future research should prioritize muscle quality and function rather than lean mass alone to better define the clinical significance of body composition changes during incretin therapy.",
     "publication_types": [
-      "Editorial",
-      "Review"
+      "Editorial"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42804080/",
     "screening_status": "não avaliado"
@@ -4553,6 +5145,44 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42484967/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42478869",
+    "title": "Oral semaglutide and CV benefits in the SOUL trial: how do baseline or changes in HbA1c and BMI affect clinical outcomes?",
+    "authors": [
+      "Inzucchi Silvio E",
+      "Abdul Ghani Rohana",
+      "Deanfield John",
+      "Emerson Scott",
+      "Engelmann Mads D M",
+      "Hovingh G Kees",
+      "Jeppesen Ole K",
+      "Kellerer Monika",
+      "Mandavya Kabirdev",
+      "Mann Johannes F",
+      "Marx Nikolaus",
+      "Mathieu Chantal",
+      "McGuire Darren K",
+      "Mohan Viswanathan",
+      "Mulvagh Sharon L",
+      "Pop-Busui Rodica",
+      "Poulter Neil R",
+      "Rasouli Neda",
+      "Sejersten Ripa Maria",
+      "Roman Gabriela",
+      "Sánchez García Róbinson",
+      "Shechter Michael",
+      "Buse John B"
+    ],
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": "2026",
+    "doi": "10.1210/clinem/dgag290",
+    "abstract": "In the SOUL trial (NCT03914326), oral semaglutide reduced risk of major adverse cardiovascular (CV) events (MACE) by 14%. Whether baseline or changes in HbA1c or BMI are associated with these CV benefits is not known. We evaluated whether CV benefits of oral semaglutide are associated with baseline or in-trial reductions in HbA1c or BMI. Post hoc analysis of SOUL, a double-blind, placebo-controlled trial (2019-2024). International, 444 sites. Adults aged ≥50 years, with type 2 diabetes and atherosclerotic CV disease and/or chronic kidney disease. Oral semaglutide or placebo. Three-point MACE (CV death, nonfatal myocardial infarction, or nonfatal stroke) analyzed by baseline and in-trial changes in HbA1c and BMI (weeks 13; 52). A total of 9650 adults randomized 1:1 to oral semaglutide or placebo were followed for 47.5 months. Median (IQR) age was 66 (61-72) years, mean (±SD) HbA1c 8.0 (1.1)% (63.5 ± 12.5 mmol/mol) and BMI 31.1 (5.8) kg/m2. MACE benefits from oral semaglutide were significantly different across baseline HbA1c categories (P-interaction = .04), suggesting greater risk reduction at higher baseline HbA1c, but were consistent across baseline BMI categories. Greater in-trial HbA1c reductions were associated with larger decreases in MACE risk with oral semaglutide at 13 and 52 weeks (P-interactions = .005 and < .001, respectively), whereas BMI changes showed consistency (P-interactions = .88 and .64, respectively). In SOUL, CV benefits of oral semaglutide appeared more pronounced among participants with higher baseline HbA1c and greater HbA1c reductions, but were consistent across baseline or changes in BMI.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42478869/",
     "screening_status": "não avaliado"
   },
   {

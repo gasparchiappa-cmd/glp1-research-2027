@@ -76,9 +76,71 @@
     "doi": "10.1093/nutrit/nuaf274",
     "abstract": "Sarcopenic obesity (SO), a pathological interplay of muscle atrophy and excessive adiposity, poses increasing health risks in aging individuals. This review elucidates the multifactorial role of the gut microbiota (GM) in SO pathogenesis, emphasizing novel mechanisms linking GM dysbiosis to impaired muscle-lipid homeostasis. We emphasize how a Western diet and a sedentary lifestyle contribute to alterations in the GM composition, leading to changes in metabolic products, such as reduced short-chain fatty acids and increased production of lipopolysaccharides (LPS). These changes drive systemic inflammation, increased intestinal permeability, and metabolic dysfunction in adipose tissue and skeletal muscle. Emerging interventions, including next-generation probiotics, prebiotics, and glucagon-like peptide-1 receptor agonists (GLP-1RAs), demonstrate therapeutic potential. Our synthesis highlights GM as a pivotal therapeutic target, suggesting that personalized strategies combining microbiota modulation, dietary optimization, and exercise can be used to counteract SO. This work provides mechanistic insights into translational applications, offering a roadmap for innovative, microbiota-centric interventions to improve aging-related metabolic and muscle health.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/41528387/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43204762",
+    "title": "Cardiovascular-Kidney-metabolic Syndrome.",
+    "authors": [
+      "Swamynathan Rithvik",
+      "Dolan Lucas",
+      "Frishman William H",
+      "Aronow Wilbert S"
+    ],
+    "journal": "Cardiology in review",
+    "year": "2026",
+    "doi": "10.1097/CRD.0000000000001575",
+    "abstract": "Cardiovascular-kidney-metabolic (CKM) syndrome is a diagnostic term used to describe the intersectionality between cardiovascular, renal, and metabolic diseases. Developed by the American Heart Association, the goal of the term was to highlight overarching risk factors and provide treatment to limit progression to adverse health outcomes. This is a topic of interest as socioeconomic factors, such as employment status and household income, have been shown to influence the progression of CKM syndrome. The increase in visceral adipose tissue and inflammation, as well as the overactivation of the renin-angiotensin-aldosterone system have been mechanistically linked to the progression of CKM syndrome. There are four stages used to stratify CKM risk, with individuals in stage 0 demonstrating no risk factors, and individuals in stage 4 having CKM risk factors in addition to a cardiovascular disease diagnosis. Using the PREVENT tool by the American Heart Association, physicians can adequately assess patients' risk of CKM syndrome and provide necessary treatment. Beyond pharmacological interventions, lifestyle modifications such as exercise, diet, and sleep can also play a role in treating CKM syndrome. Overall, through adequate risk stratification and early therapeutic intervention, the progression of CKM syndrome to advanced stages of cardiovascular disease and multiorgan dysfunction can be limited.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204762/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195917",
+    "title": "Modulating the gut-immune-adipose axis with L-citrulline and L-arginine and exercise in younger and older adults with overweight and obesity: evidence, immunometabolic crosstalk, microbiota-host interactions, metabolic flexibility, and cardiometabolic resilience.",
+    "authors": [
+      "Liu Xiaolong",
+      "Wang Peng",
+      "Lu Shiyu"
+    ],
+    "journal": "Frontiers in immunology",
+    "year": "2026",
+    "doi": "10.3389/fimmu.2026.1964805",
+    "abstract": "Overweight and obesity are characterized by adipose tissue dysfunction, chronic low-grade inflammation, impaired metabolic flexibility, endothelial dysfunction, and diminished responsiveness to exercise, with some of these disturbances also associated with aging, although their relative contributions from aging, adiposity, physical inactivity, and metabolic comorbidities are difficult to disentangle. L-citrulline (CIT) and L-arginine, key substrates in the nitric oxide (NO) pathway, have emerged as promising nutraceuticals that may modify exercise-related adaptations and cardiometabolic health. This narrative review integrates human and preclinical evidence on CIT and L-arginine supplementation, alone or combined with exercise, in younger and older adults with overweight or obesity. Particular emphasis is placed on potential modulation of the gut-immune-adipose axis through immunometabolic crosstalk, inflammaging, microbiota-host interactions, metabolic flexibility, and cardiometabolic resilience. Current human evidence is strongest for selected vascular, endothelial, muscular, and exercise-related outcomes, whereas evidence directly linking CIT or L-arginine supplementation to gut microbiota composition, microbiota-derived metabolites, intestinal barrier function, or immune remodeling remains limited. Available evidence suggests that these interventions may enhance selected measures of endothelial function, and may influence arterial stiffness, muscle perfusion, oxygenation, body composition, lipid metabolism, mitochondrial-related markers, and physical performance, although findings are heterogeneous and the evidence varies substantially by intervention and outcome. However, effects on body weight, adiposity, insulin sensitivity, and vascular outcomes remain heterogeneous and may depend on age, baseline metabolic status, exercise modality, dietary factors, and supplementation protocols. Importantly, changes in fasting glucose, insulin, inflammatory biomarkers, or adiposity should not be interpreted automatically as evidence of improved insulin sensitivity, adipose-tissue function, or immune regulation unless these outcomes were directly assessed. Collectively, CIT and L-arginine may function as exercise-adjuvant nutritional interventions, but the proposed gut-immune-adipose mechanisms remain incompletely established and require confirmation in adequately powered randomized controlled trials.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195917/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43194225",
+    "title": "CD146 + cell engraftment improves vascularization, and impact tissue remodelling in dystrophic skeletal muscle of mdx mice.",
+    "authors": [
+      "Mierzejewski Bartosz",
+      "Kulma Dominika",
+      "Michalska Zuzanna",
+      "Archacka Karolina",
+      "Urzykowska Julia",
+      "Streminska Wladyslawa",
+      "Ciemerych Maria Anna",
+      "Brzoska Edyta"
+    ],
+    "journal": "Stem cell research & therapy",
+    "year": "2026",
+    "doi": "10.1186/s13287-026-05321-w",
+    "abstract": "CD146 + cells have been described as myogenic progenitors residing in the interstitial space of skeletal muscle in both mice and humans. Previous studies demonstrated that intramuscular transplantation of CD146 + cells can enhance regeneration of injured or immobilized skeletal muscle. Moreover, our earlier work showed that a dystrophic environment alters CD146 + cell characteristics, reducing their myogenic potential while promoting adipogenic and fibrogenic differentiation. In this study, we investigated the role of CD146 + cells during muscle development and assessed their regenerative capacity following engraftment in dystrophic muscle of mdx mice. We found that CD146 + cells are present in mouse embryos at embryonic days 12 and 15, predominantly within the developing heart, somites, and limb buds. During adult muscle regeneration, the number of CD146 + cells increased and peaked at days 7 and 14 post BaCl2-induced injury in muscles of wild type but not mdx mice. Consistently, qPCR analysis revealed disrupted expression patterns of factors associated with pericytes, fibro-adipogenic progenitors, and myogenic progenitors in regenerating mdx mouse muscles compared to wild type. Finally, transplantation of CD146+/GFP+ cells obtained from healthy animals into mdx mouse skeletal muscles subjected to either BaCl₂-induced injury or treadmill-induced damage resulted in model-specific improvements: reduced collagen deposition following acute injury and decreased adipose tissue infiltration following exercise-induced damage, both accompanied by enhanced vascularization. Together, our findings indicate that CD146 + cells contribute to muscle remodelling and vascularization and highlight their context-dependent regenerative potential in dystrophic muscles.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194225/",
     "screening_status": "não avaliado"
   },
   {
@@ -106,7 +168,8 @@
     "doi": "10.1136/bmjopen-2026-126574",
     "abstract": "Although most individuals with obesity can achieve clinically meaningful weight loss, maintaining a reduced body weight remains a major challenge. Loss of fat-free mass during weight loss is associated with subsequent fat-mass regain; however, the underlying mechanisms remain poorly understood. Resistance training and increased protein intake are well-established strategies for preserving muscle mass during weight loss, yet few long-term randomised controlled trials have evaluated their combined effects on body composition in adults with obesity. The Effects of a High-Protein Diet and Resistance Training on Fat-Mass Loss Maintenance (PRO-FIT) is a randomised controlled trial with two parallel groups. 60 adults with obesity will be randomised (1:1) to either a high-protein diet combined with resistance training or a balanced diet alone (control). Both groups will follow low-energy diets for 10 weeks, followed by a weight-maintenance phase until the 12-month assessment. Participants will complete comprehensive assessments at baseline, after 10 weeks and at 12 months of follow-up. The primary endpoint is the between-group difference in the change in fat mass (kg) measured using dual-energy X-ray absorptiometry (DXA) from baseline to 12 months. Secondary endpoints include fat-free mass, adipose tissue distribution, resting metabolic rate, plasma concentration of gastrointestinal hormones (glucagon-like peptide 1, peptide YY, ghrelin and cholecystokinin), glucose and insulin metabolism, inflammation, appetite and eating behaviour and gut microbiota. The trial has been approved by the Regional Committee for Medical and Health Research Ethics in Central Norway (REK-midt, 592611). The results will be disseminated through peer-reviewed publications and scientific conferences. NCT07113561.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Clinical Trial Protocol"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43187210/",
     "screening_status": "não avaliado"

@@ -1,5 +1,25 @@
 [
   {
+    "pmid": "43212063",
+    "title": "Muscle Mass Loss and Body Composition Changes With GLP-1 Receptor Agonist Therapy: Evidence From DXA and MRI Studies.",
+    "authors": [
+      "Urbina Jorge",
+      "Davis Garth",
+      "Spurbeck Nicholas",
+      "Clapp Benjamin"
+    ],
+    "journal": "Clinical obesity",
+    "year": "2027",
+    "doi": "10.1111/cob.70138",
+    "abstract": "GLP-1 receptor agonists (GLP-1RAs) are widely used for obesity and Type 2 diabetes mellitus. While their efficacy in producing weight loss is established, concerns remain about lean mass loss and its clinical relevance, particularly in patients at risk for sarcopenia. We searched five databases (January 2016-March 2026) for original studies evaluating body composition during GLP-1-based therapy using dual-energy X-ray absorptiometry (DXA) or magnetic resonance imaging (MRI). Only peer-reviewed studies in adults with obesity and/or Type 2 diabetes reporting primary body composition data were included. Exploratory quantitative synthesis was performed to summarise trends across studies. Eight studies (1,660 participants) met inclusion criteria: six DXA-based (n=1,286) and two MRI-based (n = 374). Weight loss was predominantly attributable to fat loss, with lean mass accounting for approximately 25%-40% of total weight lost in several DXA studies. Both MRI studies reported reductions in thigh muscle volume and muscle fat infiltration. Evidence on physical function was limited. Lean mass loss during GLP-1-based therapy should not be equated with skeletal muscle loss or functional impairment. Limited MRI evidence shows concurrent reductions in muscle volume and fat infiltration. The clinical significance of these changes and effective strategies for preserving muscle require further investigation.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212063/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43038853",
     "title": "Nutritional and lifestyle strategies in obesity management during incretin-based therapy: a narrative review with practical recommendations.",
     "authors": [
@@ -53,6 +73,32 @@
       "Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42839755/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43203087",
+    "title": "Dual GLP-1/GIP receptor agonist tirzepatide improves glycaemia and metabolic burden in a mouse model of double diabetes.",
+    "authors": [
+      "Purcell Amanda R",
+      "Foster-Powell April",
+      "Rodrigo Natassia",
+      "Saad Sonia",
+      "Pollock Carol A",
+      "Longfield Matilda S G",
+      "Young Megan",
+      "Cullen Fenn",
+      "Aksentijevic Dunja",
+      "Wood Cameron",
+      "Glastras Sarah J"
+    ],
+    "journal": "The Journal of endocrinology",
+    "year": "2026",
+    "doi": "10.1530/JOE-26-0136",
+    "abstract": "Obesity and insulin resistance are increasingly prevalent in type 1 diabetes, resulting in a 'double diabetes' phenotype. Tirzepatide produces substantial weight and glycaemic benefits in type 2 diabetes and obesity, but its effects in insulin-deficient diabetes under obesogenic conditions are not well defined. This study investigated whether tirzepatide improved adiposity, glycaemic control, and insulin implant use in a mouse model of insulin-deficient diabetes exposed to a high-fat diet. Male C57BL/6 mice with streptozotocin-induced diabetes were maintained on chow or high-fat diet for 24 weeks, with tirzepatide (dose-escalated from 10 to 40 nmol/kg, given subcutaneously three times weekly) given either from study onset (week 0) or after metabolic dysfunction was established (week 12). Tirzepatide lowered cumulative energy intake and increased the proportion derived from chow when both diets were available. Tirzepatide treatment also reduced adiposity, improved hyperglycaemia, reduced insulin implant use and improved hepatic outcomes without reducing grip strength. These findings support further evaluation of tirzepatide as an adjunct therapy for type 1 diabetes with concurrent obesity.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203087/",
     "screening_status": "não avaliado"
   },
   {
@@ -146,8 +192,8 @@
     "doi": "10.3390/nu18233887",
     "abstract": "Obesity and type 2 diabetes are major drivers of metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Recent articles published in Nutrients highlight the complex interactions between dietary patterns, gut microbiota-derived short-chain fatty acids (SCFAs), ketone bodies, skeletal muscle metabolism, and neuroendocrine signaling. This editorial commentary integrates these findings with emerging clinical evidence on incretin-based therapies and critically examines ketogenic and fiber-rich dietary strategies in patients with obesity, diabetes, and MASLD/MASH. Although ketogenic diets may improve short-term weight loss, glycemic control, and noninvasive measures of hepatic steatosis, their long-term sustainability and safety remain uncertain, particularly in patients receiving insulin, insulin secretagogues, or sodium-glucose cotransporter-2 inhibitors. Moreover, evidence supporting additional histological benefits of ketogenic diets when combined with GLP-1 receptor agonists remains insufficient. Conversely, fiber-rich dietary patterns may favorably influence gut microbial metabolism, intestinal barrier function, insulin sensitivity, and inflammatory pathways, although direct evidence for histological MASH resolution remains limited. The histological benefits demonstrated with semaglutide and tirzepatide reinforce the importance of identifying nutritional strategies that optimize treatment outcomes without compromising muscle mass or nutritional adequacy. In the absence of robust randomized trials supporting ketogenic-incretin combinations, routine promotion of nutritional ketosis in obese patients with diabetes and MASH appears premature. A sustainable dietary approach emphasizing fermentable fiber, individualized protein adequacy, and resistance exercise provides a pragmatic foundation for metabolic health and muscle-function preservation during incretin-based treatment, not a proven strategy for histological MASH reversal. Prospective comparative trials incorporating liver histology, body composition, metabolic biomarkers, and long-term safety outcomes are needed to establish the optimal dietary strategy.",
     "publication_types": [
-      "Comment",
-      "Journal Article"
+      "Editorial",
+      "Comment"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
     "screening_status": "não avaliado"
@@ -916,8 +962,7 @@
     "doi": "10.1111/jgs.70769",
     "abstract": "Obesity medications that act through gut-derived hormonal pathways include glucagon-like peptide-1 receptor agonists (GLP-1), dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists (GLP-1/GIP), and emerging triple glucagon-like peptide-1/glucose-dependent insulinotropic polypeptide/glucagon receptor agonists. These therapies are increasingly prescribed for weight management and glycemic control, as well as for their cardiometabolic and renal benefits. While these medications offer substantial benefits to patients across multiple health conditions, their use in older adults warrants heightened scrutiny. Older adults face increased risks of sarcopenia and frailty, and evidence from major clinical trials suggests that a substantial proportion of medication-associated weight loss agents may result in loss of lean mass, potentially posing risks for this population. Other adverse effects that may be more consequential in older adults include dehydration, malnutrition, perioperative aspiration, and fat-predominant weight regain after discontinuation. This paper provides a clinically oriented framework to guide prescribing decisions for older adults. Drawing on patient scenarios from common geriatric contexts, including frailty, cognitive impairment, glucocorticoid use, and surgical planning, we propose prescribing approaches that optimize therapeutic benefits while mitigating potential harms. We integrate these recommendations within the Geriatrics 5Ms Framework (Mind, Mobility, Medications, Multicomplexity, and Matters Most) to contextualize treatment within geriatrics practice. Lifestyle co-interventions, particularly resistance training, adequate protein intake, and ongoing functional monitoring, emerge as essential components for older adults receiving these therapies. We also discuss identifying priority areas for future research, including age-stratified clinical trials and the routine inclusion of body composition and physical function outcomes.",
     "publication_types": [
-      "Journal Article",
-      "Review"
+      "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42952307/",
     "screening_status": "não avaliado"
@@ -1378,8 +1423,7 @@
     "doi": "10.1007/s12325-026-03804-z",
     "abstract": "The introduction of highly effective incretin-based therapies has transformed obesity management by achieving weight loss previously attainable mainly with bariatric surgery. However, the accompanying reduction in lean body mass has raised concerns regarding treatment-induced sarcopenia, particularly among older adults and other vulnerable populations. In this perspective, we argue that interpreting lean mass loss in isolation may be misleading. Current evidence indicates that approximately one-quarter to one-third of total weight loss consists of lean mass, a proportion comparable to that observed with other effective weight-loss interventions and consistent with physiological body composition remodeling rather than pathological muscle loss. Importantly, incretin therapies preferentially reduce fat mass, improve the lean-to-fat mass ratio, and are associated with improvements in physical function, mobility, and health-related quality of life. These observations challenge the assumption that reductions in lean body mass necessarily translate into clinically meaningful sarcopenia. Nevertheless, skeletal muscle health deserves particular attention in older adults and individuals with pre-existing sarcopenia, frailty, chronic kidney or cardiovascular disease, chronic inflammatory conditions, or poor nutritional status. In these populations, routine assessment of muscle strength and physical performance, together with adequate protein intake and structured resistance exercise, should complement pharmacological obesity treatment. Future research should prioritize muscle quality and function rather than lean mass alone to better define the clinical significance of body composition changes during incretin therapy.",
     "publication_types": [
-      "Editorial",
-      "Review"
+      "Editorial"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42804080/",
     "screening_status": "não avaliado"

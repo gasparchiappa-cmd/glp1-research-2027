@@ -1,5 +1,55 @@
 [
   {
+    "pmid": "43218317",
+    "title": "Transient proximal tubular dysfunction (Fanconi-like Syndrome) associated with semaglutide therapy in the setting of rapid weight loss and severe dietary restriction: a diagnostic challenge.",
+    "authors": [
+      "Prasad Sai",
+      "Sharma Anukriti",
+      "Sharma Anubhooti",
+      "Dave Yash",
+      "Kammar Najma",
+      "Kaur Navjot",
+      "Huilgol Sandeep Gopinath"
+    ],
+    "journal": "BMC nephrology",
+    "year": "2026",
+    "doi": "10.1186/s12882-026-05405-y",
+    "abstract": "Semaglutide is generally regarded as renoprotective, although acute kidney injury from volume depletion or interstitial nephritis has been reported. Fanconi-like proximal tubular dysfunction has not been well characterized with this agent. A 34-year-old woman with obesity lost 15.2 kg (15.8% of her body weight) over 12 weeks of semaglutide therapy while eating roughly one meal per day, without vomiting or diarrhea. She presented with fatigue, weakness, and orthostatic dizziness and was found to be volume depleted, with acute kidney injury (creatinine 0.78 to 1.82 mg/dL), hypokalemia, hypophosphatemia, mild normal anion gap metabolic acidosis, normoglycemic glucosuria, phosphaturia, uricosuria with hypouricemia, and proteinuria associated with proximal tubular dysfunction (urinary β2-microglobulin markedly elevated), consistent with an acquired Fanconi-like tubulopathy. Alternative causes, including paraproteinemia, autoimmune disease, and infection, were excluded, and there was no history of exposure to heavy metals or other nephrotoxins. No kidney biopsy was performed, so interstitial nephritis could not be excluded histologically. Semaglutide was stopped, and she received hydration, electrolyte repletion, and nutritional rehabilitation. Renal function normalized and tubular markers improved markedly within four weeks, with sustained recovery at three months. The Naranjo score was 4 (possible adverse drug reaction). Rapid weight loss with severe caloric and protein restriction during semaglutide therapy may be associated with a reversible Fanconi-like proximal tubulopathy, probably of multifactorial origin (drug-related appetite suppression, self-directed dietary restriction, and volume depletion). Clinicians should monitor renal function, electrolytes, and nutritional adequacy during rapid weight loss on GLP-1 receptor agonist therapy. Not applicable.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218317/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43192852",
+    "title": "Single nuclei transcriptomic atlas of the human dorsal vagal complex.",
+    "authors": [
+      "Reiner Benjamin C",
+      "Crist Richard C",
+      "Borner Tito",
+      "Chehimi Samar N",
+      "Klein Holger",
+      "Lam Daniel",
+      "Mack Volker",
+      "Pekcec Anton",
+      "Schmidt Heath D",
+      "Grill Harvey J",
+      "Nasrallah MacLean P",
+      "De Jonghe Bart C",
+      "Hayes Matthew R"
+    ],
+    "journal": "Molecular metabolism",
+    "year": "2026",
+    "doi": "10.1016/j.molmet.2026.102497",
+    "abstract": "The dorsal vagal complex (DVC) integrates circulating metabolic signals, vagal afferent input, released neurochemical signals, and autonomic output, yet the cellular organization of therapeutically relevant receptors in the human DVC remains poorly defined. We generated a region-resolved 370,739 single nuclei transcriptome profile atlas of postmortem adult human area postrema (AP), medial nucleus tractus solitarius (NTS), intermediate/lateral NTS, and dorsal motor nucleus of the vagus (DMX). We resolved major neuronal, glial, vascular, immune, and paraventricular-associated cell classes and then defined region-specific neuronal subtypes enriched for receptors and markers relevant to obesity, type 2 diabetes, cardiovascular control, nausea, emesis, and autonomic regulation. Human AP neurons contained a discrete GLP1R/GFRAL/RET-associated chemosensory module that was segregated from GIPR-expressing neurons and showed CALCR/RAMP3 amylin receptor expression. NTS neurons displayed more heterogeneous expression of receptors implicated in metabolic regulation, including largely distinct GLP1R- and GIPR-expressing populations, a small portion of neurons with GLP1R/GIPR overlap, a discrete GCG-expressing population with GIPR co-expression, and prominent CALCR/RAMP1-associated phenotypes. DMX neurons showed comparatively restricted expression of receptors implicated in metabolic regulation, consistent with a primarily autonomic output role modulated by selected receptor-defined subtypes. By placing GLP1, GIP, GDF15, and amylin receptor systems into a human cell-type and regional context, this atlas provides information not available from animal models, bulk tissue, or targeted receptor mapping alone. The accompanying Human DVC Explorer enables interactive exploration of gene expression and transcript co-detection across the atlas. These data establish a human benchmark for interpreting incretin therapeutics and for selecting preclinical models most appropriate for specific DVC receptor systems.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192852/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43176470",
     "title": "GLP-1 and GLP-1 Receptor Signaling in the Central Nervous System: Mechanisms and Therapeutic Translation.",
     "authors": [

@@ -1,5 +1,24 @@
 [
   {
+    "pmid": "43110337",
+    "title": "The epigenetic architecture of obesity-related hypertension: Adipose-vascular crosstalk, sympathetic memory, and precision therapeutics.",
+    "authors": [
+      "Ferder León",
+      "García Menéndez Sebastián",
+      "Manucha Walter"
+    ],
+    "journal": "Life sciences",
+    "year": "2027",
+    "doi": "10.1016/j.lfs.2026.124811",
+    "abstract": "Obesity-related hypertension arises from a complex interplay of genetic and epigenetic factors, where developmental programming shapes not only adipose fate and energy homeostasis but also long-term hemodynamic regulation. Frameworks from the Developmental Origins of Health and Disease (DOHaD) reveal that those adverse prenatal exposures-such as maternal malnutrition, adiposity, and stress-imprint dynamic epigenetic marks (DNA methylation, histone modifications, and non-coding RNAs) on key metabolic and neuroendocrine systems. This establishes an 'epigenetic memory' characterized by a graded decay model that sustains sympathetic overactivation and vascular dysfunction even after weight loss, thereby limiting the full reversibility of the hypertensive phenotype. Within this path-dependent continuum, maladaptive adipose tissue remodeling plays a critical role; chronic inflammation, fibrosis, and macrophage-fibroblast interactions within adipose niches trigger a downstream cascade of adipokine dysregulation, oxidative stress, and perivascular adipose tissue (PVAT) dysfunction. Consequently, these alterations directly promote endothelial impairment, arterial stiffness, and elevated peripheral vascular resistance. While lifestyle modifications and dual- or selective incretin-based therapies significantly improve body composition, emerging anti-obesity and metabolic drugs also exert powerful epigenetic remodeling effects that target vascular and adipose niches beyond classical metabolic pathways. Integrating epigenetic biomarkers with critical developmental windows, alongside digital health and precision medicine, is essential to optimize cardiovascular risk stratification and refine therapeutic strategies for obesity-related hypertension as a modifiable yet structurally constrained biological condition.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110337/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43000069",
     "title": "Disentangling semaglutide's effects on motivation in major depressive disorder: A mediation analysis.",
     "authors": [
@@ -66,6 +85,160 @@
     "screening_status": "não avaliado"
   },
   {
+    "pmid": "43213025",
+    "title": "Evaluating The Neuroinflammatory Effects Of The Glp‐1 Receptor Agonist Semaglutide In A Model Of Alzheimer’s Disease.",
+    "authors": [
+      "Spicer Mackenzie M.",
+      "Mahler Connor A.",
+      "Lorentz Betty J.",
+      "Mowery Stephanie A.",
+      "Ingraham Cynthia M.",
+      "Rangel‐Barajas Claudia R.",
+      "Knerr Patrick J.",
+      "Richardson Timothy I.",
+      "Oblak Adrian L.",
+      "Kulas Joshua A.",
+      "Douros Jonathan D."
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_010409",
+    "abstract": "Alzheimer’s disease (AD) represents a major public health challenge with no effective disease‐modifying treatments, despite extensive investment. Real‐world, epidemiologic data suggests glucagon‐like peptide‐1 receptor (GLP‐1R) agonists, which have been transformative in cardiometabolic disease treatment, are associated with reduced dementia incidence across numerous studies. However, large clinical trials of semaglutide in early AD have yielded equivocal results, illustrating a need to better define the mechanisms by which GLP‐1R signaling influences neurodegenerative processes. We established an integrative preclinical framework to examine the effects of GLP‐1R agonism on metabolic and neurodegenerative features of AD. We performed a deep metabolic phenotyping of wild‐type (WT) and hAβ‐SAA mice including assessment of glucose control, insulin sensitivity, circulating metabolic markers, and energy expenditure/metabolic rate under both chow‐ and high‐fat diets. After 12 weeks of high‐fat diet feeding, mice were assigned to either vehicle or semaglutide treatment. A metabolically matched (pair‐fed) control group was included to discriminate between weight loss‐mediated and direct GLP‐1R mediated effects. Memory testing was performed at treatment initiation, followed by daily dosing for 3 weeks. Lastly, mice underwent final metabolic phenotyping prior to tissue collection for analysis of AD‐related pathologies. Our data demonstrate a notable improvement in glucose control and protection from diet induced obesity in female, but not male, hAβ‐SAA mice compared to wild‐type controls. The glucose control phenotype in female hAβ‐SAA mice is indicative of improved endogenous GLP‐1R tone and α‐ to β‐cell paracrine communication. Our work establishes and characterizes a preclinical neurometabolic model that supports mechanistic evaluation of GLP‐1R agonism and future incretin‐based strategies for AD.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213025/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43212911",
+    "title": "Semaglutide As A Multi‐Target Neuroprotective Agent In Neurological Disorders.",
+    "authors": [
+      "Mukim Rijuta Dhanraj",
+      "Xu Yama",
+      "Evola Vito",
+      "Parmar Mayur"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_006528",
+    "abstract": "Glucagon‐like peptide‐1 receptor agonists (GLP‐1 RAs), initially developed for the treatment of type 2 diabetes and obesity, are now being investigated as potential therapies for neurological disorders at the intersection of metabolic and brain health. Semaglutide, a potent and long‐acting GLP‐1 RA, engages intracellular signaling pathways such as PI3K/Akt, cAMP/PKA, and MAPK in experimental systems, thereby modulating oxidative stress, mitochondrial function, autophagy, and neuroinflammation. These actions indicate broad neuroprotective potential, though most mechanistic data remain preclinical. This review synthesizes preclinical and clinical evidence on semaglutide across Alzheimer's disease (AD), Parkinson's disease (PD), stroke, multiple sclerosis, idiopathic intracranial hypertension (IIH), spinal cord injury (SCI), and psychiatric and neurodevelopmental conditions, with the strength of evidence varying by indication. Data from preclinical studies, observational cohorts, and randomized clinical trials were examined. In multiple AD models, semaglutide has been shown to reduce amyloid‐B and tau‐related pathology, attenuate microglial and astrocytic activation, improve mitochondrial and oxidative stress markers, and enhance performance on learning and memory tasks, although some studies in aged amyloid mice report neutral effects. In PD and experimental stroke models, semaglutide and related GLP‐1 RAs mitigate a‐synuclein associated changes, limit infarct size and apoptosis, and promote motor and functional recovery in rodents. Observational and cardiovascular outcome data in individuals with diabetes or obesity associate GLP‐1 RA exposure, including semaglutide, with reduced risks of dementia and ischemic or small‐vessel stroke, while early and exploratory human studies in IIH, SCI, and other CNS conditions suggest additional central nervous system relevant benefits. In early symptomatic AD, the phase 3 EVOKE and EVOKE+ trials of oral semaglutide did not demonstrate cognitive or functional benefit versus placebo, despite improvements in AD related biomarkers, underscoring the current gap between biomarker engagement and clinical efficacy. Collectively, these findings suggest that semaglutide engages shared metabolic, inflammatory, and neurotrophic pathways across neurodegenerative and cerebrovascular disorders, positioning it as a promising candidate for disease modification in dementia and related conditions. However, most human evidence is indirect or derived from secondary and observational analyses, and definitive conclusions will depend on results from dedicated, adequately powered clinical trials targeting neurological outcomes.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212911/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43205697",
+    "title": "Prevention of PTZ-induced seizure, cognitive impairment, and hippocampal neuronal injury in rats by liraglutide: A multi-omics analysis of the gut-brain axis.",
+    "authors": [
+      "Wan Yuping",
+      "Wei Haoguang",
+      "Xie Chen",
+      "Wang Qiang",
+      "Chen Jun",
+      "Gu Youquan",
+      "Wang Xueping"
+    ],
+    "journal": "European journal of pharmacology",
+    "year": "2026",
+    "doi": "10.1016/j.ejphar.2026.179700",
+    "abstract": "Liraglutide, a glucagon-like peptide-1 receptor agonist, has potential antiseizure and neuroprotective effects. However, its associations with gut microbial, metabolic, and hippocampal transcriptional changes in epilepsy remain unclear. To evaluate the effects of liraglutide on pentylenetetrazole (PTZ) induced seizure, cognitive impairment and hippocampal neuron injury and identify treatment-associated signatures across hippocampal, serum, and gut microbial datasets. Eighteen Sprague-Dawley rats were assigned to control, PTZ, Liraglutide+PTZ groups (n=6/group). PTZ (45 mg/kg, intraperitoneally) was administered every other day for 2 weeks, with daily liraglutide (300 μg/kg, intraperitoneally). Seizures, cognition, and hippocampal injury were assessed. Hippocampal RNA sequencing, serum LC-MS metabolomics, and fecal 16S rRNA sequencing were integrated, and selected genes were validated by qPCR and western blot. Liraglutide significantly reduced seizure severity and integrated seizure burden (median AUC, 23.00 vs. 30.25; P=0.0411), while ameliorating PTZ-associated cognitive impairment and hippocampal neuronal injury. Transcriptomics identified 26 oppositely regulated differentially expressed genes, six of which were selected by LASSO. Exploratory cross-omics analysis prioritized four genes (Prokr2, Rec8, Agmat, and LOC108352861/Rps28-ps5), six serum metabolites, including p-cresol, and three microbial features. qPCR and western blot confirmed that PTZ downregulated Prokr2 and upregulated Rec8, LOC108352861, and Agmat, whereas liraglutide reversed these changes (P<0.05). Liraglutide reduced PTZ-kindled seizures, cognitive impairment, and hippocampal neuronal injury and produced coordinated treatment-associated transcriptomic, metabolic, and microbial signatures. These exploratory associations identify testable candidates but do not establish causal relationships among the gut microbiota, circulating metabolites, and hippocampal gene expression.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205697/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43201893",
+    "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+    "authors": [
+      "Kamble Prachi M",
+      "Jagdale Durga A",
+      "Shinde Sandeep",
+      "Mane Makarand",
+      "Kale Harshal Y"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.119718",
+    "abstract": "The early stages of Alzheimer's disease (AD) consist of mild cognitive impairment (MCI) from AD and mild AD dementia. The early stages offer a crucial opportunity for intervention to reduce cognitive and functional decline. In the last decade, multiple disease-modifying and non-pharmacological interventions have been examined in randomized controlled trials (RCTs). Yet, the research is fragmented according to treatment mechanism and outcome measurement, and results are not consistent between interventions. This systematic review was conducted to summarize the evidence regarding the efficacy and safety of interventions to reduce cognitive and functional decline in early AD. An electronic search of databases, including PubMed/MEDLINE, Embase, the Cochrane Central Register of Controlled Trials, Scopus, and Web of Science, was performed for RCTs published from January 2015 to September 2026 evaluating therapeutic approaches for decelerating neurocognitive decline in early AD. Adults with MCI caused by AD, prodromal AD, or mild AD dementia were included if studies described cognitive, functional, or global clinical outcomes. Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement was used as a guideline in conducting the systematic review. Cochrane Risk of Bias 2 (RoB 2) tool was employed to assess risk of bias. Of the 2,712 records identified, 1,479 were screened after duplicate and automation-based removals. Following full-text assessment of 104 reports, 88 were excluded, and 16 publications (reporting 21 individual RCTs) were included in the systematic review. Lecanemab and donanemab showed slower decline of clinical endpoints in phase 3 or phase 2 studies with amyloid-related imaging abnormalities-edema (ARIA-E) in 12.6% and 24.0% of participants treated, respectively. Aducanumab achieved positive results on the primary endpoint in one out of two trials, whereas gantenerumab, crenezumab, and solanezumab showed no efficacy in slowing decline, despite amyloid clearance in certain studies. Beta-secretase inhibitors (verubecestat and lanabecestat), an anti-tau antibody (semorinemab), intranasal insulin, and oral semaglutide (two studies, 3,808 participants) demonstrated no clinical efficacy. Blarcamesine and a multinutrient approach showed beneficial outcomes; however, the bias risk was high in both cases. Supervised aerobic exercise showed reduced neuropsychiatric symptoms without consistent improvement of cognition. The bias risk in studies was low in four, some concerns in nine, and high in three studies. Monoclonal antibodies against amyloid-beta demonstrate promising but mild delay in the progression of disease in early AD. Nonetheless, the application of this treatment method is fraught with numerous dangers, including imaging alterations and possible serious complications. Data regarding the efficacy of other pharmacologic and non-pharmacologic approaches is inconclusive due to the small sample size and subject attrition. The future treatment of patients with early AD should be personalized and evidence-based. Biomarkers of amyloid-beta and tau pathology, including amyloid PET and tau PET, may facilitate patient stratification and assessment of treatment response. Large RCTs are necessary to establish the effectiveness and safety of pharmacological and non-pharmacological treatments.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43201490",
+    "title": "Obesity, inflammation and immunity: trained innate memory, lasting immune dysfunction in the era of GLP-1 based weight loss.",
+    "authors": [
+      "Ledwith Anna E",
+      "Sheedy Frederick J",
+      "Ranjan Samuel",
+      "McGillicuddy Fiona C",
+      "Wallace Martina",
+      "Roche Helen M"
+    ],
+    "journal": "Frontiers in oncology",
+    "year": "2026",
+    "doi": "10.3389/fonc.2026.1984507",
+    "abstract": "Obesity is a chronic, multisystem disease and one of the most significant modifiable risk factors for cancer. While its role in driving immune dysfunction is increasingly recognised, how this dysfunction manifests within the innate immune compartment remains incompletely understood. Growing evidence suggests that the innate immune compartment is independently and persistently reshaped by obesity, with consequences for anti-tumour immunity. This review examines obesity through the lens of trained immunity, the epigenetically and metabolically encoded memory that innate immune cells and their progenitors retain after an inducing stimulus has resolved. We argue that high-fat diet exposure imprints a maladaptive trained phenotype at the level of the haematopoietic stem and progenitor cell compartment, generating chronically inflammatory, functionally impaired myeloid progeny. We highlight evidence that dietary weight loss restores lymphocytic but not myeloid innate immune function, and propose that persistent dyslipidaemia, insulin resistance and hyperglycaemia, rather than adiposity may sustain this haematopoietic imprint. Finally, we consider incretin-based therapies (GLP-1 and GIP receptor agonists) as a potential metabolic lever and clinical opportunity to resolve maladaptive innate immune function. Emerging epidemiological and mechanistic evidence suggests these drugs may reduce obesity-associated cancer risk, yet whether they act on the haematopoietic niche itself remains unknown. We propose that resolving this question is essential to determining the potential of incretins as immune-targeted rather than purely metabolic interventions in obesity-associated disease.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201490/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200551",
+    "title": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets.",
+    "authors": [
+      "Zhu Pengfei",
+      "Sun Jing",
+      "Ben Meijie",
+      "Chen Yingzhu",
+      "Yu JiangYi",
+      "Hu Yang",
+      "Zhou Xiqiao"
+    ],
+    "journal": "Journal of diabetes",
+    "year": "2026",
+    "doi": "10.1111/1753-0407.70313",
+    "abstract": "Diabetic panvascular disease (DPD) is used as an operational construct describing objectively documented involvement of two or more vascular territories, including coronary, cerebral, renal, retinal, and peripheral beds, in individuals with diabetes. Because DPD is not a validated diagnosis or staging system, this review evaluates it as a research framework rather than a clinical entity. Mechanistic, translational, and clinical evidence was identified through PubMed and Embase searches through July 31, 2026, supplemented by ClinicalTrials.gov and current guidelines from major diabetes, cardiovascular, and kidney societies. Evidence was classified by provenance, distinguishing outcome-trial evidence from human mechanistic, observational, and preclinical data. Four interconnected pathological axes may contribute to multi-territory vascular injury: polyol/advanced glycation end product-RAGE and epigenetic memory; endothelial nitric oxide synthase uncoupling and NLRP3-mediated inflammation; metabolic inflexibility and mitochondrial dysfunction; and selective insulin resistance with impaired PI3K/Akt signaling. Sodium-glucose cotransporter 2 inhibitors and glucagon-like peptide-1 receptor agonists have robust outcome-trial evidence for cardiovascular and renal benefits. Finerenone has demonstrated benefits in type 2 diabetes with chronic kidney disease and heart failure, whereas evidence for retinal, cerebral, and peripheral protection remains limited. Emerging incretin, mitochondrial, epigenetic, and NLRP3-targeted therapies remain investigational. Evidence for an integrated multi-territory vascular framework is uneven, with stronger support for cardiac and renal outcomes than for retinal, cerebral, or peripheral outcomes. Prospective validation and dedicated multi-territory trials are needed to determine whether DPD adds value beyond established cardiovascular-kidney-metabolic frameworks.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200551/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43194846",
+    "title": "Tirzepatide and mental health outcomes: current evidence and emerging perspectives.",
+    "authors": [
+      "Witczak Katarzyna W",
+      "Winiarska Zuzanna",
+      "Wieleba Marcin",
+      "Woźniak Weronika M",
+      "Soroka Ewelina A"
+    ],
+    "journal": "Postepy psychiatrii neurologii",
+    "year": "2026",
+    "doi": "10.5114/ppn.2026.163941",
+    "abstract": "Tirzepatide, a dual agonist of glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP) receptors, has demonstrated high efficacy in the management of type 2 diabetes mellitus and obesity. While its metabolic and cardiovascular effects are well established, its impact on mental health and central nervous system (CNS) functioning remains incompletely characterized. This narrative review aims to summarize and critically evaluate the available preclinical and clinical evidence regarding the effects of tirzepatide on mental health outcomes. Preclinical studies suggest that tirzepatide may exert neuroprotective, anti-inflammatory, and neuromodulatory effects via combined GLP-1 and GIP receptor activation, influencing appetite, reward pathways, stress responses, and neuroinflammation. Observational and secondary clinical data indicate potential associations with mood, eating behavior, substance use, and cognitive function. However, reported findings are heterogeneous, mental health outcomes are rarely predefined endpoints in clinical trials, and observed effects may partially reflect indirect mechanisms such as weight loss, metabolic improvement, or psychosocial factors rather than direct CNS actions. Current evidence does not allow definitive conclusions regarding the causal effects of tirzepatide on mental health. While available data do not indicate a substantial increase in the risk of depressive symptoms or suicidal behavior and suggest possible favorable effects on eating behavior and substance use, reports of adverse psychiatric outcomes in vulnerable populations highlight the need for caution. Well-designed randomized controlled trials with standardized psychiatric endpoints and long-term follow-up are required to clarify both the potential benefits and risks of dual incretin agonism in relation to mental health.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194846/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43167782",
     "title": "Repurposed therapeutics in alzheimer's disease: a comparative analysis of generic and patent-protected agents (2016-2025).",
     "authors": [
@@ -105,25 +278,6 @@
     "screening_status": "não avaliado"
   },
   {
-    "pmid": "43110337",
-    "title": "The epigenetic architecture of obesity-related hypertension: Adipose-vascular crosstalk, sympathetic memory, and precision therapeutics.",
-    "authors": [
-      "Ferder León",
-      "García Menéndez Sebastián",
-      "Manucha Walter"
-    ],
-    "journal": "Life sciences",
-    "year": "2026",
-    "doi": "10.1016/j.lfs.2026.124811",
-    "abstract": "Obesity-related hypertension arises from a complex interplay of genetic and epigenetic factors, where developmental programming shapes not only adipose fate and energy homeostasis but also long-term hemodynamic regulation. Frameworks from the Developmental Origins of Health and Disease (DOHaD) reveal that those adverse prenatal exposures-such as maternal malnutrition, adiposity, and stress-imprint dynamic epigenetic marks (DNA methylation, histone modifications, and non-coding RNAs) on key metabolic and neuroendocrine systems. This establishes an 'epigenetic memory' characterized by a graded decay model that sustains sympathetic overactivation and vascular dysfunction even after weight loss, thereby limiting the full reversibility of the hypertensive phenotype. Within this path-dependent continuum, maladaptive adipose tissue remodeling plays a critical role; chronic inflammation, fibrosis, and macrophage-fibroblast interactions within adipose niches trigger a downstream cascade of adipokine dysregulation, oxidative stress, and perivascular adipose tissue (PVAT) dysfunction. Consequently, these alterations directly promote endothelial impairment, arterial stiffness, and elevated peripheral vascular resistance. While lifestyle modifications and dual- or selective incretin-based therapies significantly improve body composition, emerging anti-obesity and metabolic drugs also exert powerful epigenetic remodeling effects that target vascular and adipose niches beyond classical metabolic pathways. Integrating epigenetic biomarkers with critical developmental windows, alongside digital health and precision medicine, is essential to optimize cardiovascular risk stratification and refine therapeutic strategies for obesity-related hypertension as a modifiable yet structurally constrained biological condition.",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43110337/",
-    "screening_status": "não avaliado"
-  },
-  {
     "pmid": "43109210",
     "title": "Semaglutide improves health-related quality of life in major depressive disorder: a secondary analysis of a randomized clinical trial.",
     "authors": [
@@ -148,7 +302,8 @@
     "doi": "10.1017/S1092852926101357",
     "abstract": "Health-related quality of life (HRQoL) is a key patient-centered outcome and a major unmet need in major depressive disorder (MDD). Glucagon-like peptide-1 receptor agonists (GLP-1RAs) such as semaglutide have been suggested to improve HRQoL in populations with obesity and diabetes, yet their impact on HRQoL in MDD remains unknown. This exploratory secondary analysis of a 16-week, double-blind, placebo-controlled randomized clinical trial evaluated the effects of adjunctive oral semaglutide on HRQoL, measured using the 36-Item Short Form Health Survey (SF-36), in adults with MDD. Models accounted for age, sex, and changes in depressive symptom severity (Hamilton Depression Rating Scale-17). In exploratory analyses, associations between changes in HRQoL and motivational function (Effort Expenditure for Rewards Task), global cognition, and metabolic parameters were also examined. Seventy-two participants were randomized (semaglutide = 35; placebo = 37). A significant treatment-by-time interaction was observed for SF-36 total scores (p = 0.027), with greater improvement in the semaglutide group at week 16 (+11.8 vs. +4.0 points; p = 0.015). Improvements in HRQoL were moderated by changes in motivation (β = -1.80, p = 0.038) and partially mediated by reductions in hemoglobin A1C (indirect effect = 5.20, 95% CI 0.77, 11.53). In this secondary analysis, adjunctive oral semaglutide was associated with greater improvements in HRQoL compared to placebo in adults with MDD, possibly through metabolic and motivational pathways, and after adjusting for mood symptoms. These findings should be interpreted as exploratory and support further investigation of metabolic interventions targeting recovery-oriented outcomes in depression.",
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Randomized Controlled Trial"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43109210/",
     "screening_status": "não avaliado"

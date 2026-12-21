@@ -1,5 +1,47 @@
 [
   {
+    "pmid": "43207867",
+    "title": "Obesity: Epidemiology, Risk Factors, Molecular Pathogenesis, Therapeutic Interventions, and Future Perspectives.",
+    "authors": [
+      "Zhang Xuanrui",
+      "Zhan Haoqin",
+      "Shu Lun",
+      "Yang Biao",
+      "Zhang Weijin",
+      "Zhou Xuhui",
+      "Li Zhenhua",
+      "Feng Jiaojiao",
+      "Zhang Zheng"
+    ],
+    "journal": "MedComm",
+    "year": "2027",
+    "doi": "10.1002/mco2.71190",
+    "abstract": "Obesity is a chronic, heterogeneous disease whose clinical consequences are incompletely captured by body mass index. While global prevalence has risen markedly, recent trajectories vary by region, age, and sex. Focusing primarily on adults, this narrative review integrates epidemiology and clinical phenotypes with genetic, behavioral and environmental determinants, molecular pathogenesis, multisystem complications, and therapeutics. Human imaging and tissue studies distinguish fat quantity from its distribution and cellular organization, whereas experimental studies implicate adipokine, immune, lipid, and neural pathways in energy balance and insulin action and reveal model-dependent effects and incomplete tissue reversal after weight loss. Clinical evidence supports evaluating treatment across weight reduction, organ-specific outcomes, physical function, safety, and durability. In selected populations, incretin-based therapies improve cardiovascular, heart-failure, sleep-apnea, or hepatic outcomes; however, these endpoints are neither interchangeable nor necessarily weight-independent. Lifestyle, pharmacological, surgical, and endoscopic modalities entail distinct benefits, risks, and longitudinal care needs: withdrawal trials demonstrate substantial regain, whereas maintenance studies support continued, dose-reduced, or switched regimens. Priorities include externally validated risk and response stratification, functional preservation, comparative long-term strategies, and equitable access. Ultimately, translating biological heterogeneity into clinical decisions requires demonstrated incremental patient benefit beyond granular molecular classification.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207867/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43204814",
+    "title": "GLP-1 Receptor Agonists as Treatments for Idiopathic Intracranial Hypertension: A Narrative Review and Appraisal of the Evidence.",
+    "authors": [
+      "Friedman Deborah"
+    ],
+    "journal": "Neurology",
+    "year": "2027",
+    "doi": "10.1212/WNL.0000000000218825",
+    "abstract": "Weight loss is the only known disease-modifying and potentially curative treatment for obese/overweight individuals with idiopathic intracranial hypertension (IIH). Suggested weight loss goals for this population range from 5% to 15% of total body weight. The most effective method for sustainable weight loss is uncertain and likely varies among individuals, many of whom have struggled with their weight for years or decades. Bariatric surgery is a good option for appropriate candidates. Antagonists to peptide hormones glucagon-like peptide 1 (GLP-1) and glucose-dependent insulinotropic polypeptide (GIP) offer the possibility of successful, nonsurgical weight loss with the additional benefit of reducing CSF secretion in the choroid plexus. The GLP-1/GIP receptor agonists are increasingly prescribed for IIH treatment in clinical practice. This narrative review evaluated the existing literature on GLP-1/GIP receptor agonist treatment in IIH, assessing the quality of the evidence and recommendations for clinical trial design going forward. There is substantial heterogeneity in published studies, with limitations in study design, sample size, and data interpretation. The evidence thus far does not substantiate beneficial effects of GLP-1/GIP receptor agonists on visual function, headache, or weight loss in IIH. A randomized, prospective, double-masked, placebo-controlled trial studying treatment initiation at the time of diagnosis is needed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204814/",
+    "screening_status": "não avaliado"
+  },
+  {
     "pmid": "43169332",
     "title": "Beyond oral, injectable, or weekly: Patient-controlled timing as a reported driver of adoption intent for a short-acting GLP-1 profile: A cross-sectional stated-preference survey.",
     "authors": [
@@ -158,8 +200,7 @@
     "publication_types": [
       "Systematic Review",
       "Journal Article",
-      "Meta-Analysis",
-      "Review"
+      "Meta-Analysis"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42925811/",
     "screening_status": "não avaliado"
@@ -282,6 +323,341 @@
       "Journal Article"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42752967/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "42630042",
+    "title": "Rethinking Global Obesity Guidelines: Integrating Evidence, Equity and Precision (2014-2026).",
+    "authors": [
+      "Ricardo Rosero-Revelo",
+      "Mateo Tamayo",
+      "Diana Henao",
+      "Polanco Juan P",
+      "David Cortés",
+      "Alba Juan C",
+      "Valeria Giha",
+      "Camilo Camargo",
+      "Eder Hernández",
+      "Ricardo Correa",
+      "Ricardo Nassar",
+      "Peminda Cabandugama",
+      "Griebeler Marcio L",
+      "Bartolome Burguera"
+    ],
+    "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+    "year": "2027",
+    "doi": "10.1111/obr.70209",
+    "abstract": "Obesity remains a global health crisis characterized by substantial heterogeneity in diagnosis, management, and policy implementation. Although numerous national and international clinical practice guidelines have been published over the past decade, their translation into evidence-based and equitable care remains inconsistent. This narrative review critically evaluates 47 obesity guidelines published between 2014 and 2026 across North America, Europe, Latin America, the Asia-Pacific region, and the World Health Organization to identify conceptual, structural, and implementation gaps that continue to fragment obesity care. Despite broad recognition of obesity as a chronic, relapsing disease, most guidelines continue to rely primarily on body mass index (BMI), with limited incorporation of accessible anthropometric measures, body composition assessment, and metabolic phenotyping. Lifestyle recommendations for nutrition, physical activity, and behavioral interventions remain largely descriptive, while access to pharmacotherapy and metabolic surgery is strongly influenced by regulatory and socioeconomic factors. Emerging advances, including GLP-1 receptor agonists, dual incretin therapies, body composition-guided assessment, and anti-stigma approaches, have been only partially incorporated into routine recommendations. Rather than redefining obesity, this review proposes a pragmatic, implementation-oriented framework that integrates scalable strategies including anthropometric risk assessment, healthy dietary patterns, physical activity, behavioral support, non-stigmatizing care, and equitable access to effective therapies with selective use of precision medicine and body composition assessment. Greater harmonization of clinical, behavioral, compositional, and policy domains is needed to achieve feasible, equitable, and sustainable improvements in metabolic and functional health outcomes.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42630042/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43219893",
+    "title": "Initiation of Anti-Obesity Medications Among Cancer Survivors in the All of Us Research Program.",
+    "authors": [
+      "Kensler Kevin H",
+      "Pinheiro Laura C",
+      "Tamimi Rulla M",
+      "Phillips Erica"
+    ],
+    "journal": "Cancer medicine",
+    "year": "2026",
+    "doi": "10.1002/cam4.72592",
+    "abstract": "Anti-obesity medications (AOMs), including GLP-1 receptor agonists and dual GIP/GLP-1 receptor agonists, are a major advance in obesity pharmacotherapy with potential implications for cancer survivors, who have elevated obesity prevalence and cardiometabolic risk. Whether cancer survivors initiate AOMs at rates comparable to the general population is unknown. We identified adults with obesity or overweight (BMI ≥ 30 kg/m2, or ≥ 27 kg/m2 with a weight-related comorbidity) enrolling in the All of Us Research Program between 2017 and 2023. Cancer survivors had any primary malignant neoplasm documented in the electronic health record (EHR) before enrollment. The primary outcome was time to AOM initiation (liraglutide, semaglutide, or tirzepatide). Associations between cancer survivor status and AOM initiation were evaluated using Cox models adjusting for sociodemographic factors, BMI, comorbidities, and healthcare utilization, with heterogeneity assessed by time since diagnosis, stage, and sociodemographic characteristics. Among 130,706 participants, 18,797 (14.4%) had an EHR-documented cancer history. Crude AOM initiation rates were 15.2 versus 19.0 per 1000 person-years among survivors and non-survivors, with divergence from 2021 onward. In multivariable models, AOM initiation was 25% lower among cancer survivors (HR 0.75, 95% CI 0.69-0.80). This deficit was consistent across time since diagnosis (p-trend = 0.72), and was greatest among survivors with higher income (p-heterogeneity = 0.006) and commercial insurance (p < 0.001). Cancer survivors initiated AOMs at substantially lower rates than individuals without a cancer history. Whether this reflects appropriate caution or access barriers, and how AOMs fit with dietary and lifestyle intervention among survivors, requires further study.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219893/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43218576",
+    "title": "Metabolic dysfunction-associated steatotic liver disease: epidemiology, risk factors, pathophysiology, clinical features, diagnosis and management.",
+    "authors": [
+      "Khil Jaewon",
+      "Kim Sung Min",
+      "Park Haeun",
+      "Zhou Xiao-Dong",
+      "Zheng Ming-Hua",
+      "Jeong Seogsong"
+    ],
+    "journal": "Signal transduction and targeted therapy",
+    "year": "2026",
+    "doi": "10.1038/s41392-026-03130-4",
+    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) has become the dominant liver phenotype of the global metabolic burden. It links obesity, diabetes, dyslipidemia, cardiovascular disease, and chronic kidney disease with progressive hepatic fibrosis, cirrhosis, hepatocellular carcinoma, and the need for liver transplantation. In this review, we synthesize recent advances in MASLD epidemiology, cardiometabolic and genetic risk factors, pathophysiology, clinical features, diagnosis, and management. We trace intrahepatic progression from excess substrate delivery and hepatocellular lipotoxic stress through inflammatory and immune activation, hepatic stellate-cell activation, extracellular-matrix remodeling, fibrosis, cirrhosis, and hepatocellular carcinoma. Alongside this progression, we consider the systemic cardiovascular, renal, and extrahepatic disease burden that shapes patient outcomes. We highlight how genetic studies, single-cell and spatial omics, and emerging biomarkers are refining our understanding of disease heterogeneity and fibrosis biology. We also review current non-invasive assessment methods and the rapidly evolving therapeutic landscape, including cardiometabolic interventions, resmetirom, semaglutide, and emerging antifibrotic and nucleic-acid-based strategies. Finally, we discuss a hypothesis requiring prospective tissue-anchored validation: cellular and spatial insights may complement conventional fibrosis staging by describing dynamic biological processes that histological stage alone does not capture. Together, these advances are moving MASLD care toward more integrated, biologically informed approaches to risk assessment, disease modification, and prevention of liver-related and systemic complications.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218576/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43217386",
+    "title": "Glucagon-like peptide 1 receptor agonist use, weight loss, and hormonal treatment response for endometrial pathology at safety-net hospital.",
+    "authors": [
+      "Khetan Varun U",
+      "Sriprasert Intira",
+      "Luhar Rohan D",
+      "Quintero David",
+      "Masjedi Aaron D",
+      "Anderson Zachary S",
+      "Muderspach Laila I",
+      "Roman Lynda D",
+      "Matsuo Koji"
+    ],
+    "journal": "Gynecologic oncology reports",
+    "year": "2026",
+    "doi": "10.1016/j.gore.2026.102264",
+    "abstract": "To examine patients with endometrial intraepithelial neoplasia (EIN) or grade 1 endometrioid endometrial cancer (EMCA) taking glucagon-like peptide hormone-1 receptor agonist (GLP-1RA) and its effects on weight loss and regression of neoplastic lesions. This is a single-institution retrospective cohort study of patients with EIN or EMCA treated from 2022 to 2025 at a publicly funded safety-net hospital. Descriptive statistics were used to summarize patient characteristics and comparative analyses were performed. A total of 160 patients with EIN or EMCA were included during the study period, of whom 107 (66.9%) had EIN and 53 (33.1%) had EMCA. GLP-1RA use vs no GLP-1RA in the EIN cohort had a significant decrease in total bodyweight (6.1% v 0.6%, p = 0.008) and reduction in body mass index (-2.9 vs -0.4 kg/m2, p = 0.005). Patients who cleared EIN were equally likely to receive GLP-1RA vs no GLP-1RA (65.2% vs 65.5%, p = 1.00). Similarly, the EMCA cohort, reductions in total bodyweight (5.4 vs 0.6 kg, p = 0.02) was significant but body mass index (-2.2 vs -0.4 kg/m2, p = 0.06) was not. Endometrial cancer clearance was more often achieved with GLP-1RA therapy than without (47.1% vs 16.7%, p = 0.04). The results of this cohort study in safety-net hospital suggest that GLP-1RAs may have dual implications for both weight loss and disease control in patients with EIN and EMCA. Whether addition of a GLP1-RAs drug to progestin therapy increases the likelihood of disease regression in patients with endometrial neoplasia warrants further investigation with prospective design.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217386/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43213111",
+    "title": "Glucagon‐like Peptide‐1 Receptor Agonists (GLP‐1 RAs) Lower The Risk Of Stroke And Vascular Dementia Among Individuals With Obesity.",
+    "authors": [
+      "Chen Wei‐Han",
+      "Lee Yao‐An",
+      "Xian Ying",
+      "Guo Jingchuan"
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "year": "2026",
+    "doi": "10.1002/alz71969_001844",
+    "abstract": "Obesity exacerbates neurovascular inflammation, increasing the risk of stroke and vascular dementia (VD). Although GLP‐1 RAs demonstrate robust stroke risk reduction in clinical trials, their real‐world effectiveness in preventing VD remains unknown in obese population. We aim to determine whether GLP1‐RAs lower the risks of these neurological outcomes in obese population. We identified obese patients from OneFlorida+ electronic health records from January 2015 to January 2024. The exposure was the initiation of GLP‐1RAs. Using retrospective cohort study design and target trial emulation, we applied a time‐dependent propensity score to balance baseline covariates between groups. An intention‐to‐treat analysis was conducted to investigate the association between GLP‐1RAs and neurological outcomes. The primary outcomes included stroke and vascular dementia (VD), and secondary outcome was Alzheimer’s disease and dementia (ADRD). We applied Cox models to estimate the adjusted hazard ratios (HR) and 95% confidence interval for the time to the first occurrence of the outcomes. We performed subgroup analyses to assess the heterogeneity in treatment effects by age (≥75/<75 years), sex, race and ethnicity, type 2 diabetes status (yes/no), obesity severity (obese/overweight), and cardiovascular disease (CVD) status (yes/no). We identified 61,880 matched individuals (mean [SD] age, 61.3 [8.2] years; 64.3% female), with 30,940 GLP‐1 RA users and 30,940 non‐users. Compared to non‐use, GLP‐RA use was associated with a lower risk of stroke (HR: 0.84 [0.76–0.93]) and VD (HR: 0.56 [0.32–0.99]). In our subgroup analyses of stroke, we found that GLP‐1 RA were more beneficial in those with age <75 (HR: 0.80 [0.72–0.89]), were female (HR: 0.78 [0.69–0.89]), were non‐Hispanic Black (HR: 0.78 [0.64–0.94]), with obesity (HR: 0.83 [0.74–0.93]), with type 2 diabetes (HR: 0.77 [0.69–0.87]), and without CVD (HR: 0.81 [0.72–0.91]). For VD, patients with age <75 (HR: 0.50 [0.27–0.93]), female (HR: 0.44 [0.20–0.96]), and obese (HR: 0.53 [0.29–0.97]) were more favored. In the overall cohort, GLP‐1RA use was also associated with a lower risk of ADRD (HR: 0.74 [0.63–0.86]). GLP‐1 RA use was associated with reduced risks of both stroke and VD. Future studies are warranted to investigate whether stroke mediates the association between GLP‐1 RA use and VD.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213111/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43211247",
+    "title": "Impact of early use of glucagon like peptide-1 receptor agonism-based therapies following an acute cardiovascular event on cardio-metabolic outcomes: A systematic review and meta-analysis.",
+    "authors": [
+      "Mahajan Kunal",
+      "Dutta Deep",
+      "Jena Sweekruti",
+      "Kamrul-Hasan A B M",
+      "Misra Anoop"
+    ],
+    "journal": "Diabetes & metabolic syndrome",
+    "year": "2026",
+    "doi": "10.1016/j.dsx.2026.103518",
+    "abstract": "In trials of glucagon like peptide-1 receptor agonism-based therapies (GLP1RA-BT), traditionally patients with acute cardiovascular events (CVE) of less than 60 days duration were excluded. This systematic review and meta-analysis (SRM) analyzed the impact of early initiation of GLP1RA-BTs (within 14 days of CVE) on cardio-metabolic outcomes. Studies evaluating use of GLP1RA-BTs within 14 days of an acute CVE were analyzed. The primary outcome was changes in need for hospitalization (all cause), and AKI. Secondary outcomes of interest include MACE, all-cause mortality, cardiac death, hospitalization for HF, recurrent coronary event, stroke, change in body weight, BMI, HbA1c and lipid parameters. Data from 8 studies (6399 patients on GLP1RA-BT) was analyzed. Early GLP1RA-BT initiation was associated with a significant reduction in all-cause emergency room (ER) visit/hospitalization [OR0.54(95%CI:0.36-0.81); P = 0.003; I2 = 93%], AKI [OR0.64(95%CI:0.51-0.80); P < 0.001; I2 = 42%], MACE [OR0.50(95%CI:0.36-0.69); P < 0.001; I2 = 21%], all-cause mortality [OR0.49(95%CI:0.42-0.57); P < 0.001; I2 = 0%] and cardiac death [OR0.29(95%CI:0.10-0.88); P = 0.03; I2 = 0%]. Hospitalization for HF was reduced [OR0.39(95%CI:0.17-0.89); P = 0.03; I2 = 89%], but significance was lost on prediction interval analysis (0.08-1.79). No impact was noted on recurrent coronary event [OR0.69(95%CI:0.30-1.58); P = 0.38; I2 = 57%] or stroke [OR0.84(95%CI:0.48-1.47); P = 0.55; I2 = 91%]. Single arm data analysis demonstrated favorable impact on weight (-4.71 kg), BMI (-1.71 kg/m2), total cholesterol (-56.4 mg/dl), LDL-C (-49.49 mg/dl), B-type natriuretic peptide (-50.05 pg/ml) and HbA1c (-0.63%). Limitations include high data heterogeneity, and reliance on retrospective observational datasets and small single-arm studies. These preliminary data, with primary outcomes resting on only two retrospective propensity-matched datasets, suggest that early GLP1RA-BT initiation within 14 days of an acute CVE may reduce cardio-renal morbidity and mortality, which requires confirmation in prospective RCTs.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211247/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43209348",
+    "title": "GLP-1, GLP-1R Agonists and Antipsychotic Induced Weight Gain: Opportunity for Precision Medicine?",
+    "authors": [
+      "Thamilselvan Megana",
+      "Chandurkar Arjun",
+      "Agarwal Sri Mahavir",
+      "Hahn Margaret K",
+      "Müller Daniel J",
+      "Zai Clement C",
+      "Kennedy James L",
+      "Tiwari Arun K"
+    ],
+    "journal": "Acta psychiatrica Scandinavica",
+    "year": "2026",
+    "doi": "10.1111/acps.70159",
+    "abstract": "Antipsychotic-induced weight gain (AIWG) is a major side effect of antipsychotic medications (APs), used for treating schizophrenia and other serious mental illnesses. Glucagon-like peptide 1 (GLP-1) receptor agonists, which are approved to treat Type 2 diabetes (T2D) and obesity, are now being evaluated for treating AIWG in clinical trials. The aim of this narrative review is to understand the effect of APs on the GLP-1 pathway, and how GLP-1 receptor agonists influence AIWG. A literature search was conducted to identify studies evaluating how APs affect levels of GLP-1 pathway molecules, and those investigating predictive markers for GLP-1R agonist treatment response. Animal studies show that acute AP treatment decreases serum GLP-1, whereas the effects of chronic treatment vary based on AP and dose. GLP-1R agonists reverse AP-induced changes to GLP-1 signaling, with varying efficacy depending on the AP. Evidence from animal models indicates the involvement of PGRMC1 (Progesterone Receptor Membrane Component 1) and serotonin signaling in AP-induced GLP-1 dysregulation. Serum GLP-1 and a genetic marker rs13429709 (near Glucagon gene) were linked to AIWG in humans, further implicating this pathway. Biomarkers of GLP-1R agonist-induced weight loss in T2D/obesity include GLP1R rs6923761 and rs10305420. Variability in GLP-1R agonist treatment outcomes in AIWG presents an opportunity for precision medicine. Genetic variants implicated in GLP-1R agonist response in T2D patients, along with those in other GLP-1 pathway genes, PGRMC1, and serotonin system genes may be potential markers of response in AIWG. Polygenic risk scores (e.g., of BMI and T2D) can also be investigated for clinical utility in predicting response. Expanding research in this field has the potential to tackle a critical gap in AP treatment and significantly enhance patient care.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209348/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43208272",
+    "title": "Hypertensive type 2 diabetes across the cardio-renal-hepatic-metabolic continuum: a precision-medicine framework for therapeutic decision-making.",
+    "authors": [
+      "Argano Christiano",
+      "Scaglione Rosario",
+      "Corrao Salvatore"
+    ],
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "doi": "10.3389/fendo.2026.1996678",
+    "abstract": "Hypertension and type 2 diabetes (T2D) frequently coexist and amplify cardiovascular, kidney, and hepatic risk through overlapping hemodynamic, metabolic, inflammatory, and fibrotic pathways. This review positions hypertensive T2D within the established cardiovascular-kidney-metabolic (CKM) framework and uses a cardio-renal-hepatic-metabolic (CRHM) extension to make metabolic dysfunction-associated steatotic liver disease (MASLD) explicit. We synthesize evidence across pathophysiology, phenotyping, organ-protective therapy, risk stratification, and decision support. This narrative review is based on a structured but non-systematic literature search and does not include a formal risk-of-bias assessment or grading of evidence certainty. Clinically relevant heterogeneity is organized around dominant phenotypes-albuminuric or nonalbuminuric chronic kidney disease, heart failure or volume overload, atherosclerotic cardiovascular disease, obesity/MASLD, and resistant or nocturnal hypertension-rather than glycemic control alone. Current trial and guideline evidence supports layered use of renin-angiotensin system blockade, sodium-glucose cotransporter 2 inhibitors, glucagon-like peptide-1-based therapies, and finerenone according to kidney, cardiovascular, adiposity, and albuminuria profiles, alongside intensive risk-factor control and lifestyle treatment. Emerging biomarkers, multi-omics, imaging, and machine learning may refine risk and treatment-effect estimation, but most remain insufficiently validated for routine prescriptive use. A precision-medicine framework therefore requires a hierarchy of evidence: guideline-directed organ protection first, phenotype-based intensification second, and investigational molecular or artificial-intelligence tools as adjuncts until externally and prospectively validated.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208272/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43201893",
+    "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+    "authors": [
+      "Kamble Prachi M",
+      "Jagdale Durga A",
+      "Shinde Sandeep",
+      "Mane Makarand",
+      "Kale Harshal Y"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.119718",
+    "abstract": "The early stages of Alzheimer's disease (AD) consist of mild cognitive impairment (MCI) from AD and mild AD dementia. The early stages offer a crucial opportunity for intervention to reduce cognitive and functional decline. In the last decade, multiple disease-modifying and non-pharmacological interventions have been examined in randomized controlled trials (RCTs). Yet, the research is fragmented according to treatment mechanism and outcome measurement, and results are not consistent between interventions. This systematic review was conducted to summarize the evidence regarding the efficacy and safety of interventions to reduce cognitive and functional decline in early AD. An electronic search of databases, including PubMed/MEDLINE, Embase, the Cochrane Central Register of Controlled Trials, Scopus, and Web of Science, was performed for RCTs published from January 2015 to September 2026 evaluating therapeutic approaches for decelerating neurocognitive decline in early AD. Adults with MCI caused by AD, prodromal AD, or mild AD dementia were included if studies described cognitive, functional, or global clinical outcomes. Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement was used as a guideline in conducting the systematic review. Cochrane Risk of Bias 2 (RoB 2) tool was employed to assess risk of bias. Of the 2,712 records identified, 1,479 were screened after duplicate and automation-based removals. Following full-text assessment of 104 reports, 88 were excluded, and 16 publications (reporting 21 individual RCTs) were included in the systematic review. Lecanemab and donanemab showed slower decline of clinical endpoints in phase 3 or phase 2 studies with amyloid-related imaging abnormalities-edema (ARIA-E) in 12.6% and 24.0% of participants treated, respectively. Aducanumab achieved positive results on the primary endpoint in one out of two trials, whereas gantenerumab, crenezumab, and solanezumab showed no efficacy in slowing decline, despite amyloid clearance in certain studies. Beta-secretase inhibitors (verubecestat and lanabecestat), an anti-tau antibody (semorinemab), intranasal insulin, and oral semaglutide (two studies, 3,808 participants) demonstrated no clinical efficacy. Blarcamesine and a multinutrient approach showed beneficial outcomes; however, the bias risk was high in both cases. Supervised aerobic exercise showed reduced neuropsychiatric symptoms without consistent improvement of cognition. The bias risk in studies was low in four, some concerns in nine, and high in three studies. Monoclonal antibodies against amyloid-beta demonstrate promising but mild delay in the progression of disease in early AD. Nonetheless, the application of this treatment method is fraught with numerous dangers, including imaging alterations and possible serious complications. Data regarding the efficacy of other pharmacologic and non-pharmacologic approaches is inconclusive due to the small sample size and subject attrition. The future treatment of patients with early AD should be personalized and evidence-based. Biomarkers of amyloid-beta and tau pathology, including amyloid PET and tau PET, may facilitate patient stratification and assessment of treatment response. Large RCTs are necessary to establish the effectiveness and safety of pharmacological and non-pharmacological treatments.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43200969",
+    "title": "Global research trends and thematic evolution of diabesity: a bibliometric analysis from 2005 to 2025.",
+    "authors": [
+      "Zhang Jianmei",
+      "Wu Yiwei",
+      "Zhao Yanan",
+      "Fan Yudong",
+      "Zhang Zilong",
+      "Hou Yanfang"
+    ],
+    "journal": "Frontiers in clinical diabetes and healthcare",
+    "year": "2026",
+    "doi": "10.3389/fcdhc.2026.1982669",
+    "abstract": "Diabesity is a complex endocrine and metabolic condition characterized by the coexistence of overweight or obesity and type 2 diabetes mellitus. Its prevalence has continued to increase worldwide, imposing a substantial burden on affected individuals and healthcare systems. This study aimed to systematically map the evolution of the knowledge structure in diabesity research and to identify the major research hotspots and overall research trends in this field through bibliometric analysis. A systematic literature search was conducted in the Web of Science Core Collection. Bibliometric analyses and scientific visualizations were performed using CiteSpace, VOSviewer, and the bibliometrix package in R. A total of 665 publications related to diabesity were included in the final analysis. These publications were authored by 3,909 researchers affiliated with 1,338 institutions across 82 countries or regions and were published in 321 journals. Collectively, the included publications received 26,734 citations. The United States contributed the largest number of publications, and Michael Roden was the most prolific author. Diabetologia was the most productive journal, whereas Diabetes had the highest total citation count. Nine of the 10 most productive journals were classified in Q1 of their respective Journal Citation Reports categories. Keyword and thematic-evolution analyses identified obesity, insulin resistance, and type 2 diabetes mellitus as persistent core themes, while subgroups, classification, and management reflected increasing attention to disease heterogeneity and clinically oriented research. This study identified core themes and emerging trends in diabesity-specific literature from 2005 to 2025. Future research should focus on disease heterogeneity, risk stratification, and the long-term outcomes of incretin-based therapies.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200969/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43197094",
+    "title": "Glucagon-Like Peptide-1 Receptor Agonists, Vascular Inflammation, and Endothelial Dysfunction: A Scoping Review on the Implications for Intracranial Aneurysm Biology.",
+    "authors": [
+      "Bernstein Ross",
+      "Li Olivia K",
+      "Aoki Tomohiro",
+      "Ogilvy Christopher S"
+    ],
+    "journal": "Neuromolecular medicine",
+    "year": "2026",
+    "doi": "10.1007/s12017-026-08955-4",
+    "abstract": "Unruptured intracranial aneurysms (UIAs) arise from an initial non-physiologic hemodynamic stress followed by an inflammatory cascade. Recent studies show that glucagon-like peptide 1 receptor agonists (GLP-1 RAs) are associated with a reduced risk of aneurysm rupture. However, it is currently unknown how they confer these benefits.A scoping review following the PRISMA-ScR guidelines was conducted through PubMed, SCOPUS, and Embase for full-text, English articles describing in vitro, in vivo, ex vivo, clinical trials, observational, and review studies on the cellular targets of GLP-1 RAs in vascular and inflammatory cells.GLP-1 RAs have been associated with suppressed NF-κB, MAPK, and NLRP3 pathways enhanced protective signaling in endothelial cells. Subsequently, they are associated with reduced pro-inflammatory cytokines and chemokines, cell adhesion molecule expression, leukocyte recruitment, oxidative stress, matrix metalloproteinase activity, and vascular smooth muscle cell (VSMC) phenotypic switching. Improved endothelial function has also been observed after GLP-1 RA administration. Overall, GLP-1 RAs may have protective anti-inflammatory effects while preserving the structure of vasculature. Many studies demonstrate that these effects are greater in diabetic patients or experimentally stressed cells, suggesting the possibility that GLP-1 RAs confer benefits to already inflamed tissues. However, more pre-clinical and clinical studies focused specifically on intracranial aneurysm models are needed to better understand the impact of GLP-1 RAs, as the heterogeneity of included studies limits this review's inferential capacity.As more evidence emerges on the mechanisms of GLP-1 RAs, their anti-inflammatory role is becoming clearer. These effects could mitigate the key mediators of intracranial aneurysms.",
+    "publication_types": [
+      "Journal Article",
+      "Scoping Review",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197094/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195834",
+    "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+    "authors": [
+      "Baali Fahad H",
+      "Alshehri Abdullah A",
+      "Khawagi Wael Y"
+    ],
+    "journal": "Saudi medical journal",
+    "year": "2026",
+    "doi": "10.15537/1658-3175.8877",
+    "abstract": "To assess the efficacy and safety of tirzepatide in adults with overweight or obesity without diabetes, incorporating evidence from randomized trials and real-world evidence. Tirzepatide has emerged as a promising therapeutic option for weight management. A literature search was conducted in MEDLINE (via PubMed), Scopus, and Web of Science, covering the period from database inception to December 2025. Eligible studies involved adults with overweight or obesity without diabetes who received tirzepatide for weight management. The RCTs and comparative cohort studies were included in quantitative analyses. Random-effects meta-analyses were performed to pool mean differences (MD) and risk ratios, along with their 95% confidence intervals (CI). Risk of bias (RoB) was assessed using RoB 2 and the National Institutes of Health Quality Assessment Tool, and certainty of evidence was evaluated using Grading of Recommendations Assessment, Development and Evaluation. Fifteen studies (7 randomized controlled trials; 8 retrospective cohorts) comprising 38,446 participants were included. Tirzepatide was associated with greater weight reduction than semaglutide (MD -3.38 kilograms [kg]; 95% CI -5.19 to -1.58) and placebo (MD -17.67 kg; 95% CI -21.15 to -14.19). Tirzepatide increased the likelihood of achieving ≥ 10% weight reduction versus semaglutide (relative risk 1.21; 95% CI 1.08 to 1.37) and placebo (RR 4.52; 95% CI 2.09 to 9.76). Compared with placebo, tirzepatide was associated with greater reductions in waist circumference, body mass index, blood pressure, and glycated hemoglobin. Gastrointestinal events were most common (nausea 28%). Discontinuation due to adverse events was 21.2%. In adults with overweight or obesity without diabetes, tirzepatide was associated with clinically meaningful weight reduction versus semaglutide and placebo, with expected gastrointestinal tolerability and notable between-study heterogeneity. Further long-term comparative and cardiovascular outcome studies are warranted.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195834/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195629",
+    "title": "Incretin Receptor Agonists and Exercise in Obesity, a Systematic Review with Exploratory Meta-analysis of Comparative and Combined Evidence.",
+    "authors": [
+      "Brito Luiz A",
+      "Oliveira Amanda C",
+      "Oliveira Anna C",
+      "Santos Júlio C",
+      "Milhomem Lana P",
+      "Emerick Murilo R",
+      "Aguiar Samuel S",
+      "Franco Octávio L",
+      "Ribeiro Filipe M"
+    ],
+    "journal": "ACS pharmacology & translational science",
+    "year": "2026",
+    "doi": "10.1021/acsptsci.6c00086",
+    "abstract": "Obesity is a global health challenge that is strongly associated with type 2 diabetes and cardiovascular disease. Incretin receptor agonists produce substantial weight loss, whereas structured exercise provides distinct benefits for cardiorespiratory fitness, metabolic health, and body composition preservation. This systematic review synthesized clinical studies of GLP-1 receptor agonists, dual GLP-1/glucose-dependent insulinotropic polypeptide receptor agonists, structured exercise, and combined strategies in adults with obesity, overweight, or type 2 diabetes. Three databases were searched in accordance with PRISMA 2020, and 31 studies comprising approximately 10,044 participants were included. Pharmacotherapy trials consistently favored incretin-based treatment over placebo or usual care for the body weight and glycemic outcomes. However, direct drug-plus-exercise versus drug-alone comparisons were few, exercise prescriptions and background lifestyle programs were heterogeneous, and several studies evaluated counseling rather than supervised training. Only a subset of studies reported means and standard deviations in a form suitable for pooling, so the quantitative synthesis shown in the main figures is restricted to descriptive within-group changes from baseline to postintervention and does not estimate between-group treatment effects. Studies whose randomized contrast was dietary education or general physical activity advice were classified as background lifestyle care rather than structured exercise, and every study is classified individually so that no statement about supervised training rests on them. Direct between-group comparisons were performed on postintervention values for every outcome, and they are reported in the Supporting Information. No outcome differed significantly between groups in the studies that combined pharmacotherapy with an exercise or lifestyle cointervention, whereas body weight and body mass index favored the drug in the pharmacotherapy-only studies, as expected from established efficacy. Direct drug-plus-exercise versus drug-alone evidence was therefore summarized narratively, and heterogeneity was substantial for the glycemic outcomes. Limited evidence suggests a possible complementary benefit of combining pharmacotherapy with structured exercise, particularly for fitness, body composition, and weight maintenance, but the certainty and generalizability of this evidence remain limited. The evidence base consists of short trials conducted almost entirely in high-income settings, with limited geographic, ethnic, and socioeconomic diversity and little reporting of adherence or sex-stratified effects; therefore, it cannot establish how combined therapy would perform across diverse health systems and populations. These findings support individualized multidisciplinary obesity care while highlighting the need for adequately powered, factorial trials.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195629/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43195467",
+    "title": "Cardiometabolic and Hepatic Outcomes of Incretin-Based Therapies in Patients With Type 2 Diabetes and Coexisting Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "authors": [
+      "Jalali Abdur Rehman",
+      "Abedalaziz Yousef A",
+      "Suleman Saad",
+      "Vakkalagadda Naga Praneeth",
+      "Keita Wuyeh",
+      "Yusuf Aishya A",
+      "Shah Kinchit K"
+    ],
+    "journal": "Cureus",
+    "year": "2026",
+    "doi": "10.7759/cureus.119684",
+    "abstract": "Type 2 diabetes (T2D) and metabolic dysfunction-associated steatotic liver disease (MASLD) commonly coexist and amplify cardiorenal and hepatic risk, yet the combined hepatic and glycemic effect of incretin-based therapy has not been quantified. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) published in PubMed, Cochrane CENTRAL, and Embase through September 2026 for GLP-1 receptor agonists, dual GIP/GLP-1 receptor agonists, or multi-agonists in adults with T2D and MASLD, or with biopsy-confirmed steatohepatitis in which T2D was common. Screening and extraction were performed by a single reviewer, and the protocol was not prospectively registered. Risk of bias was assessed with Cochrane RoB 2, and highest-dose arms were pooled with DerSimonian-Laird random-effects models. Six trials (966 participants) were included. Across three histology trials, metabolic dysfunction-associated steatohepatitis (MASH) resolution without worsening of fibrosis occurred in 86 of 152 participants (56.6%) given incretin therapy and 21 of 150 (14.0%) given control, a crude difference of 42.6 percentage points (odds ratio 8.07, 95% CI 4.57-14.26; I² = 0%); lacking T2D-specific histology data, this is a proxy for T2D. In three T2D-only trials, HbA1c was 0.65 percentage points lower (95% CI -1.21 to -0.10; I² = 75%), with heterogeneity driven mainly by SURPASS-3 MRI (tirzepatide versus insulin degludec). With three trials, publication bias could not be reliably assessed. Gastrointestinal events were the main tolerability limit. One trial had low risk of bias; five raised concerns. Incretin-based therapy shows complementary hepatic and glycemic benefits, but T2D-only histology trials with paired biopsies and long-term clinical endpoints are needed.",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195467/",
+    "screening_status": "não avaliado"
+  },
+  {
+    "pmid": "43190782",
+    "title": "Efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 receptor agonists in adolescents with overweight or obesity: a systematic review and meta-analysis.",
+    "authors": [
+      "Gehlot Dhruv",
+      "Gehlot Kushal",
+      "Sundaravadivelu Vasunthra",
+      "Singh Advika",
+      "Mehta Akshaj",
+      "Patel Yash Dharmendra",
+      "Bhattacharjee Aditya",
+      "Muthaiah Ram Kumar"
+    ],
+    "journal": "European journal of clinical pharmacology",
+    "year": "2026",
+    "doi": "10.1007/s00228-026-04245-x",
+    "abstract": "To evaluate the efficacy, safety and developmentally relevant outcomes of glucagon-like peptide-1 (GLP-1) receptor agonists in adolescents with overweight or obesity. PubMed, Embase, CENTRAL, Scopus, Web of Science and ClinicalTrials.gov were searched to 20 September 2026 (PROSPERO CRD420261519755). Comparable trial outcomes were pooled using restricted maximum likelihood random-effects models with Wald 95% confidence intervals (CIs). Other evidence was summarised narratively. Risk of bias and certainty of evidence were assessed using RoB 2, ROBINS-I and GRADE. Six independent studies (10 reports) were included; two trials contributed to meta-analysis. Placebo-adjusted BMI changes were - 4.64% points (95% CI - 7.14 to - 2.14) with liraglutide and - 16.70 (- 20.30 to - 13.20) with semaglutide; the pooled estimate was - 10.60 (- 22.42 to 1.22; I² = 96.6%). Pooled risk ratios were 2.79 (1.99 to 3.91) for ≥ 5% BMI reduction, 2.69 (1.88 to 3.85) for nausea and 1.02 (0.48 to 2.17) for serious adverse events. BMI standard-deviation scores decreased with liraglutide (- 0.22) and semaglutide (- 1.0), with partial BMI regain after treatment withdrawal. Descriptive height, Tanner-stage and bone-age assessments showed no apparent between-group differences. Bone mineral density data were unavailable. Liraglutide and semaglutide reduced BMI, but substantial heterogeneity limits interpretation of pooled efficacy estimates. Nausea was the consistent adverse effect. Current evidence remains insufficient to establish long-term developmental safety or sustained benefits after treatment cessation.",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190782/",
     "screening_status": "não avaliado"
   },
   {
@@ -447,7 +823,7 @@
   },
   {
     "pmid": "43166560",
-    "title": "Inverting the Translational Lens: Informing Preclinical Neuroscience with Frontiers in Clinical Alcohol Use Disorder Research.",
+    "title": "Inverting the translational lens: Informing preclinical neuroscience with frontiers in clinical alcohol use disorder research.",
     "authors": [
       "Haass-Koffler Carolina L",
       "Agabio Roberta",
@@ -1147,8 +1523,7 @@
     "abstract": "Prediabetes affects a huge global population and markedly increases subsequent cardiovascular risk. Despite the growing burden, comprehensive evidence on the cardiovascular effects of various interventions remains limited. This systematic review aims to evaluate the cardiovascular benefits of a broad range of interventions conducted in randomized controlled trials in patients with prediabetes. We systematically searched MEDLINE, Embase, and Cochrane Library from inception to 13 August 2026 for randomized controlled trials (≥12 weeks follow-up) conducted in patients with prediabetes. Studies involving pregnant women or individuals under 18 years of age were excluded. The primary outcomes were any cardiovascular events, including coronary heart disease, myocardial infarction, stroke, heart failure, peripheral vascular disease, acute coronary syndromes, revascularization, atrial fibrillation, and CVD hospitalization or death. Two investigators independently conducted study selection, data extraction, and risk of bias assessment. Given substantial heterogeneity across studies, narrative synthesis was performed instead of meta-analysis. We identified 22 studies (25 publications), with sample sizes ranging from 20 to 11,696 participants (median age 63 years) followed up for a median of 3.3 years. Interventions encompassed glucose-lowering, antihypertensive, lipid-lowering, lifestyle, and nutritional approaches. SGLT-2 inhibitors reduced hospitalization for heart failure compared with placebo, including dapagliflozin (RR 0.75, 95% CI 0.58-0.98, p = 0.036) and empagliflozin (RR 0.75, 95% CI 0.60-0.93, p = 0.010) in patients with prediabetes and heart failure. Semaglutide reduced major adverse cardiovascular events in patients with prediabetes, pre-existing cardiovascular disease, and overweight. Evidence on acarbose treatment remained inconclusive. Antihypertensive drugs showed no significant cardiovascular benefits in patients with prediabetes with comorbid hypertension, CVD, or other risk factors, whereas lipid-lowering therapy with pravastatin significantly reduced cardiovascular events in patients with prediabetes with a history of myocardial infarction or unstable angina (RR 0.81, 95% CI 0.70-0.95, p = 0.008). Lifestyle and nutritional interventions lacked sufficient evidence to reduce CVD risk. Current evidence suggests that cardiovascular benefits of interventions in adults with prediabetes are modest and dependent on both comorbidity profiles and intervention types, with some benefits observed for SGLT2 inhibitors, semaglutide and pravastatin in reducing cardiovascular events for secondary prevention. These findings highlight substantial evidence gaps and the need for dedicated cardiovascular outcome trials in patients with prediabetes.",
     "publication_types": [
       "Journal Article",
-      "Systematic Review",
-      "Review"
+      "Systematic Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43091434/",
     "screening_status": "não avaliado"
@@ -3784,8 +4159,7 @@
     "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have transformed the management of type 2 diabetes mellitus, offering glycemic, cardiovascular, and renal benefits; however, their impact on diabetic retinopathy (DR) remains uncertain. We conducted a PRISMA 2020-guided systematic review prospectively registered in PROSPERO (CRD420251237987). We searched bibliographic databases and ClinicalTrials.gov through 31 October 2025 for studies reporting DR outcomes in adults with type 2 diabetes treated with GLP-1 RAs. Thirty-one studies were included: ten randomized evidence reports (five major randomized controlled trials (RCTs) and five RCT-derived secondary or post hoc analyses) and twenty-one observational/real-world studies. Heterogeneity in baseline DR status, outcome definitions, outcome ascertainment methods, and follow-up precluded quantitative pooling. Aside from SUSTAIN-6-where DR complications showed a signal consistent with early worsening in the setting of rapid HbA1c reduction-no randomized trial demonstrated increased DR progression. Major cardiovascular outcome trials (LEADER, REWIND, EXSCEL, HARMONY) reported neutral retinal outcomes but largely relied on adverse-event reporting rather than standardized ophthalmic grading. Real-world cohorts yielded heterogeneous estimates, and residual confounding cannot be excluded, particularly where baseline retinopathy severity was incompletely characterized. Current evidence regarding the effects of GLP-1 RAs on DR outcomes remains inconsistent, with no convincing evidence supporting an intrinsic retinotoxic effect. These findings reinforce the importance of baseline ophthalmic assessment and closer monitoring when advanced pre-existing DR and rapid glycemic improvement is anticipated. Interpretation of the various studies remains limited by heterogeneity in methods, outcome definitions, follow-up duration, and the lack of standardized retinal assessment protocols, including best-corrected visual acuity, fundus photography and limited use of OCT to adequately evaluate both macular and peripheral retinal disease.",
     "publication_types": [
       "Journal Article",
-      "Systematic Review",
-      "Review"
+      "Systematic Review"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42541561/",
     "screening_status": "não avaliado"

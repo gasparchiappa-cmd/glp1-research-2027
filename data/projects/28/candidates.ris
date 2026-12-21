@@ -69,6 +69,38 @@ UR  - https://pubmed.ncbi.nlm.nih.gov/42935438/
 ER  - 
 
 TY  - JOUR
+ID  - 43212984
+TI  - Overcoming Barriers To Oral Peptide Delivery: A Mechanistic Advance With Relevance To AD/ADRD Therapeutics.
+AU  - Schneebeli Severin T.
+AU  - Colston Kyle J.
+AU  - Faivre Kyle T.
+AU  - Funk James E.
+AU  - Soliman Ahmed
+JO  - Alzheimer's & Dementia
+PY  - 2026
+DO  - 10.1002/alz71969_009449
+AB  - Peptide therapeutics are promising candidates for Alzheimer’s disease and related dementias (AD/ADRD) due to their high specificity and ability to target amyloid processing, tau pathology, neuroinflammation, and synaptic dysfunction. However, most peptide drugs require chronic injections because long, polar peptides exhibit poor oral bioavailability. For AD/ADRD patients, who often experience cognitive impairment and increased caregiver dependence, injectable therapies impose a substantial practical and psychological burden. Enabling oral peptide delivery is therefore a critical unmet need. We employed scalable all‐atom constant pH molecular dynamics (CpHMD) simulations combined with experimental validation to elucidate the molecular mechanism of permeation‐enhancer‐assisted oral peptide absorption. Our previously published study (Colston et al., Nature Communications, 2025) investigated the clinically approved permeation enhancer salcaprozate sodium (SNAC) using semaglutide as a model peptide. Simulations captured environment‐dependent protonation, aggregation, and membrane interactions involving hundreds of ionizable groups, supported by NMR spectroscopy, dynamic light scattering, and membrane‐mimetic experiments. We identified a previously unrecognized transcellular permeation mechanism in which the permeation enhancer salcaprozate sodium (SNAC) dynamically aggregates and forms fluid, SNAC‐filled membrane defects that preserve bilayer integrity while enabling peptide incorporation. This mechanism is summarized schematically (Figure 1), highlighting a “quicksand‐like” process in which mobile SNAC molecules redistribute around the peptide to facilitate membrane traversal. Experimental measurements demonstrate that SNAC forms concentration‐dependent aggregates in membrane‐mimetic environments (Figure 2), supporting its ability to generate dynamic, non‐disruptive membrane defects. Large‐scale CpHMD simulations further showed spontaneous recruitment of peptide‐SNAC aggregates to the membrane followed by progressive peptide incorporation into the SNAC‐rich phase (Figure 3), validating the proposed permeation mechanism. This work established a mechanistically validated framework for oral delivery of long, polar peptides with direct relevance to AD/ADRD therapeutics. By addressing a key delivery barrier and reducing reliance on injectable dosing, these findings support future development of orally administered peptide treatments that could improve adherence, reduce caregiver burden, and enhance quality of life for individuals living with AD/ADRD. Figure 1. Proposed mechanism of SNAC‐assisted oral peptide permeation. Figure 2. DLS data, showing that SNAC forms concentration‐dependent aggregates in membrane‐mimetic environments. Figure 3. CpHMD trajectory showing peptide incorporation into a SNAC‐rich membrane defect.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43212984/
+ER  - 
+
+TY  - JOUR
+ID  - 43197643
+TI  - Optimising outcomes in obese patients undergoing total hip arthroplasty and total knee arthroplasty: a narrative review.
+AU  - Merchant Amaan A
+AU  - Imran Maryam
+AU  - Onochie Elliot
+AU  - Al-Jabri Talal
+AU  - Miles Jonathan
+AU  - Skinner John A
+AU  - Kayani Babar
+JO  - EFORT open reviews
+PY  - 2026
+DO  - 10.1530/EOR-2026-0068
+AB  - Obesity is increasingly prevalent among patients undergoing total joint arthroplasty and is associated with higher rates of perioperative complications, including prosthetic joint infection (PJI), wound complications, venous thromboembolism, and revision surgery. Comprehensive preoperative optimisation is critical in obese patients, including management of comorbidities such as diabetes, anaemia, malnutrition, osteoporosis, smoking, alcohol misuse, and psychological disorders, all of which independently increase perioperative risk and influence surgical outcomes. Weight-loss interventions, including bariatric surgery, may improve perioperative risk profiles. Pharmacological therapies, such as GLP-1 receptor agonists, demonstrate promise, with significant preoperative weight loss and reduced postoperative complications, including lower rates of PJI and readmission at 90 days. Intraoperative challenges in obese patients include limited surgical exposure, longer operative times, and increased technical complexity, requiring longer surgical incisions, specialised instrumentation, careful implant selection, and consideration of technologies such as robotic-assisted surgery. Enhanced perioperative management is essential, including weight-adjusted antibiotic prophylaxis, appropriate thromboprophylaxis, meticulous wound management, and multidisciplinary postoperative care to reduce complications and facilitate early mobilisation. Despite increased complication risks, obese patients generally achieve substantial improvements in pain, function, and patient-reported outcomes after total hip or knee arthroplasty, supporting equitable access when appropriate risk stratification and multidisciplinary optimisation strategies are implemented.
+UR  - https://pubmed.ncbi.nlm.nih.gov/43197643/
+ER  - 
+
+TY  - JOUR
 ID  - 43173601
 TI  - Body Mass Index and Patient-Reported Quality of Life and Well-Being in Adults with Weight-Loss Treatment Histories: A Two-Centre Cross-Sectional Study.
 AU  - Boynukara Can
